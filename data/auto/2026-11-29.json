@@ -1,9 +1,28 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T05:06+08:00",
-  "updated_at_label": "2026-11-29 05:06 Asia/Shanghai",
+  "updated_at": "2026-11-29T05:53+08:00",
+  "updated_at_label": "2026-11-29 05:53 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
+    {
+      "id": "hn-50682032",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Atlas：开源金融研究终端，结果可复现可验证",
+      "summary": "整合 SEC 文件摄取、时点财务数据、估值与量化模型、可溯源答案及可独立验证的研究证书，本地运行。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "satwikped_28",
+      "url": "https://github.com/Satwik-P28/Atlas",
+      "posted_at": "2026-11-29 05:06 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Atlas, an open-source financial research terminal",
+      "original_summary": "Show HN: Atlas, an open-source financial research terminal I&#x27;ve been building Atlas, a financial research terminal focused on making outcomes reproducible and verifiable.<p>Atlas combines SEC filing ingestion, point-in-time financial data, valuation and quantitative models, source-backed financial answers, independently verifiable research certificates, and a local research terminal.<p>It also includes and MCP server with 14 tools, so you can integrate with your AI assistant. The backend is written in Python with SQLite, and the frontend uses React and TypeScript. Everything runs locally, and the offline demo requires no paid subscriptions or API keys.<p>Installation:<p>pip install --pre &quot;atlas-quant[terminal]&quot;<p>atlas demo<p>It&#x27;s licensed under Apache 2.0 and currently",
+      "translated_by": "model"
+    },
     {
       "id": "hn-50681630",
       "source": "Hacker News",
@@ -268,25 +287,6 @@
       },
       "original_title": "Show HN: Pintura – YAML Slides for agents to edit and humans to review",
       "original_summary": "Show HN: Pintura – YAML Slides for agents to edit and humans to review Pintura is designed for AI agents to work on plaintext files and for humans to review in a browser.<p>The premise is that when you&#x27;re doing slides with AI agents, you mainly need to review their work and iterate until you&#x27;re happy.<p>The main benefits are:\n1. You can use git for version control and clear diffs.\n2. The browser UI is designed for review: flip between versions with visual changes highlighted, pin comments, or drag&#x2F;reword directly.\n3. Your agent gets a CLI that helps it catch things like text overflow, misaligned elements, hanging words, etc.<p>It pairs with our spreadsheet companion Libreta (github.com&#x2F;editide&#x2F;libreta) if you want to link numbers. Clicking a linked number on a slid",
-      "translated_by": "model"
-    },
-    {
-      "id": "hn-50643708",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Animama：开源免费的 AI 桌面伴侣，带 3D 动漫形象",
-      "summary": "采用 AGPL 开源，具备可编辑的 IDENTITY.md 人格设定与记忆文件系统等功能。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "raymv",
-      "url": "https://github.com/raymond-van/animama",
-      "posted_at": "2026-11-25 23:58 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Animama – Open-source AI desktop companion with 3D avatars",
-      "original_summary": "Show HN: Animama – Open-source AI desktop companion with 3D avatars Hey HN, I&#x27;m Raymond, a long-time reader of the site.<p>For the past year I&#x27;ve been working on Animama, a free and open-source (AGPL) AI desktop companion with 3D anime-style avatars.<p>A quick rundown of the Anima (AI companion) features:<p>- Personality: an IDENTITY.md file you can edit<p>- Memories: a memory filesystem of Markdown files. Animas have tools to read and write these files, and you can edit them too<p>- Emotions: Animas can express 24 emotions, which drive their facial expressions, tone of voice and behavior<p>- Behavior: 300+ gestures and reactions, built on a custom JSON animation format (animaPoseClip)<p>- Structured output: every reply is text plus an emotion and a gesture, which the avatar acts",
       "translated_by": "model"
     },
     {
@@ -683,21 +683,39 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-arsh624-llm4jobs-v2",
+      "id": "ghdeal-dorkagent-free-llm-models",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "llm4jobs-v2：在 GitHub Actions 上免费运行的岗位雷达",
-      "summary": "从 49 家公司招聘接口抓取应届岗位，按资历和地点筛选，每天邮件推送摘要。",
+      "title": "free-llm-models：每日自动验证可用的免费 LLM API 模型清单",
+      "summary": "该仓库由自动化程序每天更新，收录实测确实可用的免费 LLM API 模型。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Arsh624",
-      "url": "https://github.com/Arsh624/llm4jobs-v2",
-      "posted_at": "2026-11-13 00:31 Asia/Shanghai",
+      "author": "dorkagent",
+      "url": "https://github.com/dorkagent/free-llm-models",
+      "posted_at": "2026-11-16 21:12 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "dorkagent/free-llm-models",
+      "original_summary": "dorkagent/free-llm-models Daily-verified registry of free LLM API models that actually work. Updated by automation.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-clytjpgemini-llms-txt-auditor",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "clytjpgemini/llms-txt-auditor：免费 llms.txt 审计器",
+      "summary": "免费即时检查站点 llms.txt 与 AI 可读性，可自动生成文件、SVG 徽章，并提供 x402 批量 API。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "clytjpgemini",
+      "url": "https://github.com/clytjpgemini/llms-txt-auditor",
+      "posted_at": "2026-11-29 05:33 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "Arsh624/llm4jobs-v2",
-      "original_summary": "Arsh624/llm4jobs-v2 Job radar: pulls new-grad roles from 49 company job-board APIs, filters by seniority and location, and emails a daily digest. Runs free on GitHub Actions",
+      "original_title": "clytjpgemini/llms-txt-auditor",
+      "original_summary": "clytjpgemini/llms-txt-auditor Free instant llms.txt & AI-Readiness (GEO) auditor, auto-generator, live SVG badges & x402 bulk API on Cloudflare Workers",
       "translated_by": "model"
     },
     {
@@ -734,24 +752,6 @@
       },
       "original_title": "abd77o/devanvil",
       "original_summary": "abd77o/devanvil Zero-dependency, 100% offline Developer Studio & CLI — 13 local studios: OpenAPI-to-Mock, CORS-free API client, Live SSE Webhooks, Secret & .env Guard, LLM Token Studio, JWT, Regex/ReDoS & Pipelines.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-precis1onz-tokenation",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "precis1onz/tokenation：每日更新的免费 LLM API 清单",
-      "summary": "每日更新的免费 LLM API 清单，含高 AA 评分选项与免费 token，长期和限时条目均经提供方页面核实。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "precis1onz",
-      "url": "https://github.com/precis1onz/tokenation",
-      "posted_at": "2026-11-26 17:19 Asia/Shanghai",
-      "engagement": {
-        "stars": 55
-      },
-      "original_title": "precis1onz/tokenation",
-      "original_summary": "precis1onz/tokenation Daily-updated free LLM API list: top AA-scored picks, free tokens to burn. Evergreen plus limited-time lists, every entry verified against the provider's own pages.",
       "translated_by": "model"
     },
     {
