@@ -2,19 +2,22 @@
  "counts": {
   "archived": 32,
   "deadline_extracted": 7,
-  "drop:duplicate": 782,
+  "drop:duplicate": 783,
   "drop:empty_summary": 110,
+  "drop:google_news_unresolved": 11,
   "drop:negative_signal": 205,
-  "drop:no_clear_offer": 959,
-  "drop:not_ai": 804,
+  "drop:no_clear_offer": 960,
+  "drop:not_ai": 803,
   "drop:too_old_pre2025": 62,
   "google_news_resolved": 991,
-  "google_news_total": 991,
+  "google_news_total": 1002,
   "kept_total": 262,
-  "net:gnews_cache_hit": 966,
-  "net:gnews_resolved_net": 25,
-  "net:tco_expanded": 2,
-  "raw_total": 3184
+  "net:gnews_cache_hit": 991,
+  "net:gnews_failed_net": 11,
+  "net:tco_expanded": 1,
+  "net:tco_failed": 11,
+  "new_this_run": 1,
+  "raw_total": 3196
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -46,6 +49,19 @@
    "5 个免费的 LLM 课程可作为一条途径：Karpathy 的从零到英雄、FSDL Bootcamp",
    "用户称 Claude Duet 处理十几封邮件和文档就花 100 美元，免费试用额度用完后难继续"
   ],
+  "google_news_unresolved": [
+   "Compositor：免费开源的类 Photoshop 图像编辑器",
+   "有人不满 Anthropic，但自由市场允许自建无护栏 AI 实验室",
+   "与其送孩子去补习，不如请世界上最好的补习老师来补习更有意义吗？",
+   "免费领取AI演员表演速查表：花3万美元额度才总结出",
+   "导演称用VFX与AI以115万卢比做出1.5亿卢比火车戏",
+   "工作流分享：多个Neon代理加一个不写代码的Fable代理",
+   "免费参加Claude说服挑战，赢带触屏的MacBook Pro",
+   "指导一个凡事都依赖 AI 的初级开发人员？这个免费套件将基础知识与用作导师的 AI 配对",
+   "一名来自喀拉拉邦的 16 岁少年告诉普京 AI 应该如何在学校中发挥作用。普京在 AI 之旅会议上询问劳尔·约翰·阿朱",
+   "「ChatGPT与AI赚钱指南」免费领取，链接在推文中",
+   "开源项目pierridotite/mobile-agent-testers：GitHub免费runner上20台手机并行"
+  ],
   "negative_signal": [
    "@VaibhavSisinty 分享：包括粘贴网址即可生成品牌社交帖与广告的 Pomelli，以及 Mixboard 等",
    "@mitchellh 分享：该推文指出细彩色边框、渐变、发光效果、过多字号和不一致间距是赠品 LLM 设计的特征",
@@ -61,6 +77,7 @@
    "@ZDNET 分享：OpenAI 为小企业提供免费 AI 支持，协助它们的专家每月最多可获 8000 美元"
   ],
   "no_clear_offer": [
+   "代理可动态编写 eBPF 控制，在补丁测试与推送前临时防护系统，无需停机",
    "@AndrewBolis 分享：涵盖内容、视觉与编程的 11 款 Google 免费 AI 工具，适合专业人士、创作者和",
    "作者认为模型厂商为 AGI 竞赛筹措现金流，免费服务消费者因此亏损严重",
    "@dani_avila7 分享：仅限美国地区，原文附领取链接",
@@ -71,8 +88,7 @@
    "推出 X1 系列与 Instant 模型，此前与哈佛、斯坦福及 NIH 研究人员闭门测试",
    "可用于 DeepSeek V4.1 Flash 与 GLM-5.3 Flash，约合 2.08 亿输入 token",
    "free-claude-code（免费且开源）",
-   "免费用户还可用 skills 和 compaction，处理更复杂任务并延长连续工作时长",
-   "Anthropic 推出免费的 Claude 学院并提供证书"
+   "免费用户还可用 skills 和 compaction，处理更复杂任务并延长连续工作时长"
   ],
   "not_ai": [
    "@shafu0x 分享：作者认为面试无法判断能力，只需确认合得来、有行动力、懂行，一周试用更有效",
@@ -103,28 +119,29 @@
    "Stability AI 推出 Stable Diffusion XL 1.0，现已在 Amazon Bedrock 上"
   ]
  },
- "generated_at": "2026-11-29T05:54:26+08:00",
+ "generated_at": "2026-11-29T08:24:34+08:00",
  "linkcheck": {
-  "checked_at": "2026-11-29T05:54:25+08:00",
+  "checked_at": "2026-11-29T08:24:33+08:00",
   "counts": {
-   "gone": 2,
-   "ok": 225,
-   "recheck": 1
+   "gone": 1,
+   "ok": 226,
+   "recheck": 2
   },
-  "hidden": 2
+  "hidden": 1
  },
- "seconds": 11.0,
+ "seconds": 16.3,
  "side": {
   "github_hot": {
-   "drop:duplicate": 4,
-   "kept": 26,
+   "drop:not_ai": 1,
+   "kept": 29,
    "raw": 30
   },
   "hot_topics": {
    "drop:negative_signal": 2,
-   "drop:not_ai": 7,
+   "drop:not_ai": 8,
    "drop:not_ai_strict": 9,
-   "kept": 22,
+   "drop:unresolved_redirect": 1,
+   "kept": 20,
    "raw": 40
   }
  }
