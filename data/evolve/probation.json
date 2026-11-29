@@ -1,76 +1,6 @@
 {
  "candidates": [
   {
-   "key": "vllm-blog",
-   "name": "vLLM Blog",
-   "home": "https://blog.vllm.ai/",
-   "feed": "https://blog.vllm.ai/feed.xml",
-   "channel": "dev",
-   "lang": "en",
-   "origin": "seed",
-   "added": "2026-11-25",
-   "trials": [
-    {
-     "date": "2026-11-25",
-     "ok": false,
-     "rows": 0,
-     "recent": 0,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "error": "HTTPError"
-    },
-    {
-     "date": "2026-11-26",
-     "ok": false,
-     "rows": 0,
-     "recent": 0,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "error": "HTTPError"
-    },
-    {
-     "date": "2026-11-27",
-     "ok": false,
-     "rows": 0,
-     "recent": 0,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "error": "HTTPError"
-    },
-    {
-     "date": "2026-11-28",
-     "ok": false,
-     "rows": 0,
-     "recent": 0,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "error": "HTTPError"
-    },
-    {
-     "date": "2026-11-29",
-     "ok": false,
-     "rows": 0,
-     "recent": 0,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "error": "HTTPError"
-    }
-   ],
-   "score": {
-    "trials": 5,
-    "ok": 0,
-    "blocked": 0,
-    "on_topic": 0.0,
-    "recent": 0.0,
-    "block_rate": 0.0
-   }
-  },
-  {
    "key": "pytorch-blog",
    "name": "PyTorch Blog",
    "home": "https://pytorch.org/",
@@ -129,14 +59,24 @@
      "on_topic": 5,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-11-30",
+     "ok": true,
+     "rows": 10,
+     "recent": 3,
+     "blocked": 1,
+     "on_topic": 5,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
-    "trials": 5,
-    "ok": 5,
-    "blocked": 5,
-    "on_topic": 0.44,
-    "recent": 2.2,
+    "trials": 6,
+    "ok": 6,
+    "blocked": 6,
+    "on_topic": 0.45,
+    "recent": 2.3,
     "block_rate": 0.1
    }
   },
@@ -189,14 +129,24 @@
      "on_topic": 14,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-11-30",
+     "ok": true,
+     "rows": 30,
+     "recent": 2,
+     "blocked": 0,
+     "on_topic": 14,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
-    "trials": 4,
-    "ok": 4,
+    "trials": 5,
+    "ok": 5,
     "blocked": 0,
     "on_topic": 0.47,
-    "recent": 3.0,
+    "recent": 2.8,
     "block_rate": 0.0
    }
   },
@@ -249,15 +199,55 @@
      "on_topic": 18,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-11-30",
+     "ok": true,
+     "rows": 20,
+     "recent": 2,
+     "blocked": 1,
+     "on_topic": 18,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
-    "trials": 4,
-    "ok": 4,
-    "blocked": 4,
+    "trials": 5,
+    "ok": 5,
+    "blocked": 5,
     "on_topic": 0.9,
     "recent": 2.2,
     "block_rate": 0.05
+   }
+  },
+  {
+   "key": "cand-science-nasa-gov",
+   "name": "science.nasa.gov",
+   "home": "https://science.nasa.gov/",
+   "feed": "https://science.nasa.gov/feed/",
+   "channel": "space",
+   "lang": "en",
+   "origin": "mined",
+   "added": "2026-11-30",
+   "trials": [
+    {
+     "date": "2026-11-30",
+     "ok": true,
+     "rows": 10,
+     "recent": 10,
+     "blocked": 0,
+     "on_topic": 1,
+     "offtopic": 0,
+     "zh": false
+    }
+   ],
+   "score": {
+    "trials": 1,
+    "ok": 1,
+    "blocked": 0,
+    "on_topic": 0.1,
+    "recent": 10.0,
+    "block_rate": 0.0
    }
   }
  ],
@@ -275,7 +265,8 @@
   "oneusefulthing",
   "langchain-blog",
   "cand-science-nasa-gov",
-  "cand-landian-news"
+  "cand-landian-news",
+  "vllm-blog"
  ],
  "rejected_domains": [
   "arstechnica.com"

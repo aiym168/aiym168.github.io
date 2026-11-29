@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "changes": [
    {
-    "op": "restore",
-    "name": "React 博客",
-    "key": "react-dev-rss-xml",
-    "why": ""
-   },
-   {
-    "op": "retest",
-    "name": "Lobsters",
-    "key": "Lobsters",
-    "why": ""
+    "op": "pause",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": "复测还是打不开"
    },
    {
     "op": "pause",
-    "name": "伯克利 BAIR",
-    "key": "bair-berkeley-edu-blog-feed-xml",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "Synced",
-    "key": "syncedreview-com-feed",
-    "why": "一周都没有新东西"
+    "name": "新闻聚合 · AIGC 教程",
+    "key": "gn-aigc-tut",
+    "why": "最近总是打不开"
    },
    {
     "op": "slower",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "Martin Fowler",
+    "key": "martinfowler-com-feed-atom",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-11-29.json",
+  "snapshot": "data/evolve/snapshots/2026-11-30.json",
   "baseline": {
-   "kept": 6970,
+   "kept": 7203,
    "runs": 25,
-   "dead": 13,
-   "checked": 902,
+   "dead": 12,
+   "checked": 913,
    "build_ok": 21,
    "build_bad": 0,
-   "kept_per_run": 278.8,
-   "dead_rate": 0.0144,
+   "kept_per_run": 288.12,
+   "dead_rate": 0.0131,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-11-30",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "model"
+  },
   {
    "date": "2026-11-29",
    "verdict_prev": null,
@@ -156,5 +162,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-11-29"
+ "last_evolve_date": "2026-11-30"
 }
