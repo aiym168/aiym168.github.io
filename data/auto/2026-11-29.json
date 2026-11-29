@@ -1,9 +1,28 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T16:32+08:00",
-  "updated_at_label": "2026-11-29 16:32 Asia/Shanghai",
+  "updated_at": "2026-11-29T18:41+08:00",
+  "updated_at_label": "2026-11-29 18:41 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
+    {
+      "id": "hn-50686407",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Nuv1：ESP32-S3 板上的实时动画角色固件",
+      "summary": "罗马 NuvolaProject 为 Waveshare ESP32-S3 触屏 AMOLED 板做的可刷入交互角色固件",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "NuvolaProject",
+      "url": "https://nuv1.com/",
+      "posted_at": "2026-11-29 17:47 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+      "original_summary": "Show HN: Nuv1, a real time animated character on ESP32-S3 board Hi, my name is Massimo and I&#x27;m part of NuvolaProject, an artistic crew based in Rome (Italy). Let me introduce our very last project, Nuv1 a fully animated interactive character, with AI powered evolution to install with a custom firmware on the Waveshare ESP32-S3-Touch-AMOLED-1.75C). It has a lot of functionalities (clock with multiple watch faces, stopwatch, meteo, voice note recording) and with the (still to be released) iOS app it will do even more.\nTechnicalities: no video, no sprite, every frame is computed on the chip. The eyes run at 60fps, the body at around 30 on the 466x466 AMOLED. There is a small neural network that runs directly on the chip that will change the character attitude according to the way the use",
+      "translated_by": "model"
+    },
     {
       "id": "hn-50685265",
       "source": "Hacker News",
@@ -252,25 +271,6 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50664795",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Europe Instead：查找所用工具的欧洲替代品",
-      "summary": "这是一个欧洲本土软件目录，作者 Rafael 把自己为初创公司反复寻找欧洲替代工具的研究整理成了网站。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "RafaelRoman",
-      "url": "https://europeinstead.com",
-      "posted_at": "2026-11-27 17:33 Asia/Shanghai",
-      "engagement": {
-        "points": 5,
-        "comments": 1
-      },
-      "original_title": "Show HN: Europe Instead – find the European version of the tools you use",
-      "original_summary": "Show HN: Europe Instead – find the European version of the tools you use Hi HN, I&#x27;m Rafael. Europe Instead is a directory of European-made software: <a href=\"https:&#x2F;&#x2F;europeinstead.com\" rel=\"nofollow\">https:&#x2F;&#x2F;europeinstead.com</a><p>I built it because every time we needed a new tool at my startup, Upgrid, I ended up doing the same research again: who actually owns this company, where is the data hosted, who are the subprocessors. After doing that enough times I got tired of it and started writing it down properly. The existing &quot;EU alternatives&quot; lists didn&#x27;t help much, because most check one thing, the legal seat. A company registered in Berlin can be owned by a US parent, run on AWS us-east-1, and send your data to a dozen US subprocessors. That is a ",
-      "translated_by": "model"
-    },
-    {
       "id": "hn-50639615",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
@@ -309,6 +309,25 @@
       "translated_by": "model"
     },
     {
+      "id": "hn-50686393",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "能否在不可信前提下运行 QEMU？",
+      "summary": "设想让用户跑最小 Alpine QEMU 实例并透传 virtio-gpu，按小时出租算力与存储",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "logicallee",
+      "url": "https://news.ycombinator.com/item?id=50686393",
+      "posted_at": "2026-11-29 17:45 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Can I use QEMU untrusted?",
+      "original_summary": "Can I use QEMU untrusted? I am considering allowing users to run a small qemu appliance based on a minimal Alpine linux installation, with virtio-gpu passthrough on Venus&#x2F;Vulkan, to rent out their gpu&#x2F;cpu&#x2F;RAM&#x2F;storage in exchange for an hourly fee to do so. The viability of this idea would depend on whether users can run a qemu appliance like that without trusting anything except qemu.  Can qemu be used to run untrusted code like that, as a kind of sandbox? users would just download and start my appliance, and ideally they could see from any other network interface that it doesn&#x27;t make any connections except to our server.  (We would build and update the appliance ourselves from time to time.) We&#x27;d like to get as close to zero-trust as possible on this solution",
+      "translated_by": "model"
+    },
+    {
       "id": "hn-50682866",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -339,8 +358,8 @@
       "url": "https://pippin.chat",
       "posted_at": "2026-11-29 02:17 Asia/Shanghai",
       "engagement": {
-        "points": 40,
-        "comments": 23
+        "points": 42,
+        "comments": 26
       },
       "original_title": "Show HN: Pippin – Message your agents from any device",
       "original_summary": "Show HN: Pippin – Message your agents from any device Hi guys,<p>Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone&#x2F;tablet.<p>It&#x27;s free, no account is needed and it&#x27;s end-to-end encrypted.<p>Let me know if you have any issues or questions.<p>Thanks,\nChris",
@@ -461,25 +480,6 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50669647",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Games Fair：Rust 编写的免费开源离线游戏合集",
-      "summary": "支持 iOS、Android、Linux、Windows、macOS 的免费开源小游戏与解谜合集，基于作者新框架 Day 实现。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "marcprux",
-      "url": "https://games-fair.github.io/Games-Fair/en/",
-      "posted_at": "2026-11-28 01:54 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Games Fair, a collection of puzzles and games, all platforms, in Rust",
-      "original_summary": "Show HN: Games Fair, a collection of puzzles and games, all platforms, in Rust Games Fair is a free and open-source collection of simple offline games and puzzles. It is available for every major platform: iOS, Android, Linux (both Qt and GTK), Windows, and macOS.<p>It is implemented using my new Rust app development framework Day[1], which is a successor to my earlier Swift &quot;Skip&quot; framework[2].<p>The app contains a variety of single-player and family-friendly multiplayer games. It is completely offline, contains no ads or analytics&#x2F;telemetry, and is modular and welcomes contributions[3]! It is designed both as a showcase of the things you can build with Day, as well as an exercise in automated distribution to the App&#x2F;Play Stores via the App Fair Project[4].<p>Comments ",
-      "translated_by": "model"
-    },
-    {
       "id": "hn-50683085",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -537,6 +537,24 @@
       "translated_by": "model"
     },
     {
+      "id": "v2ex-1260721",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "ChatGPT 赠送免费的 Business 席位",
+      "summary": "ChatGPT 赠送免费的 Business 席位\n突然发现 ChatGPT 可以免费订阅一个月的 Business 席位，赠送 5 个席位\r\n怎么不见大家讨论",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "bocx",
+      "url": "https://www.v2ex.com/t/1260721",
+      "posted_at": "2026-11-29 17:06 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "ChatGPT 赠送免费的 Business 席位",
+      "original_summary": "ChatGPT 赠送免费的 Business 席位\n突然发现 ChatGPT 可以免费订阅一个月的 Business 席位，赠送 5 个席位\r\n怎么不见大家讨论",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "v2ex-1260709",
       "source": "V2EX",
       "category": "云服务/GPU/开发者资源",
@@ -548,7 +566,7 @@
       "url": "https://www.v2ex.com/t/1260709",
       "posted_at": "2026-11-29 15:08 Asia/Shanghai",
       "engagement": {
-        "replies": 1
+        "replies": 5
       },
       "original_title": "给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议",
       "original_summary": "给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议\n体验地址：https://cn.explorewith.dad/\r\n\r\n![3D 地球俯冲交互演示](https://img.cdn1.vip/i/6b0bcf0ed66f7_1795936014.webp)\r\n\r\n### 缘起\r\n\r\n平时带女儿朵朵认识世界，买过实体地球仪，也一起翻过不少绘本，但总觉得静态的东西少了点“身临其境”的感觉。正好自己平时也爱折腾点前后端和 3D 相关的东西，就干脆注册了 `explorewith.dad` 这个域名，花了一段时间给她做了个 3D 互动地球网站。\r\n\r\n最近把中文版 `cn.explorewith.dad` 也折腾上线了，拿出来跟 V 站的各位分享一下，顺便求一波真实反馈。\r\n\r\n### 目前能玩什么\r\n\r\n- **3D 地球俯冲交互**：从太空视角自由旋转地球，点击城市后镜头会平滑俯冲下去，对小朋友来说很有“开飞船去探险”的仪式感。\r\n- **各地特色背景音乐**：飞到不同的国家和地区，会自动切换对应地域风格的 BGM，先用声音建立对这个地方的感官印象。\r\n- **中英双语语音导览**：每个地点都配了双语的 MP3 语音介绍，不需要小朋友盯着屏幕认字，点开就能听，顺便当磨耳朵素材。\r\n- **纯网页零门槛**：完全免费、无广告、不用下载 App，手机、iPad、电脑浏览器打开就能直接玩。\r\n\r\n### 一点折腾记录\r\n\r\n目前部署在新加坡的 VPS 上，前面套了 Cloudflare。因为涉及到 3D 场景渲染和不少音频资源，既要保证画面的流畅度，又要兼顾国内网络的加载速度，中间在资源压缩和音频触发逻辑上踩了不少坑（尤其是移动端的音频播放限制）。\r\n\r\n### 求 V 友们帮忙测测\r\n\r\n自己一个人闭门造车难免有盲区，想请大家（特别是 V 站庞大的程序",
@@ -584,7 +602,7 @@
       "url": "https://www.v2ex.com/t/1260690",
       "posted_at": "2026-11-29 12:31 Asia/Shanghai",
       "engagement": {
-        "replies": 3
+        "replies": 5
       },
       "original_title": "gemini 网页免费版被限制了,恢复要发送国际短信?恢复的概率大吗?",
       "original_summary": "gemini 网页免费版被限制了,恢复要发送国际短信?恢复的概率大吗?\n提示为 It looks like this account has tried to override or circumvent abuse protections or safety filters, or violate Google’s policies\r\n\r\n十几年的 google 账号,账号的其他功能(gmail,youtube)正常,只是 gemini 提示被限制了,ip 一直都是固定的一个 vps 机房 ip,清楚的记得最后 chat 是问了一些茶叶和盖碗的问题,恢复点 take action 后要扫码然后要发送一个国际短信,目前到这步我就没继续操作了,先来问下,我这个情况恢复的机会大吗,不想到时候账号没恢复然后什么社区反诈的打电话过来了...发送短信后,还需要什么操作,我猜是写申请? 写英文吗?(我在 chat 的时候全是中文,gemini 肯定知道我不是 ip 所在地的吧)\r\n\r\n有没有搞过的说下,谢谢",
@@ -602,7 +620,7 @@
       "url": "https://www.v2ex.com/t/1260687",
       "posted_at": "2026-11-29 12:10 Asia/Shanghai",
       "engagement": {
-        "replies": 21
+        "replies": 24
       },
       "original_title": "Claude 付完款就弹 kyc～",
       "original_summary": "Claude 付完款就弹 kyc～\n被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\r\n\r\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\r\n\r\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
@@ -620,11 +638,65 @@
       "url": "https://www.v2ex.com/t/1260659",
       "posted_at": "2026-11-29 09:26 Asia/Shanghai",
       "engagement": {
-        "replies": 33
+        "replies": 34
       },
       "original_title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
       "original_summary": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
       "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "awesome-free-llm-apis：25 个永久免费 LLM API 清单",
+      "summary": "列出 25 个永久免费 LLM API，含速率限制、OpenAI 兼容性与 SDK 信息，无需信用卡。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "amardeeplakshkar",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "posted_at": "2026-11-29 16:27 Asia/Shanghai",
+      "engagement": {
+        "stars": 230
+      },
+      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
+      "original_summary": "amardeeplakshkar/awesome-free-llm-apis 25 permanently free LLM APIs - rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits, no time-limited promos, no credit card required.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-raven-clown-transponder",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "transponder：统一调用多家LLM的免费网关",
+      "summary": "在Anthropic、OpenAI、Gemini和Ollama前提供单一API，支持回退、预算与成本跟踪，无付费档。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "raven-clown",
+      "url": "https://github.com/raven-clown/transponder",
+      "posted_at": "2026-11-29 18:35 Asia/Shanghai",
+      "engagement": {
+        "stars": 6
+      },
+      "original_title": "raven-clown/transponder",
+      "original_summary": "raven-clown/transponder LLM gateway: one API in front of Anthropic, OpenAI, Gemini and Ollama, with fallback, budgets and cost tracking. Free, no paid tier.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-owaid0723666-free-llm-radar",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "free-llm-radar：每日实测免费 LLM API 可用性与速度",
+      "summary": "每天向各免费 LLM API 提一道短问题，记录是否应答与响应速度，表格由 GitHub Actions 每日更新。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Owaid0723666",
+      "url": "https://github.com/Owaid0723666/free-llm-radar",
+      "posted_at": "2026-11-12 18:49 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "Owaid0723666/free-llm-radar",
+      "original_summary": "Owaid0723666/free-llm-radar Every free LLM API model, asked one short question a day: which ones answer and how fast. Tables update daily by GitHub Actions.",
+      "translated_by": "model"
     },
     {
       "id": "ghdeal-pacocartones-free-llm-api-hub",
@@ -636,7 +708,7 @@
       "deadline": null,
       "author": "pacocartones",
       "url": "https://github.com/pacocartones/free-llm-api-hub",
-      "posted_at": "2026-11-29 14:44 Asia/Shanghai",
+      "posted_at": "2026-11-29 18:11 Asia/Shanghai",
       "engagement": {
         "stars": 135
       },
@@ -645,21 +717,21 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-enapt-swarmllm",
+      "id": "ghdeal-dhaulagani-awesome-free-ai-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
-      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "title": "awesome-free-ai-apis：每日更新的免费 AI API 清单",
+      "summary": "收录经核实可用的免费 LLM 推理端点、向量模型和音频模型，并实时监控状态。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "enapt",
-      "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
+      "author": "dhaulagani",
+      "url": "https://github.com/dhaulagani/awesome-free-ai-apis",
+      "posted_at": "2026-11-16 20:04 Asia/Shanghai",
       "engagement": {
-        "stars": 94
+        "stars": 3
       },
-      "original_title": "enapt/SwarmLLM",
-      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "original_title": "dhaulagani/awesome-free-ai-apis",
+      "original_summary": "dhaulagani/awesome-free-ai-apis ⚡ Live-monitored directory of verified free AI APIs, LLM inference endpoints (DeepSeek R1, Llama 3.3, Gemini), embeddings, and audio models (Updated Daily).",
       "translated_by": "model"
     },
     {
@@ -678,78 +750,6 @@
       },
       "original_title": "Arsh624/llm4jobs-v2",
       "original_summary": "Arsh624/llm4jobs-v2 Job radar: pulls new-grad roles from 49 company job-board APIs, filters by seniority and location, and emails a daily digest. Runs free on GitHub Actions",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-jd-chiles-freebench-v3",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "jd-chiles/freebench-v3：15 家 LLM 免费额度榜单",
-      "summary": "开源榜单 freebench-v3 追踪 15 家厂商在线的免费额度 LLM API 与 agentic 编程基准成绩。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "jd-chiles",
-      "url": "https://github.com/jd-chiles/freebench-v3",
-      "posted_at": "2026-11-29 15:25 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "jd-chiles/freebench-v3",
-      "original_summary": "jd-chiles/freebench-v3 Open-source leaderboard tracking live free-tier LLM APIs & agentic coding benchmarks across 15 providers.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-irresistible-ishan-discord-bots-archive",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "discord-bots-archive：Discord 机器人脚本免费归档",
-      "summary": "收录 2023–2026 年 Discord 机器人与自动化脚本，保留角色当游戏状态、Clyde 当 LLM API、免费额度替代 GPU 等变通做法。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Irresistible-Ishan",
-      "url": "https://github.com/Irresistible-Ishan/discord-bots-archive",
-      "posted_at": "2026-11-29 15:45 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Irresistible-Ishan/discord-bots-archive",
-      "original_summary": "Irresistible-Ishan/discord-bots-archive Discord bots and automation scripts from 2023-2026, kept for the workarounds: roles as game state, Clyde as an LLM API, free tiers instead of GPUs.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-andrewavery7-promptspend",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
-      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "AndrewAvery7",
-      "url": "https://github.com/AndrewAvery7/promptspend",
-      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "AndrewAvery7/promptspend",
-      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
-      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "zzhhub6",
-      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
-      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "zzhhub6/awesome-verified-free-ai",
-      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
       "translated_by": "model"
     },
     {
