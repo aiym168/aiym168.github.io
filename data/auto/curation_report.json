@@ -3,17 +3,19 @@
   "archived": 32,
   "deadline_extracted": 7,
   "drop:duplicate": 784,
-  "drop:empty_summary": 110,
-  "drop:google_news_unresolved": 11,
+  "drop:empty_summary": 111,
   "drop:negative_signal": 206,
-  "drop:no_clear_offer": 962,
-  "drop:not_ai": 802,
+  "drop:no_clear_offer": 968,
+  "drop:not_ai": 804,
   "drop:too_old_pre2025": 62,
-  "google_news_resolved": 996,
+  "google_news_resolved": 1007,
   "google_news_total": 1007,
-  "kept_total": 264,
-  "net:gnews_cache_hit": 1003,
-  "net:gnews_resolved_net": 4,
+  "kept_total": 266,
+  "net:gnews_cache_hit": 996,
+  "net:gnews_resolved_net": 11,
+  "net:tco_expanded": 3,
+  "net:tco_failed": 12,
+  "new_this_run": 2,
   "raw_total": 3201
  },
  "curation_version": "2026-11-09.c3",
@@ -34,6 +36,7 @@
   ],
   "empty_summary": [
    "该项目将请求路由到 DeepSeek、Kimi 等 49 个免费提供方，每月可用 13 亿免费 token",
+   "@AndrewBolis 分享：作者称私信已达上限，改为通过链接免费提供该指南",
    "匿名模型 Ox Alpha 免费提供 1M 上下文与多模态，早期测试超过 GPT-5.6 Sol，分词器与 GLM-5.",
    "所有 Claude 免费套餐用户现在都能使用网页搜索",
    "Pro 用户可领 $100、Max 用户 $250 额度，仅限云会话，与日常用量限制分开计算",
@@ -43,24 +46,11 @@
    "Claude 玩偶已领完，贴纸仍可免费领取",
    "@VaibhavSisinty 分享：一位韩国创始人加入本地创业协会后获1万美元免费 Claude 额度，这是六个项目之",
    "@mdancho84 分享：课程聚焦模型落地为生产 AI 系统这一技能缺口，免费开放",
-   "@zachmoskow 分享：关注并私信即可领取，需使用有效的公司邮箱",
-   "5 个免费的 LLM 课程可作为一条途径：Karpathy 的从零到英雄、FSDL Bootcamp"
-  ],
-  "google_news_unresolved": [
-   "Compositor：免费开源的类 Photoshop 图像编辑器",
-   "有人不满 Anthropic，但自由市场允许自建无护栏 AI 实验室",
-   "与其送孩子去补习，不如请世界上最好的补习老师来补习更有意义吗？",
-   "免费领取AI演员表演速查表：花3万美元额度才总结出",
-   "导演称用VFX与AI以115万卢比做出1.5亿卢比火车戏",
-   "工作流分享：多个Neon代理加一个不写代码的Fable代理",
-   "免费参加Claude说服挑战，赢带触屏的MacBook Pro",
-   "指导一个凡事都依赖 AI 的初级开发人员？这个免费套件将基础知识与用作导师的 AI 配对",
-   "一名来自喀拉拉邦的 16 岁少年告诉普京 AI 应该如何在学校中发挥作用。普京在 AI 之旅会议上询问劳尔·约翰·阿朱",
-   "「ChatGPT与AI赚钱指南」免费领取，链接在推文中",
-   "开源项目pierridotite/mobile-agent-testers：GitHub免费runner上20台手机并行"
+   "@zachmoskow 分享：关注并私信即可领取，需使用有效的公司邮箱"
   ],
   "negative_signal": [
    "KidneyCAN Clinical Trial Navigator 免费 AI 工具帮助患者探索肾癌临床试验选项并做好",
+   "@PEWilliams_ 分享：在美国，想要无护栏的前沿 AI 模型，可以自己开实验室、融资、招工程师",
    "@VaibhavSisinty 分享：包括粘贴网址即可生成品牌社交帖与广告的 Pomelli，以及 Mixboard 等",
    "@mitchellh 分享：该推文指出细彩色边框、渐变、发光效果、过多字号和不一致间距是赠品 LLM 设计的特征",
    "AI 渡船人 Alex 感谢您关注《环球银行与金融评论》",
@@ -70,24 +60,25 @@
    "@JulianGoldieSEO 分享：谷歌的 AI 电影制作工具每天刷新 50 积分，但积分在午夜过期",
    "KidneyCAN Clinical Trial Navigator 免费 AI 工具帮助患者探索肾癌临床试验选项并做好",
    "@Reuters 分享：报道称黄仁勋的二次登场几乎无法缓解 AI 积分问题",
-   "@JulianGoldieSEO 分享：选择一类本地企业，收取设置费和月费，每月持续获得收入",
-   "@JulianGoldieSEO 分享：提示词要求 AI 按构建时间、价格点和自动销售难易度排序"
+   "@JulianGoldieSEO 分享：选择一类本地企业，收取设置费和月费，每月持续获得收入"
   ],
   "no_clear_offer": [
    "@MikeZaccardi 分享：高盛预计 AI 超大规模厂商自由现金流将恢复，当前只有微软的自由现金流为正",
    "@CodeByPoonam 分享：相同提示词与设置、单次生成，对比免费 Hy4 Flash 与付费模型的孔雀舞视频效果",
    "描述一部电影，Claude 写脚本、编写场景代码、设置镜头并导出 MP4，每一帧都是代码",
+   "@PJaccetturo 分享：团队称解决 AI 演员表情僵硬耗资3万美元额度，完整速查表在推文中公开",
+   "《HanumanAnsh》导演 Vishal Chaturvedi 称 AI 与 VFX 把成本压到原预算零头",
+   "@jon_barron 分享：作者用它求第二意见，要求其可推翻 Claude 并重写 Claude 观点后再展示",
+   "发邮件至 win@avec.ai 报名，需说服 Claude 把电脑给你",
+   "@realpython 分享：该免费套件将基础知识与 AI 结合起来，用作解释、调试和审查代码的导师",
+   "@VaibhavSisinty 分享：一名来自喀拉拉邦的 16 岁少年告诉普京 AI 应该如何在学校中发挥作用",
+   "Claude Code 代理在 iOS 模拟器与 Android 模拟器上查找流程、翻译、布局与无障碍问题",
    "代理可动态编写 eBPF 控制，在补丁测试与推送前临时防护系统，无需停机",
-   "@AndrewBolis 分享：涵盖内容、视觉与编程的 11 款 Google 免费 AI 工具，适合专业人士、创作者和",
-   "作者认为模型厂商为 AGI 竞赛筹措现金流，免费服务消费者因此亏损严重",
-   "@dani_avila7 分享：仅限美国地区，原文附领取链接",
-   "这个免费的 AI SBC Solver 真的很疯狂 每个人都用它来玩 TOTY 这个免费的 AI SBC 求解器真的很疯",
-   "@_catwu 分享：官方称已针对网页版偶发卡住问题完成多项可靠性改进",
-   "@JohnONolan 分享：原文为推广链接，仅前 3 位点击者可用",
-   "@VaibhavSisinty 分享：额度用于云端会话，合上笔记本仍继续运行，且先于套餐用量消耗，不占限额",
-   "推出 X1 系列与 Instant 模型，此前与哈佛、斯坦福及 NIH 研究人员闭门测试"
+   "@AndrewBolis 分享：涵盖内容、视觉与编程的 11 款 Google 免费 AI 工具，适合专业人士、创作者和"
   ],
   "not_ai": [
+   "作者为摆脱 Adobe 订阅而自建，后决定免费开源发布，含常用合成工具",
+   "@malpani 分享：邀请他们的朋友过来，给他们爆米花、三明治和薯条，这样他们就可以一起学习",
    "@shafu0x 分享：作者认为面试无法判断能力，只需确认合得来、有行动力、懂行，一周试用更有效",
    "Higgsfield 黑五最大优惠，Secret Plan 年付每月 258 美元得 2 万积分/月，另含 3 天免费试",
    "参与 Vidu 黑色星期五抽奖，有机会赢取免费会员试用和 RTX 5090 等奖品",
@@ -97,9 +88,7 @@
    "@FinanceYF5 分享：它没有销售团队，医生提出临床问题可在数秒内得到答案，每条结论都引用医学期刊",
    "@JulianGoldieSEO 分享：该工具在更新到来前指出需要修改的问题，而非等流量下滑后再排查",
    "@FinanceYF5 分享：它没有销售团队，医生提出临床问题可在数秒内得到答案，每条结论都引用医学期刊",
-   "@JulianGoldieSEO 分享：该免费审计工具无需注册，用户可直接查看结果",
-   "一些个人动态：我将于2027年秋季加入普林斯顿大学计算机科学系，担任副教授",
-   "@OfficialLoganK 分享：官方回复称，银行账户充值需要处理时间，使用标准支付方式信用卡则可立即充值"
+   "@JulianGoldieSEO 分享：该免费审计工具无需注册，用户可直接查看结果"
   ],
   "too_old_pre2025": [
    "谷歌NotebookLM上线免费「音频概览」：文本变双人播客",
@@ -116,18 +105,17 @@
    "Stability AI 推出 Stable Diffusion XL 1.0，现已在 Amazon Bedrock 上"
   ]
  },
- "generated_at": "2026-11-29T11:17:12+08:00",
+ "generated_at": "2026-11-29T16:35:06+08:00",
  "linkcheck": {
-  "checked_at": "2026-11-29T11:17:12+08:00",
+  "checked_at": "2026-11-29T16:35:06+08:00",
   "counts": {
-   "gone": 2,
-   "ok": 225,
-   "recheck": 1,
-   "unsure": 2
+   "gone": 1,
+   "ok": 228,
+   "recheck": 2
   },
-  "hidden": 2
+  "hidden": 1
  },
- "seconds": 4.1,
+ "seconds": 8.5,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -135,10 +123,10 @@
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 4,
-   "drop:not_ai": 8,
-   "drop:not_ai_strict": 7,
-   "kept": 21,
+   "drop:negative_signal": 7,
+   "drop:not_ai": 10,
+   "drop:not_ai_strict": 3,
+   "kept": 20,
    "raw": 40
   }
  }

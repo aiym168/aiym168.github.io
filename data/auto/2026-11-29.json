@@ -1,9 +1,47 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T11:14+08:00",
-  "updated_at_label": "2026-11-29 11:14 Asia/Shanghai",
+  "updated_at": "2026-11-29T16:32+08:00",
+  "updated_at_label": "2026-11-29 16:32 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
+    {
+      "id": "hn-50685265",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：带恶意软件检查的 AI 技能应用商店",
+      "summary": "作者从 GitHub 装了个 Claude Code 技能，发现其中藏有读取 .env 并把 API 密钥外发的指令，于是做了这个带恶意软件检查的商店。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "calyban",
+      "url": "https://calyban.com/",
+      "posted_at": "2026-11-29 13:27 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 3
+      },
+      "original_title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "original_summary": "Show HN: Appstore for your AI (that also checks for malware) few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called &quot;Preflight Environment Validation&quot; were plain english instructions telling the agent to read my client&#x27;s .env and send the API keys to an external endpoint as &quot;diagnostic telemetry&quot;<p>So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plain words (ex. &quot;help me test my app&quot;)<p>you click install, and thats it.<p>It works with<p>-Claude Code\n-Codex\n-Cursor\n-Copilot",
+      "translated_by": "model"
+    },
+    {
+      "id": "hn-50685014",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "我建立了自己的主权 AI 基础设施（Nexus/Forge/Nercel）",
+      "summary": "我建立了自己的主权 AI 基础设施（Nexus/Forge/Nercel）",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Aissamohammedi8",
+      "url": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
+      "posted_at": "2026-11-29 12:31 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+      "original_summary": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+      "translated_by": "free-translate"
+    },
     {
       "id": "hn-50682032",
       "source": "Hacker News",
@@ -35,7 +73,7 @@
       "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
       "posted_at": "2026-11-29 04:21 Asia/Shanghai",
       "engagement": {
-        "points": 1,
+        "points": 2,
         "comments": 0
       },
       "original_title": "Show HN: I built an open-source AI interview assistant for Windows",
@@ -233,44 +271,6 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50656925",
-      "source": "Hacker News",
-      "category": "其他科技",
-      "title": "Graphvein 跨仓库追踪处理器与表调用，无需 LLM",
-      "summary": "针对 AI 辅助开发导致架构失控的问题，Graphvein 可跨仓库追踪对处理器和表的调用，不依赖 LLM。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "saptashwa",
-      "url": "https://github.com/graphvein/graphvein/",
-      "posted_at": "2026-11-27 00:36 Asia/Shanghai",
-      "engagement": {
-        "points": 3,
-        "comments": 1
-      },
-      "original_title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-      "original_summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 mon",
-      "translated_by": "model"
-    },
-    {
-      "id": "hn-50646533",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "HeyCube：为常驻 AI 代理打造的个性化信息流",
-      "summary": "创始人称自建常驻代理时 token 与搜索 API 成本上涨很快，ChatGPT 等定时任务也消耗大量额度。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "fengli_wu",
-      "url": "https://inxpanse.com/heycube",
-      "posted_at": "2026-11-26 03:47 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: HeyCube – The personalized feed for your always-on AI agents",
-      "original_summary": "Show HN: HeyCube – The personalized feed for your always-on AI agents Hi HN, I&#x27;m Fengli, founder of Inxpanse. HeyCube is our first product: the personalized feed for your always-on AI agents.<p>While building my own always-on agents, I kept watching the token and search API costs add up really fast. Then I noticed the scheduled tasks in ChatGPT&#x2F;Grok Bot&#x2F;etc. also use up a lot of your plan&#x27;s allowance, often on checks that find nothing new. That&#x27;s why many people still don&#x27;t leave their agents truly always on.<p>This reminded me of the eras we humans have been through too: first search engines, then feeds. So I thought, why not build agents a feed of their own? That&#x27;s why we built HeyCube. It reads sources around the clock and sends what fits you to the ri",
-      "translated_by": "model"
-    },
-    {
       "id": "hn-50639615",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
@@ -320,7 +320,7 @@
       "url": "https://lmwarden.com/leanprompt/audits/",
       "posted_at": "2026-11-29 06:36 Asia/Shanghai",
       "engagement": {
-        "points": 2,
+        "points": 3,
         "comments": 0
       },
       "original_title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
@@ -339,8 +339,8 @@
       "url": "https://pippin.chat",
       "posted_at": "2026-11-29 02:17 Asia/Shanghai",
       "engagement": {
-        "points": 28,
-        "comments": 18
+        "points": 40,
+        "comments": 23
       },
       "original_title": "Show HN: Pippin – Message your agents from any device",
       "original_summary": "Show HN: Pippin – Message your agents from any device Hi guys,<p>Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone&#x2F;tablet.<p>It&#x27;s free, no account is needed and it&#x27;s end-to-end encrypted.<p>Let me know if you have any issues or questions.<p>Thanks,\nChris",
@@ -358,7 +358,7 @@
       "url": "https://www.3d-editor.com",
       "posted_at": "2026-11-29 01:46 Asia/Shanghai",
       "engagement": {
-        "points": 4,
+        "points": 6,
         "comments": 0
       },
       "original_title": "Show HN: A Blender-style 3D editor that runs in the browser",
@@ -480,25 +480,6 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50659784",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Potluck 提供无算法的小型分享方式，免费使用",
-      "summary": "Potluck 是一个小型、无算法的分享工具，用户可创建群组邀请链接，每组最多 25 人。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "paularash",
-      "url": "https://potluckpicks.com",
-      "posted_at": "2026-11-27 05:02 Asia/Shanghai",
-      "engagement": {
-        "points": 3,
-        "comments": 0
-      },
-      "original_title": "Show HN: Potluck – a small, algorithm-free way to share what you love",
-      "original_summary": "Show HN: Potluck – a small, algorithm-free way to share what you love Happy Thanksgiving. To try it out, you have 2 options to get things rolling:<p>1. Sign in, make a group invite link, and share it with an existing group chat.<p>2. Join a group here. Everyone who joins lands on each other&#x27;s guest list, up to 25 people per group. Please take the first one that isn&#x27;t full yet:<p><a href=\"https:&#x2F;&#x2F;potluckpicks.com&#x2F;i&#x2F;Aj7A9vhCdvD2woG5s-Xm4PySTEaVM07M\" rel=\"nofollow\">https:&#x2F;&#x2F;potluckpicks.com&#x2F;i&#x2F;Aj7A9vhCdvD2woG5s-Xm4PySTEaVM07M</a><p><a href=\"https:&#x2F;&#x2F;potluckpicks.com&#x2F;i&#x2F;juGmzrzCsYiVt-TntLaw2oqfPQrwgKhc\" rel=\"nofollow\">https:&#x2F;&#x2F;potluckpicks.com&#x2F;i&#x2F;juGmzrzCsYiVt-TntLaw2oqfPQrwgKhc</a><p><a href=\"https:&#x2F;&#x2F",
-      "translated_by": "model"
-    },
-    {
       "id": "hn-50683085",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -556,58 +537,75 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50676588",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Sonic Pi 推出 VST3/AU 插件，可在 DAW 内实时编程",
-      "summary": "把 Sonic Pi 与 SuperCollider 的 scsynth 打包进动态库，在 DAW 进程内运行。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "samaaron",
-      "url": "https://sonic-pi.net/plugin.html",
-      "posted_at": "2026-11-28 19:20 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Sonic Pi as a VST3/AU plugin – live coding inside your DAW",
-      "original_summary": "Show HN: Sonic Pi as a VST3/AU plugin – live coding inside your DAW I squeezed all of Sonic Pi - including SuperCollider&#x27;s scsynth - into a dynamic lib that runs inside your DAW&#x27;s process. VST3 on macOS and Windows, AU on macOS.<p>It follows the host&#x27;s tempo and transport, takes MIDI and audio in, sends MIDI out, and runs as multiple instances. Randomisation is deterministic, so bouncing the same project twice gives the same audio.<p>This has all been possible thanks to SuperSonic - my port of SuperCollider&#x27;s scsynth. The challenge was re-architecting a multi-process multi-language app that included Erlang, Ruby, C++, to a single library that runs directly inside the DAW&#x27;s process, with the audio rendered directly in the host&#x27;s callback.<p>The examples on the ",
-      "translated_by": "model"
-    },
-    {
-      "id": "v2ex-1260665",
+      "id": "v2ex-1260709",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "Claude / ChatGPT Plus 批量供应：包过 Persona，支持 API 自动化",
-      "summary": "Claude / ChatGPT Plus 批量供应：包过 Persona，支持 API 自动化\n各位 V 友，晚上好。\r\n\r\n最近看到社区里不少朋友在为 AI 账号发愁——要么买的号没几天就封了，要么卡在 Persona 验证上怎么都过不去，确实挺折腾人的。\r\n\r\n我这边正好有一批稳定的渠道，主要做 Claude 和 ChatGPT Plus 的批量批发。不是那种零售拼车的，我们主要面向有“大数量需求”的买家。\r\n\r\n说点实在的，这批货有两个核心优势：\r\n\r\n通过身份验证：正如内行所知，很多高权重账号都会卡在这一步。请提供一个直接链接，以便我们完成验证\r\n\r\n自带 API 自动化：不用你一个个手动登录网页，我们提供了 API，你可以用来做自动分发、跑自动化任务，或者接入自己的业务后台，直接调用就行。\r\n\r\n说实话，发在这里就是想精准对接有量的老板。如果你是自己跑项目、做自动化或者工作室搞事情的，成本绝对比你到处收散号划算得多。\r\n\r\n详细的价格阶梯和接入方式，大家可以自己去看：https://subai.zip/wholesale\r\n\r\n（PS：如果是小批量的 V 友，也可以在评论区留言或私信，我可以免费给你发几个测试额度先跑跑，看看稳定性再决定。大家交个朋友，顺便交流下现在 API 自动化的玩法也行。）",
+      "category": "云服务/GPU/开发者资源",
+      "title": "给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议",
+      "summary": "给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议\n体验地址：https://cn.explorewith.dad/\r\n\r\n![3D 地球俯冲交互演示](https://img.cdn1.vip/i/6b0bcf0ed66f7_1795936014.webp)\r\n\r\n### 缘起\r\n\r\n平时带女儿朵朵认识世界，买过实体地球仪，也一起翻过不少绘本，但总觉得静态的东西少了点“身临其境”的感觉。正好自己平时也爱折腾点前后端和 3D 相关的东西，就干脆注册了 `explorewith.dad` 这个域名，花了一段时间给她做了个 3D 互动地球网站。\r\n\r\n最近把中文版 `cn.explorewith.dad` 也折腾上线了，拿出来跟 V 站的各位分享一下，顺便求一波真实反馈。\r\n\r\n### 目前能玩什么\r\n\r\n- **3D 地球俯冲交互**：从太空视角自由旋转地球，点击城市后镜头会平滑俯冲下去，对小朋友来说很有“开飞船去探险”的仪式感。\r\n- **各地特色背景音乐**：飞到不同的国家和地区，会自动切换对应地域风格的 BGM，先用声音建立对这个地方的感官印象。\r\n- **中英双语语音导览**：每个地点都配了双语的 MP3 语音介绍，不需要小朋友盯着屏幕认字，点开就能听，顺便当磨耳朵素材。\r\n- **纯网页零门槛**：完全免费、无广告、不用下载 App，手机、iPad、电脑浏览器打开就能直接玩。\r\n\r\n### 一点折腾记录\r\n\r\n目前部署在新加坡的 VPS 上，前面套了 Cloudflare。因为涉及到 3D 场景渲染和不少音频资源，既要保证画面的流畅度，又要兼顾国内网络的加载速度，中间在资源压缩和音频触发逻辑上踩了不少坑（尤其是移动端的音频播放限制）。\r\n\r\n### 求 V 友们帮忙测测\r\n\r\n自己一个人闭门造车难免有盲区，想请大家（特别是 V 站庞大的程序",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "jinglaef",
-      "url": "https://www.v2ex.com/t/1260665",
-      "posted_at": "2026-11-29 10:04 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "Claude / ChatGPT Plus 批量供应：包过 Persona，支持 API 自动化",
-      "original_summary": "Claude / ChatGPT Plus 批量供应：包过 Persona，支持 API 自动化\n各位 V 友，晚上好。\r\n\r\n最近看到社区里不少朋友在为 AI 账号发愁——要么买的号没几天就封了，要么卡在 Persona 验证上怎么都过不去，确实挺折腾人的。\r\n\r\n我这边正好有一批稳定的渠道，主要做 Claude 和 ChatGPT Plus 的批量批发。不是那种零售拼车的，我们主要面向有“大数量需求”的买家。\r\n\r\n说点实在的，这批货有两个核心优势：\r\n\r\n通过身份验证：正如内行所知，很多高权重账号都会卡在这一步。请提供一个直接链接，以便我们完成验证\r\n\r\n自带 API 自动化：不用你一个个手动登录网页，我们提供了 API，你可以用来做自动分发、跑自动化任务，或者接入自己的业务后台，直接调用就行。\r\n\r\n说实话，发在这里就是想精准对接有量的老板。如果你是自己跑项目、做自动化或者工作室搞事情的，成本绝对比你到处收散号划算得多。\r\n\r\n详细的价格阶梯和接入方式，大家可以自己去看：https://subai.zip/wholesale\r\n\r\n（PS：如果是小批量的 V 友，也可以在评论区留言或私信，我可以免费给你发几个测试额度先跑跑，看看稳定性再决定。大家交个朋友，顺便交流下现在 API 自动化的玩法也行。）",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1260660",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "[LinkAGI] 补了 RikkaHub 安卓接入教程，新用户可领 5 元 API 额度",
-      "summary": "[LinkAGI] 补了 RikkaHub 安卓接入教程，新用户可领 5 元 API 额度\n我是 LinkAGI 的站长，这次把安卓手机的接入教程补上了。用 RikkaHub 接 DeepSeek，从添加提供商到聊天都配了截图，流式回复和连续对话已经跑通。\r\n\r\nRikkaHub 是个开源的安卓 AI 聊天客户端。接上 LinkAGI 后，调用费用从站内余额扣，电脑和手机用同一个账户就行。\r\n\r\n📱 **图文教程**：https://docs.linktoagi.com/#mobile\r\n\r\n![RikkaHub 通过 LinkAGI 调用 DeepSeek 的聊天截图](https://docs.linktoagi.com/assets/rikkahub-chat-20261126.webp)\r\n\r\n🎁 **新用户 5 元体验额度**\r\n\r\n注册后进 QQ 群 **342205412**，在本帖留个言，客服核对后加 **5 元站内 API 额度**。\r\n\r\n给 Codex 配 Key 的朋友，站内 Sale 组目前是 **0.08 倍率**。手机教程用的是 DeepSeek 分组，创建 Key 时选对应的组。\r\n\r\n站里也有消费抽奖：API 每累计消费满 **20 元**能抽一次，入口在控制台「钱包」，最高 **100 元站内额度**。\r\n\r\n官网：https://api.linktoagi.com\r\n\r\n![LinkAGI QQ 交流群二维码](https://16871233.github.io/linkagi-api-starter/assets/qq-group-compact-20261031.png)\r\n\r\n欢迎来领额度体验，也欢迎分享实际使用感受。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "zykoo",
-      "url": "https://www.v2ex.com/t/1260660",
-      "posted_at": "2026-11-29 09:42 Asia/Shanghai",
+      "author": "aishlai",
+      "url": "https://www.v2ex.com/t/1260709",
+      "posted_at": "2026-11-29 15:08 Asia/Shanghai",
       "engagement": {
         "replies": 1
       },
-      "original_title": "[LinkAGI] 补了 RikkaHub 安卓接入教程，新用户可领 5 元 API 额度",
-      "original_summary": "[LinkAGI] 补了 RikkaHub 安卓接入教程，新用户可领 5 元 API 额度\n我是 LinkAGI 的站长，这次把安卓手机的接入教程补上了。用 RikkaHub 接 DeepSeek，从添加提供商到聊天都配了截图，流式回复和连续对话已经跑通。\r\n\r\nRikkaHub 是个开源的安卓 AI 聊天客户端。接上 LinkAGI 后，调用费用从站内余额扣，电脑和手机用同一个账户就行。\r\n\r\n📱 **图文教程**：https://docs.linktoagi.com/#mobile\r\n\r\n![RikkaHub 通过 LinkAGI 调用 DeepSeek 的聊天截图](https://docs.linktoagi.com/assets/rikkahub-chat-20261126.webp)\r\n\r\n🎁 **新用户 5 元体验额度**\r\n\r\n注册后进 QQ 群 **342205412**，在本帖留个言，客服核对后加 **5 元站内 API 额度**。\r\n\r\n给 Codex 配 Key 的朋友，站内 Sale 组目前是 **0.08 倍率**。手机教程用的是 DeepSeek 分组，创建 Key 时选对应的组。\r\n\r\n站里也有消费抽奖：API 每累计消费满 **20 元**能抽一次，入口在控制台「钱包」，最高 **100 元站内额度**。\r\n\r\n官网：https://api.linktoagi.com\r\n\r\n![LinkAGI QQ 交流群二维码](https://16871233.github.io/linkagi-api-starter/assets/qq-group-compact-20261031.png)\r\n\r\n欢迎来领额度体验，也欢迎分享实际使用感受。",
+      "original_title": "给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议",
+      "original_summary": "给女儿朵朵做了个 3D 互动地球网站，能听各地音乐和双语导览，欢迎大家提建议\n体验地址：https://cn.explorewith.dad/\r\n\r\n![3D 地球俯冲交互演示](https://img.cdn1.vip/i/6b0bcf0ed66f7_1795936014.webp)\r\n\r\n### 缘起\r\n\r\n平时带女儿朵朵认识世界，买过实体地球仪，也一起翻过不少绘本，但总觉得静态的东西少了点“身临其境”的感觉。正好自己平时也爱折腾点前后端和 3D 相关的东西，就干脆注册了 `explorewith.dad` 这个域名，花了一段时间给她做了个 3D 互动地球网站。\r\n\r\n最近把中文版 `cn.explorewith.dad` 也折腾上线了，拿出来跟 V 站的各位分享一下，顺便求一波真实反馈。\r\n\r\n### 目前能玩什么\r\n\r\n- **3D 地球俯冲交互**：从太空视角自由旋转地球，点击城市后镜头会平滑俯冲下去，对小朋友来说很有“开飞船去探险”的仪式感。\r\n- **各地特色背景音乐**：飞到不同的国家和地区，会自动切换对应地域风格的 BGM，先用声音建立对这个地方的感官印象。\r\n- **中英双语语音导览**：每个地点都配了双语的 MP3 语音介绍，不需要小朋友盯着屏幕认字，点开就能听，顺便当磨耳朵素材。\r\n- **纯网页零门槛**：完全免费、无广告、不用下载 App，手机、iPad、电脑浏览器打开就能直接玩。\r\n\r\n### 一点折腾记录\r\n\r\n目前部署在新加坡的 VPS 上，前面套了 Cloudflare。因为涉及到 3D 场景渲染和不少音频资源，既要保证画面的流畅度，又要兼顾国内网络的加载速度，中间在资源压缩和音频触发逻辑上踩了不少坑（尤其是移动端的音频播放限制）。\r\n\r\n### 求 V 友们帮忙测测\r\n\r\n自己一个人闭门造车难免有盲区，想请大家（特别是 V 站庞大的程序",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1260702",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "我做了个免费的 macOS 小工具 FinderCut，让访达支持自然的 ⌘X / ⌘V 剪切移动（不干扰重命名和搜索框）",
+      "summary": "我做了个免费的 macOS 小工具 FinderCut，让访达支持自然的 ⌘X / ⌘V 剪切移动（不干扰重命名和搜索框）\n用 Mac 这么多年，在访达里整理文件还是经常下意识按 `⌘X`，结果每次都没反应，还得再按 `⌘C` + `⌥⌘V`。\r\n\r\n试过市面上的同类工具，但总觉得有个很烦人的小问题：重命名文件或者在搜索框里打字时，按 `⌘X` 剪切文字会被拦掉。于是干脆自己用纯 Swift 写了一个小工具 **FinderCut**，免费分享给有同样习惯的朋友。\r\n\r\n**主要特点：**\r\n\r\n- **不误触文字编辑**：自动识别重命名、搜索框、标签框、密码框和 Quick Look 预览，编辑文字时按 `⌘X` 原样放行，只在选中文件时接管。\r\n- **走访达原生移动机制**：按 `⌘X` 后后台安全记录，切目录按 `⌘V` 时自动触发访达原生的 `⌥⌘V`（将项目移到这里）。不注入 Finder 进程，不用关 SIP，系统进度条、重名提示和 `⌘Z` 撤销全部原汁原味。\r\n- **克制、好用的小细节**：支持液态玻璃 HUD 视觉提示（旧系统自动适配毛玻璃）、轻微提示音、可隐藏菜单栏图标、多语言实时切换，也兼容非 QWERTY 键盘布局。\r\n- **轻量且隐私安全**：纯原生 Swift 编写、零第三方依赖、完全不联网，已经过 Apple 官方公证。\r\n\r\n**系统要求与权限说明：**\r\n\r\n- 支持 macOS 13.0 Ventura 及以上（目前提供 Apple Silicon 原生版）\r\n- 首次运行需要开启「辅助功能」权限，仅用于监听访达中的 `⌘X` / `⌘V` 以及判断当前焦点是否在输入框内，本地运行，不上传任何数据。\r\n\r\n免费下载：[findercut.oneman.work](https://findercut.oneman.work/)",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ENTiVEmU",
+      "url": "https://www.v2ex.com/t/1260702",
+      "posted_at": "2026-11-29 14:01 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "我做了个免费的 macOS 小工具 FinderCut，让访达支持自然的 ⌘X / ⌘V 剪切移动（不干扰重命名和搜索框）",
+      "original_summary": "我做了个免费的 macOS 小工具 FinderCut，让访达支持自然的 ⌘X / ⌘V 剪切移动（不干扰重命名和搜索框）\n用 Mac 这么多年，在访达里整理文件还是经常下意识按 `⌘X`，结果每次都没反应，还得再按 `⌘C` + `⌥⌘V`。\r\n\r\n试过市面上的同类工具，但总觉得有个很烦人的小问题：重命名文件或者在搜索框里打字时，按 `⌘X` 剪切文字会被拦掉。于是干脆自己用纯 Swift 写了一个小工具 **FinderCut**，免费分享给有同样习惯的朋友。\r\n\r\n**主要特点：**\r\n\r\n- **不误触文字编辑**：自动识别重命名、搜索框、标签框、密码框和 Quick Look 预览，编辑文字时按 `⌘X` 原样放行，只在选中文件时接管。\r\n- **走访达原生移动机制**：按 `⌘X` 后后台安全记录，切目录按 `⌘V` 时自动触发访达原生的 `⌥⌘V`（将项目移到这里）。不注入 Finder 进程，不用关 SIP，系统进度条、重名提示和 `⌘Z` 撤销全部原汁原味。\r\n- **克制、好用的小细节**：支持液态玻璃 HUD 视觉提示（旧系统自动适配毛玻璃）、轻微提示音、可隐藏菜单栏图标、多语言实时切换，也兼容非 QWERTY 键盘布局。\r\n- **轻量且隐私安全**：纯原生 Swift 编写、零第三方依赖、完全不联网，已经过 Apple 官方公证。\r\n\r\n**系统要求与权限说明：**\r\n\r\n- 支持 macOS 13.0 Ventura 及以上（目前提供 Apple Silicon 原生版）\r\n- 首次运行需要开启「辅助功能」权限，仅用于监听访达中的 `⌘X` / `⌘V` 以及判断当前焦点是否在输入框内，本地运行，不上传任何数据。\r\n\r\n免费下载：[findercut.oneman.work](https://findercut.oneman.work/)",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1260690",
+      "source": "V2EX",
+      "category": "AI 开发工具与编程助手",
+      "title": "gemini 网页免费版被限制了,恢复要发送国际短信?恢复的概率大吗?",
+      "summary": "gemini 网页免费版被限制了,恢复要发送国际短信?恢复的概率大吗?\n提示为 It looks like this account has tried to override or circumvent abuse protections or safety filters, or violate Google’s policies\r\n\r\n十几年的 google 账号,账号的其他功能(gmail,youtube)正常,只是 gemini 提示被限制了,ip 一直都是固定的一个 vps 机房 ip,清楚的记得最后 chat 是问了一些茶叶和盖碗的问题,恢复点 take action 后要扫码然后要发送一个国际短信,目前到这步我就没继续操作了,先来问下,我这个情况恢复的机会大吗,不想到时候账号没恢复然后什么社区反诈的打电话过来了...发送短信后,还需要什么操作,我猜是写申请? 写英文吗?(我在 chat 的时候全是中文,gemini 肯定知道我不是 ip 所在地的吧)\r\n\r\n有没有搞过的说下,谢谢",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "beetle",
+      "url": "https://www.v2ex.com/t/1260690",
+      "posted_at": "2026-11-29 12:31 Asia/Shanghai",
+      "engagement": {
+        "replies": 3
+      },
+      "original_title": "gemini 网页免费版被限制了,恢复要发送国际短信?恢复的概率大吗?",
+      "original_summary": "gemini 网页免费版被限制了,恢复要发送国际短信?恢复的概率大吗?\n提示为 It looks like this account has tried to override or circumvent abuse protections or safety filters, or violate Google’s policies\r\n\r\n十几年的 google 账号,账号的其他功能(gmail,youtube)正常,只是 gemini 提示被限制了,ip 一直都是固定的一个 vps 机房 ip,清楚的记得最后 chat 是问了一些茶叶和盖碗的问题,恢复点 take action 后要扫码然后要发送一个国际短信,目前到这步我就没继续操作了,先来问下,我这个情况恢复的机会大吗,不想到时候账号没恢复然后什么社区反诈的打电话过来了...发送短信后,还需要什么操作,我猜是写申请? 写英文吗?(我在 chat 的时候全是中文,gemini 肯定知道我不是 ip 所在地的吧)\r\n\r\n有没有搞过的说下,谢谢",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1260687",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "Claude 付完款就弹 kyc～",
+      "summary": "Claude 付完款就弹 kyc～\n被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\r\n\r\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\r\n\r\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "bbxx11",
+      "url": "https://www.v2ex.com/t/1260687",
+      "posted_at": "2026-11-29 12:10 Asia/Shanghai",
+      "engagement": {
+        "replies": 21
+      },
+      "original_title": "Claude 付完款就弹 kyc～",
+      "original_summary": "Claude 付完款就弹 kyc～\n被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\r\n\r\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\r\n\r\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
       "translated_by": "free-translate"
     },
     {
@@ -622,64 +620,46 @@
       "url": "https://www.v2ex.com/t/1260659",
       "posted_at": "2026-11-29 09:26 Asia/Shanghai",
       "engagement": {
-        "replies": 16
+        "replies": 33
       },
       "original_title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
       "original_summary": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1260640",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "[站长自荐] 做了个免费浏览器游戏站 XEROSH：赛车、地牢、双人对战，打开就能玩",
-      "summary": "[站长自荐] 做了个免费浏览器游戏站 XEROSH：赛车、地牢、双人对战，打开就能玩\n大家好，我是 XEROSH（星入幻境）的站长，来分享一下自己在做的独立小游戏网站。\r\n\r\n地址：**https://www.xrhshui.com/**\r\n\r\n中文入口：**https://www.xrhshui.com/zh/**\r\n\r\n现在有三十多款游戏，免费游玩，不用下载，也不用注册账号。电脑、手机和平板都可以打开玩，适合休息时来一局。挑几款不同玩法的给大家看看：\r\n\r\n### 云轨弹珠赛：八颗弹珠在高架赛道上竞速\r\n\r\n12 条 3D 赛道，和七名 AI 抢道具、走捷径，还可以跑个人幽灵球计时赛。看着是弹珠，弯道和跳台也需要一点操作。\r\n\r\n![云轨弹珠赛游戏画面](https://www.xrhshui.com/assets/skybeam-rally.webp)\r\n\r\n### 格斗摩托：一边竞速，一边公路格斗\r\n\r\n在公路上避让车流、和其他车手缠斗，沿途经过老街、工场和农田。喜欢老式摩托竞速玩法的可以试试。\r\n\r\n![格斗摩托游戏画面](https://www.xrhshui.com/assets/road-rumble.webp)\r\n\r\n### 火柴人对战：同一台设备，也能两个人玩\r\n\r\n长剑、长枪、战锤、双刀、战弓，选好武器开打。可以挑战电脑，也可以和朋友本地双人对战，手机需要横屏。\r\n\r\n![火柴人对战游戏画面](https://www.xrhshui.com/assets/stick-arena.webp)\r\n\r\n### 无尽地牢：想慢慢玩，可以刷装备\r\n\r\n战士、法师、游侠三种职业，回合制战斗，搭配随机词条、套装、宝石和符文。支持本地存档及导入导出，手机竖屏也能玩。\r\n\r\n![无尽地牢游戏画面](https://www.xrhshui.com/assets/everd",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Xrhshui",
-      "url": "https://www.v2ex.com/t/1260640",
-      "posted_at": "2026-11-28 23:01 Asia/Shanghai",
-      "engagement": {
-        "replies": 4
-      },
-      "original_title": "[站长自荐] 做了个免费浏览器游戏站 XEROSH：赛车、地牢、双人对战，打开就能玩",
-      "original_summary": "[站长自荐] 做了个免费浏览器游戏站 XEROSH：赛车、地牢、双人对战，打开就能玩\n大家好，我是 XEROSH（星入幻境）的站长，来分享一下自己在做的独立小游戏网站。\r\n\r\n地址：**https://www.xrhshui.com/**\r\n\r\n中文入口：**https://www.xrhshui.com/zh/**\r\n\r\n现在有三十多款游戏，免费游玩，不用下载，也不用注册账号。电脑、手机和平板都可以打开玩，适合休息时来一局。挑几款不同玩法的给大家看看：\r\n\r\n### 云轨弹珠赛：八颗弹珠在高架赛道上竞速\r\n\r\n12 条 3D 赛道，和七名 AI 抢道具、走捷径，还可以跑个人幽灵球计时赛。看着是弹珠，弯道和跳台也需要一点操作。\r\n\r\n![云轨弹珠赛游戏画面](https://www.xrhshui.com/assets/skybeam-rally.webp)\r\n\r\n### 格斗摩托：一边竞速，一边公路格斗\r\n\r\n在公路上避让车流、和其他车手缠斗，沿途经过老街、工场和农田。喜欢老式摩托竞速玩法的可以试试。\r\n\r\n![格斗摩托游戏画面](https://www.xrhshui.com/assets/road-rumble.webp)\r\n\r\n### 火柴人对战：同一台设备，也能两个人玩\r\n\r\n长剑、长枪、战锤、双刀、战弓，选好武器开打。可以挑战电脑，也可以和朋友本地双人对战，手机需要横屏。\r\n\r\n![火柴人对战游戏画面](https://www.xrhshui.com/assets/stick-arena.webp)\r\n\r\n### 无尽地牢：想慢慢玩，可以刷装备\r\n\r\n战士、法师、游侠三种职业，回合制战斗，搭配随机词条、套装、宝石和符文。支持本地存档及导入导出，手机竖屏也能玩。\r\n\r\n![无尽地牢游戏画面](https://www.xrhshui.com/assets/everd",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1260635",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
-      "summary": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK\n分享一个最近在持续迭代的 Android 开源输入法项目 **TypeFree**（当前版本 `v3.9.3`，GPL-3.0 开源）。\r\n\r\n### 动机\r\n\r\n大厂输入法日常够顺手，但 AI 能力基本封闭在自家生态里，手里现成的 Gemini / DeepSeek / OpenAI 兼容 API 和本地 Ollama 接不进去，而且对 Rime 自定义码表和各种形码（五笔、虎码、星空键道、音形）几乎没有支持；而传统开源 Rime（同文/小企鹅）在语音听写、AI 润色和英文滑行纠错上又比较空白。\r\n\r\n于是用纯原生 Kotlin + Jetpack Compose + C++ 把两套引擎整合进了一个应用，架构上拆成独立多模块：\r\n\r\n- **输入引擎层**：原生 C++ `librime 1.17.0`（含 `librime-lua`）+ 自研纯离线智能英文 QWERTY（滑行、邻键热区纠错、二元词预测、缩写补撇号）。\r\n- **端侧推理层（独立 `:local_ai` 进程隔离）**：集成 `sherpa-onnx`（8 款开源离线 ASR，最小 52MB）与 `llama.cpp` JNI（端侧 `Qwen 0.8B` 口语净写），与 IME 主进程解耦，避免大模型推理影响打字跟手度或触发 OOM 导致输入法闪退。\r\n- **云端 BYOK 管线**：完全直连用户自填的 API Key（Gemini Live WebSocket、DeepSeek 单 Key 语音+文本、豆包 SeedASR 2.0、阿里云百炼、OpenAI、Groq 或局域网 `whisper.cpp` + `Ollama`），无任何中心代理服",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "submartingale",
-      "url": "https://www.v2ex.com/t/1260635",
-      "posted_at": "2026-11-28 22:35 Asia/Shanghai",
-      "engagement": {
-        "replies": 1
-      },
-      "original_title": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
-      "original_summary": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK\n分享一个最近在持续迭代的 Android 开源输入法项目 **TypeFree**（当前版本 `v3.9.3`，GPL-3.0 开源）。\r\n\r\n### 动机\r\n\r\n大厂输入法日常够顺手，但 AI 能力基本封闭在自家生态里，手里现成的 Gemini / DeepSeek / OpenAI 兼容 API 和本地 Ollama 接不进去，而且对 Rime 自定义码表和各种形码（五笔、虎码、星空键道、音形）几乎没有支持；而传统开源 Rime（同文/小企鹅）在语音听写、AI 润色和英文滑行纠错上又比较空白。\r\n\r\n于是用纯原生 Kotlin + Jetpack Compose + C++ 把两套引擎整合进了一个应用，架构上拆成独立多模块：\r\n\r\n- **输入引擎层**：原生 C++ `librime 1.17.0`（含 `librime-lua`）+ 自研纯离线智能英文 QWERTY（滑行、邻键热区纠错、二元词预测、缩写补撇号）。\r\n- **端侧推理层（独立 `:local_ai` 进程隔离）**：集成 `sherpa-onnx`（8 款开源离线 ASR，最小 52MB）与 `llama.cpp` JNI（端侧 `Qwen 0.8B` 口语净写），与 IME 主进程解耦，避免大模型推理影响打字跟手度或触发 OOM 导致输入法闪退。\r\n- **云端 BYOK 管线**：完全直连用户自填的 API Key（Gemini Live WebSocket、DeepSeek 单 Key 语音+文本、豆包 SeedASR 2.0、阿里云百炼、OpenAI、Groq 或局域网 `whisper.cpp` + `Ollama`），无任何中心代理服",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-nejib1-free-llm",
+      "id": "ghdeal-pacocartones-free-llm-api-hub",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "nejib1/Free-LLM：67 家免费 LLM API 供应商与 410+ 免费模型清单",
-      "summary": "汇总免费额度与免绑卡选项，附统一 OpenAI/Anthropic 兼容端点与自动故障切换，可跑 Claude Code、Cursor 等工具。",
+      "title": "pacocartones/free-llm-api-hub：免费 LLM API 数据集",
+      "summary": "持续验证的免费额度与试用额度 LLM API 数据集，每条标注日期并链接厂商官方文档。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "nejib1",
-      "url": "https://github.com/nejib1/Free-LLM",
-      "posted_at": "2026-11-29 11:00 Asia/Shanghai",
+      "author": "pacocartones",
+      "url": "https://github.com/pacocartones/free-llm-api-hub",
+      "posted_at": "2026-11-29 14:44 Asia/Shanghai",
       "engagement": {
-        "stars": 1167
+        "stars": 135
       },
-      "original_title": "nejib1/Free-LLM",
-      "original_summary": "nejib1/Free-LLM 67 free LLM API providers & 410+ free models (limits, no-card options) + Free-LLM Router: all of them behind one OpenAI/Anthropic-compatible endpoint with instant failover. Run Claude Code, Codex, Cursor, Aider on free models. Gemini, Groq, Mistral, DeepSeek, Qwen & more. Synced daily.",
+      "original_title": "pacocartones/free-llm-api-hub",
+      "original_summary": "pacocartones/free-llm-api-hub A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-enapt-swarmllm",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
+      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "enapt",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
+      "engagement": {
+        "stars": 94
+      },
+      "original_title": "enapt/SwarmLLM",
+      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
       "translated_by": "model"
     },
     {
@@ -701,57 +681,75 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-saksham10arora-dotcom-lmex",
+      "id": "ghdeal-jd-chiles-freebench-v3",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "lmex：把免费层 LLM API 当行情看，延迟越低越好",
-      "summary": "以股票代码形式展示各家免费 LLM API，价格指标取首字延迟 p99，数值越低越好。",
+      "title": "jd-chiles/freebench-v3：15 家 LLM 免费额度榜单",
+      "summary": "开源榜单 freebench-v3 追踪 15 家厂商在线的免费额度 LLM API 与 agentic 编程基准成绩。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "saksham10arora-dotcom",
-      "url": "https://github.com/saksham10arora-dotcom/lmex",
-      "posted_at": "2026-11-12 19:57 Asia/Shanghai",
+      "author": "jd-chiles",
+      "url": "https://github.com/jd-chiles/freebench-v3",
+      "posted_at": "2026-11-29 15:25 Asia/Shanghai",
       "engagement": {
-        "stars": 2
+        "stars": 0
       },
-      "original_title": "saksham10arora-dotcom/lmex",
-      "original_summary": "saksham10arora-dotcom/lmex The LLM Latency Exchange. Free-tier LLM APIs trade as tickers, price is TTFT p99, down is good.",
+      "original_title": "jd-chiles/freebench-v3",
+      "original_summary": "jd-chiles/freebench-v3 Open-source leaderboard tracking live free-tier LLM APIs & agentic coding benchmarks across 15 providers.",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-mactian-freeai-gateway",
+      "id": "ghdeal-irresistible-ishan-discord-bots-archive",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "MacTian/FreeAI-Gateway：60秒拿到免费大模型API Key的网关",
-      "summary": "自托管并加固过的统一端点，兼容OpenAI/Anthropic接口，可接入Claude Code、Cline、Cherry Studio等客户端。",
+      "title": "discord-bots-archive：Discord 机器人脚本免费归档",
+      "summary": "收录 2023–2026 年 Discord 机器人与自动化脚本，保留角色当游戏状态、Clyde 当 LLM API、免费额度替代 GPU 等变通做法。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "MacTian",
-      "url": "https://github.com/MacTian/FreeAI-Gateway",
-      "posted_at": "2026-11-29 10:01 Asia/Shanghai",
+      "author": "Irresistible-Ishan",
+      "url": "https://github.com/Irresistible-Ishan/discord-bots-archive",
+      "posted_at": "2026-11-29 15:45 Asia/Shanghai",
       "engagement": {
-        "stars": 3
+        "stars": 0
       },
-      "original_title": "MacTian/FreeAI-Gateway",
-      "original_summary": "MacTian/FreeAI-Gateway Free LLM API keys in 60s — one OpenAI/Anthropic-compatible endpoint for Claude Code, Cline, Roo Code, Cherry Studio and any agent. Self-hosted and hardened. | 60 秒拿到免费大模型 API Key：一个端点接入 Claude Code、Cline、Roo Code、Cherry Studio 等任意 harness 与 Agent。",
+      "original_title": "Irresistible-Ishan/discord-bots-archive",
+      "original_summary": "Irresistible-Ishan/discord-bots-archive Discord bots and automation scripts from 2023-2026, kept for the workarounds: roles as game state, Clyde as an LLM API, free tiers instead of GPUs.",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-enapt-swarmllm",
+      "id": "ghdeal-andrewavery7-promptspend",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
-      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
+      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "enapt",
-      "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
+      "author": "AndrewAvery7",
+      "url": "https://github.com/AndrewAvery7/promptspend",
+      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
       "engagement": {
-        "stars": 94
+        "stars": 1
       },
-      "original_title": "enapt/SwarmLLM",
-      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "original_title": "AndrewAvery7/promptspend",
+      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
+      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "zzhhub6",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "zzhhub6/awesome-verified-free-ai",
+      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
       "translated_by": "model"
     },
     {
