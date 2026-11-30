@@ -2,19 +2,21 @@
  "counts": {
   "archived": 32,
   "deadline_extracted": 7,
-  "drop:duplicate": 823,
+  "drop:duplicate": 825,
   "drop:empty_summary": 112,
-  "drop:negative_signal": 214,
-  "drop:no_clear_offer": 997,
+  "drop:google_news_unresolved": 3,
+  "drop:negative_signal": 215,
+  "drop:no_clear_offer": 1008,
   "drop:not_ai": 836,
   "drop:too_old_pre2025": 62,
-  "google_news_resolved": 1019,
-  "google_news_total": 1019,
-  "kept_total": 269,
+  "google_news_resolved": 1032,
+  "google_news_total": 1035,
+  "kept_total": 268,
   "net:gnews_cache_hit": 1019,
-  "net:tco_failed": 12,
-  "new_this_run": 2,
-  "raw_total": 3313
+  "net:gnews_failed_net": 3,
+  "net:gnews_resolved_net": 13,
+  "net:tco_expanded": 4,
+  "raw_total": 3329
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -23,14 +25,14 @@
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
    "免费开源 DevOps 工程师课程，采用开放治理",
    "寿司相扑实时预测市场，送免费游戏积分",
+   "awesome-verified-free-ai：核实过的 301 个免费 AI 目录",
    "duskbot：在您自己的模型上运行的免费 G​​rok Bot 替代方案",
    "Sol-Next：Sol Next 9.0.4",
    "kllm：在免费的 Kaggle GPU 上运行开放权重 LLM（Qwen、GGUF、abliterated）",
    "convenient_window_free：适用于热角、边缘隐藏、鼠标手势和布局的 Windows 11 窗口工具",
    "free-llm-router：一个 API 密钥，15+ 个免费提供商",
    "agnes-video-generator：免费 AI 视频生成器，开源且自托管",
-   "awesome-cyber-security-heaven：Awesome Cyber​​ Security Heave",
-   "scumble：用于 AI 修复的免费开源桌面编辑器"
+   "awesome-cyber-security-heaven：Awesome Cyber​​ Security Heave"
   ],
   "empty_summary": [
    "每月10美元可获100美元 API 额度，覆盖 Claude、GPT、Grok、Qwen 等76个模型",
@@ -46,7 +48,13 @@
    "@VaibhavSisinty 分享：一位韩国创始人加入本地创业协会后获1万美元免费 Claude 额度，这是六个项目之",
    "@mdancho84 分享：课程聚焦模型落地为生产 AI 系统这一技能缺口，免费开放"
   ],
+  "google_news_unresolved": [
+   "WeatherWise免费提供ECMWF AI模型降雨预报",
+   "像 https://t.co/VXvCM2ZJ8N 这样的 AI 学习伙伴是很好的导师，因为他们不仅可以帮助学生",
+   "免费方案：用本地LLM运行Claude Code，无API费用"
+  ],
   "negative_signal": [
+   "@JulianGoldieSEO 分享：该免费教程讲解如何100%免费地用 Obsidian 构建与自动化各类任务",
    "@EricTopol 分享：AI 药物发现是否会效仿数学？",
    "KidneyCAN Clinical Trial Navigator 免费 AI 工具帮助患者探索肾癌临床试验选项并做好",
    "@PEWilliams_ 分享：在美国，想要无护栏的前沿 AI 模型，可以自己开实验室、融资、招工程师",
@@ -57,22 +65,21 @@
    "希格斯菲尔德黑色星期五现已上线：最高 75% 折扣",
    "@liam_fallen 分享：作者提醒订阅其通讯，每月可免费获得一个 AI agent，并附上订阅链接",
    "@JulianGoldieSEO 分享：谷歌的 AI 电影制作工具每天刷新 50 积分，但积分在午夜过期",
-   "KidneyCAN Clinical Trial Navigator 免费 AI 工具帮助患者探索肾癌临床试验选项并做好",
-   "@Reuters 分享：报道称黄仁勋的二次登场几乎无法缓解 AI 积分问题"
+   "KidneyCAN Clinical Trial Navigator 免费 AI 工具帮助患者探索肾癌临床试验选项并做好"
   ],
   "no_clear_offer": [
-   "@malpani 分享：AI 辅导老师的妙处在于，它能让学生保持学习动力，因为他们可以看到自己一直在取得进步",
-   "吉诺和我终于在 Shed & Shine 上谈论了 AI，尽管他希望我们永远不会这样做",
-   "他通过3美元芯片让 Claude 读取发动机电脑，找到尾气检测失败原因，称已通过，零件总成本约15美元",
-   "该实验室近月发布了四款 Gemini 模型",
-   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
-   "含优先 GPU，作者称其性价比高",
-   "Snag 是一款帮你寻找附近免费物品的应用",
-   "@MikeZaccardi 分享：高盛预计 AI 超大规模厂商自由现金流将恢复，当前只有微软的自由现金流为正",
-   "@CodeByPoonam 分享：相同提示词与设置、单次生成，对比免费 Hy4 Flash 与付费模型的孔雀舞视频效果",
-   "描述一部电影，Claude 写脚本、编写场景代码、设置镜头并导出 MP4，每一帧都是代码",
-   "@PJaccetturo 分享：团队称解决 AI 演员表情僵硬耗资3万美元额度，完整速查表在推文中公开",
-   "《HanumanAnsh》导演 Vishal Chaturvedi 称 AI 与 VFX 把成本压到原预算零头"
+   "由 Innovate UK 公共资金全额资助，免费培训250名女性成为 AI 部署顾问",
+   "基线 ctDNA 高者倾向 upfront CDK4/6i，低者或可先单用 AI，第2周 ctDNA 进一步分层",
+   "该网站提供 NVIDIA AI 认证的完整步骤，用邮箱免费登录即可开始",
+   "NVIDIA 开源 PersonaPlex 7B 实时对话模型，可边听边说并处理自然打断与重叠",
+   "@FinancialXpress 分享：英国首次试验中，AI 代理自主下单9份披萨并直接从银行账户完成支付",
+   "帖子列出自学 AI 工程的前置准备：配置 Python 环境、Docker、GPU 与 API 密钥等",
+   "@Conor_Harris_ 分享：该免费工具可指出你的体态模式、身体失衡之处及最需关注的重点",
+   "Shade 认为 AI 使内容创作近乎免费，每家公司都将成为小型工作室",
+   "用户反映 Claude Fable 被提前两天从订阅中移除，现需额外购买积分",
+   "CropLocator 结合高分辨率气候与土地数据，将多点田间试验时间缩短一半",
+   "HKFP 称捐款用于维持独立运营，支持不受 AI 与亿万富翁影响的报道",
+   "@Polymarket 分享：在 AI 和半导体行业电力需求激增的情况下，台湾投票结束其“无核”地位"
   ],
   "not_ai": [
    "@RishiSunak 分享：企业受冲击更大，制造业竞争力将持续下降",
@@ -103,28 +110,27 @@
    "Stability AI 推出 Stable Diffusion XL 1.0，现已在 Amazon Bedrock 上"
   ]
  },
- "generated_at": "2026-11-30T07:56:46+08:00",
+ "generated_at": "2026-11-30T09:31:22+08:00",
  "linkcheck": {
-  "checked_at": "2026-11-30T07:56:45+08:00",
+  "checked_at": "2026-11-30T09:31:22+08:00",
   "counts": {
    "gone": 2,
-   "ok": 233,
+   "ok": 232,
    "recheck": 2
   },
   "hidden": 2
  },
- "seconds": 2.8,
+ "seconds": 12.4,
  "side": {
   "github_hot": {
-   "drop:not_ai": 1,
-   "kept": 29,
+   "kept": 30,
    "raw": 30
   },
   "hot_topics": {
    "drop:negative_signal": 5,
-   "drop:not_ai": 12,
-   "drop:not_ai_strict": 8,
-   "kept": 15,
+   "drop:not_ai": 8,
+   "drop:not_ai_strict": 9,
+   "kept": 18,
    "raw": 40
   }
  }
