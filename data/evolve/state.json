@@ -1,30 +1,30 @@
 {
  "last_step": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "changes": [
    {
     "op": "pause",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
-    "why": "复测还是打不开"
+    "name": "DEV 社区",
+    "key": "DEV.to",
+    "why": "复测还是没有内容"
    },
    {
     "op": "pause",
-    "name": "新闻聚合 · AIGC 教程",
-    "key": "gn-aigc-tut",
-    "why": "最近总是打不开"
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
+    "why": "一周都没有新东西"
    },
    {
-    "op": "slower",
+    "op": "pause",
     "name": "The Gradient",
     "key": "thegradient-pub-rss",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    },
    {
-    "op": "slower",
+    "op": "pause",
     "name": "Chromium Blog",
     "key": "blog-chromium-org-feeds-posts-default",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    },
    {
     "op": "slower",
@@ -33,20 +33,26 @@
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-11-30.json",
+  "snapshot": "data/evolve/snapshots/2026-12-01.json",
   "baseline": {
-   "kept": 7203,
+   "kept": 7389,
    "runs": 25,
-   "dead": 12,
-   "checked": 913,
+   "dead": 18,
+   "checked": 928,
    "build_ok": 21,
    "build_bad": 0,
-   "kept_per_run": 288.12,
-   "dead_rate": 0.0131,
+   "kept_per_run": 295.56,
+   "dead_rate": 0.0194,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-01",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-11-30",
    "verdict_prev": null,
@@ -162,5 +168,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-11-30"
+ "last_evolve_date": "2026-12-01"
 }

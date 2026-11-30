@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-11-30T01:41+08:00",
+ "updated_at": "2026-12-01T00:15+08:00",
  "days": [
+  {
+   "date": "2026-12-01",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 561 条新内容，最靠谱。",
+    "我调整了：Martin Fowler 总是重复，我放慢了去看它的频率。",
+    "我淘汰了：DEV 社区、Lilian Weng 等 4 个来源最近不太行，先歇几天，之后我再去试。",
+    "我在试用新来源 landian.news、ntcompatible.com，合格了才会上架。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "pause",
+     "name": "DEV 社区",
+     "key": "DEV.to",
+     "why": "复测还是没有内容"
+    },
+    {
+     "op": "pause",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "pause",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "pause",
+     "name": "Chromium Blog",
+     "key": "blog-chromium-org-feeds-posts-default",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "Martin Fowler",
+     "key": "martinfowler-com-feed-atom",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "probation",
+     "name": "landian.news"
+    },
+    {
+     "op": "probation",
+     "name": "ntcompatible.com"
+    }
+   ],
+   "at": "2026-12-01T00:15+08:00"
+  },
   {
    "date": "2026-11-30",
    "lines": [
@@ -677,60 +728,6 @@
     }
    ],
    "at": "2026-11-18T05:45+08:00"
-  },
-  {
-   "date": "2026-11-17",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 813 条新内容，最靠谱。",
-    "我调整了：量子位出货多，我会多看它几眼。",
-    "我调整了：Kubernetes 博客、React 博客 等 3 个来源总是重复，我放慢了去看它的频率。",
-    "我调整了：WIRED AI 不对口的内容偏多，我调低了它的分量。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "slower",
-     "name": "Kubernetes 博客",
-     "key": "kubernetes-io-feed-xml",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "新闻聚合 · AIGC 教程",
-     "key": "gn-aigc-tut",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "down",
-     "name": "WIRED AI",
-     "key": "wired-ai",
-     "why": "被过滤掉的内容太多"
-    },
-    {
-     "op": "up",
-     "name": "量子位",
-     "key": "qbitai",
-     "why": ""
-    },
-    {
-     "op": "reject",
-     "name": "landian.news",
-     "why": "试用不合格"
-    },
-    {
-     "op": "reject",
-     "name": "science.nasa.gov",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-11-17T02:58+08:00",
-   "model_tried": true
   }
  ]
 }
