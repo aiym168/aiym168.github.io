@@ -1,21 +1,21 @@
 {
  "counts": {
-  "archived": 32,
+  "archived": 33,
   "deadline_extracted": 7,
-  "drop:duplicate": 826,
-  "drop:empty_summary": 112,
-  "drop:google_news_unresolved": 3,
-  "drop:negative_signal": 215,
-  "drop:no_clear_offer": 1011,
-  "drop:not_ai": 840,
+  "drop:duplicate": 827,
+  "drop:empty_summary": 113,
+  "drop:negative_signal": 216,
+  "drop:no_clear_offer": 1012,
+  "drop:not_ai": 839,
   "drop:too_old_pre2025": 62,
-  "google_news_resolved": 1040,
+  "google_news_resolved": 1043,
   "google_news_total": 1043,
   "kept_total": 268,
-  "net:gnews_cache_hit": 1035,
-  "net:gnews_resolved_net": 8,
-  "net:tco_expanded": 3,
-  "new_this_run": 2,
+  "net:gnews_cache_hit": 1040,
+  "net:gnews_resolved_net": 3,
+  "net:tco_expanded": 1,
+  "net:tco_failed": 12,
+  "new_this_run": 1,
   "raw_total": 3337
  },
  "curation_version": "2026-11-09.c3",
@@ -35,6 +35,7 @@
    "agnes-video-generator：免费 AI 视频生成器，开源且自托管"
   ],
   "empty_summary": [
+   "WeatherWise 免费开放 ECMWF AI 模型，显示12月前10天大范围2至6英寸降雨",
    "每月10美元可获100美元 API 额度，覆盖 Claude、GPT、Grok、Qwen 等76个模型",
    "该项目将请求路由到 DeepSeek、Kimi 等 49 个免费提供方，每月可用 13 亿免费 token",
    "@AndrewBolis 分享：作者称私信已达上限，改为通过链接免费提供该指南",
@@ -45,13 +46,7 @@
    "填入免费 NVIDIA API key 并把 Claude Code 指向 localhost，即可免订阅使用",
    "Claude 最常用功能下放免费版，无需订阅即可使用文件创建、连接器和技能",
    "Claude 玩偶已领完，贴纸仍可免费领取",
-   "@VaibhavSisinty 分享：一位韩国创始人加入本地创业协会后获1万美元免费 Claude 额度，这是六个项目之",
-   "@mdancho84 分享：课程聚焦模型落地为生产 AI 系统这一技能缺口，免费开放"
-  ],
-  "google_news_unresolved": [
-   "WeatherWise免费提供ECMWF AI模型降雨预报",
-   "像 https://t.co/VXvCM2ZJ8N 这样的 AI 学习伙伴是很好的导师，因为他们不仅可以帮助学生",
-   "免费方案：用本地LLM运行Claude Code，无API费用"
+   "@VaibhavSisinty 分享：一位韩国创始人加入本地创业协会后获1万美元免费 Claude 额度，这是六个项目之"
   ],
   "negative_signal": [
    "@TheStreet 分享：报道称厂商竞争升温，免费 AI 功能、订阅成本及用户下一台设备的选择都变得不确定",
@@ -110,27 +105,26 @@
    "Stability AI 推出 Stable Diffusion XL 1.0，现已在 Amazon Bedrock 上"
   ]
  },
- "generated_at": "2026-11-30T11:44:52+08:00",
+ "generated_at": "2026-11-30T15:48:22+08:00",
  "linkcheck": {
-  "checked_at": "2026-11-30T11:44:52+08:00",
+  "checked_at": "2026-11-30T15:48:22+08:00",
   "counts": {
    "gone": 2,
-   "ok": 229,
-   "recheck": 2,
-   "unsure": 2
+   "ok": 230,
+   "recheck": 3
   },
   "hidden": 2
  },
- "seconds": 5.2,
+ "seconds": 5.4,
  "side": {
   "github_hot": {
    "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 6,
-   "drop:not_ai": 13,
-   "drop:not_ai_strict": 4,
+   "drop:negative_signal": 5,
+   "drop:not_ai": 15,
+   "drop:not_ai_strict": 3,
    "kept": 17,
    "raw": 40
   }
