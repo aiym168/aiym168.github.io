@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T15:42+08:00",
-  "updated_at_label": "2026-11-30 15:42 Asia/Shanghai",
+  "updated_at": "2026-11-30T18:42+08:00",
+  "updated_at_label": "2026-11-30 18:42 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -35,8 +35,8 @@
       "url": "https://wideband.dev/app?promo=HACKERNEWS",
       "posted_at": "2026-11-30 02:35 Asia/Shanghai",
       "engagement": {
-        "points": 27,
-        "comments": 34
+        "points": 28,
+        "comments": 36
       },
       "original_title": "Show HN: Flat fee inference limited by speed, not tokens",
       "original_summary": "Show HN: Flat fee inference limited by speed, not tokens I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.<p>But for that to happen you can&#x27;t be reselling Claude tokens as you&#x27;ll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. Pretty sure there has been countless threads about open models so let&#x27;s not get too deep into that, but they&#x27;re here and they are replacing some work from frontier models.<p>I&#x27;m still in 0 to 1 which leads to some trade-offs:<p>1. The aim is not to replace frontier subscriptions\nWhile there is an ambitious &#x27;stars align&#x27;",
@@ -499,57 +499,111 @@
       "translated_by": "model"
     },
     {
-      "id": "v2ex-1260961",
+      "id": "v2ex-1261033",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "开源安卓输入法 TypeFree v3.9.6：设计了一套面向 AI Agent 的无损扫码（TF2:/TFL2:）矢量皮肤与 2D 配列协议，附搜狗 .scel 转换 Skill",
-      "summary": "开源安卓输入法 TypeFree v3.9.6：设计了一套面向 AI Agent 的无损扫码（TF2:/TFL2:）矢量皮肤与 2D 配列协议，附搜狗 .scel 转换 Skill\n前阵子在节点分享了 [TypeFree v3.9.3](https://www.v2ex.com/t/1260635)，收到不少 V 友关于候选栏边框、键位微调和第三方词库迁移的建议。这几天连续迭代到 **v3.9.6**，尝试把客户端扩展做成了一套彻底面向 **AI Agent（Claude Code / Cursor / Codex / Antigravity / DeepSeek）** 的声明式沙盒——就算平时没写过客户端代码的同学，花 3 分钟跑一次也能直观体验完整的「Spec 约束 → Agent 生成 → CLI 门禁自检 → 离线扫码上机」工作流。分享一下背后的工程取舍，顺便开一期创作者双码共创。\r\n\r\n### 1. 为什么做「Agent-Native 矢量协议 + 零服务器离线二维码 (`TF2:` / `TFL2:`)」？\r\n\r\n传统输入法皮肤包动辄几十兆切图 `.apk/.zip`，普通人不会用 PS 切九宫格，AI 也画不准多分辨率对齐。我们在 `v3.9.6` 里换了一条纯参数化 + 受限 SVG 矢量路径的设计：\r\n\r\n- **视觉声学与 2D 物理配列彻底解耦**：\r\n  - `.tftheme.json` 负责 26 个色彩槽位 + `keyAccents` 任意单键/整行撞色、7 种非变形矢量键帽轮廓、多行/可隐藏空格铭文、端侧 `44.1kHz` 实时合成机械轴体音（麻将音、二段青轴、静电容、带黄铜回车铃的复古打字机、水滴音），并开放了安全沙盒内的标准 SVG `d` 路径字段 `customBackdropPath`（`32×32` 无缝平铺或 `100×60",
+      "title": "[分享创造] 做了套 Typora 主题工程：免费浅深主题，附生成、验证与安装工具",
+      "summary": "[分享创造] 做了套 Typora 主题工程：免费浅深主题，附生成、验证与安装工具\n项目：https://github.com/huiyonghkw/hekouwang-typora-theme-lite-skill\r\n\r\n在线真 CSS：https://huiyonghkw.github.io/hekouwang-typora-theme-lite-skill/live/\r\n\r\n最近一次整理 2.0.4 时，我不是改完表格 CSS 就发文件。交付顺序是先确认 tokens 与生成物的对应关系，再跑对比度、布局和导出检查，随后安装到 Typora 里重开，最后才同步在线预览与渠道包。这个顺序比只发一份 CSS 慢，但能知道每一步改了什么、哪一步失败应该退回去，这也是我把工具一起公开的原因。\r\n\r\n我做的是一套中文长文 Typora 主题，仓库里也放了完整的维护工具。只想要主题可以直接装；想改配色、字体或阅读列，可以继续用仓库根的 Skill 和脚本，不必从一份几千行 CSS 里猜规则。\r\n\r\n免费 V2 是 Hekouwang / Hekouwang Dark，MIT。正文 `1rem`、行高 `1.65`、段距 `0.85rem`，阅读列随窗口变化并限制在 `48–96rem`。浅色是素白纸面，深色是墨玉色；两者共用排版，不是把浅色简单取反。\r\n\r\n\r\n\r\n编辑区之外也处理了侧栏、文件树、大纲、搜索、源码和专注模式。代码、表格、句中图片、数学公式、Mermaid、Callout 与任务列表都放进验收样张。1–3 列表按内容变宽，4–9 列填满阅读列，10 列起用技术画布，触顶后表格局部横滚。\r\n\r\nPDF 不是顺便套一个背景色。导出时压平纸面浮层，纸张、页边距和页眉页脚跟随 Typora 设置；长代码折行，长表按行分页，整页底色跟当前纸面一致。\r\n\r\n专业版另有 V1、V",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "submartingale",
-      "url": "https://www.v2ex.com/t/1260961",
-      "posted_at": "2026-11-30 15:23 Asia/Shanghai",
+      "author": "huiyonghkw",
+      "url": "https://www.v2ex.com/t/1261033",
+      "posted_at": "2026-11-30 18:37 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "开源安卓输入法 TypeFree v3.9.6：设计了一套面向 AI Agent 的无损扫码（TF2:/TFL2:）矢量皮肤与 2D 配列协议，附搜狗 .scel 转换 Skill",
-      "original_summary": "开源安卓输入法 TypeFree v3.9.6：设计了一套面向 AI Agent 的无损扫码（TF2:/TFL2:）矢量皮肤与 2D 配列协议，附搜狗 .scel 转换 Skill\n前阵子在节点分享了 [TypeFree v3.9.3](https://www.v2ex.com/t/1260635)，收到不少 V 友关于候选栏边框、键位微调和第三方词库迁移的建议。这几天连续迭代到 **v3.9.6**，尝试把客户端扩展做成了一套彻底面向 **AI Agent（Claude Code / Cursor / Codex / Antigravity / DeepSeek）** 的声明式沙盒——就算平时没写过客户端代码的同学，花 3 分钟跑一次也能直观体验完整的「Spec 约束 → Agent 生成 → CLI 门禁自检 → 离线扫码上机」工作流。分享一下背后的工程取舍，顺便开一期创作者双码共创。\r\n\r\n### 1. 为什么做「Agent-Native 矢量协议 + 零服务器离线二维码 (`TF2:` / `TFL2:`)」？\r\n\r\n传统输入法皮肤包动辄几十兆切图 `.apk/.zip`，普通人不会用 PS 切九宫格，AI 也画不准多分辨率对齐。我们在 `v3.9.6` 里换了一条纯参数化 + 受限 SVG 矢量路径的设计：\r\n\r\n- **视觉声学与 2D 物理配列彻底解耦**：\r\n  - `.tftheme.json` 负责 26 个色彩槽位 + `keyAccents` 任意单键/整行撞色、7 种非变形矢量键帽轮廓、多行/可隐藏空格铭文、端侧 `44.1kHz` 实时合成机械轴体音（麻将音、二段青轴、静电容、带黄铜回车铃的复古打字机、水滴音），并开放了安全沙盒内的标准 SVG `d` 路径字段 `customBackdropPath`（`32×32` 无缝平铺或 `100×60",
+      "original_title": "[分享创造] 做了套 Typora 主题工程：免费浅深主题，附生成、验证与安装工具",
+      "original_summary": "[分享创造] 做了套 Typora 主题工程：免费浅深主题，附生成、验证与安装工具\n项目：https://github.com/huiyonghkw/hekouwang-typora-theme-lite-skill\r\n\r\n在线真 CSS：https://huiyonghkw.github.io/hekouwang-typora-theme-lite-skill/live/\r\n\r\n最近一次整理 2.0.4 时，我不是改完表格 CSS 就发文件。交付顺序是先确认 tokens 与生成物的对应关系，再跑对比度、布局和导出检查，随后安装到 Typora 里重开，最后才同步在线预览与渠道包。这个顺序比只发一份 CSS 慢，但能知道每一步改了什么、哪一步失败应该退回去，这也是我把工具一起公开的原因。\r\n\r\n我做的是一套中文长文 Typora 主题，仓库里也放了完整的维护工具。只想要主题可以直接装；想改配色、字体或阅读列，可以继续用仓库根的 Skill 和脚本，不必从一份几千行 CSS 里猜规则。\r\n\r\n免费 V2 是 Hekouwang / Hekouwang Dark，MIT。正文 `1rem`、行高 `1.65`、段距 `0.85rem`，阅读列随窗口变化并限制在 `48–96rem`。浅色是素白纸面，深色是墨玉色；两者共用排版，不是把浅色简单取反。\r\n\r\n\r\n\r\n编辑区之外也处理了侧栏、文件树、大纲、搜索、源码和专注模式。代码、表格、句中图片、数学公式、Mermaid、Callout 与任务列表都放进验收样张。1–3 列表按内容变宽，4–9 列填满阅读列，10 列起用技术画布，触顶后表格局部横滚。\r\n\r\nPDF 不是顺便套一个背景色。导出时压平纸面浮层，纸张、页边距和页眉页脚跟随 Typora 设置；长代码折行，长表按行分页，整页底色跟当前纸面一致。\r\n\r\n专业版另有 V1、V",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1260938",
+      "id": "v2ex-1261030",
       "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "Only Camera：一个免费的手动 iOS 相机控制工具 支持 RAW 输出",
-      "summary": "Only Camera：一个免费的手动 iOS 相机控制工具 支持 RAW 输出\n买了 iPhone 18Pro 以后，某天尝试用 4x 长焦拍月亮。需要用低快门，低 ISO，锁死焦距。发现这些能够基础相机功能的 APP 买断或者订阅价格还真不低。\r\n\r\n这些 App 有各自的专业功能，色彩滤镜或者更好的操作性，我能理解。\r\n\r\n不过对于一些只是想手动调参数、拍 RAW 试试后期的朋友来说，这些基础拍摄能力，最好能有一个免费、简单的选择。\r\n所以我 Vibe Coding 了 Only Camera，也分享给有类似需求的朋友。\r\n\r\n目前支持：\r\n- 手动调节快门、ISO、白平衡和对焦。支持长按对焦锁定。\r\n- 选择物理镜头，拍摄 RAW、Apple ProRAW、HEIF 和 JPEG（具体支持取决于机型）。\r\n- 常用的直方图、网格、水平仪，以及 Camera Control 按钮操作。\r\n\r\n目前所有功能免费，只有设置页有个横幅广告。可以很容易通过 Surge 或者 Loon 的去广告规则屏蔽。\r\n其实我不知道要多少用户点击广告才能覆盖 99$的开发者账号成本，反正先这样吧，我不喜欢那些很显眼的广告。\r\n\r\n下载地址：https://apps.apple.com/app/onlycamera/id6829599111\r\n\r\n后续可能会加一个一次性付费去广告的选项，买断价格 0.99$或者 1.99$，肯定不会做订阅，免费版也不会限制任何功能。\r\n\r\n欢迎大家试用。遇到问题，或者觉得哪里用着不顺手，都可以在帖子里反馈，我会继续改进。（当前 1.0.3 版本的相册功能很糙，在改进了）\r\n\r\n最后分享下我用它拍的月亮（1/100s 快门，手还是抖了）\r\n\r\n https://i.imgur.com/U90UM0d.jpeg",
+      "category": "AI 开发工具与编程助手",
+      "title": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了",
+      "summary": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了\n从 https://www.v2ex.com/t/1257839 继续讨论。\r\n\r\n之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。\r\n\r\n## 原有的广告检测功能\r\n\r\n| 视频卡片 | 视频播放页 |\r\n| :---: | :---: |\r\n| ![视频卡片](https://s3.bmp.ovh/2026/11/30/ALGDUqDr.png) | ![视频播放页](https://s3.bmp.ovh/2026/11/30/borsfFFQ.png) |\r\n| 浏览视频时，卡片上会标出已检测到的植入广告。 | 打开视频后，可以在进度条上查看广告区间，并自动跳过广告。 |\r\n\r\n项目地址：https://github.com/ZeroTang05/VideoAdGuard\r\n\r\n![](https://s3.bmp.ovh/2026/11/30/IkGA5aJe.png)\r\n\r\n## 关于新功能的一些想法\r\n\r\n最近我在思考怎么扩展这个插件的使用场景和目标人群。\r\n\r\n既然插件已经有了一套云端广告缓存机制，可以实现众包共享，人人为我、我为人人，那不如再维护一份疑似 AI 文案的视频清单和 AI 评论者清单？\r\n\r\n于是，新功能 **AI 检测** 就诞生了。\r\n\r\n## 新增功能一：AI 评论屏蔽\r\n\r\n插件会在云端维护一份疑似 AI 评论者的清单。开启 AI 评论屏蔽后，插件将不再渲染这些用户的评论，试图缓解一下 B 站的「鱼灾」问题。\r\n\r\n如果你在刷视频时遇到了尚未被屏蔽的 AI 评论，也可以像下面这样手动屏蔽，你的提交会帮助丰富这份共享清单。\r\n\r\n![看到这种评论真的气笑了](https://s3.bm",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "llwy1412b",
-      "url": "https://www.v2ex.com/t/1260938",
-      "posted_at": "2026-11-30 14:21 Asia/Shanghai",
+      "author": "lerbeng",
+      "url": "https://www.v2ex.com/t/1261030",
+      "posted_at": "2026-11-30 18:19 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 1
       },
-      "original_title": "Only Camera：一个免费的手动 iOS 相机控制工具 支持 RAW 输出",
-      "original_summary": "Only Camera：一个免费的手动 iOS 相机控制工具 支持 RAW 输出\n买了 iPhone 18Pro 以后，某天尝试用 4x 长焦拍月亮。需要用低快门，低 ISO，锁死焦距。发现这些能够基础相机功能的 APP 买断或者订阅价格还真不低。\r\n\r\n这些 App 有各自的专业功能，色彩滤镜或者更好的操作性，我能理解。\r\n\r\n不过对于一些只是想手动调参数、拍 RAW 试试后期的朋友来说，这些基础拍摄能力，最好能有一个免费、简单的选择。\r\n所以我 Vibe Coding 了 Only Camera，也分享给有类似需求的朋友。\r\n\r\n目前支持：\r\n- 手动调节快门、ISO、白平衡和对焦。支持长按对焦锁定。\r\n- 选择物理镜头，拍摄 RAW、Apple ProRAW、HEIF 和 JPEG（具体支持取决于机型）。\r\n- 常用的直方图、网格、水平仪，以及 Camera Control 按钮操作。\r\n\r\n目前所有功能免费，只有设置页有个横幅广告。可以很容易通过 Surge 或者 Loon 的去广告规则屏蔽。\r\n其实我不知道要多少用户点击广告才能覆盖 99$的开发者账号成本，反正先这样吧，我不喜欢那些很显眼的广告。\r\n\r\n下载地址：https://apps.apple.com/app/onlycamera/id6829599111\r\n\r\n后续可能会加一个一次性付费去广告的选项，买断价格 0.99$或者 1.99$，肯定不会做订阅，免费版也不会限制任何功能。\r\n\r\n欢迎大家试用。遇到问题，或者觉得哪里用着不顺手，都可以在帖子里反馈，我会继续改进。（当前 1.0.3 版本的相册功能很糙，在改进了）\r\n\r\n最后分享下我用它拍的月亮（1/100s 快门，手还是抖了）\r\n\r\n https://i.imgur.com/U90UM0d.jpeg",
+      "original_title": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了",
+      "original_summary": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了\n从 https://www.v2ex.com/t/1257839 继续讨论。\r\n\r\n之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。\r\n\r\n## 原有的广告检测功能\r\n\r\n| 视频卡片 | 视频播放页 |\r\n| :---: | :---: |\r\n| ![视频卡片](https://s3.bmp.ovh/2026/11/30/ALGDUqDr.png) | ![视频播放页](https://s3.bmp.ovh/2026/11/30/borsfFFQ.png) |\r\n| 浏览视频时，卡片上会标出已检测到的植入广告。 | 打开视频后，可以在进度条上查看广告区间，并自动跳过广告。 |\r\n\r\n项目地址：https://github.com/ZeroTang05/VideoAdGuard\r\n\r\n![](https://s3.bmp.ovh/2026/11/30/IkGA5aJe.png)\r\n\r\n## 关于新功能的一些想法\r\n\r\n最近我在思考怎么扩展这个插件的使用场景和目标人群。\r\n\r\n既然插件已经有了一套云端广告缓存机制，可以实现众包共享，人人为我、我为人人，那不如再维护一份疑似 AI 文案的视频清单和 AI 评论者清单？\r\n\r\n于是，新功能 **AI 检测** 就诞生了。\r\n\r\n## 新增功能一：AI 评论屏蔽\r\n\r\n插件会在云端维护一份疑似 AI 评论者的清单。开启 AI 评论屏蔽后，插件将不再渲染这些用户的评论，试图缓解一下 B 站的「鱼灾」问题。\r\n\r\n如果你在刷视频时遇到了尚未被屏蔽的 AI 评论，也可以像下面这样手动屏蔽，你的提交会帮助丰富这份共享清单。\r\n\r\n![看到这种评论真的气笑了](https://s3.bm",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1260933",
+      "id": "v2ex-1261029",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "GPT 不降智低至 0.065 倍率 免费 ultrafast0.215 倍率 gemini ultra0.55 倍率 kiro0.3 倍率 ccmax1.1 倍率 宝藏中转站欢迎来蹬",
-      "summary": "GPT 不降智低至 0.065 倍率 免费 ultrafast0.215 倍率 gemini ultra0.55 倍率 kiro0.3 倍率 ccmax1.1 倍率 宝藏中转站欢迎来蹬\nGPT 不降智低至 0.065 倍率，免费 ultrafast0.215 倍率\r\ndeepseek0.09 倍率，官 key0.4 倍率\r\n企业级 kiro0.3 倍率，cursor0.45 倍率 ccmax1.1 倍率\r\ngemini ultra0.55 倍率\r\n用过都说好，宝藏中转欢迎来蹬，varai.top",
+      "title": "[免费自荐] LiorUI：本地免费的 UI 设计工具，一句话出界面、点元素改局部",
+      "summary": "[免费自荐] LiorUI：本地免费的 UI 设计工具，一句话出界面、点元素改局部\n做了个本地免费的 UI 设计工具：一句话出界面，点哪儿改哪儿\r\n\r\n做界面最烦的不是写代码，是来回等设计稿。所以写了个桌面工具 LiorUI：描述一句你要什么界面，它当场生成一个能在本地跑起来的页面，右侧实时预览，不满意就点那个元素改那一块，不用整页重来。\r\n\r\n免费，不用注册，模型用你自己的 Key（DeepSeek / OpenAI 兼容 / 本地 Ollama 都行）。\r\n\r\n几个具体功能：\r\n\r\n- 一句话生成 + 实时预览：生成完直接在本地跑，给的是能点的页面，不是一张图。\r\n- 局部点选编辑：点预览里的元素，锁定到对应文件和行范围（比如 src/app/page.tsx 第 86-121 行），改配色、间距、圆角，或者直接说一句\"这个卡片太挤\"，只动这一块。\r\n- 设计风格中心：内置 Linear、Stripe、Vercel、Supabase、Notion、Airbnb 的设计系统，按 Web / Mobile / Desktop 分类一键套；也能传参考截图或输品牌词，把色板、字体、圆角、风格 Prompt 提取出来。\r\n- 蓝图先行：生成前先问清定位、首屏重点、视觉基调，出蓝图给你审，批了才写代码。\r\n- 版本时光机：每次迭代自动打本地 Git 快照，能看 diff、能一键回滚。\r\n- 多模型：每个服务商单独配 Base URL、Key、模型名，保存前做连通性测试。\r\n\r\n跟云端一键生成那类的区别：那类出初稿快，但改的时候倾向整页重画，项目也在别人服务器上；这个更适合反复改、项目留在本机。\r\n\r\n现在是 v0.1，说清楚短板：移动端布局生成不如 Web 稳，它也不是 Figma 替代品，精细视觉稿还是得在设计工具里做。\r\n\r\n地址：https://github.com/blue",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "woreally21",
-      "url": "https://www.v2ex.com/t/1260933",
-      "posted_at": "2026-11-30 14:01 Asia/Shanghai",
+      "author": "manbudezhu",
+      "url": "https://www.v2ex.com/t/1261029",
+      "posted_at": "2026-11-30 18:18 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "GPT 不降智低至 0.065 倍率 免费 ultrafast0.215 倍率 gemini ultra0.55 倍率 kiro0.3 倍率 ccmax1.1 倍率 宝藏中转站欢迎来蹬",
-      "original_summary": "GPT 不降智低至 0.065 倍率 免费 ultrafast0.215 倍率 gemini ultra0.55 倍率 kiro0.3 倍率 ccmax1.1 倍率 宝藏中转站欢迎来蹬\nGPT 不降智低至 0.065 倍率，免费 ultrafast0.215 倍率\r\ndeepseek0.09 倍率，官 key0.4 倍率\r\n企业级 kiro0.3 倍率，cursor0.45 倍率 ccmax1.1 倍率\r\ngemini ultra0.55 倍率\r\n用过都说好，宝藏中转欢迎来蹬，varai.top",
+      "original_title": "[免费自荐] LiorUI：本地免费的 UI 设计工具，一句话出界面、点元素改局部",
+      "original_summary": "[免费自荐] LiorUI：本地免费的 UI 设计工具，一句话出界面、点元素改局部\n做了个本地免费的 UI 设计工具：一句话出界面，点哪儿改哪儿\r\n\r\n做界面最烦的不是写代码，是来回等设计稿。所以写了个桌面工具 LiorUI：描述一句你要什么界面，它当场生成一个能在本地跑起来的页面，右侧实时预览，不满意就点那个元素改那一块，不用整页重来。\r\n\r\n免费，不用注册，模型用你自己的 Key（DeepSeek / OpenAI 兼容 / 本地 Ollama 都行）。\r\n\r\n几个具体功能：\r\n\r\n- 一句话生成 + 实时预览：生成完直接在本地跑，给的是能点的页面，不是一张图。\r\n- 局部点选编辑：点预览里的元素，锁定到对应文件和行范围（比如 src/app/page.tsx 第 86-121 行），改配色、间距、圆角，或者直接说一句\"这个卡片太挤\"，只动这一块。\r\n- 设计风格中心：内置 Linear、Stripe、Vercel、Supabase、Notion、Airbnb 的设计系统，按 Web / Mobile / Desktop 分类一键套；也能传参考截图或输品牌词，把色板、字体、圆角、风格 Prompt 提取出来。\r\n- 蓝图先行：生成前先问清定位、首屏重点、视觉基调，出蓝图给你审，批了才写代码。\r\n- 版本时光机：每次迭代自动打本地 Git 快照，能看 diff、能一键回滚。\r\n- 多模型：每个服务商单独配 Base URL、Key、模型名，保存前做连通性测试。\r\n\r\n跟云端一键生成那类的区别：那类出初稿快，但改的时候倾向整页重画，项目也在别人服务器上；这个更适合反复改、项目留在本机。\r\n\r\n现在是 v0.1，说清楚短板：移动端布局生成不如 Web 稳，它也不是 Figma 替代品，精细视觉稿还是得在设计工具里做。\r\n\r\n地址：https://github.com/blue",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261022",
+      "source": "V2EX",
+      "category": "AI 开发工具与编程助手",
+      "title": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了～",
+      "summary": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了～\n从 https://www.v2ex.com/t/1257839 继续讨论。\r\n\r\n之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。\r\n\r\n## 原有的广告检测功能\r\n\r\n| 视频卡片 | 视频播放页 |\r\n| :---: | :---: |\r\n| ![视频卡片](https://i.v2ex.co/gTpdzZ12.png) | ![视频播放页](https://i.v2ex.co/577085t2.png) |\r\n| 浏览视频时，卡片上会标出已检测到的植入广告。 | 打开视频后，可以在进度条上查看广告区间，并自动跳过广告。 |\r\n\r\n项目地址：https://github.com/ZeroTang05/VideoAdGuard\r\n\r\n![如何提交反馈](https://i.v2ex.co/2aj6Vtj4.png)\r\n\r\n## 关于新功能的一些想法\r\n\r\n最近我在思考怎么扩展这个插件的使用场景和目标人群。\r\n\r\n既然插件已经有了一套云端广告缓存机制，可以实现众包共享，人人为我、我为人人，那不如再维护一份疑似 AI 文案的视频清单和 AI 评论者清单？\r\n\r\n于是，新功能 **AI 检测** 就诞生了。\r\n\r\n## 新增功能一：AI 评论屏蔽\r\n\r\n插件会在云端维护一份疑似 AI 评论者的清单。开启 AI 评论屏蔽后，插件将不再渲染这些用户的评论，试图缓解一下 B 站的「鱼灾」问题。\r\n\r\n如果你在刷视频时遇到了尚未被屏蔽的 AI 评论，也可以像下面这样手动屏蔽，你的提交会帮助丰富这份共享清单。\r\n\r\n![看到这种评论真的气笑了](https://i.v2ex.co/ghtbnSxq.png)\r\n\r\n## 新增功能",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "lerbeng",
+      "url": "https://www.v2ex.com/t/1261022",
+      "posted_at": "2026-11-30 17:49 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了～",
+      "original_summary": "向大肥鱼评论“宣战”！向 AI 文案“宣战”！B 站专属屏蔽插件来了～\n从 https://www.v2ex.com/t/1257839 继续讨论。\r\n\r\n之前我做了一个利用 AI 识别并跳过 B 站口播广告的插件，经过多次迭代更新，目前已经实现了封面广告提示 + 视频内自动跳过广告的功能。\r\n\r\n## 原有的广告检测功能\r\n\r\n| 视频卡片 | 视频播放页 |\r\n| :---: | :---: |\r\n| ![视频卡片](https://i.v2ex.co/gTpdzZ12.png) | ![视频播放页](https://i.v2ex.co/577085t2.png) |\r\n| 浏览视频时，卡片上会标出已检测到的植入广告。 | 打开视频后，可以在进度条上查看广告区间，并自动跳过广告。 |\r\n\r\n项目地址：https://github.com/ZeroTang05/VideoAdGuard\r\n\r\n![如何提交反馈](https://i.v2ex.co/2aj6Vtj4.png)\r\n\r\n## 关于新功能的一些想法\r\n\r\n最近我在思考怎么扩展这个插件的使用场景和目标人群。\r\n\r\n既然插件已经有了一套云端广告缓存机制，可以实现众包共享，人人为我、我为人人，那不如再维护一份疑似 AI 文案的视频清单和 AI 评论者清单？\r\n\r\n于是，新功能 **AI 检测** 就诞生了。\r\n\r\n## 新增功能一：AI 评论屏蔽\r\n\r\n插件会在云端维护一份疑似 AI 评论者的清单。开启 AI 评论屏蔽后，插件将不再渲染这些用户的评论，试图缓解一下 B 站的「鱼灾」问题。\r\n\r\n如果你在刷视频时遇到了尚未被屏蔽的 AI 评论，也可以像下面这样手动屏蔽，你的提交会帮助丰富这份共享清单。\r\n\r\n![看到这种评论真的气笑了](https://i.v2ex.co/ghtbnSxq.png)\r\n\r\n## 新增功能",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1260996",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "AnySearch 企业版如何支持生产环境？",
+      "summary": "AnySearch 企业版如何支持生产环境？\n## 摘要\r\n\r\n如果你和你的团队正在开发 AI Agent、AI 应用或业务系统，并计划在生产环境中接入搜索 API，除了搜索质量，还需要考虑专业数据覆盖、并发性能、服务稳定性和技术支持。\r\n\r\n[AnySearch 企业版](https://www.anysearch.com/blog/15) 面向有生产环境需求的开发者和团队，提供统一、高质量、可规模化调用的搜索服务，并支持专属配额、服务水平协议（SLA）和定制化交付。\r\n\r\n如果你的项目有更高的搜索服务需求，可以尝试 AnySearch 企业版。\r\n\r\n## 搜索质量与信息获取\r\n\r\n企业搜索任务通常需要从企业官网、财报、监管披露、学术论文、专利和代码文档等多个来源获取信息。搜索覆盖范围和结果质量会直接影响后续分析。\r\n\r\n### 通用网页与专业领域数据覆盖\r\n\r\nAnySearch 依托自建通用搜索引擎，以 800 亿原始网页为基础，构建 100 亿高质量网页索引，并通过质量评分、去重和文档处理提升数据质量。\r\n\r\n此外，AnySearch 整合金融、法律、学术、代码和企业信息等 20 多个专业领域的数据，为 AI Agent 提供统一搜索入口，降低企业和开发者对接多个搜索服务和维护数据源接口的成本。AnySearch 企业版进一步增强了专业数据搜索能力，并支持根据项目需求定制搜索数据源和检索方案。\r\n\r\n### 通过意图路由和融合排序提升结果质量\r\n\r\nAnySearch 通过智能意图路由识别查询意图，将请求分发至相关专业数据源，并以公开网页搜索补充信息。多源融合排序算法综合评估来源权威度、时效性和语义相关性，对不同来源的结果进行筛选和排序。\r\n\r\n跨来源检索和融合排序有助于提高信息的相关性、完整度和可追溯性。\r\n\r\n### 提供结构化结果、来源引用和正文抓取",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "AnySearch",
+      "url": "https://www.v2ex.com/t/1260996",
+      "posted_at": "2026-11-30 16:45 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "AnySearch 企业版如何支持生产环境？",
+      "original_summary": "AnySearch 企业版如何支持生产环境？\n## 摘要\r\n\r\n如果你和你的团队正在开发 AI Agent、AI 应用或业务系统，并计划在生产环境中接入搜索 API，除了搜索质量，还需要考虑专业数据覆盖、并发性能、服务稳定性和技术支持。\r\n\r\n[AnySearch 企业版](https://www.anysearch.com/blog/15) 面向有生产环境需求的开发者和团队，提供统一、高质量、可规模化调用的搜索服务，并支持专属配额、服务水平协议（SLA）和定制化交付。\r\n\r\n如果你的项目有更高的搜索服务需求，可以尝试 AnySearch 企业版。\r\n\r\n## 搜索质量与信息获取\r\n\r\n企业搜索任务通常需要从企业官网、财报、监管披露、学术论文、专利和代码文档等多个来源获取信息。搜索覆盖范围和结果质量会直接影响后续分析。\r\n\r\n### 通用网页与专业领域数据覆盖\r\n\r\nAnySearch 依托自建通用搜索引擎，以 800 亿原始网页为基础，构建 100 亿高质量网页索引，并通过质量评分、去重和文档处理提升数据质量。\r\n\r\n此外，AnySearch 整合金融、法律、学术、代码和企业信息等 20 多个专业领域的数据，为 AI Agent 提供统一搜索入口，降低企业和开发者对接多个搜索服务和维护数据源接口的成本。AnySearch 企业版进一步增强了专业数据搜索能力，并支持根据项目需求定制搜索数据源和检索方案。\r\n\r\n### 通过意图路由和融合排序提升结果质量\r\n\r\nAnySearch 通过智能意图路由识别查询意图，将请求分发至相关专业数据源，并以公开网页搜索补充信息。多源融合排序算法综合评估来源权威度、时效性和语义相关性，对不同来源的结果进行筛选和排序。\r\n\r\n跨来源检索和融合排序有助于提高信息的相关性、完整度和可追溯性。\r\n\r\n### 提供结构化结果、来源引用和正文抓取",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1260995",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "手里有批 AI 账号和风控技术，求个写后台的老哥一起搞分发",
+      "summary": "手里有批 AI 账号和风控技术，求个写后台的老哥一起搞分发\n各位 V 友，大家好。\r\n\r\n我这边有个 AI 自动化项目，目前量在涨。底层的基建（Claude 和 ChatGPT Plus 的账号池）以及风控/防封基本已经跑通了。现在缺懂技术的人来帮我们把上层的自动化分发和后台架构完善一下。\r\n\r\n先说下手头的资源，不整那些虚的。我们有一批稳定的 Claude 和 ChatGPT Plus 批量货源，不是拼车那种。最核心的是，现在很多好号都卡在 Persona 验证上，我们这边可以直接代过，不需要你提供账号密码，你只要把验证入口的链接发过来就行。另外底层自带了 API，方便直接调用。\r\n\r\n需要做什么：\r\n主要是基于我们现有的底层 API，写一套方便管理的业务后台。实现账号的自动分发、批量开通和状态监控。另外就是处理高并发场景下的任务调度，保证自动化脚本的稳定性。如果你懂点逆向，能顺手写点自动化测试工具就更好了。技术栈不限，Python、Node.js 或者 Go 都行，只要能把活儿干漂亮。\r\n\r\n合作方式可以按项目外包结算，如果你技术过硬，咱们也可以深度合作做技术合伙人。为了让你能测试接口和调试脚本，我们会免费发一批带 API 权限的测试号。随便用，自己测一下稳定性。\r\n\r\n如果有兄弟自己在做自动化工作室，或者自己跑项目需要大量账号，也可以直接找我。我们这边的价格和稳定性肯定比你去外面到处收散号划算得多。详细的接入文档和价格在这：subai.zip/wholesale\r\n\r\nTelegram: @andeliexin",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jinglaef",
+      "url": "https://www.v2ex.com/t/1260995",
+      "posted_at": "2026-11-30 16:44 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "手里有批 AI 账号和风控技术，求个写后台的老哥一起搞分发",
+      "original_summary": "手里有批 AI 账号和风控技术，求个写后台的老哥一起搞分发\n各位 V 友，大家好。\r\n\r\n我这边有个 AI 自动化项目，目前量在涨。底层的基建（Claude 和 ChatGPT Plus 的账号池）以及风控/防封基本已经跑通了。现在缺懂技术的人来帮我们把上层的自动化分发和后台架构完善一下。\r\n\r\n先说下手头的资源，不整那些虚的。我们有一批稳定的 Claude 和 ChatGPT Plus 批量货源，不是拼车那种。最核心的是，现在很多好号都卡在 Persona 验证上，我们这边可以直接代过，不需要你提供账号密码，你只要把验证入口的链接发过来就行。另外底层自带了 API，方便直接调用。\r\n\r\n需要做什么：\r\n主要是基于我们现有的底层 API，写一套方便管理的业务后台。实现账号的自动分发、批量开通和状态监控。另外就是处理高并发场景下的任务调度，保证自动化脚本的稳定性。如果你懂点逆向，能顺手写点自动化测试工具就更好了。技术栈不限，Python、Node.js 或者 Go 都行，只要能把活儿干漂亮。\r\n\r\n合作方式可以按项目外包结算，如果你技术过硬，咱们也可以深度合作做技术合伙人。为了让你能测试接口和调试脚本，我们会免费发一批带 API 权限的测试号。随便用，自己测一下稳定性。\r\n\r\n如果有兄弟自己在做自动化工作室，或者自己跑项目需要大量账号，也可以直接找我。我们这边的价格和稳定性肯定比你去外面到处收散号划算得多。详细的接入文档和价格在这：subai.zip/wholesale\r\n\r\nTelegram: @andeliexin",
       "translated_by": "free-translate"
     },
     {
@@ -564,10 +618,46 @@
       "url": "https://www.v2ex.com/t/1260856",
       "posted_at": "2026-11-30 10:44 Asia/Shanghai",
       "engagement": {
-        "replies": 94
+        "replies": 148
       },
       "original_title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
       "original_summary": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码\n在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。\r\n\r\n做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。\r\n\r\n联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里 socket、connect、URLSession 符号都是 0，沙盒权限就留了个本机 App Group。系统里不开允许完全访问，默认 26 键打字、一笔滑行、自带词库和纠错都能直接离线用；开完全访问只是为了让主 App 和键盘扩展在本机传设置、个人词库、外挂词库和调震动。公开仓里放了正式版的权限清单、隐私清单和校验脚本，有兴趣的 V 友可以直接拿 otool 和 nm 自查。\r\n\r\n手感上我自己重度依赖苹果原生，键距偏一点都难受，所以键位比例、液态玻璃透底和震动反馈都按原生习惯去抠。现在支持 26 键全拼（带常用词组一笔滑行）、九宫格 9 键、小鹤和自然码双拼，也适配了横屏和折叠展开屏的分拆键盘。长按空格移光标、左滑删除清空、候选栏下拉按拼音部首笔画筛字、长按右上角收起键盘都在，也会自动读系统文本替换里的短语，不用重新录一遍。\r\n\r\n词库和模型都走只读 mmap 挂载，不会撑爆 iOS 键盘内存闪退。平时打的词记在本地数据库里，也能导出备份或跟 Rime 的 custom_phrase.txt 互通。内置",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-yangmaoswitch-catalog",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "YangmaoSwitch/catalog：各平台大模型免费额度目录",
+      "summary": "结构化收录各平台大模型免费 API 额度，平台可提 PR 入驻。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "YangmaoSwitch",
+      "url": "https://github.com/YangmaoSwitch/catalog",
+      "posted_at": "2026-11-19 16:58 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "YangmaoSwitch/catalog",
+      "original_summary": "YangmaoSwitch/catalog 羊毛switch 额度目录：各平台大模型免费额度的结构化数据，平台可提 PR 入驻 / Free LLM API quota catalog",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-nedcas69-claude-token-saver",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "nedcas69/claude-token-saver",
+      "summary": "nedcas69/claude-token-saver 让您的 Claude Code 套餐物尽其用：将消耗大量代币的任务委托给免费的 LLM API（Gemini、DeepSeek、Qwen、Kimi、Groq、OpenRouter……），让 Claude 仅负责验证。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "nedcas69",
+      "url": "https://github.com/nedcas69/claude-token-saver",
+      "posted_at": "2026-11-30 18:32 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "nedcas69/claude-token-saver",
+      "original_summary": "nedcas69/claude-token-saver Make your Claude Code plan go further: delegate token-heavy work to free LLM APIs (Gemini, DeepSeek, Qwen, Kimi, Groq, OpenRouter...) and let Claude only verify.",
       "translated_by": "free-translate"
     },
     {
@@ -589,166 +679,76 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
+      "id": "ghdeal-xylos-labs-xylos-llm-apps",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
-      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
+      "title": "Xylos-Labs/xylos-llm-apps",
+      "summary": "Xylos-Labs/xylos-llm-apps 精选的本地优先 LLM 应用：每个应用均可使用 Ollama 免费运行，无需付费 API 密钥，并且每个应用都在 CI 中经过测试。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mvalentsev",
-      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "posted_at": "2026-11-30 03:49 Asia/Shanghai",
-      "engagement": {
-        "stars": 292
-      },
-      "original_title": "mvalentsev/awesome-free-ai-coding",
-      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-xinrui-z-free-llm",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "xinrui-z/free-llm：免费 LLM API 与资源清单，汇集 GPT/Claude/开源端点",
-      "summary": "收集面向开发者的免费 GPT、Claude 与开源 LLM 端点、工具和指南。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "xinrui-z",
-      "url": "https://github.com/xinrui-z/free-llm",
-      "posted_at": "2026-11-24 16:35 Asia/Shanghai",
-      "engagement": {
-        "stars": 27
-      },
-      "original_title": "xinrui-z/free-llm",
-      "original_summary": "xinrui-z/free-llm 🔥 Free LLM APIs & Resources List — collect free GPT / Claude / open-source LLM endpoints, tools and guides for developers.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-oneforallhub-free-llm-apis-live",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "free-llm-apis-live：自动更新的免费 LLM API 目录",
-      "summary": "收录免费 LLM API 与 AI 模型，自动检测可用状态，并给出上下文窗口与 JSON/CSV 数据源。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "OneForAllHub",
-      "url": "https://github.com/OneForAllHub/free-llm-apis-live",
-      "posted_at": "2026-11-23 14:33 Asia/Shanghai",
+      "author": "Xylos-Labs",
+      "url": "https://github.com/Xylos-Labs/xylos-llm-apps",
+      "posted_at": "2026-11-30 17:27 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "OneForAllHub/free-llm-apis-live",
-      "original_summary": "OneForAllHub/free-llm-apis-live Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
-      "translated_by": "model"
+      "original_title": "Xylos-Labs/xylos-llm-apps",
+      "original_summary": "Xylos-Labs/xylos-llm-apps Curated local-first LLM apps: every app runs free with Ollama, no paid API key needed, and every app is tested in CI.",
+      "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-enapt-swarmllm",
+      "id": "ghdeal-f1re-03-free-llm-hub",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
-      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "title": "F1re-03/free-llm-hub 导航 40+ 平台免费大模型 API 额度",
+      "summary": "汇总国内外 40+ 平台的免费 Token、限时活动与实时免费模型清单。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "enapt",
-      "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
-      "engagement": {
-        "stars": 94
-      },
-      "original_title": "enapt/SwarmLLM",
-      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-chandan11232-cognee-memory-app",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Chandan11232/cognee-memory-app：由 Gemini 免费 API 驱动的 AI 记忆应用",
-      "summary": "基于 Cognee 开源知识图谱引擎的全栈 AI 记忆应用，用 Gemini 免费层 API 驱动。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Chandan11232",
-      "url": "https://github.com/Chandan11232/cognee-memory-app",
-      "posted_at": "2026-09-18 08:56 Asia/Shanghai",
+      "author": "F1re-03",
+      "url": "https://github.com/F1re-03/free-llm-hub",
+      "posted_at": "2026-11-17 02:04 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "Chandan11232/cognee-memory-app",
-      "original_summary": "Chandan11232/cognee-memory-app Cognee Memory Hub is a full-stack AI memory application using Cognee's open-source knowledge graph engine. It enables LLMs to persistently store, retrieve, enrich, and delete knowledge through a FastAPI backend and React frontend, powered by Google Gemini's free-tier API.",
+      "original_title": "F1re-03/free-llm-hub",
+      "original_summary": "F1re-03/free-llm-hub 免费大模型 API 额度导航：国内外 40+ 平台免费 Token、限时活动、实时免费模型清单",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-sigilipelli-llm-dev-mastery-path",
+      "id": "ghdeal-corymink-tokenswatch-mcp",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "SIGILIPELLI/llm-dev-mastery-path：免费分模块 LLM 应用开发训练",
-      "summary": "从提示工程到智能体的免费分模块 LLM 开发课程，每个模块附可运行 Python 代码。",
+      "title": "CoryMink/tokenswatch-mcp",
+      "summary": "CoryMink/tokenswatch-mcp 免费的远程 MCP 服务器，用于查询 LLM API 价格：缓存、批量和长上下文费率、成本估算、变更历史记录",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "SIGILIPELLI",
-      "url": "https://github.com/SIGILIPELLI/llm-dev-mastery-path",
-      "posted_at": "2026-11-01 14:59 Asia/Shanghai",
+      "author": "CoryMink",
+      "url": "https://github.com/CoryMink/tokenswatch-mcp",
+      "posted_at": "2026-11-30 17:30 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "stars": 0
       },
-      "original_title": "SIGILIPELLI/llm-dev-mastery-path",
-      "original_summary": "SIGILIPELLI/llm-dev-mastery-path Free, module-wise training for building applications with LLMs — prompt engineering, LLM APIs, tool calling, agents, and evaluation — entry level to master level, with runnable Python code in every module.",
-      "translated_by": "model"
+      "original_title": "CoryMink/tokenswatch-mcp",
+      "original_summary": "CoryMink/tokenswatch-mcp Free remote MCP server for LLM API prices: cache, batch and long-context rates, cost estimates, change history",
+      "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-lifejx-free-llm-api-list",
+      "id": "ghdeal-ashu-2008-free-llm-api",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "lifejx/free-llm-api-list：自动巡检各平台免费大模型接口",
-      "summary": "用 GitHub Actions 每 4 小时检查各平台免费大模型接口是否可用，无需服务器。",
+      "title": "ashu-2008/免费-LLM-API",
+      "summary": "ashu-2008/免费-LLM-API",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "lifejx",
-      "url": "https://github.com/lifejx/free-llm-api-list",
-      "posted_at": "2026-11-13 01:30 Asia/Shanghai",
+      "author": "ashu-2008",
+      "url": "https://github.com/ashu-2008/FREE-LLM-API",
+      "posted_at": "2026-11-30 17:32 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "stars": 0
       },
-      "original_title": "lifejx/free-llm-api-list",
-      "original_summary": "lifejx/free-llm-api-list \\u81ea\\u52a8\\u5de1\\u68c0\\u5404\\u5927\\u5e73\\u53f0\\u514d\\u8d39\\u5927\\u6a21\\u578b\\u63a5\\u53e3\\u53ef\\u7528\\u6027\\uff0c\\u6bcf 4 \\u5c0f\\u65f6\\u66f4\\u65b0\\uff08GitHub Actions\\uff0c\\u65e0\\u9700\\u670d\\u52a1\\u5668\\uff09",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
-      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "zzhhub6",
-      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
-      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "zzhhub6/awesome-verified-free-ai",
-      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-free-llm-apis：25 个永久免费 LLM API 清单",
-      "summary": "列出 25 个永久免费 LLM API，含速率限制、OpenAI 兼容性与 SDK 信息，无需信用卡。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "amardeeplakshkar",
-      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
-      "posted_at": "2026-11-30 11:33 Asia/Shanghai",
-      "engagement": {
-        "stars": 231
-      },
-      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
-      "original_summary": "amardeeplakshkar/awesome-free-llm-apis 25 permanently free LLM APIs - rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits, no time-limited promos, no credit card required.",
-      "translated_by": "model"
+      "original_title": "ashu-2008/FREE-LLM-API",
+      "original_summary": "ashu-2008/FREE-LLM-API",
+      "translated_by": "free-translate"
     },
     {
       "id": "disc-fyjgtddco-dsh-sw-and-cad",
