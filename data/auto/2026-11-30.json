@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T09:29+08:00",
-  "updated_at_label": "2026-11-30 09:29 Asia/Shanghai",
+  "updated_at": "2026-11-30T11:42+08:00",
+  "updated_at_label": "2026-11-30 11:42 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -36,7 +36,7 @@
       "posted_at": "2026-11-30 02:35 Asia/Shanghai",
       "engagement": {
         "points": 25,
-        "comments": 25
+        "comments": 27
       },
       "original_title": "Show HN: Flat fee inference limited by speed, not tokens",
       "original_summary": "Show HN: Flat fee inference limited by speed, not tokens I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.<p>But for that to happen you can&#x27;t be reselling Claude tokens as you&#x27;ll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. Pretty sure there has been countless threads about open models so let&#x27;s not get too deep into that, but they&#x27;re here and they are replacing some work from frontier models.<p>I&#x27;m still in 0 to 1 which leads to some trade-offs:<p>1. The aim is not to replace frontier subscriptions\nWhile there is an ambitious &#x27;stars align&#x27;",
@@ -518,111 +518,93 @@
       "translated_by": "model"
     },
     {
-      "id": "v2ex-1260804",
+      "id": "v2ex-1260872",
+      "source": "V2EX",
+      "category": "云服务/GPU/开发者资源",
+      "title": "做了个免费的「七美德」自省测试，纯浏览器计分、不上传答案",
+      "summary": "做了个免费的「七美德」自省测试，纯浏览器计分、不上传答案\n大家好，分享一个最近做的小站：[Heavenly Virtues Test](https://heavenlyvirtuestest.top/)\r\n\r\n它是什么：一个免费的在线自省测验。用 14 或 28 道关于日常行为的陈述题，给「谦卑、慈善、贞洁、善意、节制、耐心、勤奋」七项各打一个 0–100 的分，最后告诉你哪一项最突出，以及七项的完整分布。\r\n\r\n为什么做：网上这类测试很多，但大部分要么塞满广告、要么要注册、要么把你拽进一堆「49 种人格原型」的付费解读里。我想做一个更干净的：打开就能答，答完就给结果，不卖东西。\r\n\r\n几个刻意的设计选择：\r\n\r\n1. 纯浏览器计分。每道题的答案只在本地算分，不传到服务器。分享结果时链接里只有七个分数，没有你的逐题答案、姓名或邮箱。没有账号，没有下载，没有付费点。\r\n\r\n2. 题目直接/反向混排。28 题版每个维度 4 题，其中含反向题，全选「同意」不会得到七个满分。计分公式写在页面上：(平均分 − 1) ÷ 4 × 100，不是百分位，不跟别人比。\r\n\r\n3. 明确说它「不是什么」。它不是心理测量，不是临床诊断，不测信仰虔诚度，也不判断你是不是好人。这类测试最容易被误读成「科学测评」，我宁愿把边界写清楚。\r\n\r\n4. 不抄竞品的花活。同赛道已经有站做了 49 种人格原型、社区墙、实时全球地图。这些要审核和数据基建，我一人维护不动，也没打算做。\r\n\r\n技术上有意思的一点：站是纯静态生成的，测验直接嵌在首页，点开就能答第一题，没有独立的 /test 页。结果页有七项雷达图、可下载的结果卡，以及粘贴好友结果链接做双人对比——这些都在浏览器本地完成，不上传。\r\n\r\n站刚上线，功能还在磨。欢迎试玩，也欢迎拍砖——尤其是题目措辞和结果解读，我觉得还有改进空间。\r\n\r\n网址：https",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "stigo",
+      "url": "https://www.v2ex.com/t/1260872",
+      "posted_at": "2026-11-30 11:13 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个免费的「七美德」自省测试，纯浏览器计分、不上传答案",
+      "original_summary": "做了个免费的「七美德」自省测试，纯浏览器计分、不上传答案\n大家好，分享一个最近做的小站：[Heavenly Virtues Test](https://heavenlyvirtuestest.top/)\r\n\r\n它是什么：一个免费的在线自省测验。用 14 或 28 道关于日常行为的陈述题，给「谦卑、慈善、贞洁、善意、节制、耐心、勤奋」七项各打一个 0–100 的分，最后告诉你哪一项最突出，以及七项的完整分布。\r\n\r\n为什么做：网上这类测试很多，但大部分要么塞满广告、要么要注册、要么把你拽进一堆「49 种人格原型」的付费解读里。我想做一个更干净的：打开就能答，答完就给结果，不卖东西。\r\n\r\n几个刻意的设计选择：\r\n\r\n1. 纯浏览器计分。每道题的答案只在本地算分，不传到服务器。分享结果时链接里只有七个分数，没有你的逐题答案、姓名或邮箱。没有账号，没有下载，没有付费点。\r\n\r\n2. 题目直接/反向混排。28 题版每个维度 4 题，其中含反向题，全选「同意」不会得到七个满分。计分公式写在页面上：(平均分 − 1) ÷ 4 × 100，不是百分位，不跟别人比。\r\n\r\n3. 明确说它「不是什么」。它不是心理测量，不是临床诊断，不测信仰虔诚度，也不判断你是不是好人。这类测试最容易被误读成「科学测评」，我宁愿把边界写清楚。\r\n\r\n4. 不抄竞品的花活。同赛道已经有站做了 49 种人格原型、社区墙、实时全球地图。这些要审核和数据基建，我一人维护不动，也没打算做。\r\n\r\n技术上有意思的一点：站是纯静态生成的，测验直接嵌在首页，点开就能答第一题，没有独立的 /test 页。结果页有七项雷达图、可下载的结果卡，以及粘贴好友结果链接做双人对比——这些都在浏览器本地完成，不上传。\r\n\r\n站刚上线，功能还在磨。欢迎试玩，也欢迎拍砖——尤其是题目措辞和结果解读，我觉得还有改进空间。\r\n\r\n网址：https",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1260865",
       "source": "V2EX",
       "category": "科技软件/App 限免",
-      "title": "截墨 Jiemo：免费开源的 macOS 截图与标注工具",
-      "summary": "截墨 Jiemo：免费开源的 macOS 截图与标注工具\n<img src=\"https://github.com/r0eXpeR/Jiemo/raw/main/Jiemo/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png\" width=\"128\" alt=\"截墨\">\r\n\r\n## 截墨 Jiemo\r\n\r\n免费开源的 macOS 截图与标注工具。\r\n\r\n冻结屏幕框选，在选区上直接标注，回车复制，不弹编辑窗口。\r\n\r\n项目地址：https://github.com/r0eXpeR/Jiemo\r\n\r\n## 为什么要单独写一款截图工具\r\n\r\n相信大家使用的截图类软件已经使用过非常多了，基本上人手一款，之前有用过 Snip、iShot、Shottr、Snipaste... 等等，都各有各的优势和劣势，一直达不到我想要的那种效果，索性现在 Vibe Coding 的时代，就自己手搓了一款，顺便开源看看有没有需要的。\r\n\r\n简单说下之前用下来的感受：\r\n\r\n- **Shottr**：框选是真的丝滑，冻结屏幕、放大镜都很舒服，但是截完想标注得先打开一个编辑窗口，标完还要再复制一次，偶尔截图需要立马进行标注的话就比较麻烦了；\r\n- **Snipaste**：截完工具条直接出现在选区下面，原地就能标注，这个交互我是最喜欢的，但是在 Mac 上框选的手感总觉得差点意思，偶尔可能还存在 Bug 导致直接卡死；\r\n- **iShot**：功能是真的全，长截图、录屏、OCR 都有，但是不少功能在 Pro 里面，用着用着就弹升级；\r\n- **系统自带**：⌘⇧4 能用，但是标注要点缩略图进编辑界面，打码、序号这些都没有\r\n\r\n所以我想要的其实很简单：**Shottr 的丝滑 + Snipaste 的原地标注 + 松手就能粘贴**，",
+      "title": "气氛又无奈，因为 1.8 元 / 月的订阅费，被用户差评，还从小红书追到 App Store 恶意低分评价",
+      "summary": "气氛又无奈，因为 1.8 元 / 月的订阅费，被用户差评，还从小红书追到 App Store 恶意低分评价\n### 好气啊！第一次碰到这么离谱的事！\r\n\r\n最近独立开发了一款 iPhone 截长图 APP —— [AnyStitch](https://apps.apple.com/cn/app/anystitch-%E9%95%BF%E6%88%AA%E5%9B%BE-%E6%BB%9A%E5%8A%A8%E6%88%AA%E5%9B%BE-%E9%95%BF%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E5%BD%95%E5%B1%8F%E8%BD%AC%E9%95%BF%E5%9B%BE/id6820810927)，几个月精心打磨，和竞品对比，总算是做到比大部分都好用。特意发了条宣传视频做推广，结果转头就收到一条差评。\r\n\r\n这条差评的理由，我打破头都想不通：**居然是因为 APP 要收费？**\r\n\r\n- APP 里的免费功能，一样可以出长图，他是一点都看不到吗？\r\n- 就算没留意免费权益，收费也就 **1.8 元/月**啊？\r\n\r\n深呼吸，压下火气，还算理智地回复了这条差评。\r\n\r\n结果！第二天打开 App Store，又冒出来一条**理由完全一模一样**的差评！\r\n\r\n气愤、委屈、无奈，一股脑全堵在心里翻来覆去……\r\n\r\n作为独立开发者，呕心沥血打磨精品，被人随意践踏差评，心中五味陈杂。好不容易把 APP 做出来、还不知道怎么推广运营，一点起色都没有，就撞上这种毫无道理的差评。\r\n\r\n真心想问问大家：遇到这种情况，应该怎么处理？",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "R1nG",
-      "url": "https://www.v2ex.com/t/1260804",
-      "posted_at": "2026-11-30 08:33 Asia/Shanghai",
+      "author": "JmoVxia",
+      "url": "https://www.v2ex.com/t/1260865",
+      "posted_at": "2026-11-30 11:05 Asia/Shanghai",
       "engagement": {
-        "replies": 3
+        "replies": 7
       },
-      "original_title": "截墨 Jiemo：免费开源的 macOS 截图与标注工具",
-      "original_summary": "截墨 Jiemo：免费开源的 macOS 截图与标注工具\n<img src=\"https://github.com/r0eXpeR/Jiemo/raw/main/Jiemo/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png\" width=\"128\" alt=\"截墨\">\r\n\r\n## 截墨 Jiemo\r\n\r\n免费开源的 macOS 截图与标注工具。\r\n\r\n冻结屏幕框选，在选区上直接标注，回车复制，不弹编辑窗口。\r\n\r\n项目地址：https://github.com/r0eXpeR/Jiemo\r\n\r\n## 为什么要单独写一款截图工具\r\n\r\n相信大家使用的截图类软件已经使用过非常多了，基本上人手一款，之前有用过 Snip、iShot、Shottr、Snipaste... 等等，都各有各的优势和劣势，一直达不到我想要的那种效果，索性现在 Vibe Coding 的时代，就自己手搓了一款，顺便开源看看有没有需要的。\r\n\r\n简单说下之前用下来的感受：\r\n\r\n- **Shottr**：框选是真的丝滑，冻结屏幕、放大镜都很舒服，但是截完想标注得先打开一个编辑窗口，标完还要再复制一次，偶尔截图需要立马进行标注的话就比较麻烦了；\r\n- **Snipaste**：截完工具条直接出现在选区下面，原地就能标注，这个交互我是最喜欢的，但是在 Mac 上框选的手感总觉得差点意思，偶尔可能还存在 Bug 导致直接卡死；\r\n- **iShot**：功能是真的全，长截图、录屏、OCR 都有，但是不少功能在 Pro 里面，用着用着就弹升级；\r\n- **系统自带**：⌘⇧4 能用，但是标注要点缩略图进编辑界面，打码、序号这些都没有\r\n\r\n所以我想要的其实很简单：**Shottr 的丝滑 + Snipaste 的原地标注 + 松手就能粘贴**，",
+      "original_title": "气氛又无奈，因为 1.8 元 / 月的订阅费，被用户差评，还从小红书追到 App Store 恶意低分评价",
+      "original_summary": "气氛又无奈，因为 1.8 元 / 月的订阅费，被用户差评，还从小红书追到 App Store 恶意低分评价\n### 好气啊！第一次碰到这么离谱的事！\r\n\r\n最近独立开发了一款 iPhone 截长图 APP —— [AnyStitch](https://apps.apple.com/cn/app/anystitch-%E9%95%BF%E6%88%AA%E5%9B%BE-%E6%BB%9A%E5%8A%A8%E6%88%AA%E5%9B%BE-%E9%95%BF%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E5%BD%95%E5%B1%8F%E8%BD%AC%E9%95%BF%E5%9B%BE/id6820810927)，几个月精心打磨，和竞品对比，总算是做到比大部分都好用。特意发了条宣传视频做推广，结果转头就收到一条差评。\r\n\r\n这条差评的理由，我打破头都想不通：**居然是因为 APP 要收费？**\r\n\r\n- APP 里的免费功能，一样可以出长图，他是一点都看不到吗？\r\n- 就算没留意免费权益，收费也就 **1.8 元/月**啊？\r\n\r\n深呼吸，压下火气，还算理智地回复了这条差评。\r\n\r\n结果！第二天打开 App Store，又冒出来一条**理由完全一模一样**的差评！\r\n\r\n气愤、委屈、无奈，一股脑全堵在心里翻来覆去……\r\n\r\n作为独立开发者，呕心沥血打磨精品，被人随意践踏差评，心中五味陈杂。好不容易把 APP 做出来、还不知道怎么推广运营，一点起色都没有，就撞上这种毫无道理的差评。\r\n\r\n真心想问问大家：遇到这种情况，应该怎么处理？",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1260798",
+      "id": "v2ex-1260856",
       "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，抽奖送永久会员码",
-      "summary": "离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，抽奖送永久会员码\n离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\r\n\r\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\r\n\r\n![](https://i.imgur.com/jikZDCb.png)\r\n\r\n## 1.7.5 更新内容\r\n\r\n1.7.5 主要优化的是「曲库」，另外加了个只在本机的「每日聆听」，以及自建音乐服务器 Navidrome 的导入。\r\n\r\n1. 四条自动列表：最近添加 / 最常播放 / 好久没听 / 从未播放。\r\n   它们不是普通歌单，是只读的派生列表：成员由曲库和播放记录算出来，不能往里加歌。\r\n   做成固定四条而不是规则构建器，是因为本地曲库用户真正会问的就是这四句；一个永远空的\r\n   流派列表比没有更糟（曲库目前不读 genre，所以流派没做）。\r\n\r\n2. 设置顶部多了「每日聆听」热力图，实验室里也保留「聆听记忆」入口。\r\n   默认关闭，开关在回顾右上角的设置页里。打开后只在本机记录每天的总时长和每首歌的累计，想看完整回顾时从实验室进「聆听回顾」，\r\n   有整年的热力图、总时长和活跃天数，以及最常听的歌曲、艺术家和专辑；日历可以按年翻阅，翻到哪一年，\r\n   统计和榜单就讲哪一年，没有记录的年份不会出现。数据只用本地曲目 ID、年度秒数和播放次数，\r\n   不存曲名、路径或精确时间。关掉或删掉它都不影响「最近播放」和「最常播放」。\r\n\r\n3. 合并同名歌手 +",
+      "category": "科技软件/App 限免",
+      "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+      "summary": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码\n在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。\r\n\r\n做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。\r\n\r\n联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里 socket、connect、URLSession 符号都是 0，沙盒权限就留了个本机 App Group。系统里不开允许完全访问，默认 26 键打字、一笔滑行、自带词库和纠错都能直接离线用；开完全访问只是为了让主 App 和键盘扩展在本机传设置、个人词库、外挂词库和调震动。公开仓里放了正式版的权限清单、隐私清单和校验脚本，有兴趣的 V 友可以直接拿 otool 和 nm 自查。\r\n\r\n手感上我自己重度依赖苹果原生，键距偏一点都难受，所以键位比例、液态玻璃透底和震动反馈都按原生习惯去抠。现在支持 26 键全拼（带常用词组一笔滑行）、九宫格 9 键、小鹤和自然码双拼，也适配了横屏和折叠展开屏的分拆键盘。长按空格移光标、左滑删除清空、候选栏下拉按拼音部首笔画筛字、长按右上角收起键盘都在，也会自动读系统文本替换里的短语，不用重新录一遍。\r\n\r\n词库和模型都走只读 mmap 挂载，不会撑爆 iOS 键盘内存闪退。平时打的词记在本地数据库里，也能导出备份或跟 Rime 的 custom_phrase.txt 互通。内置",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "andyiac",
-      "url": "https://www.v2ex.com/t/1260798",
-      "posted_at": "2026-11-30 07:38 Asia/Shanghai",
+      "author": "lengond",
+      "url": "https://www.v2ex.com/t/1260856",
+      "posted_at": "2026-11-30 10:44 Asia/Shanghai",
       "engagement": {
-        "replies": 4
+        "replies": 16
       },
-      "original_title": "离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，抽奖送永久会员码",
-      "original_summary": "离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，抽奖送永久会员码\n离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。\r\n\r\n支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF）\r\n\r\n![](https://i.imgur.com/jikZDCb.png)\r\n\r\n## 1.7.5 更新内容\r\n\r\n1.7.5 主要优化的是「曲库」，另外加了个只在本机的「每日聆听」，以及自建音乐服务器 Navidrome 的导入。\r\n\r\n1. 四条自动列表：最近添加 / 最常播放 / 好久没听 / 从未播放。\r\n   它们不是普通歌单，是只读的派生列表：成员由曲库和播放记录算出来，不能往里加歌。\r\n   做成固定四条而不是规则构建器，是因为本地曲库用户真正会问的就是这四句；一个永远空的\r\n   流派列表比没有更糟（曲库目前不读 genre，所以流派没做）。\r\n\r\n2. 设置顶部多了「每日聆听」热力图，实验室里也保留「聆听记忆」入口。\r\n   默认关闭，开关在回顾右上角的设置页里。打开后只在本机记录每天的总时长和每首歌的累计，想看完整回顾时从实验室进「聆听回顾」，\r\n   有整年的热力图、总时长和活跃天数，以及最常听的歌曲、艺术家和专辑；日历可以按年翻阅，翻到哪一年，\r\n   统计和榜单就讲哪一年，没有记录的年份不会出现。数据只用本地曲目 ID、年度秒数和播放次数，\r\n   不存曲名、路径或精确时间。关掉或删掉它都不影响「最近播放」和「最常播放」。\r\n\r\n3. 合并同名歌手 +",
+      "original_title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+      "original_summary": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码\n在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。\r\n\r\n做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。\r\n\r\n联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里 socket、connect、URLSession 符号都是 0，沙盒权限就留了个本机 App Group。系统里不开允许完全访问，默认 26 键打字、一笔滑行、自带词库和纠错都能直接离线用；开完全访问只是为了让主 App 和键盘扩展在本机传设置、个人词库、外挂词库和调震动。公开仓里放了正式版的权限清单、隐私清单和校验脚本，有兴趣的 V 友可以直接拿 otool 和 nm 自查。\r\n\r\n手感上我自己重度依赖苹果原生，键距偏一点都难受，所以键位比例、液态玻璃透底和震动反馈都按原生习惯去抠。现在支持 26 键全拼（带常用词组一笔滑行）、九宫格 9 键、小鹤和自然码双拼，也适配了横屏和折叠展开屏的分拆键盘。长按空格移光标、左滑删除清空、候选栏下拉按拼音部首笔画筛字、长按右上角收起键盘都在，也会自动读系统文本替换里的短语，不用重新录一遍。\r\n\r\n词库和模型都走只读 mmap 挂载，不会撑爆 iOS 键盘内存闪退。平时打的词记在本地数据库里，也能导出备份或跟 Rime 的 custom_phrase.txt 互通。内置",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1260795",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "开源电脑“屏幕使用时间” Hindsight 更新到 v0.13：多台电脑合并统计、本地 AI 写日报、灵动岛与插件，官网可直接试玩",
-      "summary": "开源电脑“屏幕使用时间” Hindsight 更新到 v0.13：多台电脑合并统计、本地 AI 写日报、灵动岛与插件，官网可直接试玩\n每天在电脑前坐十来个小时，关机的时候经常想不起来这一天到底干了啥。试过番茄钟和手动计时软件，基本坚持不过两天就会忘按开始；商业的自动追踪软件（像 Timing、Rize）订阅费不便宜，ActivityWatch 界面又偏简陋，而且几台电脑的数据凑不到一块看。\r\n\r\n所以之前自己用 Rust + Tauri 写了个纯给自己复盘用的桌面工具 Hindsight。离上次发帖隔了一个月，最近刚更到 v0.13，顺便把界面直接塞进了网页里，不用下安装包也能在浏览器里直接点着试：\r\n\r\n官网（带在线交互预览）： https://hindsight.kyosweb.com/\r\nGitHub（GPL-3.0 开源）： https://github.com/Tomotsugu-dev/Hindsight\r\n\r\n大体就是装上之后不用管它，后台自动记一下每个软件和网页待了多久（安装包 5~14 MB，平时占内存不到 40 MB）：\r\n\r\n- 按天、周、月和年度热力图看时间花在哪，点进具体软件能看到当时在干嘛\r\n- 接本地模型（或者自己的 API）按时段写每日总结，也能直接问它“这周在某某项目上花了多久”。最近加了分类过滤，写工作复盘时可以让 AI 只读工作类软件，自动跳过摸鱼记录；不想留痕迹的软件丢进隐私分类就完全不记了\r\n- 支持 Mac、Windows 和 Linux（含 AUR），平时两三台电脑换着用的时候，挂个自己的 Google Drive 或 WebDAV 就能把所有机器的记录合到一张表里看\r\n- 支持插件和自定义主题，比如 Mac 和 Windows 都能挂一个屏幕顶部的灵动岛专注条，社区里还有朋友写了个用专注时长种花的插件；配色和页面布局也能换",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "heroburnning",
-      "url": "https://www.v2ex.com/t/1260795",
-      "posted_at": "2026-11-30 06:57 Asia/Shanghai",
-      "engagement": {
-        "replies": 2
-      },
-      "original_title": "开源电脑“屏幕使用时间” Hindsight 更新到 v0.13：多台电脑合并统计、本地 AI 写日报、灵动岛与插件，官网可直接试玩",
-      "original_summary": "开源电脑“屏幕使用时间” Hindsight 更新到 v0.13：多台电脑合并统计、本地 AI 写日报、灵动岛与插件，官网可直接试玩\n每天在电脑前坐十来个小时，关机的时候经常想不起来这一天到底干了啥。试过番茄钟和手动计时软件，基本坚持不过两天就会忘按开始；商业的自动追踪软件（像 Timing、Rize）订阅费不便宜，ActivityWatch 界面又偏简陋，而且几台电脑的数据凑不到一块看。\r\n\r\n所以之前自己用 Rust + Tauri 写了个纯给自己复盘用的桌面工具 Hindsight。离上次发帖隔了一个月，最近刚更到 v0.13，顺便把界面直接塞进了网页里，不用下安装包也能在浏览器里直接点着试：\r\n\r\n官网（带在线交互预览）： https://hindsight.kyosweb.com/\r\nGitHub（GPL-3.0 开源）： https://github.com/Tomotsugu-dev/Hindsight\r\n\r\n大体就是装上之后不用管它，后台自动记一下每个软件和网页待了多久（安装包 5~14 MB，平时占内存不到 40 MB）：\r\n\r\n- 按天、周、月和年度热力图看时间花在哪，点进具体软件能看到当时在干嘛\r\n- 接本地模型（或者自己的 API）按时段写每日总结，也能直接问它“这周在某某项目上花了多久”。最近加了分类过滤，写工作复盘时可以让 AI 只读工作类软件，自动跳过摸鱼记录；不想留痕迹的软件丢进隐私分类就完全不记了\r\n- 支持 Mac、Windows 和 Linux（含 AUR），平时两三台电脑换着用的时候，挂个自己的 Google Drive 或 WebDAV 就能把所有机器的记录合到一张表里看\r\n- 支持插件和自定义主题，比如 Mac 和 Windows 都能挂一个屏幕顶部的灵动岛专注条，社区里还有朋友写了个用专注时长种花的插件；配色和页面布局也能换",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1260779",
+      "id": "v2ex-1260852",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "烧掉 $10,000 的 Token，我终于造出了自己理想中的 Mac 效率工具（开源）",
-      "summary": "烧掉 $10,000 的 Token，我终于造出了自己理想中的 Mac 效率工具（开源）\n大家好，之前在 V2EX 发过我做的开源 macOS 语音输入小工具 Typeflux。\r\n\r\n距离上一个版本 0.4.0 差不多有三四个月没动静了。这期间我经历了**从独立开发到重回职场，再到重新回归独立开发**的一番周折——习惯了独立开发以后，发现自己真的很难再适应职场生活。重新回来折腾了一阵之后，我最终决定静下心来，把 Typeflux 重新好好改造一下。\r\n\r\n于是过去这一个月，我闭关干了一件几乎等于“重造一个新软件”的事。先放一张最近 30 天的 AI 开发账单：\r\n\r\n![Multica 30 天开发账单（$9513+ / 25.3B Tokens / 2133 Runs）](https://ssl.aicode.cc/typeflux/1.0.0/images/multica-usage.png)\r\n\r\n烧掉了 **253 亿（25.3B）、按 API 计价折合近 $10,000 美元的 Token**（幸亏有各家的 Pro/Max 订阅计划兜底，不然真要破产了 😂）。把 **Typeflux 1.0.0** 从原本单一的语音输入法，彻底改造成我理想中的**开源 macOS 全能型效率助手**。\r\n\r\n🎬 **实机演示视频**：[B 站观看](https://www.bilibili.com/video/BV11KyjzEEbL/) · [YouTube 观看](https://youtu.be/zK0Hb_6NF5Q)\r\n\r\n---\r\n\r\n### 为什么要做这次转型？\r\n\r\n我一直是各种 macOS 效率工具的死忠粉。从最早用 **Alfred**，到后来换 **Raycast**，再后来为了更好的中文搜索切到国产的 **HapiGo**，剪贴板更是用了好几年的 **P",
+      "title": "有没有什么免费的翻译 api 推荐，用在项目中做多语言翻译的",
+      "summary": "有没有什么免费的翻译 api 推荐，用在项目中做多语言翻译的\n非 i18n 配置\r\n用来翻译填充的多语言字符",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mylxsw",
-      "url": "https://www.v2ex.com/t/1260779",
-      "posted_at": "2026-11-30 00:26 Asia/Shanghai",
+      "author": "jiliguluDa",
+      "url": "https://www.v2ex.com/t/1260852",
+      "posted_at": "2026-11-30 10:39 Asia/Shanghai",
       "engagement": {
-        "replies": 3
+        "replies": 1
       },
-      "original_title": "烧掉 $10,000 的 Token，我终于造出了自己理想中的 Mac 效率工具（开源）",
-      "original_summary": "烧掉 $10,000 的 Token，我终于造出了自己理想中的 Mac 效率工具（开源）\n大家好，之前在 V2EX 发过我做的开源 macOS 语音输入小工具 Typeflux。\r\n\r\n距离上一个版本 0.4.0 差不多有三四个月没动静了。这期间我经历了**从独立开发到重回职场，再到重新回归独立开发**的一番周折——习惯了独立开发以后，发现自己真的很难再适应职场生活。重新回来折腾了一阵之后，我最终决定静下心来，把 Typeflux 重新好好改造一下。\r\n\r\n于是过去这一个月，我闭关干了一件几乎等于“重造一个新软件”的事。先放一张最近 30 天的 AI 开发账单：\r\n\r\n![Multica 30 天开发账单（$9513+ / 25.3B Tokens / 2133 Runs）](https://ssl.aicode.cc/typeflux/1.0.0/images/multica-usage.png)\r\n\r\n烧掉了 **253 亿（25.3B）、按 API 计价折合近 $10,000 美元的 Token**（幸亏有各家的 Pro/Max 订阅计划兜底，不然真要破产了 😂）。把 **Typeflux 1.0.0** 从原本单一的语音输入法，彻底改造成我理想中的**开源 macOS 全能型效率助手**。\r\n\r\n🎬 **实机演示视频**：[B 站观看](https://www.bilibili.com/video/BV11KyjzEEbL/) · [YouTube 观看](https://youtu.be/zK0Hb_6NF5Q)\r\n\r\n---\r\n\r\n### 为什么要做这次转型？\r\n\r\n我一直是各种 macOS 效率工具的死忠粉。从最早用 **Alfred**，到后来换 **Raycast**，再后来为了更好的中文搜索切到国产的 **HapiGo**，剪贴板更是用了好几年的 **P",
+      "original_title": "有没有什么免费的翻译 api 推荐，用在项目中做多语言翻译的",
+      "original_summary": "有没有什么免费的翻译 api 推荐，用在项目中做多语言翻译的\n非 i18n 配置\r\n用来翻译填充的多语言字符",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1260778",
+      "id": "v2ex-1260850",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "自荐 MAGI-2：在浏览器里做 4–30 秒、带同步声音的 1080p 短片（独立运营，与 Sand.ai 无隶属）",
-      "summary": "自荐 MAGI-2：在浏览器里做 4–30 秒、带同步声音的 1080p 短片（独立运营，与 Sand.ai 无隶属）\n大家好，自荐一下我们做的 MAGI-2 AI Video Generator。\r\n\r\n这是一个浏览器里的 AI 视频工作室，用来生成 4–30 秒、1080p、25fps 的短片，并且带同步对白、音效和环境声，导出无水印 MP4。\r\n\r\n可以从这几种方式开始：\r\n\r\n- 文本提示词（Text to Video）\r\n- 用一张图生成视频，也可以加结束帧（Image to Video）\r\n- 用图片、视频或音频作为参考，引导画面和声音（Reference to Video）\r\n\r\n提示词里可以写镜头运动、对白和声音提示，也支持多种画幅。\r\n\r\n定价以官网为准：每天有免费额度，可以起草脚本、预览帧；完整出片需要登录，按 10 credits/秒计费；订阅从 $3.99/周起，也可以买 $5.99 起的一次性积分包。完整渲染不是免费无限的。\r\n\r\n需要说明：这个工作室使用 MAGI-2 模型，但是独立运营的，与 Sand.ai 没有隶属或官方授权关系，不要当成 Sand.ai 的官方产品。\r\n\r\n网站：https://magi-2aivideo.com/\r\n\r\n定价页：https://magi-2aivideo.com/pricing\r\n\r\n欢迎试用，也欢迎直接指出问题。",
+      "category": "其他科技",
+      "title": "做了个导航站：优航吧，榜单全靠大家投票，我不干预",
+      "summary": "做了个导航站：优航吧，榜单全靠大家投票，我不干预\n闲着没事，用 AI 搓了个导航站玩玩：优航吧 https://www.365yhb.com\r\n\r\n跟别的导航站不太一样的地方：\r\n- 这个站的排名不是我排的，也不是谁充钱就能上的，全是用户一票一票投出来的；\r\n- 用的是威尔逊得分算法：票数越多、好评率越扎实，排名越稳；新站有 7 天冷启动加成，不会被老站直接压死；时间久了没人投，排名会慢慢掉下来；\r\n- 投票不用登录，点一下就行，还能改票、取消，榜单实时跟着变；\r\n- 推荐的网站我会做核验，通过了才上榜，重复推荐会自动去重。\r\n\r\n做它的想法很简单：让用户投票去做网站排序，真正能告诉你一个网站值不值得去的，是用过它的人。\r\n\r\n站里现在收录还不多，如果你手里有自己天天用的宝藏网站，欢迎来推荐一个。\r\n\r\n完全免费，不用登录，不用注册。\r\n\r\n优航吧 https://www.365yhb.com\r\n\r\n做得不好别骂我，都是 AI 写的 😁",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "zsyarch",
-      "url": "https://www.v2ex.com/t/1260778",
-      "posted_at": "2026-11-30 00:26 Asia/Shanghai",
+      "author": "jimbray",
+      "url": "https://www.v2ex.com/t/1260850",
+      "posted_at": "2026-11-30 10:38 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 8
       },
-      "original_title": "自荐 MAGI-2：在浏览器里做 4–30 秒、带同步声音的 1080p 短片（独立运营，与 Sand.ai 无隶属）",
-      "original_summary": "自荐 MAGI-2：在浏览器里做 4–30 秒、带同步声音的 1080p 短片（独立运营，与 Sand.ai 无隶属）\n大家好，自荐一下我们做的 MAGI-2 AI Video Generator。\r\n\r\n这是一个浏览器里的 AI 视频工作室，用来生成 4–30 秒、1080p、25fps 的短片，并且带同步对白、音效和环境声，导出无水印 MP4。\r\n\r\n可以从这几种方式开始：\r\n\r\n- 文本提示词（Text to Video）\r\n- 用一张图生成视频，也可以加结束帧（Image to Video）\r\n- 用图片、视频或音频作为参考，引导画面和声音（Reference to Video）\r\n\r\n提示词里可以写镜头运动、对白和声音提示，也支持多种画幅。\r\n\r\n定价以官网为准：每天有免费额度，可以起草脚本、预览帧；完整出片需要登录，按 10 credits/秒计费；订阅从 $3.99/周起，也可以买 $5.99 起的一次性积分包。完整渲染不是免费无限的。\r\n\r\n需要说明：这个工作室使用 MAGI-2 模型，但是独立运营的，与 Sand.ai 没有隶属或官方授权关系，不要当成 Sand.ai 的官方产品。\r\n\r\n网站：https://magi-2aivideo.com/\r\n\r\n定价页：https://magi-2aivideo.com/pricing\r\n\r\n欢迎试用，也欢迎直接指出问题。",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1260770",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "做了个 Chrome 扩展：给标签页音频加实时双语字幕（中日韩英可在本地识别）",
-      "summary": "做了个 Chrome 扩展：给标签页音频加实时双语字幕（中日韩英可在本地识别）\n披露：我在 Rockhammer Labs 参与开发 Lingather Live，是产品的 maker，不是无关第三方评测。\r\n\r\nLingather Live 是一个 Chrome 扩展：在已经打开的标签页里播放视频、直播、讲座、播客或会议，就可以加上实时双语字幕。不需要邀请会议机器人，也不需要上传完整视频。\r\n\r\nAsian mode 在所需模型准备好后，在设备上进行语音识别和翻译，不会上传原始音频。语音识别支持中文、日文、韩文和英文。官方产品文案写的是 Asian mode 最多 32 种文字翻译，具体组合取决于语言对、Chrome 版本和已安装的语言包。请不要把商店画廊里出现过的「33 种语言」当成官方口径。\r\n\r\nGlobal mode 是可选项。需要你明确选择并登录授权后，才会把音频经由 Lingather 发到阿里云新加坡区域，而且按量计费。模式名称只是产品选项，不是数据驻留或所在地区的保证。\r\n\r\nChrome 的 Asian mode 转写保持免费。翻译需要登录。翻译额度政策落地后，登录的免费账号每个 UTC 日有 30 分钟翻译额度，现有免费用户在限制生效前至少会提前 14 天收到通知。翻译额度用完不会因此停止转写。公开定价页上 Asian mode Pro 的结账仍是即将推出，所以我不会把 Pro 说成现在就能购买的方案。\r\n\r\n实时字幕可能出错。音乐、多人同时说话、俚语、人名和较差的音频都会影响结果。它适合跟上大意，不适合法律、医疗或专业口译。\r\n\r\n安装地址（Chrome 网上应用店）：\r\nhttps://chromewebstore.google.com/detail/ai-subtitles-translator-f/oklmjnflaoibcbikgebjbgn",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "RockHammer1947",
-      "url": "https://www.v2ex.com/t/1260770",
-      "posted_at": "2026-11-29 23:07 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了个 Chrome 扩展：给标签页音频加实时双语字幕（中日韩英可在本地识别）",
-      "original_summary": "做了个 Chrome 扩展：给标签页音频加实时双语字幕（中日韩英可在本地识别）\n披露：我在 Rockhammer Labs 参与开发 Lingather Live，是产品的 maker，不是无关第三方评测。\r\n\r\nLingather Live 是一个 Chrome 扩展：在已经打开的标签页里播放视频、直播、讲座、播客或会议，就可以加上实时双语字幕。不需要邀请会议机器人，也不需要上传完整视频。\r\n\r\nAsian mode 在所需模型准备好后，在设备上进行语音识别和翻译，不会上传原始音频。语音识别支持中文、日文、韩文和英文。官方产品文案写的是 Asian mode 最多 32 种文字翻译，具体组合取决于语言对、Chrome 版本和已安装的语言包。请不要把商店画廊里出现过的「33 种语言」当成官方口径。\r\n\r\nGlobal mode 是可选项。需要你明确选择并登录授权后，才会把音频经由 Lingather 发到阿里云新加坡区域，而且按量计费。模式名称只是产品选项，不是数据驻留或所在地区的保证。\r\n\r\nChrome 的 Asian mode 转写保持免费。翻译需要登录。翻译额度政策落地后，登录的免费账号每个 UTC 日有 30 分钟翻译额度，现有免费用户在限制生效前至少会提前 14 天收到通知。翻译额度用完不会因此停止转写。公开定价页上 Asian mode Pro 的结账仍是即将推出，所以我不会把 Pro 说成现在就能购买的方案。\r\n\r\n实时字幕可能出错。音乐、多人同时说话、俚语、人名和较差的音频都会影响结果。它适合跟上大意，不适合法律、医疗或专业口译。\r\n\r\n安装地址（Chrome 网上应用店）：\r\nhttps://chromewebstore.google.com/detail/ai-subtitles-translator-f/oklmjnflaoibcbikgebjbgn",
+      "original_title": "做了个导航站：优航吧，榜单全靠大家投票，我不干预",
+      "original_summary": "做了个导航站：优航吧，榜单全靠大家投票，我不干预\n闲着没事，用 AI 搓了个导航站玩玩：优航吧 https://www.365yhb.com\r\n\r\n跟别的导航站不太一样的地方：\r\n- 这个站的排名不是我排的，也不是谁充钱就能上的，全是用户一票一票投出来的；\r\n- 用的是威尔逊得分算法：票数越多、好评率越扎实，排名越稳；新站有 7 天冷启动加成，不会被老站直接压死；时间久了没人投，排名会慢慢掉下来；\r\n- 投票不用登录，点一下就行，还能改票、取消，榜单实时跟着变；\r\n- 推荐的网站我会做核验，通过了才上榜，重复推荐会自动去重。\r\n\r\n做它的想法很简单：让用户投票去做网站排序，真正能告诉你一个网站值不值得去的，是用过它的人。\r\n\r\n站里现在收录还不多，如果你手里有自己天天用的宝藏网站，欢迎来推荐一个。\r\n\r\n完全免费，不用登录，不用注册。\r\n\r\n优航吧 https://www.365yhb.com\r\n\r\n做得不好别骂我，都是 AI 写的 😁",
       "translated_by": "free-translate"
     },
     {
@@ -637,28 +619,46 @@
       "url": "https://www.v2ex.com/t/1260687",
       "posted_at": "2026-11-29 12:10 Asia/Shanghai",
       "engagement": {
-        "replies": 36
+        "replies": 43
       },
       "original_title": "Claude 付完款就弹 kyc～",
       "original_summary": "Claude 付完款就弹 kyc～\n被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\r\n\r\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\r\n\r\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-illien-dev-svipall",
+      "id": "ghdeal-arsh624-llm4jobs-v2",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "illien-dev/svipall：免费的本地 Firecrawl 替代品",
-      "summary": "免费本地抓取 MCP 服务器，无需 API key，把任意网站转成 Markdown 供 LLM 使用。",
+      "title": "llm4jobs-v2：在 GitHub Actions 上免费运行的岗位雷达",
+      "summary": "从 49 家公司招聘接口抓取应届岗位，按资历和地点筛选，每天邮件推送摘要。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "illien-dev",
-      "url": "https://github.com/illien-dev/svipall",
-      "posted_at": "2026-11-30 08:40 Asia/Shanghai",
+      "author": "Arsh624",
+      "url": "https://github.com/Arsh624/llm4jobs-v2",
+      "posted_at": "2026-11-13 00:31 Asia/Shanghai",
       "engagement": {
-        "stars": 24
+        "stars": 0
       },
-      "original_title": "illien-dev/svipall",
-      "original_summary": "illien-dev/svipall Free, local Firecrawl alternative: a web search MCP and web scraping MCP server for Claude Code, Cursor and Codex. Any website to Markdown for LLM agents, past anti-bot walls and captchas on your own computer. Reads TikTok, YouTube, Reddit, podcasts and PDFs. Keyless search and crawls. Rust, no cloud, no API keys.",
+      "original_title": "Arsh624/llm4jobs-v2",
+      "original_summary": "Arsh624/llm4jobs-v2 Job radar: pulls new-grad roles from 49 company job-board APIs, filters by seniority and location, and emails a daily digest. Runs free on GitHub Actions",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-nejib1-free-llm",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "nejib1/Free-LLM 汇总 75 家免费 LLM API 与 450+ 免费模型",
+      "summary": "提供每日验证的免费 API key，含速率限制与免信用卡选项，并提供统一故障转移路由端点。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "nejib1",
+      "url": "https://github.com/nejib1/Free-LLM",
+      "posted_at": "2026-11-30 10:21 Asia/Shanghai",
+      "engagement": {
+        "stars": 1180
+      },
+      "original_title": "nejib1/Free-LLM",
+      "original_summary": "nejib1/Free-LLM 75 free LLM API providers & 450+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
       "translated_by": "model"
     },
     {
@@ -680,39 +680,21 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
+      "id": "ghdeal-f1re-03-free-llm-hub",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
-      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
+      "title": "F1re-03/free-llm-hub 导航 40+ 平台免费大模型 API 额度",
+      "summary": "汇总国内外 40+ 平台的免费 Token、限时活动与实时免费模型清单。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "zzhhub6",
-      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
-      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
+      "author": "F1re-03",
+      "url": "https://github.com/F1re-03/free-llm-hub",
+      "posted_at": "2026-11-17 02:04 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "zzhhub6/awesome-verified-free-ai",
-      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-arsh624-llm4jobs-v2",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "llm4jobs-v2：在 GitHub Actions 上免费运行的岗位雷达",
-      "summary": "从 49 家公司招聘接口抓取应届岗位，按资历和地点筛选，每天邮件推送摘要。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Arsh624",
-      "url": "https://github.com/Arsh624/llm4jobs-v2",
-      "posted_at": "2026-11-13 00:31 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Arsh624/llm4jobs-v2",
-      "original_summary": "Arsh624/llm4jobs-v2 Job radar: pulls new-grad roles from 49 company job-board APIs, filters by seniority and location, and emails a daily digest. Runs free on GitHub Actions",
+      "original_title": "F1re-03/free-llm-hub",
+      "original_summary": "F1re-03/free-llm-hub 免费大模型 API 额度导航：国内外 40+ 平台免费 Token、限时活动、实时免费模型清单",
       "translated_by": "model"
     },
     {
@@ -734,21 +716,39 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-oneforallhub-free-llm-apis-live",
+      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "free-llm-apis-live：自动更新的免费 LLM API 目录",
-      "summary": "收录免费 LLM API 与 AI 模型，自动检测可用状态，并给出上下文窗口与 JSON/CSV 数据源。",
+      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
+      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "OneForAllHub",
-      "url": "https://github.com/OneForAllHub/free-llm-apis-live",
-      "posted_at": "2026-11-23 14:33 Asia/Shanghai",
+      "author": "zzhhub6",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 1
       },
-      "original_title": "OneForAllHub/free-llm-apis-live",
-      "original_summary": "OneForAllHub/free-llm-apis-live Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
+      "original_title": "zzhhub6/awesome-verified-free-ai",
+      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-saksham10arora-dotcom-lmex",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "lmex：把免费层 LLM API 当行情看，延迟越低越好",
+      "summary": "以股票代码形式展示各家免费 LLM API，价格指标取首字延迟 p99，数值越低越好。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "saksham10arora-dotcom",
+      "url": "https://github.com/saksham10arora-dotcom/lmex",
+      "posted_at": "2026-11-12 19:57 Asia/Shanghai",
+      "engagement": {
+        "stars": 2
+      },
+      "original_title": "saksham10arora-dotcom/lmex",
+      "original_summary": "saksham10arora-dotcom/lmex The LLM Latency Exchange. Free-tier LLM APIs trade as tickers, price is TTFT p99, down is good.",
       "translated_by": "model"
     },
     {
