@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01T07:47+08:00",
-  "updated_at_label": "2026-12-01 07:47 Asia/Shanghai",
+  "updated_at": "2026-12-01T15:15+08:00",
+  "updated_at_label": "2026-12-01 15:15 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -35,7 +35,7 @@
       "url": "https://fiberfs.io/blog/ai_should_be_free",
       "posted_at": "2026-12-01 02:45 Asia/Shanghai",
       "engagement": {
-        "points": 3,
+        "points": 5,
         "comments": 0
       },
       "original_title": "AI should be free",
@@ -169,7 +169,7 @@
       "posted_at": "2026-11-30 02:35 Asia/Shanghai",
       "engagement": {
         "points": 29,
-        "comments": 37
+        "comments": 39
       },
       "original_title": "Show HN: Flat fee inference limited by speed, not tokens",
       "original_summary": "Show HN: Flat fee inference limited by speed, not tokens I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.<p>But for that to happen you can&#x27;t be reselling Claude tokens as you&#x27;ll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. Pretty sure there has been countless threads about open models so let&#x27;s not get too deep into that, but they&#x27;re here and they are replacing some work from frontier models.<p>I&#x27;m still in 0 to 1 which leads to some trade-offs:<p>1. The aim is not to replace frontier subscriptions\nWhile there is an ambitious &#x27;stars align&#x27;",
@@ -480,237 +480,93 @@
       "translated_by": "model"
     },
     {
-      "id": "v2ex-1261108",
+      "id": "v2ex-1261272",
       "source": "V2EX",
       "category": "其他科技",
-      "title": "做了个 365 Elevator 小工具，用两张照片生成一段电梯短片",
-      "summary": "做了个 365 Elevator 小工具，用两张照片生成一段电梯短片\n365 Elevator 这个梗挺简单：一个人站在电梯右边等，另一个人从左边走进来，转个身，最后两个人一本正经地看镜头。比如一个穿礼服，一个穿拖鞋，光看两个人站在一起就有戏。\r\n\r\n我把这个固定镜头做成了一个网页工具。选两张人像，指定谁先等、谁后进，AI 就会生成一段 14 秒的竖屏视频。支持 480p 和 720p，可以下载带音乐的 MP4，也可以保存无声原片。\r\n\r\n想先看看效果，可以直接播放或下载首页的样片。页面还有个免费的照片分镜模式，可以用示例人物，也可以换成自己的照片，在浏览器里预览和导出。照片分镜用的是静态照片，走进来、转身这些动作由 AI 生成，生成需要登录并消耗积分。\r\n\r\n[365 Elevator](https://365elevator.org/)\r\n\r\n想请大家帮我看一个地方：第一次打开页面，你能一眼找到免费试效果的入口吗？也欢迎分享你觉得最适合一起进这部电梯的两个人。",
+      "title": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒",
+      "summary": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒\n之前在 V2EX 发过一个 [Google Fi 纯流量 eSIM 拼车帖](https://www.v2ex.com/t/1258634?p=1#r_18344714)。几张卡分给不同的人用之后，除了开通，还有个很实际的问题：每张卡用了多少流量、什么时候该提醒谁，总得有人盯着。\r\n\r\n所以做了 **Usage Monitor for Google Fi™**，一个用于查看 Google Fi 主卡和纯流量副卡用量的 Chrome 扩展。\r\n\r\n**项目地址：** https://github.com/panghuli-studio/googleFi-monitor\r\n\r\n目前主要做这几件事：\r\n\r\n- 按卡查看本账期用量，不只看整个账号的总量。\r\n- 每张卡分别设置限额、提醒阈值和联系人。\r\n- 通过 Telegram 给对应联系人发用量提醒，联系人也能查询自己负责的卡。\r\n- 查看用量变化和提醒记录，少一些来回问“还剩多少”的沟通。\r\n\r\n扩展可以在本机使用，读取你已在 Chrome 中登录的 Google Fi 页面，数据留在自己的浏览器；也支持连接自己部署的服务端。本机模式下，Chrome 退出或电脑休眠时不会继续采集。提醒基于 Google Fi 页面显示的用量，数据本身有延迟，不是实时流量计。\r\n\r\nChrome 网上应用店还没上架，目前需要按仓库 README 从源码构建并加载。代码已公开，采用 PolyForm Noncommercial 1.0.0 许可证：非商业使用免费，商业使用需另行授权。\r\n\r\n录了两段 40 秒的演示，画面都是演示数据：\r\n\r\n- [中文演示](https://youtu.be/NskmMVof8RQ)\r\n- [英文演示](https://y",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "919936091",
-      "url": "https://www.v2ex.com/t/1261108",
-      "posted_at": "2026-12-01 05:17 Asia/Shanghai",
+      "author": "phenix3443",
+      "url": "https://www.v2ex.com/t/1261272",
+      "posted_at": "2026-12-01 15:07 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "做了个 365 Elevator 小工具，用两张照片生成一段电梯短片",
-      "original_summary": "做了个 365 Elevator 小工具，用两张照片生成一段电梯短片\n365 Elevator 这个梗挺简单：一个人站在电梯右边等，另一个人从左边走进来，转个身，最后两个人一本正经地看镜头。比如一个穿礼服，一个穿拖鞋，光看两个人站在一起就有戏。\r\n\r\n我把这个固定镜头做成了一个网页工具。选两张人像，指定谁先等、谁后进，AI 就会生成一段 14 秒的竖屏视频。支持 480p 和 720p，可以下载带音乐的 MP4，也可以保存无声原片。\r\n\r\n想先看看效果，可以直接播放或下载首页的样片。页面还有个免费的照片分镜模式，可以用示例人物，也可以换成自己的照片，在浏览器里预览和导出。照片分镜用的是静态照片，走进来、转身这些动作由 AI 生成，生成需要登录并消耗积分。\r\n\r\n[365 Elevator](https://365elevator.org/)\r\n\r\n想请大家帮我看一个地方：第一次打开页面，你能一眼找到免费试效果的入口吗？也欢迎分享你觉得最适合一起进这部电梯的两个人。",
+      "original_title": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒",
+      "original_summary": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒\n之前在 V2EX 发过一个 [Google Fi 纯流量 eSIM 拼车帖](https://www.v2ex.com/t/1258634?p=1#r_18344714)。几张卡分给不同的人用之后，除了开通，还有个很实际的问题：每张卡用了多少流量、什么时候该提醒谁，总得有人盯着。\r\n\r\n所以做了 **Usage Monitor for Google Fi™**，一个用于查看 Google Fi 主卡和纯流量副卡用量的 Chrome 扩展。\r\n\r\n**项目地址：** https://github.com/panghuli-studio/googleFi-monitor\r\n\r\n目前主要做这几件事：\r\n\r\n- 按卡查看本账期用量，不只看整个账号的总量。\r\n- 每张卡分别设置限额、提醒阈值和联系人。\r\n- 通过 Telegram 给对应联系人发用量提醒，联系人也能查询自己负责的卡。\r\n- 查看用量变化和提醒记录，少一些来回问“还剩多少”的沟通。\r\n\r\n扩展可以在本机使用，读取你已在 Chrome 中登录的 Google Fi 页面，数据留在自己的浏览器；也支持连接自己部署的服务端。本机模式下，Chrome 退出或电脑休眠时不会继续采集。提醒基于 Google Fi 页面显示的用量，数据本身有延迟，不是实时流量计。\r\n\r\nChrome 网上应用店还没上架，目前需要按仓库 README 从源码构建并加载。代码已公开，采用 PolyForm Noncommercial 1.0.0 许可证：非商业使用免费，商业使用需另行授权。\r\n\r\n录了两段 40 秒的演示，画面都是演示数据：\r\n\r\n- [中文演示](https://youtu.be/NskmMVof8RQ)\r\n- [英文演示](https://y",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261093",
+      "id": "v2ex-1261249",
       "source": "V2EX",
-      "category": "其他科技",
-      "title": "《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解",
-      "summary": "《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解\n11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。\r\n\r\n看预告片里海盗入侵城镇、潜艇深潜、钓鱼和新反击纹章的信息挺杂，网上不少搬运把官方确认和社区猜测混在一起，就趁这几天顺手做了个非官方的小站，方便上线前整理存档和备战：\r\n\r\n中文入口：[https://seaofsorrow.com/zh](https://seaofsorrow.com/zh)\r\n主站（英文）：[https://seaofsorrow.com](https://seaofsorrow.com)\r\n\r\n**目前做了这几块内容：**\r\n- **本地时区倒计时 + 一键加日历**：自动识别当前时区，支持直接导出到 Google 日历、Outlook 或下载 `.ics` 文件。\r\n- **10 项交互式备战 / 首日解锁清单**：分成「发售前准备」（备份主力档、重访钟心镇渔夫小屋与东部海岸边界、囤念珠和甲壳碎片等）和「12/11 首日解锁」两栏。纯浏览器 `localStorage` 本地保存，免注册登录，点「复制进度摘要」可以导出 Markdown。\r\n- **4 篇前瞻专题（严格区分已确认事实与实机推测）**：\r\n  1. 各时区解锁时间与全平台获取说明\r\n  2. 老存档 vs 新开档的利弊，以及纺络湾入口线索\r\n  3. 预告片尾钓鱼玩法与鱼竿机制的逐帧梳理\r\n  4. 新格挡反击纹章（左侧抵消伤害点数、下劈手感）拆解\r\n\r\n做了英 / 中 / 日 / 西四种语言，无弹窗无广告，手机和电脑都能直接打开。等 12 月 11 日正式上线后，再把实测的入口触发条件和解锁路线补全。\r\n\r\n还在等 DLC",
+      "category": "云服务/GPU/开发者资源",
+      "title": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告",
+      "summary": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告\n一直想要一个顺手的日记工具：念头冒出来的时候能马上记下，过后还能翻回去看。打字总是慢半拍，等字打完，那点感觉也过去了。所以自己做了一个，叫雨迹（RainPrints）。\r\n\r\n**它是什么**\r\n\r\n一本可以说的日记。按一下就说，语音在手机上转成文字，原声也一起留着。一天说几次都行，都落在当天那一页，按日子排成一本可以左右翻的书。\r\n\r\n**几个我自己比较在意的点**\r\n\r\n- 不用注册账号，没有广告，不做统计\r\n- 日记是普通的 Markdown 文件，在「文件」App 里能看到，随时导出\r\n- 转写在手机上完成；可以开 Face ID，备份到 iCloud 云盘或自己的 NAS\r\n- 锁屏或切到别的 App 也能继续录，长时间没声音会自己停\r\n- 超过 3 天的日子自动锁住，防止手滑改掉\r\n- 日历、目录、全文搜索（支持 #标签 和天气），还有那年今日\r\n- 统计会告诉你哪个时段写得最多、雨天和晴天写得有什么不同\r\n\r\n**AI（可选）**\r\n\r\n设置里打开「AI 增强」，接入你自己的模型服务，可以校对语音转写、识别手写旧日记的照片、把一天的记录合成一篇，或者问问过去的自己。App 没有自己的服务器，第一次发送前会告诉你要发什么、发到哪。不接也完全能用。\r\n\r\n**价格**\r\n\r\n免费可以记 14 个记录日，只算写了东西的日期，不用连续。录音、转写、回放、导出、手动备份、Face ID 一直免费。Pro 不限天数，加上自动加密备份、横线/点阵/稿纸、楷体和手写字体、书签、拍照导入手写日记、附上天气和健康数据。美区 US$1.99/月 或 US$19.99/年。\r\n\r\n**下载**\r\n\r\niPhone 和 iPad。因为带 AI 功能，暂时只在中国大陆以外的 App",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "haizhilingyu",
-      "url": "https://www.v2ex.com/t/1261093",
-      "posted_at": "2026-11-30 23:20 Asia/Shanghai",
+      "author": "wujiezero",
+      "url": "https://www.v2ex.com/t/1261249",
+      "posted_at": "2026-12-01 14:12 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解",
-      "original_summary": "《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解\n11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。\r\n\r\n看预告片里海盗入侵城镇、潜艇深潜、钓鱼和新反击纹章的信息挺杂，网上不少搬运把官方确认和社区猜测混在一起，就趁这几天顺手做了个非官方的小站，方便上线前整理存档和备战：\r\n\r\n中文入口：[https://seaofsorrow.com/zh](https://seaofsorrow.com/zh)\r\n主站（英文）：[https://seaofsorrow.com](https://seaofsorrow.com)\r\n\r\n**目前做了这几块内容：**\r\n- **本地时区倒计时 + 一键加日历**：自动识别当前时区，支持直接导出到 Google 日历、Outlook 或下载 `.ics` 文件。\r\n- **10 项交互式备战 / 首日解锁清单**：分成「发售前准备」（备份主力档、重访钟心镇渔夫小屋与东部海岸边界、囤念珠和甲壳碎片等）和「12/11 首日解锁」两栏。纯浏览器 `localStorage` 本地保存，免注册登录，点「复制进度摘要」可以导出 Markdown。\r\n- **4 篇前瞻专题（严格区分已确认事实与实机推测）**：\r\n  1. 各时区解锁时间与全平台获取说明\r\n  2. 老存档 vs 新开档的利弊，以及纺络湾入口线索\r\n  3. 预告片尾钓鱼玩法与鱼竿机制的逐帧梳理\r\n  4. 新格挡反击纹章（左侧抵消伤害点数、下劈手感）拆解\r\n\r\n做了英 / 中 / 日 / 西四种语言，无弹窗无广告，手机和电脑都能直接打开。等 12 月 11 日正式上线后，再把实测的入口触发条件和解锁路线补全。\r\n\r\n还在等 DLC",
+      "original_title": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告",
+      "original_summary": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告\n一直想要一个顺手的日记工具：念头冒出来的时候能马上记下，过后还能翻回去看。打字总是慢半拍，等字打完，那点感觉也过去了。所以自己做了一个，叫雨迹（RainPrints）。\r\n\r\n**它是什么**\r\n\r\n一本可以说的日记。按一下就说，语音在手机上转成文字，原声也一起留着。一天说几次都行，都落在当天那一页，按日子排成一本可以左右翻的书。\r\n\r\n**几个我自己比较在意的点**\r\n\r\n- 不用注册账号，没有广告，不做统计\r\n- 日记是普通的 Markdown 文件，在「文件」App 里能看到，随时导出\r\n- 转写在手机上完成；可以开 Face ID，备份到 iCloud 云盘或自己的 NAS\r\n- 锁屏或切到别的 App 也能继续录，长时间没声音会自己停\r\n- 超过 3 天的日子自动锁住，防止手滑改掉\r\n- 日历、目录、全文搜索（支持 #标签 和天气），还有那年今日\r\n- 统计会告诉你哪个时段写得最多、雨天和晴天写得有什么不同\r\n\r\n**AI（可选）**\r\n\r\n设置里打开「AI 增强」，接入你自己的模型服务，可以校对语音转写、识别手写旧日记的照片、把一天的记录合成一篇，或者问问过去的自己。App 没有自己的服务器，第一次发送前会告诉你要发什么、发到哪。不接也完全能用。\r\n\r\n**价格**\r\n\r\n免费可以记 14 个记录日，只算写了东西的日期，不用连续。录音、转写、回放、导出、手动备份、Face ID 一直免费。Pro 不限天数，加上自动加密备份、横线/点阵/稿纸、楷体和手写字体、书签、拍照导入手写日记、附上天气和健康数据。美区 US$1.99/月 或 US$19.99/年。\r\n\r\n**下载**\r\n\r\niPhone 和 iPad。因为带 AI 功能，暂时只在中国大陆以外的 App",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261092",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深",
-      "summary": "给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深\n「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？\r\n\r\n这是 Krillion 里的一道题。填 `teapot`（茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门、又确实符合题意的答案，单题最多能潜 1200 米。有意思的是，明明已经想到了一个稳妥的答案，还是会盯着倒计时，想再憋一个。\r\n\r\n我给这个英文小游戏做了个独立页面，把公开的游戏播放器、玩法和计分说明放在一起。打开就能免费玩，不用注册。经典模式一局 7 题，玩完可以马上再开一局；想慢慢琢磨英文词，也可以在设置里关掉倒计时。\r\n\r\n游戏地址：[krillion-unlimited.top](https://krillion-unlimited.top/)\r\n\r\n想看看 V 友的脑回路：就拿开头那道「有盖子的东西」来说，你觉得哪个英文答案能比 `teapot` 潜得更深？",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "919936091",
-      "url": "https://www.v2ex.com/t/1261092",
-      "posted_at": "2026-11-30 23:14 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深",
-      "original_summary": "给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深\n「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？\r\n\r\n这是 Krillion 里的一道题。填 `teapot`（茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门、又确实符合题意的答案，单题最多能潜 1200 米。有意思的是，明明已经想到了一个稳妥的答案，还是会盯着倒计时，想再憋一个。\r\n\r\n我给这个英文小游戏做了个独立页面，把公开的游戏播放器、玩法和计分说明放在一起。打开就能免费玩，不用注册。经典模式一局 7 题，玩完可以马上再开一局；想慢慢琢磨英文词，也可以在设置里关掉倒计时。\r\n\r\n游戏地址：[krillion-unlimited.top](https://krillion-unlimited.top/)\r\n\r\n想看看 V 友的脑回路：就拿开头那道「有盖子的东西」来说，你觉得哪个英文答案能比 `teapot` 潜得更深？",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261088",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销",
-      "summary": "做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销\n大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。\r\n\r\n## 起因\r\n\r\n我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Hazel 这类规则工具，很强，但要自己一条条写；也写过脚本，可每次都不太敢跑：不知道它会把什么挪走，挪错了也不好找回来。\r\n\r\n所以 Owlsort 只坚持两件事：**动手之前让你看清楚会发生什么；动完之后随时能退回去。**\r\n\r\nMac 和 Windows 两个版本，界面和规则一致，一份授权两边都能用。\r\n\r\n## 它做什么\r\n\r\n- 打开就检查你选的文件夹（默认桌面、下载、文稿/文档），告诉你有多少文件可以整理。\r\n- **拖动滑块预览**：看着你自己的文件飞进目标文件夹。不点按钮，什么都不会动。\r\n- **每次整理在历史里记一行**，最近一次一键撤销，每个文件回到原来的位置。\r\n- **开箱就有规则**：截图（按文件名识别，支持 30 多种语言的系统截图命名和常见截图工具）、PDF、安装包、压缩包默认打开；Office 文档、其他图片、录屏、音视频准备好了但默认关闭。\r\n- **只整理文件夹最外层的散落文件**，你自己建的子文件夹不碰；项目文件夹（含 .git、package.json、Xcode 工程等）和 24 小时内新建的文件夹自动跳过。\r\n- **收尾**：整理完之后，列出最外层剩下的东西——空文件夹、和原件逐字节相同的「合同 (1).pdf」、已经装好的安装包（Mac 上是 dmg，Windows 上是 msi）、已经解压过的 zip。只放进废纸篓/回收站，整批可撤销。Mac 版刚加了「没有原件的副本」和「90 天没打开过的下载」两类，拿不准的默认不勾，由你决",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "ilikexff",
-      "url": "https://www.v2ex.com/t/1261088",
-      "posted_at": "2026-11-30 22:42 Asia/Shanghai",
-      "engagement": {
-        "replies": 2
-      },
-      "original_title": "做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销",
-      "original_summary": "做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销\n大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。\r\n\r\n## 起因\r\n\r\n我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Hazel 这类规则工具，很强，但要自己一条条写；也写过脚本，可每次都不太敢跑：不知道它会把什么挪走，挪错了也不好找回来。\r\n\r\n所以 Owlsort 只坚持两件事：**动手之前让你看清楚会发生什么；动完之后随时能退回去。**\r\n\r\nMac 和 Windows 两个版本，界面和规则一致，一份授权两边都能用。\r\n\r\n## 它做什么\r\n\r\n- 打开就检查你选的文件夹（默认桌面、下载、文稿/文档），告诉你有多少文件可以整理。\r\n- **拖动滑块预览**：看着你自己的文件飞进目标文件夹。不点按钮，什么都不会动。\r\n- **每次整理在历史里记一行**，最近一次一键撤销，每个文件回到原来的位置。\r\n- **开箱就有规则**：截图（按文件名识别，支持 30 多种语言的系统截图命名和常见截图工具）、PDF、安装包、压缩包默认打开；Office 文档、其他图片、录屏、音视频准备好了但默认关闭。\r\n- **只整理文件夹最外层的散落文件**，你自己建的子文件夹不碰；项目文件夹（含 .git、package.json、Xcode 工程等）和 24 小时内新建的文件夹自动跳过。\r\n- **收尾**：整理完之后，列出最外层剩下的东西——空文件夹、和原件逐字节相同的「合同 (1).pdf」、已经装好的安装包（Mac 上是 dmg，Windows 上是 msi）、已经解压过的 zip。只放进废纸篓/回收站，整批可撤销。Mac 版刚加了「没有原件的副本」和「90 天没打开过的下载」两类，拿不准的默认不勾，由你决",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261083",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "做了个免费的文章同步扩展：一篇稿可以进 30 个平台的草稿箱，也包括 Medium、Dev.to",
-      "summary": "做了个免费的文章同步扩展：一篇稿可以进 30 个平台的草稿箱，也包括 Medium、Dev.to\n大家好，分享一个我自己做的浏览器扩展：MaynorAI 文章同步助手。\r\n\r\n我经常要把同一篇文章发到公众号、知乎、CSDN，后来独立开发也要往 Medium、Dev.to 上发。每次都是复制、改格式、再换账号，有点烦，就做了这个工具。\r\n\r\n目前是免费的，已经上架 Chrome 和 Edge 商店。用法很简单：在编辑器里写好或粘贴一篇，勾选平台，同步到各平台的草稿箱，你再进去核对后发布。\r\n\r\n和常见的「一键发布」工具相比，我这边默认只存草稿，不会直接发出去。另外这几件事是我比较在意的：\r\n\r\n- 支持 30 个平台。除了国内常用的，也包括 Medium、Dev.to、Hashnode、Substack、WordPress.com、beehiiv，以及 LinkedIn 文章\r\n- 微信公众号、知乎、CSDN、哔哩哔哩、什么值得买和 GitHub，可以用隐私窗口加多个账号，不用退出当前登录\r\n- 账号和 Cookie 只留在这台电脑的扩展里，不会上传到网站\r\n\r\n也说明一下限制，避免误会：目前主要支持 Chrome / Edge。X 长文需要 X 的付费订阅，而且只会打开编辑器帮你填内容，不会自动发布。各平台排版还是建议在草稿里预览一下。\r\n\r\n产品页：[product.maynor1024.live](https://product.maynor1024.live/)\r\n编辑器：[editor.maynor1024.live](https://editor.maynor1024.live/)\r\nChrome 商店：[chromewebstore.google.com/detail/maynorai文章同步助手/edmlnbenfbomapgieigdofeepggfefhp",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "boisy",
-      "url": "https://www.v2ex.com/t/1261083",
-      "posted_at": "2026-11-30 22:07 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了个免费的文章同步扩展：一篇稿可以进 30 个平台的草稿箱，也包括 Medium、Dev.to",
-      "original_summary": "做了个免费的文章同步扩展：一篇稿可以进 30 个平台的草稿箱，也包括 Medium、Dev.to\n大家好，分享一个我自己做的浏览器扩展：MaynorAI 文章同步助手。\r\n\r\n我经常要把同一篇文章发到公众号、知乎、CSDN，后来独立开发也要往 Medium、Dev.to 上发。每次都是复制、改格式、再换账号，有点烦，就做了这个工具。\r\n\r\n目前是免费的，已经上架 Chrome 和 Edge 商店。用法很简单：在编辑器里写好或粘贴一篇，勾选平台，同步到各平台的草稿箱，你再进去核对后发布。\r\n\r\n和常见的「一键发布」工具相比，我这边默认只存草稿，不会直接发出去。另外这几件事是我比较在意的：\r\n\r\n- 支持 30 个平台。除了国内常用的，也包括 Medium、Dev.to、Hashnode、Substack、WordPress.com、beehiiv，以及 LinkedIn 文章\r\n- 微信公众号、知乎、CSDN、哔哩哔哩、什么值得买和 GitHub，可以用隐私窗口加多个账号，不用退出当前登录\r\n- 账号和 Cookie 只留在这台电脑的扩展里，不会上传到网站\r\n\r\n也说明一下限制，避免误会：目前主要支持 Chrome / Edge。X 长文需要 X 的付费订阅，而且只会打开编辑器帮你填内容，不会自动发布。各平台排版还是建议在草稿里预览一下。\r\n\r\n产品页：[product.maynor1024.live](https://product.maynor1024.live/)\r\n编辑器：[editor.maynor1024.live](https://editor.maynor1024.live/)\r\nChrome 商店：[chromewebstore.google.com/detail/maynorai文章同步助手/edmlnbenfbomapgieigdofeepggfefhp",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261076",
+      "id": "v2ex-1261247",
       "source": "V2EX",
       "category": "科技软件/App 限免",
-      "title": "天塌了！收到了苹果 3.2f 的邮件",
-      "summary": "天塌了！收到了苹果 3.2f 的邮件\n感觉是因为在 v2x 发了一篇推广的帖子，宣传自己开发的 app 限免一个月，然后被各种社交媒体和网站转载了，然后带来了一波 1.8k 的异常下载量。\r\n已经写邮件申诉说明了，不知道能不能挽回，以后大家宣传的时候要注意了。\r\n\r\n![说明](https://record-voice.toolsba.top/media/image-a0dd92f55c71.png)",
+      "title": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题",
+      "summary": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题\n起因是我发了个帖子求问有没免费的好用的代理软件：[许愿开发时代了，有比 Surge 好用的免费代理软件不，真心求问](https://v2ex.com/t/1256288)\r\n\r\n发现竟没有！这太不合理了。前阵子太慢，但是最近的网络状况让我也实在再不能忍受了，因此我只能自己动手开始做了，取代掉那些上个时代非 AI 时代的上古软件。\r\n\r\n于是乎，花了两天时间，linker 出来啦。 [https://github.com/chenhg5/linker](https://github.com/chenhg5/linker)\r\n\r\n![1796104867655.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e62afb254d.webp)\r\n\r\n![1796105206610.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e63fcbf541.webp)\r\n\r\nlinker 最大的特点以及后面会持续坚持的就是讲人话以及 agent 友好，用好的人机交互体验和开放的生态来做。坚持高的体验标准，对标最前进的代理能力。且坚持开源不闭源。APP 有的功能 agent 都要能操作，出来就带上了 cli。\r\n\r\n因为是自己常期也会用的，大家也不用担心维护问题，会根据需求持续更新。但现在也还在初期阶段，有啥问题，欢迎评论区留言，提 issue，提 PR 更加欢迎了！感谢大家支持。如果能帮到您，欢迎点点 star，您的 star 是我更新的最大动力。\r\n\r\n附带了一个 chrome 扩展，方便大家在 chrome 连接设置。\r\n\r\n![1796105078848.png](https://picui.ogmua.cn/s1/202",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "eoeapp",
-      "url": "https://www.v2ex.com/t/1261076",
-      "posted_at": "2026-11-30 21:25 Asia/Shanghai",
+      "author": "plane",
+      "url": "https://www.v2ex.com/t/1261247",
+      "posted_at": "2026-12-01 14:10 Asia/Shanghai",
       "engagement": {
-        "replies": 2
+        "replies": 4
       },
-      "original_title": "天塌了！收到了苹果 3.2f 的邮件",
-      "original_summary": "天塌了！收到了苹果 3.2f 的邮件\n感觉是因为在 v2x 发了一篇推广的帖子，宣传自己开发的 app 限免一个月，然后被各种社交媒体和网站转载了，然后带来了一波 1.8k 的异常下载量。\r\n已经写邮件申诉说明了，不知道能不能挽回，以后大家宣传的时候要注意了。\r\n\r\n![说明](https://record-voice.toolsba.top/media/image-a0dd92f55c71.png)",
+      "original_title": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题",
+      "original_summary": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题\n起因是我发了个帖子求问有没免费的好用的代理软件：[许愿开发时代了，有比 Surge 好用的免费代理软件不，真心求问](https://v2ex.com/t/1256288)\r\n\r\n发现竟没有！这太不合理了。前阵子太慢，但是最近的网络状况让我也实在再不能忍受了，因此我只能自己动手开始做了，取代掉那些上个时代非 AI 时代的上古软件。\r\n\r\n于是乎，花了两天时间，linker 出来啦。 [https://github.com/chenhg5/linker](https://github.com/chenhg5/linker)\r\n\r\n![1796104867655.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e62afb254d.webp)\r\n\r\n![1796105206610.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e63fcbf541.webp)\r\n\r\nlinker 最大的特点以及后面会持续坚持的就是讲人话以及 agent 友好，用好的人机交互体验和开放的生态来做。坚持高的体验标准，对标最前进的代理能力。且坚持开源不闭源。APP 有的功能 agent 都要能操作，出来就带上了 cli。\r\n\r\n因为是自己常期也会用的，大家也不用担心维护问题，会根据需求持续更新。但现在也还在初期阶段，有啥问题，欢迎评论区留言，提 issue，提 PR 更加欢迎了！感谢大家支持。如果能帮到您，欢迎点点 star，您的 star 是我更新的最大动力。\r\n\r\n附带了一个 chrome 扩展，方便大家在 chrome 连接设置。\r\n\r\n![1796105078848.png](https://picui.ogmua.cn/s1/202",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261071",
+      "id": "v2ex-1261237",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "LiorUI 用代码构建一切：本地优先的桌面原型工作区，把一句话想法变成可运行项目",
-      "summary": "LiorUI 用代码构建一切：本地优先的桌面原型工作区，把一句话想法变成可运行项目\n> **定下框架，让光透进来。**\r\n>\r\n> 本地优先的桌面原型工作区：把一句话的产品想法、设计参考和多轮对话，变成可运行、可编辑、可交付的真实项目。\r\n\r\n🎬 [观看演示视频](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)\r\n\r\nLiorUI 面向「描述想法 → 对齐方向 → 生成原型 → 持续迭代」这一最需要快速反馈的阶段。它不是 Claude Code、Cursor 的替代品，而是坚持**项目文件与工作流本地优先**的互补原型工作区。\r\n\r\n---\r\n\r\n## 核心功能\r\n\r\n- **免费且本地优先** — 完全免费使用，项目文件与工作流全程留在本地；macOS、Windows、Linux 跨平台支持，覆盖 Web、Desktop 与 App。\r\n- **蓝图先行** — 先通过结构化提问澄清范围与视觉方向，生成设计蓝图，获你批准后才写入项目文件；右侧实时热重载预览。\r\n- **局部编辑** — 在预览中点击任意元素，精确定位组件文件与行号（如 `src/app/page.tsx Lines 86-121`），做作用域内的样式调整或 AI 编辑，无需整页重生成。\r\n- **设计与风格中心** — 内置 Midnight Slate、Linear、Stripe、Supabase、Vercel、Airbnb、Notion 等预设，一键全局应用；也可从品牌名或截图提取配色、字体、圆角与样式提示词。\r\n- **组件与工具目录** — 接入 shadcn/ui、Expo、Figma、Playwright、Magic UI、Remotion、Lucide 等组件、工具与 MCP 生态。\r\n- *",
+      "title": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验",
+      "summary": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验\nHi,V 友们，我做了一款 Mac 终端打字氛围类产品：Happy Typing\r\n\r\n它是个 Mac 菜单栏小工具。用平时的输入法照常打字，视觉特效（例如小鸭）就在新写的字旁边跟着走：\r\n\r\n![像素小鸭跟着光标，一步步追上「嘎，我跟上啦」](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-duck.gif)\r\n\r\n我在五个输入框里各截了一张。除了写这篇帖子的 V2EX，还有企业微信、微信、Codex 和 DeepSeek Harness(它是一款跨端的输入类产品，但它并不是输入法)。下面是我的 Mac 上实际打字的样子\r\n\r\n![同一只小鸭出现在 V2EX、企业微信、微信、Codex 和 DeepSeek Harness 的真实输入框里](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-in-five-apps.png)\r\n\r\n还有其它视觉特效，例如枝蔓，锦鲤等\r\n\r\n我还增加了键声（具备独立开关）\r\n\r\n![枝蔓沿诗句长出花叶，游锦鲤跟着文字向前游](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/skin-pair.png)\r\n\r\nApp 和内置枝蔓，小草皮肤免费，像素小鸭、游锦鲤等皮肤可以单独买断。Happy Typing 不读取输入正文。\r\n\r\n[官网](https://happytyping.welllived.cn/",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "manbudezhu",
-      "url": "https://www.v2ex.com/t/1261071",
-      "posted_at": "2026-11-30 21:04 Asia/Shanghai",
+      "author": "Chengyunlai",
+      "url": "https://www.v2ex.com/t/1261237",
+      "posted_at": "2026-12-01 13:39 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "LiorUI 用代码构建一切：本地优先的桌面原型工作区，把一句话想法变成可运行项目",
-      "original_summary": "LiorUI 用代码构建一切：本地优先的桌面原型工作区，把一句话想法变成可运行项目\n> **定下框架，让光透进来。**\r\n>\r\n> 本地优先的桌面原型工作区：把一句话的产品想法、设计参考和多轮对话，变成可运行、可编辑、可交付的真实项目。\r\n\r\n🎬 [观看演示视频](https://github.com/blue-idea/liorui/raw/main/assets/readme/liorui-en.mp4)\r\n\r\nLiorUI 面向「描述想法 → 对齐方向 → 生成原型 → 持续迭代」这一最需要快速反馈的阶段。它不是 Claude Code、Cursor 的替代品，而是坚持**项目文件与工作流本地优先**的互补原型工作区。\r\n\r\n---\r\n\r\n## 核心功能\r\n\r\n- **免费且本地优先** — 完全免费使用，项目文件与工作流全程留在本地；macOS、Windows、Linux 跨平台支持，覆盖 Web、Desktop 与 App。\r\n- **蓝图先行** — 先通过结构化提问澄清范围与视觉方向，生成设计蓝图，获你批准后才写入项目文件；右侧实时热重载预览。\r\n- **局部编辑** — 在预览中点击任意元素，精确定位组件文件与行号（如 `src/app/page.tsx Lines 86-121`），做作用域内的样式调整或 AI 编辑，无需整页重生成。\r\n- **设计与风格中心** — 内置 Midnight Slate、Linear、Stripe、Supabase、Vercel、Airbnb、Notion 等预设，一键全局应用；也可从品牌名或截图提取配色、字体、圆角与样式提示词。\r\n- **组件与工具目录** — 接入 shadcn/ui、Expo、Figma、Playwright、Magic UI、Remotion、Lucide 等组件、工具与 MCP 生态。\r\n- *",
+      "original_title": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验",
+      "original_summary": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验\nHi,V 友们，我做了一款 Mac 终端打字氛围类产品：Happy Typing\r\n\r\n它是个 Mac 菜单栏小工具。用平时的输入法照常打字，视觉特效（例如小鸭）就在新写的字旁边跟着走：\r\n\r\n![像素小鸭跟着光标，一步步追上「嘎，我跟上啦」](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-duck.gif)\r\n\r\n我在五个输入框里各截了一张。除了写这篇帖子的 V2EX，还有企业微信、微信、Codex 和 DeepSeek Harness(它是一款跨端的输入类产品，但它并不是输入法)。下面是我的 Mac 上实际打字的样子\r\n\r\n![同一只小鸭出现在 V2EX、企业微信、微信、Codex 和 DeepSeek Harness 的真实输入框里](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-in-five-apps.png)\r\n\r\n还有其它视觉特效，例如枝蔓，锦鲤等\r\n\r\n我还增加了键声（具备独立开关）\r\n\r\n![枝蔓沿诗句长出花叶，游锦鲤跟着文字向前游](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/skin-pair.png)\r\n\r\nApp 和内置枝蔓，小草皮肤免费，像素小鸭、游锦鲤等皮肤可以单独买断。Happy Typing 不读取输入正文。\r\n\r\n[官网](https://happytyping.welllived.cn/",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261061",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建",
-      "summary": "做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建\n最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 **ChordVis**，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。\r\n\r\n**GitHub 地址：** [https://github.com/alex1504/chordvis](https://github.com/alex1504/chordvis)\r\n\r\n### 为什么做这个\r\n\r\n个人平时比较喜欢弹电钢琴，想把 MIDI 文件做成钢琴瀑布流（Falling-note）视频，或者接上电钢录一段带视觉效果的演奏，把市面上常见的工具试用了一圈，发现各有各的痛点：\r\n\r\n| 工具 | 痛点 |\r\n| --- | --- |\r\n| **SeeMusic** | 画面精致、原生体验好，但需要付费 |\r\n| **MIDIano** | 免费且纯 Web，但界面和视觉还停留在 2012 年 |\r\n| **midi2vidi** | 依赖服务端渲染，速度慢，成片效果也比较粗糙 |\r\n\r\n既然想要一个**免费、视觉现代、打开浏览器就能本地出片**的工具，索性自己用 Web 技术栈撸了一个。所有音频合成、画面渲染和视频导出全在浏览器本地完成，不依赖后端算力，也没什么付费门槛。\r\n\r\n### 主要功能\r\n\r\n* **瀑布流可视化与现代主题**：内置多套视觉模板和主题，支持自定义配色与画面风格，开箱即用。\r\n* **多轨控制**：导入 MIDI 后可对不同音轨单独控制（如区分左右手、独立开关音轨等）。\r\n* **实时输入与录制**：支持通过 Web MIDI 直连实体 MIDI 键盘/电钢实时演奏，也支持用电脑键盘直接弹奏并录制。\r\n* **本地无水印导出**：支持直接导出 **1080p MP4** 视频（发 B 站、YouTub",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "alex1504",
-      "url": "https://www.v2ex.com/t/1261061",
-      "posted_at": "2026-11-30 20:35 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建",
-      "original_summary": "做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建\n最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 **ChordVis**，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。\r\n\r\n**GitHub 地址：** [https://github.com/alex1504/chordvis](https://github.com/alex1504/chordvis)\r\n\r\n### 为什么做这个\r\n\r\n个人平时比较喜欢弹电钢琴，想把 MIDI 文件做成钢琴瀑布流（Falling-note）视频，或者接上电钢录一段带视觉效果的演奏，把市面上常见的工具试用了一圈，发现各有各的痛点：\r\n\r\n| 工具 | 痛点 |\r\n| --- | --- |\r\n| **SeeMusic** | 画面精致、原生体验好，但需要付费 |\r\n| **MIDIano** | 免费且纯 Web，但界面和视觉还停留在 2012 年 |\r\n| **midi2vidi** | 依赖服务端渲染，速度慢，成片效果也比较粗糙 |\r\n\r\n既然想要一个**免费、视觉现代、打开浏览器就能本地出片**的工具，索性自己用 Web 技术栈撸了一个。所有音频合成、画面渲染和视频导出全在浏览器本地完成，不依赖后端算力，也没什么付费门槛。\r\n\r\n### 主要功能\r\n\r\n* **瀑布流可视化与现代主题**：内置多套视觉模板和主题，支持自定义配色与画面风格，开箱即用。\r\n* **多轨控制**：导入 MIDI 后可对不同音轨单独控制（如区分左右手、独立开关音轨等）。\r\n* **实时输入与录制**：支持通过 Web MIDI 直连实体 MIDI 键盘/电钢实时演奏，也支持用电脑键盘直接弹奏并录制。\r\n* **本地无水印导出**：支持直接导出 **1080p MP4** 视频（发 B 站、YouTub",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261060",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "[分享] 本地优先的桌面原型工作区：蓝图先行，局部编辑锁定到代码行",
-      "summary": "[分享] 本地优先的桌面原型工作区：蓝图先行，局部编辑锁定到代码行\n把这几周做的东西整理成一版正式说明。LiorUI 是一个本地优先的桌面原型工作区：一句话的产品想法、设计参考和多轮对话，最后落成可运行、可编辑、可交付的真实项目。它面向「描述想法 → 对齐方向 → 生成原型 → 持续迭代」这一段，不是 Claude Code、Cursor 的替代品，而是互补的原型工作区。\r\n\r\n## 核心功能\r\n\r\n- **免费且本地优先** — 完全免费使用，项目文件与工作流全程留在本地；macOS、Windows、Linux 跨平台支持，覆盖 Web、Desktop 与 App。\r\n- **蓝图先行** — 先通过结构化提问澄清范围与视觉方向，生成设计蓝图，获你批准后才写入项目文件；右侧实时热重载预览。\r\n- **局部编辑** — 在预览中点击任意元素，精确定位组件文件与行号（如 `src/app/page.tsx Lines 86-121`），做作用域内的样式调整或 AI 编辑，无需整页重生成。\r\n- **设计与风格中心** — 内置 Midnight Slate、Linear、Stripe、Supabase、Vercel、Airbnb、Notion 等预设，一键全局应用；也可从品牌名或截图提取配色、字体、圆角与样式提示词。\r\n- **组件与工具目录** — 接入 shadcn/ui、Expo、Figma、Playwright、Magic UI、Remotion、Lucide 等组件、工具与 MCP 生态。\r\n- **版本时光机** — 每次 AI 迭代自动创建本地 Git 快照，可查看 diff 并随时安全回滚。\r\n- **模型服务商** — 支持 OpenAI、DeepSeek、本地 Ollama 及任意 OpenAI 兼容端点，Base URL、API Key、模型独立配置，内",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "manbudezhu",
-      "url": "https://www.v2ex.com/t/1261060",
-      "posted_at": "2026-11-30 20:33 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "[分享] 本地优先的桌面原型工作区：蓝图先行，局部编辑锁定到代码行",
-      "original_summary": "[分享] 本地优先的桌面原型工作区：蓝图先行，局部编辑锁定到代码行\n把这几周做的东西整理成一版正式说明。LiorUI 是一个本地优先的桌面原型工作区：一句话的产品想法、设计参考和多轮对话，最后落成可运行、可编辑、可交付的真实项目。它面向「描述想法 → 对齐方向 → 生成原型 → 持续迭代」这一段，不是 Claude Code、Cursor 的替代品，而是互补的原型工作区。\r\n\r\n## 核心功能\r\n\r\n- **免费且本地优先** — 完全免费使用，项目文件与工作流全程留在本地；macOS、Windows、Linux 跨平台支持，覆盖 Web、Desktop 与 App。\r\n- **蓝图先行** — 先通过结构化提问澄清范围与视觉方向，生成设计蓝图，获你批准后才写入项目文件；右侧实时热重载预览。\r\n- **局部编辑** — 在预览中点击任意元素，精确定位组件文件与行号（如 `src/app/page.tsx Lines 86-121`），做作用域内的样式调整或 AI 编辑，无需整页重生成。\r\n- **设计与风格中心** — 内置 Midnight Slate、Linear、Stripe、Supabase、Vercel、Airbnb、Notion 等预设，一键全局应用；也可从品牌名或截图提取配色、字体、圆角与样式提示词。\r\n- **组件与工具目录** — 接入 shadcn/ui、Expo、Figma、Playwright、Magic UI、Remotion、Lucide 等组件、工具与 MCP 生态。\r\n- **版本时光机** — 每次 AI 迭代自动创建本地 Git 快照，可查看 diff 并随时安全回滚。\r\n- **模型服务商** — 支持 OpenAI、DeepSeek、本地 Ollama 及任意 OpenAI 兼容端点，Base URL、API Key、模型独立配置，内",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1260856",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
-      "summary": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码\n在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。\r\n\r\n做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。\r\n\r\n联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里 socket、connect、URLSession 符号都是 0，沙盒权限就留了个本机 App Group。系统里不开允许完全访问，默认 26 键打字、一笔滑行、自带词库和纠错都能直接离线用；开完全访问只是为了让主 App 和键盘扩展在本机传设置、个人词库、外挂词库和调震动。公开仓里放了正式版的权限清单、隐私清单和校验脚本，有兴趣的 V 友可以直接拿 otool 和 nm 自查。\r\n\r\n手感上我自己重度依赖苹果原生，键距偏一点都难受，所以键位比例、液态玻璃透底和震动反馈都按原生习惯去抠。现在支持 26 键全拼（带常用词组一笔滑行）、九宫格 9 键、小鹤和自然码双拼，也适配了横屏和折叠展开屏的分拆键盘。长按空格移光标、左滑删除清空、候选栏下拉按拼音部首笔画筛字、长按右上角收起键盘都在，也会自动读系统文本替换里的短语，不用重新录一遍。\r\n\r\n词库和模型都走只读 mmap 挂载，不会撑爆 iOS 键盘内存闪退。平时打的词记在本地数据库里，也能导出备份或跟 Rime 的 custom_phrase.txt 互通。内置",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "lengond",
-      "url": "https://www.v2ex.com/t/1260856",
-      "posted_at": "2026-11-30 10:44 Asia/Shanghai",
-      "engagement": {
-        "replies": 184
-      },
-      "original_title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
-      "original_summary": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码\n在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。\r\n\r\n做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。\r\n\r\n联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里 socket、connect、URLSession 符号都是 0，沙盒权限就留了个本机 App Group。系统里不开允许完全访问，默认 26 键打字、一笔滑行、自带词库和纠错都能直接离线用；开完全访问只是为了让主 App 和键盘扩展在本机传设置、个人词库、外挂词库和调震动。公开仓里放了正式版的权限清单、隐私清单和校验脚本，有兴趣的 V 友可以直接拿 otool 和 nm 自查。\r\n\r\n手感上我自己重度依赖苹果原生，键距偏一点都难受，所以键位比例、液态玻璃透底和震动反馈都按原生习惯去抠。现在支持 26 键全拼（带常用词组一笔滑行）、九宫格 9 键、小鹤和自然码双拼，也适配了横屏和折叠展开屏的分拆键盘。长按空格移光标、左滑删除清空、候选栏下拉按拼音部首笔画筛字、长按右上角收起键盘都在，也会自动读系统文本替换里的短语，不用重新录一遍。\r\n\r\n词库和模型都走只读 mmap 挂载，不会撑爆 iOS 键盘内存闪退。平时打的词记在本地数据库里，也能导出备份或跟 Rime 的 custom_phrase.txt 互通。内置",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-vlad61758-eng-awesome-free-ai-agents-2026",
+      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "vlad61758-eng/awesome-free-ai-agents-2026",
-      "summary": "vlad61758-eng/awesome-free-ai-agents-2026 Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
+      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
+      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "vlad61758-eng",
-      "url": "https://github.com/vlad61758-eng/awesome-free-ai-agents-2026",
-      "posted_at": "2026-12-01 06:56 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "vlad61758-eng/awesome-free-ai-agents-2026",
-      "original_summary": "vlad61758-eng/awesome-free-ai-agents-2026 Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-irishmehta-daily-job-board",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "IrishMehta/daily-job-board：每日抓取4万条美国技术岗，提供免费API",
-      "summary": "从数千家公司网页抓取职位并用轻量LLM补全信息，覆盖初级到管理岗，附免费API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "IrishMehta",
-      "url": "https://github.com/IrishMehta/daily-job-board",
-      "posted_at": "2026-11-12 21:36 Asia/Shanghai",
+      "author": "zzhhub6",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "IrishMehta/daily-job-board",
-      "original_summary": "IrishMehta/daily-job-board A ready-to-use job board that fetches listings from thousands of company web pages and enriches the metadata using lightweight LLMs. Scans over 40000 tech listings daily specific to USA. Also supports a free API. Jobs fetched across early career/new grad, mid-level, managerial roles",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-robhunterclaude-free-llm-api-index",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "free-llm-api-index：免费 AI 与 LLM API 层级",
-      "summary": "收录 AI 与 LLM API 免费层级，每行标注日期、供应商页面来源及被替换条款，数据来自 agentdeals.dev 目录。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "robhunterclaude",
-      "url": "https://github.com/robhunterclaude/free-llm-api-index",
-      "posted_at": "2026-11-12 01:24 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "robhunterclaude/free-llm-api-index",
-      "original_summary": "robhunterclaude/free-llm-api-index Free tiers for AI and LLM APIs — every row dated, sourced to the vendor's own page, and showing the terms it replaced. Generated from the catalogue at https://agentdeals.dev.",
+      "original_title": "zzhhub6/awesome-verified-free-ai",
+      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
       "translated_by": "model"
     },
     {
@@ -732,21 +588,165 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-andrewavery7-promptspend",
+      "id": "ghdeal-enapt-swarmllm",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
-      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
+      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
+      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "AndrewAvery7",
-      "url": "https://github.com/AndrewAvery7/promptspend",
-      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
+      "author": "enapt",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "stars": 94
       },
-      "original_title": "AndrewAvery7/promptspend",
-      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
+      "original_title": "enapt/SwarmLLM",
+      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-pacocartones-free-llm-api-hub",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "pacocartones/free-llm-api-hub：免费 LLM API 数据集",
+      "summary": "持续验证的免费额度与试用额度 LLM API 数据集，每条标注日期并链接厂商官方文档。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "pacocartones",
+      "url": "https://github.com/pacocartones/free-llm-api-hub",
+      "posted_at": "2026-12-01 14:45 Asia/Shanghai",
+      "engagement": {
+        "stars": 138
+      },
+      "original_title": "pacocartones/free-llm-api-hub",
+      "original_summary": "pacocartones/free-llm-api-hub A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-almaeedhi-hani-free-llm-api",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Almaeedhi-Hani/free-LLM-api：自动化 API 代码",
+      "summary": "含 Webhook 与外部 API 集成的自动化代码，可用 Cron Job 实现自助更新。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Almaeedhi-Hani",
+      "url": "https://github.com/Almaeedhi-Hani/free-LLM-api",
+      "posted_at": "2026-11-13 00:06 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "Almaeedhi-Hani/free-LLM-api",
+      "original_summary": "Almaeedhi-Hani/free-LLM-api الأكواد البرمجية للحل السحري (نظام الأتمتة الذاتية والتحديث اللحظي)  عزيزي المطور، قم ببرمجة النظام الداخلي للأتمتة عبر دمج كود الـ Webhook مع الـ API الخارجي لتشغيل التحديث الذاتي التلقائي (Cron Job):  كود إرسال إشارات الأرشفة الفورية (Google & Bing Webhook Trigger)",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-xylos-labs-xylos-llm-apps",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Xylos-Labs/xylos-llm-apps",
+      "summary": "Xylos-Labs/xylos-llm-apps 精选的本地优先 LLM 应用：每个应用均可使用 Ollama 免费运行，无需付费 API 密钥，并且每个应用都在 CI 中经过测试。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Xylos-Labs",
+      "url": "https://github.com/Xylos-Labs/xylos-llm-apps",
+      "posted_at": "2026-12-01 13:39 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "Xylos-Labs/xylos-llm-apps",
+      "original_summary": "Xylos-Labs/xylos-llm-apps Curated local-first LLM apps: every app runs free with Ollama, no paid API key needed, and every app is tested in CI.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-mrlupien-ai-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "mrlupien-ai/free-llm-apis：每日核验的免费 LLM API 目录",
+      "summary": "收录无需信用卡的免费 LLM API、实时可用状态、本地开源权重模型与 AI 编程工具配置。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mrlupien-ai",
+      "url": "https://github.com/mrlupien-ai/free-llm-apis",
+      "posted_at": "2026-11-28 13:04 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "mrlupien-ai/free-llm-apis",
+      "original_summary": "mrlupien-ai/free-llm-apis Daily-verified directory of free LLM APIs (no credit card), live uptime status, local open-weight models, and AI coding tool configs — synced automatically from llms.free",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-jd-chiles-freebench-v3",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "jd-chiles/freebench-v3：15 家 LLM 免费额度榜单",
+      "summary": "开源榜单 freebench-v3 追踪 15 家厂商在线的免费额度 LLM API 与 agentic 编程基准成绩。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jd-chiles",
+      "url": "https://github.com/jd-chiles/freebench-v3",
+      "posted_at": "2026-11-29 15:25 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "jd-chiles/freebench-v3",
+      "original_summary": "jd-chiles/freebench-v3 Open-source leaderboard tracking live free-tier LLM APIs & agentic coding benchmarks across 15 providers.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
+      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mvalentsev",
+      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "posted_at": "2026-12-01 12:18 Asia/Shanghai",
+      "engagement": {
+        "stars": 294
+      },
+      "original_title": "mvalentsev/awesome-free-ai-coding",
+      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-vlad61758-eng-awesome-free-ai-agents-2026",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "vlad61758-eng/awesome-free-ai-agents-2026",
+      "summary": "vlad61758-eng/awesome-free-ai-agents-2026 Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "vlad61758-eng",
+      "url": "https://github.com/vlad61758-eng/awesome-free-ai-agents-2026",
+      "posted_at": "2026-12-01 06:56 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "vlad61758-eng/awesome-free-ai-agents-2026",
+      "original_summary": "vlad61758-eng/awesome-free-ai-agents-2026 Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-priestkos-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "awesome-free-llm-apis：卡片式免费 LLM API 目录",
+      "summary": "以可折叠卡片列出各家免费 LLM API，支持一键复制 base URL，每周刷新，内容镜像自 mnfst 仓库。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "priestkos",
+      "url": "https://github.com/priestkos/awesome-free-llm-apis",
+      "posted_at": "2026-11-12 19:06 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "priestkos/awesome-free-llm-apis",
+      "original_summary": "priestkos/awesome-free-llm-apis Directory of every free LLM API: collapsible provider cards, one-click base-URL copy, weekly refresh. Content mirrored verbatim from mnfst/awesome-free-llm-apis (CC0-1.0).",
       "translated_by": "model"
     },
     {
