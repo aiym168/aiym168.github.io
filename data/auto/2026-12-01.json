@@ -1,9 +1,28 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01T15:15+08:00",
-  "updated_at_label": "2026-12-01 15:15 Asia/Shanghai",
+  "updated_at": "2026-12-01T17:54+08:00",
+  "updated_at_label": "2026-12-01 17:54 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
+    {
+      "id": "hn-50711937",
+      "source": "Hacker News",
+      "category": "云服务/GPU/开发者资源",
+      "title": "Cloudflare R2 通过 AWS S3 实现应用程序 hsoting？",
+      "summary": "Cloudflare R2 通过 AWS S3 实现应用程序 hsoting？Cloudflare 实际上赠送了价值 10 万美元的免费带宽！<p>我让 AI 对 100,000 个用户每月下载 4 次的 300 MB 应用程序进行了一些粗略计算（全包更新）。<p>这是每月 120 TB 的出口带宽。<p>- Cloudflare R2：0.00 美元/月（免费出口，在免费套餐内）\n- AWS S3 direct：9,210.39 美元/月（出口 9,210.20 美元，请求 0.16 美元，存储 0.03 美元）\n- CloudFront + S3：8,188.19 美元/月（出口 8,188.16 美元）<p>年度成本为：\n- R2 0 美元\n- S3 110,525 美元\n- CloudFront 98,258 美元<p>我现在已将我的初创公司的 Mac 应用程序放在 R2 上！\n告诉我我是否遗漏了什么。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "heysrb",
+      "url": "https://news.ycombinator.com/item?id=50711937",
+      "posted_at": "2026-12-01 15:47 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Cloudflare R2 over AWS S3 for app hsoting?",
+      "original_summary": "Cloudflare R2 over AWS S3 for app hsoting? Cloudflare is literally giving away $100k worth of free bandwidth!<p>I made AI do some rough calcualtions for a 300 MB app downloaded 4 times&#x2F;month by 100,000 users (full-bundle updates).<p>That&#x27;s a 120 TB egress bandwidth per month.<p>- Cloudflare R2: $0.00&#x2F;mo (egress free, within free tier)\n- AWS S3 direct: $9,210.39&#x2F;mo  (egress $9,210.20, req $0.16, storage $0.03)\n- CloudFront + S3: $8,188.19&#x2F;mo  (egress $8,188.16)<p>And the annual costing would be:\n- R2 $0\n- S3 $110,525\n- CloudFront $98,258<p>I&#x27;ve put up my startup&#x27;s Mac app on R2 now!\nTell me if I&#x27;m missing somehting.",
+      "translated_by": "free-translate"
+    },
     {
       "id": "hn-50705930",
       "source": "Hacker News",
@@ -169,7 +188,7 @@
       "posted_at": "2026-11-30 02:35 Asia/Shanghai",
       "engagement": {
         "points": 29,
-        "comments": 39
+        "comments": 40
       },
       "original_title": "Show HN: Flat fee inference limited by speed, not tokens",
       "original_summary": "Show HN: Flat fee inference limited by speed, not tokens I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.<p>But for that to happen you can&#x27;t be reselling Claude tokens as you&#x27;ll just be crushed by heavy users. Thus you have to own the full-stack which in itself places some limitations. Pretty sure there has been countless threads about open models so let&#x27;s not get too deep into that, but they&#x27;re here and they are replacing some work from frontier models.<p>I&#x27;m still in 0 to 1 which leads to some trade-offs:<p>1. The aim is not to replace frontier subscriptions\nWhile there is an ambitious &#x27;stars align&#x27;",
@@ -188,7 +207,7 @@
       "posted_at": "2026-11-29 17:47 Asia/Shanghai",
       "engagement": {
         "points": 3,
-        "comments": 1
+        "comments": 2
       },
       "original_title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
       "original_summary": "Show HN: Nuv1, a real time animated character on ESP32-S3 board Hi, my name is Massimo and I&#x27;m part of NuvolaProject, an artistic crew based in Rome (Italy). Let me introduce our very last project, Nuv1 a fully animated interactive character, with AI powered evolution to install with a custom firmware on the Waveshare ESP32-S3-Touch-AMOLED-1.75C). It has a lot of functionalities (clock with multiple watch faces, stopwatch, meteo, voice note recording) and with the (still to be released) iOS app it will do even more.\nTechnicalities: no video, no sprite, every frame is computed on the chip. The eyes run at 60fps, the body at around 30 on the 466x466 AMOLED. There is a small neural network that runs directly on the chip that will change the character attitude according to the way the use",
@@ -271,30 +290,11 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50670468",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Orcah Studio：本地运行的视频 AI 记忆系统",
-      "summary": "用开源权重模型对视频转写、区分说话人、分析画面并生成多模态向量，数据留在本地。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "iliashad",
-      "url": "https://news.ycombinator.com/item?id=50670468",
-      "posted_at": "2026-11-28 03:02 Asia/Shanghai",
-      "engagement": {
-        "points": 2,
-        "comments": 4
-      },
-      "original_title": "Show HN: A local-first AI memory for your video footage",
-      "original_summary": "Show HN: A local-first AI memory for your video footage I&#x27;m Ilias, the creator behind Orcah Studio (a local-first knowledge system that will transcribe, perform speaker diarization, analyse frames, and create multi-modal embeddings) using open-weight models<p>Demo video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;9uUZrayDEgs\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;9uUZrayDEgs</a><p>I built a Docker-first solution, fully open source here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;IliasHad&#x2F;orcah-studio\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;IliasHad&#x2F;orcah-studio</a><p>Plus, a desktop app that will be plug-and-play with a richer video indexing pipeline. With integrations with DaVinci Resolve, Final Cut Pro, and Adobe Premiere Pro, and MCP tools (over 45 tools)",
-      "translated_by": "model"
-    },
-    {
       "id": "hn-50706857",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
-      "title": "Show HN: Omarchy4mac – port the daily feel of Omarchy to an unsupported MacBook",
-      "summary": "Show HN: Omarchy4mac – port the daily feel of Omarchy to an unsupported MacBook Yo HN, I built this.<p>I&#x27;m on a MacBook M4 Max and Omarchy doesn&#x27;t support my machine yet. I don&#x27;t mind macOS, I just like Linux better overall and after seeing some Omarchy demos I wanted to give it a shot, but couldn&#x27;t.<p>I started porting simple things a piece at a time, like the wallpaper and theming; then I decided to just try to do the whole thing. That&#x27;s not currently possible but I got about 75% of the way there. This isn&#x27;t a VM or a dual boot or an app inside the OS, it&#x27;s just config. I use it as my daily driver and I love it.<p>If you wanna try it out, it&#x27;s a simple one line script that installs all the tools that provide the Omarchy experience on a Mac - things",
+      "title": "Show HN：Omarchy4mac – 将 Omarchy 的日常体验移植到不受支持的 MacBook 上",
+      "summary": "Show HN：Omarchy4mac – 将 Omarchy 的日常感觉移植到不受支持的 MacBook Yo HN，我构建了这个。<p>我使用的是 MacBook M4 Max，Omarchy 尚不支持我的机器。我不介意 macOS，我只是总体上更喜欢 Linux，在看到一些 Omarchy 演示后，我想尝试一下，但没有。<p>我开始一次移植一些简单的东西，比如壁纸和主题；然后我决定尝试完成整件事。目前这还不可能，但我已经完成了大约 75%。这不是虚拟机、双启动或操作系统内的应用程序，它只是配置。我用它作为我的日常驱动程序，我喜欢它。<p>如果您想尝试一下，这是一个简单的一行脚本，可以安装在 Mac 上提供 Omarchy 体验的所有工具 - 东西",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
       "author": "dividend_solo",
@@ -423,25 +423,6 @@
       "translated_by": "model"
     },
     {
-      "id": "hn-50678270",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "免费开源的Orion游戏启动器整合多平台",
-      "summary": "法国独立开发者做的启动器，把Steam、Playnite、GOG等平台的功能合到一个应用里。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "sikher06000",
-      "url": "https://orion-launcher.com/en/",
-      "posted_at": "2026-11-28 22:52 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Orion game launcher, one app to rule them all",
-      "original_summary": "Show HN: Orion game launcher, one app to rule them all Hello HN people , \nI&#x27;m Sikher, a solo dev from France. \nDo you know Steam ? I guess so ! \nDo you know playnite ? yep, great project !\nGog ? Yes, for cyberpunk maybe.<p>I wasn&#x27;t getting rough about this solutions the&#x27;re are unbeatable and it&#x27;s not where i want to go. \nWhat i need this is all the purpose of them in one and this is my project : Orion Game Launcher (OGL for intimates)\nCoded in Python,PySide6,HTML,CSS,WinRT,NumPy,Windows.Graphics.Capture(For subs you&#x27;ll see below) C#,MSIX and JSON \nand the website : HTML, CSS and JavaScript \nBoth with the participation of Claude AI<p>Detect automaticaly all your games installated in your PC + cross connected with most plateformes (steam, gog, ms store etc)\nyou can r",
-      "translated_by": "model"
-    },
-    {
       "id": "hn-50699079",
       "source": "Hacker News",
       "category": "其他科技",
@@ -480,76 +461,130 @@
       "translated_by": "model"
     },
     {
-      "id": "v2ex-1261272",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒",
-      "summary": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒\n之前在 V2EX 发过一个 [Google Fi 纯流量 eSIM 拼车帖](https://www.v2ex.com/t/1258634?p=1#r_18344714)。几张卡分给不同的人用之后，除了开通，还有个很实际的问题：每张卡用了多少流量、什么时候该提醒谁，总得有人盯着。\r\n\r\n所以做了 **Usage Monitor for Google Fi™**，一个用于查看 Google Fi 主卡和纯流量副卡用量的 Chrome 扩展。\r\n\r\n**项目地址：** https://github.com/panghuli-studio/googleFi-monitor\r\n\r\n目前主要做这几件事：\r\n\r\n- 按卡查看本账期用量，不只看整个账号的总量。\r\n- 每张卡分别设置限额、提醒阈值和联系人。\r\n- 通过 Telegram 给对应联系人发用量提醒，联系人也能查询自己负责的卡。\r\n- 查看用量变化和提醒记录，少一些来回问“还剩多少”的沟通。\r\n\r\n扩展可以在本机使用，读取你已在 Chrome 中登录的 Google Fi 页面，数据留在自己的浏览器；也支持连接自己部署的服务端。本机模式下，Chrome 退出或电脑休眠时不会继续采集。提醒基于 Google Fi 页面显示的用量，数据本身有延迟，不是实时流量计。\r\n\r\nChrome 网上应用店还没上架，目前需要按仓库 README 从源码构建并加载。代码已公开，采用 PolyForm Noncommercial 1.0.0 许可证：非商业使用免费，商业使用需另行授权。\r\n\r\n录了两段 40 秒的演示，画面都是演示数据：\r\n\r\n- [中文演示](https://youtu.be/NskmMVof8RQ)\r\n- [英文演示](https://y",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "phenix3443",
-      "url": "https://www.v2ex.com/t/1261272",
-      "posted_at": "2026-12-01 15:07 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒",
-      "original_summary": "[自荐] 做了个 Google Fi 逐卡流量监控工具，快用完时用 Telegram 提醒\n之前在 V2EX 发过一个 [Google Fi 纯流量 eSIM 拼车帖](https://www.v2ex.com/t/1258634?p=1#r_18344714)。几张卡分给不同的人用之后，除了开通，还有个很实际的问题：每张卡用了多少流量、什么时候该提醒谁，总得有人盯着。\r\n\r\n所以做了 **Usage Monitor for Google Fi™**，一个用于查看 Google Fi 主卡和纯流量副卡用量的 Chrome 扩展。\r\n\r\n**项目地址：** https://github.com/panghuli-studio/googleFi-monitor\r\n\r\n目前主要做这几件事：\r\n\r\n- 按卡查看本账期用量，不只看整个账号的总量。\r\n- 每张卡分别设置限额、提醒阈值和联系人。\r\n- 通过 Telegram 给对应联系人发用量提醒，联系人也能查询自己负责的卡。\r\n- 查看用量变化和提醒记录，少一些来回问“还剩多少”的沟通。\r\n\r\n扩展可以在本机使用，读取你已在 Chrome 中登录的 Google Fi 页面，数据留在自己的浏览器；也支持连接自己部署的服务端。本机模式下，Chrome 退出或电脑休眠时不会继续采集。提醒基于 Google Fi 页面显示的用量，数据本身有延迟，不是实时流量计。\r\n\r\nChrome 网上应用店还没上架，目前需要按仓库 README 从源码构建并加载。代码已公开，采用 PolyForm Noncommercial 1.0.0 许可证：非商业使用免费，商业使用需另行授权。\r\n\r\n录了两段 40 秒的演示，画面都是演示数据：\r\n\r\n- [中文演示](https://youtu.be/NskmMVof8RQ)\r\n- [英文演示](https://y",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261249",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告",
-      "summary": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告\n一直想要一个顺手的日记工具：念头冒出来的时候能马上记下，过后还能翻回去看。打字总是慢半拍，等字打完，那点感觉也过去了。所以自己做了一个，叫雨迹（RainPrints）。\r\n\r\n**它是什么**\r\n\r\n一本可以说的日记。按一下就说，语音在手机上转成文字，原声也一起留着。一天说几次都行，都落在当天那一页，按日子排成一本可以左右翻的书。\r\n\r\n**几个我自己比较在意的点**\r\n\r\n- 不用注册账号，没有广告，不做统计\r\n- 日记是普通的 Markdown 文件，在「文件」App 里能看到，随时导出\r\n- 转写在手机上完成；可以开 Face ID，备份到 iCloud 云盘或自己的 NAS\r\n- 锁屏或切到别的 App 也能继续录，长时间没声音会自己停\r\n- 超过 3 天的日子自动锁住，防止手滑改掉\r\n- 日历、目录、全文搜索（支持 #标签 和天气），还有那年今日\r\n- 统计会告诉你哪个时段写得最多、雨天和晴天写得有什么不同\r\n\r\n**AI（可选）**\r\n\r\n设置里打开「AI 增强」，接入你自己的模型服务，可以校对语音转写、识别手写旧日记的照片、把一天的记录合成一篇，或者问问过去的自己。App 没有自己的服务器，第一次发送前会告诉你要发什么、发到哪。不接也完全能用。\r\n\r\n**价格**\r\n\r\n免费可以记 14 个记录日，只算写了东西的日期，不用连续。录音、转写、回放、导出、手动备份、Face ID 一直免费。Pro 不限天数，加上自动加密备份、横线/点阵/稿纸、楷体和手写字体、书签、拍照导入手写日记、附上天气和健康数据。美区 US$1.99/月 或 US$19.99/年。\r\n\r\n**下载**\r\n\r\niPhone 和 iPad。因为带 AI 功能，暂时只在中国大陆以外的 App",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "wujiezero",
-      "url": "https://www.v2ex.com/t/1261249",
-      "posted_at": "2026-12-01 14:12 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告",
-      "original_summary": "做了一本可以说的日记：雨迹 RainPrints，语音记录，日记存成本地 Markdown，无账号无广告\n一直想要一个顺手的日记工具：念头冒出来的时候能马上记下，过后还能翻回去看。打字总是慢半拍，等字打完，那点感觉也过去了。所以自己做了一个，叫雨迹（RainPrints）。\r\n\r\n**它是什么**\r\n\r\n一本可以说的日记。按一下就说，语音在手机上转成文字，原声也一起留着。一天说几次都行，都落在当天那一页，按日子排成一本可以左右翻的书。\r\n\r\n**几个我自己比较在意的点**\r\n\r\n- 不用注册账号，没有广告，不做统计\r\n- 日记是普通的 Markdown 文件，在「文件」App 里能看到，随时导出\r\n- 转写在手机上完成；可以开 Face ID，备份到 iCloud 云盘或自己的 NAS\r\n- 锁屏或切到别的 App 也能继续录，长时间没声音会自己停\r\n- 超过 3 天的日子自动锁住，防止手滑改掉\r\n- 日历、目录、全文搜索（支持 #标签 和天气），还有那年今日\r\n- 统计会告诉你哪个时段写得最多、雨天和晴天写得有什么不同\r\n\r\n**AI（可选）**\r\n\r\n设置里打开「AI 增强」，接入你自己的模型服务，可以校对语音转写、识别手写旧日记的照片、把一天的记录合成一篇，或者问问过去的自己。App 没有自己的服务器，第一次发送前会告诉你要发什么、发到哪。不接也完全能用。\r\n\r\n**价格**\r\n\r\n免费可以记 14 个记录日，只算写了东西的日期，不用连续。录音、转写、回放、导出、手动备份、Face ID 一直免费。Pro 不限天数，加上自动加密备份、横线/点阵/稿纸、楷体和手写字体、书签、拍照导入手写日记、附上天气和健康数据。美区 US$1.99/月 或 US$19.99/年。\r\n\r\n**下载**\r\n\r\niPhone 和 iPad。因为带 AI 功能，暂时只在中国大陆以外的 App",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261247",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题",
-      "summary": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题\n起因是我发了个帖子求问有没免费的好用的代理软件：[许愿开发时代了，有比 Surge 好用的免费代理软件不，真心求问](https://v2ex.com/t/1256288)\r\n\r\n发现竟没有！这太不合理了。前阵子太慢，但是最近的网络状况让我也实在再不能忍受了，因此我只能自己动手开始做了，取代掉那些上个时代非 AI 时代的上古软件。\r\n\r\n于是乎，花了两天时间，linker 出来啦。 [https://github.com/chenhg5/linker](https://github.com/chenhg5/linker)\r\n\r\n![1796104867655.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e62afb254d.webp)\r\n\r\n![1796105206610.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e63fcbf541.webp)\r\n\r\nlinker 最大的特点以及后面会持续坚持的就是讲人话以及 agent 友好，用好的人机交互体验和开放的生态来做。坚持高的体验标准，对标最前进的代理能力。且坚持开源不闭源。APP 有的功能 agent 都要能操作，出来就带上了 cli。\r\n\r\n因为是自己常期也会用的，大家也不用担心维护问题，会根据需求持续更新。但现在也还在初期阶段，有啥问题，欢迎评论区留言，提 issue，提 PR 更加欢迎了！感谢大家支持。如果能帮到您，欢迎点点 star，您的 star 是我更新的最大动力。\r\n\r\n附带了一个 chrome 扩展，方便大家在 chrome 连接设置。\r\n\r\n![1796105078848.png](https://picui.ogmua.cn/s1/202",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "plane",
-      "url": "https://www.v2ex.com/t/1261247",
-      "posted_at": "2026-12-01 14:10 Asia/Shanghai",
-      "engagement": {
-        "replies": 4
-      },
-      "original_title": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题",
-      "original_summary": "做了一个比 Surge 好看好用免费的代理客户端，欢迎大家体验提需求提问题\n起因是我发了个帖子求问有没免费的好用的代理软件：[许愿开发时代了，有比 Surge 好用的免费代理软件不，真心求问](https://v2ex.com/t/1256288)\r\n\r\n发现竟没有！这太不合理了。前阵子太慢，但是最近的网络状况让我也实在再不能忍受了，因此我只能自己动手开始做了，取代掉那些上个时代非 AI 时代的上古软件。\r\n\r\n于是乎，花了两天时间，linker 出来啦。 [https://github.com/chenhg5/linker](https://github.com/chenhg5/linker)\r\n\r\n![1796104867655.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e62afb254d.webp)\r\n\r\n![1796105206610.png](https://picui.ogmua.cn/s1/2026/12/01/6b0e63fcbf541.webp)\r\n\r\nlinker 最大的特点以及后面会持续坚持的就是讲人话以及 agent 友好，用好的人机交互体验和开放的生态来做。坚持高的体验标准，对标最前进的代理能力。且坚持开源不闭源。APP 有的功能 agent 都要能操作，出来就带上了 cli。\r\n\r\n因为是自己常期也会用的，大家也不用担心维护问题，会根据需求持续更新。但现在也还在初期阶段，有啥问题，欢迎评论区留言，提 issue，提 PR 更加欢迎了！感谢大家支持。如果能帮到您，欢迎点点 star，您的 star 是我更新的最大动力。\r\n\r\n附带了一个 chrome 扩展，方便大家在 chrome 连接设置。\r\n\r\n![1796105078848.png](https://picui.ogmua.cn/s1/202",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261237",
+      "id": "v2ex-1261334",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验",
-      "summary": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验\nHi,V 友们，我做了一款 Mac 终端打字氛围类产品：Happy Typing\r\n\r\n它是个 Mac 菜单栏小工具。用平时的输入法照常打字，视觉特效（例如小鸭）就在新写的字旁边跟着走：\r\n\r\n![像素小鸭跟着光标，一步步追上「嘎，我跟上啦」](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-duck.gif)\r\n\r\n我在五个输入框里各截了一张。除了写这篇帖子的 V2EX，还有企业微信、微信、Codex 和 DeepSeek Harness(它是一款跨端的输入类产品，但它并不是输入法)。下面是我的 Mac 上实际打字的样子\r\n\r\n![同一只小鸭出现在 V2EX、企业微信、微信、Codex 和 DeepSeek Harness 的真实输入框里](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-in-five-apps.png)\r\n\r\n还有其它视觉特效，例如枝蔓，锦鲤等\r\n\r\n我还增加了键声（具备独立开关）\r\n\r\n![枝蔓沿诗句长出花叶，游锦鲤跟着文字向前游](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/skin-pair.png)\r\n\r\nApp 和内置枝蔓，小草皮肤免费，像素小鸭、游锦鲤等皮肤可以单独买断。Happy Typing 不读取输入正文。\r\n\r\n[官网](https://happytyping.welllived.cn/",
+      "title": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令",
+      "summary": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令\n手头还有一些 Win7、Server 2008 R2 的机器。业务还能跑，但本机已经在用 Codex、Claude Code、Cursor 了。问题很具体：这些老系统基本装不上、也跑不动这类工具；人要看一眼磁盘、改一份配置、扫一下站点，还得自己连上去敲。\r\n\r\nSSH 和远程桌面该用还是要用，它们解决的是人远程登录。我想要的是另一条通道：本机的 AI 能在那台 Windows 上执行命令、读写文件、必要时操作浏览器，回来的是退出码和 stdout，而不是对着桌面截图点来点去。同时还得能看记录、能卡住高危命令、能随时断开。客户网络或机房里，也不一定方便为这个再开入站端口。\r\n\r\n于是做了 WinCtl。被控 Windows 装一个小客户端，主动出站连接到云端，不需要公网 IP，也不需要开放入站端口。你平时跑 AI 工具的电脑装 Bridge（目前是 Windows 10 / 11），两边同一个账号登录，勾选机器和工具即可写入 MCP 配置，原配置会先备份。如果 Codex / Claude Code 跑在 macOS 或 Linux 上，也可以不用 Bridge，在控制台创建个人令牌后手动加 MCP。\r\n\r\n三步怎么用：\r\n\r\n1. 被控 Windows 安装客户端并登录。托盘显示在线后，控制台「机器」页就能看到它。老 Server 不方便装 .NET 的，可以用服务器版。Win7 / 2008 R2 需要先打 KB4474419（SHA-2 签名），否则安装包可能提示发布者未知或无法运行。\r\n2. 在跑 AI 工具的电脑上打开 Bridge，同一账号登录，勾选机器和 Codex / Claude Code / Cursor，点「保存设置并生效」。\r\n3. 完全退出并",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Chengyunlai",
-      "url": "https://www.v2ex.com/t/1261237",
-      "posted_at": "2026-12-01 13:39 Asia/Shanghai",
+      "author": "qiyadeng",
+      "url": "https://www.v2ex.com/t/1261334",
+      "posted_at": "2026-12-01 17:43 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验",
-      "original_summary": "做了一款 Mac 端打字氛围类产品：Happy Typing | 提升打字体验\nHi,V 友们，我做了一款 Mac 终端打字氛围类产品：Happy Typing\r\n\r\n它是个 Mac 菜单栏小工具。用平时的输入法照常打字，视觉特效（例如小鸭）就在新写的字旁边跟着走：\r\n\r\n![像素小鸭跟着光标，一步步追上「嘎，我跟上啦」](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-duck.gif)\r\n\r\n我在五个输入框里各截了一张。除了写这篇帖子的 V2EX，还有企业微信、微信、Codex 和 DeepSeek Harness(它是一款跨端的输入类产品，但它并不是输入法)。下面是我的 Mac 上实际打字的样子\r\n\r\n![同一只小鸭出现在 V2EX、企业微信、微信、Codex 和 DeepSeek Harness 的真实输入框里](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/typing-in-five-apps.png)\r\n\r\n还有其它视觉特效，例如枝蔓，锦鲤等\r\n\r\n我还增加了键声（具备独立开关）\r\n\r\n![枝蔓沿诗句长出花叶，游锦鲤跟着文字向前游](https://cdn.jsdelivr.net/gh/well-lived/happy-typing-releases@7d93b11/assets/v2ex/skin-pair.png)\r\n\r\nApp 和内置枝蔓，小草皮肤免费，像素小鸭、游锦鲤等皮肤可以单独买断。Happy Typing 不读取输入正文。\r\n\r\n[官网](https://happytyping.welllived.cn/",
+      "original_title": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令",
+      "original_summary": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令\n手头还有一些 Win7、Server 2008 R2 的机器。业务还能跑，但本机已经在用 Codex、Claude Code、Cursor 了。问题很具体：这些老系统基本装不上、也跑不动这类工具；人要看一眼磁盘、改一份配置、扫一下站点，还得自己连上去敲。\r\n\r\nSSH 和远程桌面该用还是要用，它们解决的是人远程登录。我想要的是另一条通道：本机的 AI 能在那台 Windows 上执行命令、读写文件、必要时操作浏览器，回来的是退出码和 stdout，而不是对着桌面截图点来点去。同时还得能看记录、能卡住高危命令、能随时断开。客户网络或机房里，也不一定方便为这个再开入站端口。\r\n\r\n于是做了 WinCtl。被控 Windows 装一个小客户端，主动出站连接到云端，不需要公网 IP，也不需要开放入站端口。你平时跑 AI 工具的电脑装 Bridge（目前是 Windows 10 / 11），两边同一个账号登录，勾选机器和工具即可写入 MCP 配置，原配置会先备份。如果 Codex / Claude Code 跑在 macOS 或 Linux 上，也可以不用 Bridge，在控制台创建个人令牌后手动加 MCP。\r\n\r\n三步怎么用：\r\n\r\n1. 被控 Windows 安装客户端并登录。托盘显示在线后，控制台「机器」页就能看到它。老 Server 不方便装 .NET 的，可以用服务器版。Win7 / 2008 R2 需要先打 KB4474419（SHA-2 签名），否则安装包可能提示发布者未知或无法运行。\r\n2. 在跑 AI 工具的电脑上打开 Bridge，同一账号登录，勾选机器和 Codex / Claude Code / Cursor，点「保存设置并生效」。\r\n3. 完全退出并",
       "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261309",
+      "source": "V2EX",
+      "category": "云服务/GPU/开发者资源",
+      "title": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替",
+      "summary": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替\n语音输入已经有不少能用的产品，痛点却不一样。有的必须把语音交到网上。有的说完就改掉你的原话。有的模型不能按自己的电脑来选。\r\n\r\nVokeLine 也是一款语音输入、代替打字、解放双手的桌面小软件。\r\n\r\n相对于其他的产品，VokeLine 最大的亮点是：\r\n\r\n1. 可以自己选本地模型。软件提供多种模型，能按电脑配置选合适的一款。\r\n\r\n2. 保护隐私。只做语音输入时，语音和文字可以完全离线，不用上传到服务器。\r\n\r\n3. 保留原话。不会改你说过的话，你说什么就是什么。即说即所得。说完就能得到原始文字。\r\n\r\n4. 需要时再用 AI 润色。可以去掉口水词、做总结，也可以按自己的要求自定义处理。\r\n\r\n5. 极致的交互体验：两种模式，编辑模式和直输模式，任意切换；快捷键可以快速开始，也可以快速退出。\r\n\r\n[VokeLine](https://vokeline.com/) 语音输入免费，不限次数。AI 功能需要消耗积分，在评论留一次注册邮箱，送体验积分。\r\n\r\n目前支持 Windows 和 macOS。\r\n\r\n下载体验： [VokeLine](https://vokeline.com/download)",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "rangerheart",
+      "url": "https://www.v2ex.com/t/1261309",
+      "posted_at": "2026-12-01 16:37 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替",
+      "original_summary": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替\n语音输入已经有不少能用的产品，痛点却不一样。有的必须把语音交到网上。有的说完就改掉你的原话。有的模型不能按自己的电脑来选。\r\n\r\nVokeLine 也是一款语音输入、代替打字、解放双手的桌面小软件。\r\n\r\n相对于其他的产品，VokeLine 最大的亮点是：\r\n\r\n1. 可以自己选本地模型。软件提供多种模型，能按电脑配置选合适的一款。\r\n\r\n2. 保护隐私。只做语音输入时，语音和文字可以完全离线，不用上传到服务器。\r\n\r\n3. 保留原话。不会改你说过的话，你说什么就是什么。即说即所得。说完就能得到原始文字。\r\n\r\n4. 需要时再用 AI 润色。可以去掉口水词、做总结，也可以按自己的要求自定义处理。\r\n\r\n5. 极致的交互体验：两种模式，编辑模式和直输模式，任意切换；快捷键可以快速开始，也可以快速退出。\r\n\r\n[VokeLine](https://vokeline.com/) 语音输入免费，不限次数。AI 功能需要消耗积分，在评论留一次注册邮箱，送体验积分。\r\n\r\n目前支持 Windows 和 macOS。\r\n\r\n下载体验： [VokeLine](https://vokeline.com/download)",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261303",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "写了个 Mac App Store 沙盒磁盘清理工具 CleanBit：删之前说清每项影响（附终身码）",
+      "summary": "写了个 Mac App Store 沙盒磁盘清理工具 CleanBit：删之前说清每项影响（附终身码）\n前段时间受不了自己开发机天天报空间不足，顺手写了个原生 SwiftUI 清理小工具叫 **CleanBit**，上架在 Mac App Store。今天把最近刚过的 1.0.1 和踩过的坑一起发出来给 V 友们看下，顺便送一波终身兑换码。\r\n\r\n### 为什么又造了个轮子\r\n\r\n我自己这台开发用 Mac 上随便一扫就是一堆隐藏大头（以下数字在一台开发用 Mac 上实测，仅供参考）：\r\n- 已关机 iOS 模拟器设备缓存：**32.07 GB**\r\n- 旧 `iOS DeviceSupport`：**33.19 GB**（保留最新 2 个版本后可清 18.86 GB）\r\n- `Xcode DerivedData`：**25.86 GB**（另外 SwiftUI 预览数据 3.85 GB、Archives 1.66 GB）\r\n- 包管理器和 Python 环境缓存：`~/.cache/uv` **10.58 GB**、npm **4.32 GB**、Bun **611.2 MB**、SPM **599.5 MB**\r\n- 还有用 `du` 扫个人文件夹里的 `node_modules`，一共 **307 个占了 67.4 GB**，加上 Hugging Face 本地模型 **19.05 GB**、pnpm store **7.69 GB**、浏览器缓存 **4.79 GB**……\r\n\r\n市面上大部分清理器的问题不是扫不出来，而是扫完给你一个很大的总数字和“一键清理”，到底删了什么、删完会不会把当前项目的构建目录或者 AI 会话搞丢，全靠盲猜。\r\n\r\n### 设计上的几个取舍\r\n\r\n![CleanBit 智能扫描界面](https://cdn.copydog.art/clea",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Ceelog",
+      "url": "https://www.v2ex.com/t/1261303",
+      "posted_at": "2026-12-01 16:22 Asia/Shanghai",
+      "engagement": {
+        "replies": 2
+      },
+      "original_title": "写了个 Mac App Store 沙盒磁盘清理工具 CleanBit：删之前说清每项影响（附终身码）",
+      "original_summary": "写了个 Mac App Store 沙盒磁盘清理工具 CleanBit：删之前说清每项影响（附终身码）\n前段时间受不了自己开发机天天报空间不足，顺手写了个原生 SwiftUI 清理小工具叫 **CleanBit**，上架在 Mac App Store。今天把最近刚过的 1.0.1 和踩过的坑一起发出来给 V 友们看下，顺便送一波终身兑换码。\r\n\r\n### 为什么又造了个轮子\r\n\r\n我自己这台开发用 Mac 上随便一扫就是一堆隐藏大头（以下数字在一台开发用 Mac 上实测，仅供参考）：\r\n- 已关机 iOS 模拟器设备缓存：**32.07 GB**\r\n- 旧 `iOS DeviceSupport`：**33.19 GB**（保留最新 2 个版本后可清 18.86 GB）\r\n- `Xcode DerivedData`：**25.86 GB**（另外 SwiftUI 预览数据 3.85 GB、Archives 1.66 GB）\r\n- 包管理器和 Python 环境缓存：`~/.cache/uv` **10.58 GB**、npm **4.32 GB**、Bun **611.2 MB**、SPM **599.5 MB**\r\n- 还有用 `du` 扫个人文件夹里的 `node_modules`，一共 **307 个占了 67.4 GB**，加上 Hugging Face 本地模型 **19.05 GB**、pnpm store **7.69 GB**、浏览器缓存 **4.79 GB**……\r\n\r\n市面上大部分清理器的问题不是扫不出来，而是扫完给你一个很大的总数字和“一键清理”，到底删了什么、删完会不会把当前项目的构建目录或者 AI 会话搞丢，全靠盲猜。\r\n\r\n### 设计上的几个取舍\r\n\r\n![CleanBit 智能扫描界面](https://cdn.copydog.art/clea",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261302",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "我做了一个手感很好的翻译软件 umuo.app",
+      "summary": "我做了一个手感很好的翻译软件 umuo.app\n开源免费，👏欢迎 v 友给反馈，感谢！",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "um1ng",
+      "url": "https://www.v2ex.com/t/1261302",
+      "posted_at": "2026-12-01 16:20 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "我做了一个手感很好的翻译软件 umuo.app",
+      "original_summary": "我做了一个手感很好的翻译软件 umuo.app\n开源免费，👏欢迎 v 友给反馈，感谢！",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261293",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "福利资讯： 白嫖 清理家宽住宅 IP 节点",
+      "summary": "福利资讯： 白嫖 清理家宽住宅 IP 节点\n🎁ZooProxy 免费送落地家宽住宅 IP 流量 CDK，1 亿 IP 池，新用户五折优惠，$0.38/GB,$0.9/IP！！\r\n\r\n注册，进入控制台找到 cdk 兑换即可\r\n\r\n注册即刻兑换：\t\r\n\r\n邀请码：veexfwaif (半价）\r\n\r\n👉👉https://zooproxy.com/?kwd=LQ-v2ex\r\n\r\nQEMG-ABU2-2KUR\r\n\r\n8PUK-LXRP-ZH7U\r\n\r\nSLG8-V67E-G6LG\r\n\r\nMCER-7N53-RPSZ\r\n\r\n34EB-KRJU-NCXN\r\n\r\nR4RY-2BTN-LCRA\r\n\r\n没领取到的也可以联系 @Zooproxy7 or qq：1151007098@qq.com\r\n\r\n官方频道会时不时掉落小惊喜哦：t.me/ZooproxySupport\r\n\r\n\r\n另外：🎁 推广福利｜转发或帮 Zooproxy 发帖的用户，核验后送静态住宅 IP\r\n\r\n帖子内容可以找我领取，你只需要动动发财的手指点一下，就可以免费获取一个静态住宅 IP。\r\n\r\n联系方式： @Zooproxy7 or qq：1151007098@qq.com   随时有效，有想做的尽快联系我哦！！！\r\n\r\n原生固定住宅出口，SOCKS5 接入，适合 AI 采集、海外账号运营测试",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Mayday9421",
+      "url": "https://www.v2ex.com/t/1261293",
+      "posted_at": "2026-12-01 16:04 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "福利资讯： 白嫖 清理家宽住宅 IP 节点",
+      "original_summary": "福利资讯： 白嫖 清理家宽住宅 IP 节点\n🎁ZooProxy 免费送落地家宽住宅 IP 流量 CDK，1 亿 IP 池，新用户五折优惠，$0.38/GB,$0.9/IP！！\r\n\r\n注册，进入控制台找到 cdk 兑换即可\r\n\r\n注册即刻兑换：\t\r\n\r\n邀请码：veexfwaif (半价）\r\n\r\n👉👉https://zooproxy.com/?kwd=LQ-v2ex\r\n\r\nQEMG-ABU2-2KUR\r\n\r\n8PUK-LXRP-ZH7U\r\n\r\nSLG8-V67E-G6LG\r\n\r\nMCER-7N53-RPSZ\r\n\r\n34EB-KRJU-NCXN\r\n\r\nR4RY-2BTN-LCRA\r\n\r\n没领取到的也可以联系 @Zooproxy7 or qq：1151007098@qq.com\r\n\r\n官方频道会时不时掉落小惊喜哦：t.me/ZooproxySupport\r\n\r\n\r\n另外：🎁 推广福利｜转发或帮 Zooproxy 发帖的用户，核验后送静态住宅 IP\r\n\r\n帖子内容可以找我领取，你只需要动动发财的手指点一下，就可以免费获取一个静态住宅 IP。\r\n\r\n联系方式： @Zooproxy7 or qq：1151007098@qq.com   随时有效，有想做的尽快联系我哦！！！\r\n\r\n原生固定住宅出口，SOCKS5 接入，适合 AI 采集、海外账号运营测试",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261288",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "Codex 自建池｜平价使用企业级线路，放心用，省心用",
+      "summary": "Codex 自建池｜平价使用企业级线路，放心用，省心用\n• 纯 Pro 池，多线路稳定供应，成功率长期 99.9+\r\n• Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑\r\n• 超高缓存，整体 95%上下，最高纪录 99%\r\n• 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15\r\n• 充值倍率 1:5，线路倍率 1，模型价格与官方同价\r\n• 订阅多档可选，综合最低 0.13，还有超值 plus 平替套餐\r\n• 订阅还可共享官方重置\r\n• 源头站，可接下游，注册送免费额度（agent 延迟发放）\r\n\r\n地址：codex.zhuanyedaili.com⁠\r\n联系方式：QQ 群：1106944249 https://codex.zhuanyedaili.com/scripts/codex-qq-group.jpg",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "AI952995",
+      "url": "https://www.v2ex.com/t/1261288",
+      "posted_at": "2026-12-01 15:56 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "Codex 自建池｜平价使用企业级线路，放心用，省心用",
+      "original_summary": "Codex 自建池｜平价使用企业级线路，放心用，省心用\n• 纯 Pro 池，多线路稳定供应，成功率长期 99.9+\r\n• Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑\r\n• 超高缓存，整体 95%上下，最高纪录 99%\r\n• 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15\r\n• 充值倍率 1:5，线路倍率 1，模型价格与官方同价\r\n• 订阅多档可选，综合最低 0.13，还有超值 plus 平替套餐\r\n• 订阅还可共享官方重置\r\n• 源头站，可接下游，注册送免费额度（agent 延迟发放）\r\n\r\n地址：codex.zhuanyedaili.com⁠\r\n联系方式：QQ 群：1106944249 https://codex.zhuanyedaili.com/scripts/codex-qq-group.jpg",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-enapt-swarmllm",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
+      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "enapt",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
+      "engagement": {
+        "stars": 94
+      },
+      "original_title": "enapt/SwarmLLM",
+      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "translated_by": "model"
     },
     {
       "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
@@ -588,112 +623,40 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-enapt-swarmllm",
+      "id": "ghdeal-masteruaki-pycognition",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
-      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "title": "MasterUaKi/pycognition",
+      "summary": "MasterUaKi/pycognition 框架具有“技能结晶”（或“工具综合”）机制，其中系统 2（通过 API 访问的 LLM）不仅解决复杂的问题，而且自动生成、测试和编译确定性 Python 脚本 - 有效地将解决方案过渡到系统 1，以便将来即时、免费执行",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "enapt",
-      "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-11-29 02:57 Asia/Shanghai",
+      "author": "MasterUaKi",
+      "url": "https://github.com/MasterUaKi/pycognition",
+      "posted_at": "2026-11-12 22:11 Asia/Shanghai",
       "engagement": {
-        "stars": 94
+        "stars": 1
       },
-      "original_title": "enapt/SwarmLLM",
-      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-pacocartones-free-llm-api-hub",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "pacocartones/free-llm-api-hub：免费 LLM API 数据集",
-      "summary": "持续验证的免费额度与试用额度 LLM API 数据集，每条标注日期并链接厂商官方文档。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "pacocartones",
-      "url": "https://github.com/pacocartones/free-llm-api-hub",
-      "posted_at": "2026-12-01 14:45 Asia/Shanghai",
-      "engagement": {
-        "stars": 138
-      },
-      "original_title": "pacocartones/free-llm-api-hub",
-      "original_summary": "pacocartones/free-llm-api-hub A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-almaeedhi-hani-free-llm-api",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Almaeedhi-Hani/free-LLM-api：自动化 API 代码",
-      "summary": "含 Webhook 与外部 API 集成的自动化代码，可用 Cron Job 实现自助更新。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Almaeedhi-Hani",
-      "url": "https://github.com/Almaeedhi-Hani/free-LLM-api",
-      "posted_at": "2026-11-13 00:06 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Almaeedhi-Hani/free-LLM-api",
-      "original_summary": "Almaeedhi-Hani/free-LLM-api الأكواد البرمجية للحل السحري (نظام الأتمتة الذاتية والتحديث اللحظي)  عزيزي المطور، قم ببرمجة النظام الداخلي للأتمتة عبر دمج كود الـ Webhook مع الـ API الخارجي لتشغيل التحديث الذاتي التلقائي (Cron Job):  كود إرسال إشارات الأرشفة الفورية (Google & Bing Webhook Trigger)",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-xylos-labs-xylos-llm-apps",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Xylos-Labs/xylos-llm-apps",
-      "summary": "Xylos-Labs/xylos-llm-apps 精选的本地优先 LLM 应用：每个应用均可使用 Ollama 免费运行，无需付费 API 密钥，并且每个应用都在 CI 中经过测试。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Xylos-Labs",
-      "url": "https://github.com/Xylos-Labs/xylos-llm-apps",
-      "posted_at": "2026-12-01 13:39 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Xylos-Labs/xylos-llm-apps",
-      "original_summary": "Xylos-Labs/xylos-llm-apps Curated local-first LLM apps: every app runs free with Ollama, no paid API key needed, and every app is tested in CI.",
+      "original_title": "MasterUaKi/pycognition",
+      "original_summary": "MasterUaKi/pycognition Framework featuring a \"Skill Crystallization\" (or \"Tool Synthesis\") mechanism, in which System 2 (an LLM accessed via API) does not merely solve a complex problem, but automatically generates, tests, and compiles a deterministic Python script—effectively transitioning the solution into System 1 for instantaneous, cost-free execution in the future",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-mrlupien-ai-free-llm-apis",
+      "id": "ghdeal-shaharia-lab-ferrox",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "mrlupien-ai/free-llm-apis：每日核验的免费 LLM API 目录",
-      "summary": "收录无需信用卡的免费 LLM API、实时可用状态、本地开源权重模型与 AI 编程工具配置。",
+      "title": "沙哈里亚实验室/费罗克斯",
+      "summary": "shaharia-lab/ferrox Ferrox - 用 Rust 编写的高性能、无状态 LLM API 网关.位于 LLM 提供商 API（Anthropic、OpenAI、Google Gemini、AWS Bedrock）前面，并公开一个与 OpenAI 兼容的 HTTP API 表面。受到 nginx/envoy 代理设计的启发——无状态、无锁、水平可扩展。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mrlupien-ai",
-      "url": "https://github.com/mrlupien-ai/free-llm-apis",
-      "posted_at": "2026-11-28 13:04 Asia/Shanghai",
+      "author": "shaharia-lab",
+      "url": "https://github.com/shaharia-lab/ferrox",
+      "posted_at": "2026-11-26 17:12 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 8
       },
-      "original_title": "mrlupien-ai/free-llm-apis",
-      "original_summary": "mrlupien-ai/free-llm-apis Daily-verified directory of free LLM APIs (no credit card), live uptime status, local open-weight models, and AI coding tool configs — synced automatically from llms.free",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-jd-chiles-freebench-v3",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "jd-chiles/freebench-v3：15 家 LLM 免费额度榜单",
-      "summary": "开源榜单 freebench-v3 追踪 15 家厂商在线的免费额度 LLM API 与 agentic 编程基准成绩。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "jd-chiles",
-      "url": "https://github.com/jd-chiles/freebench-v3",
-      "posted_at": "2026-11-29 15:25 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "jd-chiles/freebench-v3",
-      "original_summary": "jd-chiles/freebench-v3 Open-source leaderboard tracking live free-tier LLM APIs & agentic coding benchmarks across 15 providers.",
-      "translated_by": "model"
+      "original_title": "shaharia-lab/ferrox",
+      "original_summary": "shaharia-lab/ferrox Ferrox - High-performance, stateless LLM API gateway written in Rust. Sits in front of LLM provider APIs (Anthropic, OpenAI, Google Gemini, AWS Bedrock) and exposes a single OpenAI-compatible HTTP API surface. Inspired by nginx/envoy proxy design — stateless, lock-free, horizontally scalable.",
+      "translated_by": "free-translate"
     },
     {
       "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
@@ -714,11 +677,47 @@
       "translated_by": "model"
     },
     {
+      "id": "ghdeal-royalskynet-orchestrator",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "royalskynet/orchestrator：支持免费池与 API 的多 LLM 工单调度器",
+      "summary": "按实测通过率排序，把工单分发给可用 LLM，验收脚本通过即完成。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "royalskynet",
+      "url": "https://github.com/royalskynet/orchestrator",
+      "posted_at": "2026-11-09 16:01 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "royalskynet/orchestrator",
+      "original_summary": "royalskynet/orchestrator Dispatch work orders to any LLM you have (free pools, subscriptions, OmniRoute providers, APIs), ranked by measured pass rate; done = acceptance script passes. 多 LLM 工單調度器。",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-ons96-free-llm-index",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "免费 LLM API 提供方索引，靠 GitHub Actions 定时抓取",
+      "summary": "汇总各家免费 LLM API 提供商，用定时抓取、后端去重和配额感知排序，仅依赖 GitHub Actions。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ons96",
+      "url": "https://github.com/ons96/free-llm-index",
+      "posted_at": "2026-11-26 05:04 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "ons96/free-llm-index",
+      "original_summary": "ons96/free-llm-index Free LLM API provider index: scheduled scraping, backend dedupe, quota-aware ranking (GitHub Actions only)",
+      "translated_by": "model"
+    },
+    {
       "id": "ghdeal-vlad61758-eng-awesome-free-ai-agents-2026",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
       "title": "vlad61758-eng/awesome-free-ai-agents-2026",
-      "summary": "vlad61758-eng/awesome-free-ai-agents-2026 Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
+      "summary": "vlad61758-eng/awesome-free-ai-agents-2026 免费开源 AI 代理、Claude Code 规则集、免费 LLM API（635+ 模型）和 369+ n8n JSON 工作流程的每日精选列表 — 由 VibeNode AI 24/7 更新。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
       "author": "vlad61758-eng",

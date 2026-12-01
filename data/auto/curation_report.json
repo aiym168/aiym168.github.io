@@ -2,18 +2,20 @@
  "counts": {
   "archived": 32,
   "deadline_extracted": 7,
-  "drop:duplicate": 859,
-  "drop:empty_summary": 115,
+  "drop:duplicate": 858,
+  "drop:empty_summary": 117,
   "drop:negative_signal": 230,
-  "drop:no_clear_offer": 1060,
-  "drop:not_ai": 878,
+  "drop:no_clear_offer": 1074,
+  "drop:not_ai": 879,
   "drop:too_old_pre2025": 62,
-  "google_news_resolved": 1086,
-  "google_news_total": 1086,
-  "kept_total": 276,
+  "google_news_resolved": 1106,
+  "google_news_total": 1106,
+  "kept_total": 280,
   "net:gnews_cache_hit": 1086,
-  "net:tco_failed": 13,
-  "raw_total": 3480
+  "net:gnews_resolved_net": 20,
+  "net:tco_expanded": 7,
+  "new_this_run": 3,
+  "raw_total": 3500
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -22,16 +24,18 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
    "FLEY：免费使用 Groq API 的 AI 网页聊天",
-   "xylos-llm-apps：精选的本地优先 LLM 应用",
    "duskbot：在您自己的模型上运行的免费 G​​rok Bot 替代方案",
    "Sol-Next：Sol Next 9.0.4",
    "kllm：在免费的 Kaggle GPU 上运行开放权重 LLM（Qwen、GGUF、abliterated）",
    "convenient_window_free：适用于热角、边缘隐藏、鼠标手势和布局的 Windows 11 窗口工具",
    "free-llm-router：一个 API 密钥，15+ 个免费提供商",
    "agnes-video-generator：免费 AI 视频生成器，开源且自托管",
-   "awesome-cyber-security-heaven：Awesome Cyber​​ Security Heave"
+   "awesome-cyber-security-heaven：Awesome Cyber​​ Security Heave",
+   "scumble：用于 AI 修复的免费开源桌面编辑器"
   ],
   "empty_summary": [
+   "@yangzhouy 分享：我们推出免费在线课程分布式机器学习系统 (DistML)，该课程讨论所有隐藏但性能关键的低级",
+   "探索这个免费的 PDF 内容，内容包括：代理 AI 架构 ReAct 循环 MCP (MCP) 使用 Python",
    "Google 工程师刚刚放弃了关于在 Gemini 4 Neon - X 中构建 AI 代理的免费最佳 1 小时课程",
    "@jasonlk 分享：帖子提供 AI 智能体详情链接，并可免费领取 AI 销售智能体指南",
    "WeatherWise 免费开放 ECMWF AI 模型，显示12月前10天大范围2至6英寸降雨",
@@ -41,11 +45,10 @@
    "匿名模型 Ox Alpha 免费提供 1M 上下文与多模态，早期测试超过 GPT-5.6 Sol，分词器与 GLM-5.",
    "所有 Claude 免费套餐用户现在都能使用网页搜索",
    "Pro 用户可领 $100、Max 用户 $250 额度，仅限云会话，与日常用量限制分开计算",
-   "所有免费用户可在 AI Chat 中使用 Claude Sonnet 4.5，Plus 用户不限量",
-   "填入免费 NVIDIA API key 并把 Claude Code 指向 localhost，即可免订阅使用",
-   "Claude 最常用功能下放免费版，无需订阅即可使用文件创建、连接器和技能"
+   "所有免费用户可在 AI Chat 中使用 Claude Sonnet 4.5，Plus 用户不限量"
   ],
   "negative_signal": [
+   "@free_ai_guides 分享：如果您觉得这有用，请查看下面的时事通讯，我每周分享一个 AI 超能力，订阅，免费 ",
    "这是一段关于腾讯 WorkBuddy 的短视频，WorkBuddy 是一款 AI 办公效率工具",
    "网络周：AI Builder 最高立减 82%",
    "@TheStreet 分享：报道称厂商竞争升温，免费 AI 功能、订阅成本及用户下一台设备的选择都变得不确定",
@@ -56,24 +59,25 @@
    "@VaibhavSisinty 分享：包括粘贴网址即可生成品牌社交帖与广告的 Pomelli，以及 Mixboard 等",
    "@mitchellh 分享：该推文指出细彩色边框、渐变、发光效果、过多字号和不一致间距是赠品 LLM 设计的特征",
    "AI 渡船人 Alex 感谢您关注《环球银行与金融评论》",
-   "@JulianGoldieSEO 分享：清单涵盖面向品牌的 AI 视频，如 AI 虚拟人出镜广告、产品前后对比视频和开箱",
-   "希格斯菲尔德黑色星期五现已上线：最高 75% 折扣"
+   "@JulianGoldieSEO 分享：清单涵盖面向品牌的 AI 视频，如 AI 虚拟人出镜广告、产品前后对比视频和开箱"
   ],
   "no_clear_offer": [
-   "Higgsfield Editing Room puts AI video editing on a timeline",
-   "You can use Gemini 4 Neon free for 3 months",
-   "$5 in free AI + compute credits every month",
-   "Daniel C，Dennett: Consciousness, AI, Free Will, Evolution, &",
-   "On an AI pentest, the system prompt is your recon",
-   "Bolt, Microsoft SA bring free AI skills training to e-hailin",
-   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
-   "There are hundreds of voice actors who will do the work for ",
-   "今年第四季度一直在 @designme 为 Zeal、KeyCarbon、btcNow、Freeda",
-   "@aakashgupta 分享：中国一家 AI 实验室将一个在黑客攻击方面几乎与美国最好的 AI 一样出色的模型放在互联",
-   "AgentCloak Pre-Router 简介：隐私层，可将您的 AI 费用减少高达 80%",
-   "@Swazi68 I reached my DM limit"
+   "@EvanKirstel 分享：联合国教科文组织支持的研究中心 IRCAI 和 AWS 挑选了 10 家初创公司参加 2",
+   "三星可能会为 Galaxy S27 系列保留一些重大的 Galaxy AI 升级 我们深入研究了 One UI 9.5",
+   "Anthropic 将其所有的 Claude 课程放在一个地方，而且都是免费的",
+   "在本届政府的上一次 CalCompetes 会议上，GO Biz 试图批准向价值数十亿美元的 AI 公司提供超过 500",
+   "32 项 PeMa 象限研究将于 2027 年发布——代理、LLM 可观察性、AI 治理、主权 AI 云等",
+   "AI AGENTS 101（58 分钟免费大师班）将此内容发送给任何想要了解 AI 代理、Claude 技能、MD 文件",
+   "@malpani 分享：每个学生都有一些在课堂上不好意思问的问题",
+   "@hkfp 分享：政府周一表示，将从周二开始为各政府部门安排 AI 扫描，并对中小企业和非政府组织的高风险系统提供免费的",
+   "@shushant_l 分享：斯坦福大学关于构建 AI 代理的完整课程可以免费观看 1 它的名字是 CS 329Z：工程",
+   "Grab 和 OpenAI 为印度尼西亚商家推出了 AI 培训计划，提供三个月的免费 ChatGPT Plus 访问权限",
+   "@csaba_kissi 分享：AI 程序员必知的 5 个网站",
+   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入"
   ],
   "not_ai": [
+   "Rhem 表示，如果 Rhosie 需要在家中进行远程驾驶，客户可以免费获得",
+   "@theo 分享：我的八睡眠舱 3 昨晚随机失败",
    "Denis Villeneuve says \"Dune: Part Three\" is a \"free adaptati",
    "Breaking News Ai is now free in clash royale ",
    "不，这真的太疯狂了 《GTA》刚刚被移植到你的浏览器上，无需下载",
@@ -83,9 +87,7 @@
    "@shafu0x 分享：作者认为面试无法判断能力，只需确认合得来、有行动力、懂行，一周试用更有效",
    "Higgsfield 黑五最大优惠，Secret Plan 年付每月 258 美元得 2 万积分/月，另含 3 天免费试",
    "参与 Vidu 黑色星期五抽奖，有机会赢取免费会员试用和 RTX 5090 等奖品",
-   "该主板支持无线缆 GPU 供电、免工具 M.2散热片和 LED 调试屏，强调功能性",
-   "免费 Seedance 2.5 代已延长至 12 月 1 日",
-   "ScarlettPort v0.5.0 已推出 全照明、真发、照亮房间 更快地启动世界（3 分钟 vs 4+） 每帧 G"
+   "该主板支持无线缆 GPU 供电、免工具 M.2散热片和 LED 调试屏，强调功能性"
   ],
   "too_old_pre2025": [
    "谷歌NotebookLM上线免费「音频概览」：文本变双人播客",
@@ -102,17 +104,17 @@
    "Stability AI 推出 Stable Diffusion XL 1.0，现已在 Amazon Bedrock 上"
   ]
  },
- "generated_at": "2026-12-01T15:25:01+08:00",
+ "generated_at": "2026-12-01T17:58:04+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-01T15:25:01+08:00",
+  "checked_at": "2026-12-01T17:58:04+08:00",
   "counts": {
-   "gone": 2,
-   "ok": 239,
+   "gone": 3,
+   "ok": 237,
    "recheck": 3
   },
-  "hidden": 2
+  "hidden": 3
  },
- "seconds": 2.1,
+ "seconds": 12.2,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -120,10 +122,10 @@
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 3,
-   "drop:not_ai": 9,
-   "drop:not_ai_strict": 9,
-   "kept": 19,
+   "drop:negative_signal": 1,
+   "drop:not_ai": 7,
+   "drop:not_ai_strict": 10,
+   "kept": 22,
    "raw": 40
   }
  }
