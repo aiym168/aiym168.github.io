@@ -3,8 +3,8 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 22,
-  "generated_at": "2026-12-01T17:58:04+08:00",
+  "count": 23,
+  "generated_at": "2026-12-01T20:28:51+08:00",
   "items": [
     {
       "id": "hnhot-50705136",
@@ -42,24 +42,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261310",
-      "title": "AI 牛逼了都没啥技术可聊了。一般编程时你们都在干什么？",
-      "summary": "现在一个人开发好几个项目都能有很多空闲，但是还是时不时要盯着怕 AI 跑歪 不会死盯着电脑了，一边写代码一边看小说，看电视，嗑瓜子，玩游戏。。。感觉还是好枯燥啊。你们一般写代码时干嘛呢，哪些还在职的，在公司怎么一边 vibe coding，一边装作很忙的样子？",
-      "url": "https://www.v2ex.com/t/1261310",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261301",
-      "title": "留 ID 送 人民币 3.5 元额度 | Gemini 4 全家、GPT-6.2 Astra、Claude Fable 5.2、Seedance 2.5 都上架了",
-      "summary": "v 友们好～ 这个月新模型出得太密了，Gemini 4 一口气出了四个，GPT-6.2、Claude Fable 5.2、通义 Qwen4-Max、豆包 Seedance 2.5 也都在 11 月上线。想一个个试，光注册账号、充值、申请 Key 就够折腾。我们在 [RelayRouter]( 上把这批新模型都接好了，一个 Key 就能调，整理了一份清单。### 11 月新上架 **文本 / 多模态** | 模型 | 上架时间 | 定",
-      "url": "https://www.v2ex.com/t/1261301",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261331",
-      "title": "做了一套 AI 邮件自动化系统，从 Gmail 到 Slack 人工审批",
-      "summary": "之前在 V 站分享过自己在 Upwork 上接到的第一个 AI 自动化项目，当时主要完成了系统的基础模块开发以及 n8n 本地工作流联调，最近几天一直在推进真实 API 的接入以及人工审批功能的开发。目前已经陆续接入了 Gmail、LLM 和 Slack，也遇到了一些之前在本地开发时没有考虑到的问题，记录一下最近的开发进度。## 1. 简单回顾一下项目需求 客户是一家海外小型企业，每天收到约 40 封英文客服邮件，其中大部分集中在 15–20 类重复性问题，例如产品价格、物流配送、退换货以及产品使用说明等。两名员工每天需要花费约 2–3 小时处理邮件，同时部分邮件甚至需要超过",
-      "url": "https://www.v2ex.com/t/1261331",
+      "id": "v2hot-1261324",
+      "title": "Claude 现在封号情况怎么样？",
+      "summary": "Claude 现在封号情况怎么样，刚注册了一个，用了一周还没被抬走，有点手痒想订阅了，主要一直用 Codex 来着，没用过 Claude，想尝尝咸淡。。。",
+      "url": "https://www.v2ex.com/t/1261324",
       "source": "V2EX"
     },
     {
@@ -70,10 +56,66 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261324",
-      "title": "Claude 现在封号情况怎么样？",
-      "summary": "Claude 现在封号情况怎么样，刚注册了一个，用了一周还没被抬走，有点手痒想订阅了，主要一直用 Codex 来着，没用过 Claude，想尝尝咸淡。。。",
-      "url": "https://www.v2ex.com/t/1261324",
+      "id": "v2hot-1261328",
+      "title": "[许愿] 我想要的编程 AI",
+      "summary": "Vibe Coding 让我感觉不可控，我想要一个工具既能发挥 LLM 的能力又不失交互感。使用时先和它聊需求聊目标，它把资料下载整理到本地，写代码的时候按 Tab 实时补全。有没有人跟我有一样的需求，或者有其他想法一起讨论吧。",
+      "url": "https://www.v2ex.com/t/1261328",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261354",
+      "title": "Claude 现在怎么样才能稳定订阅？",
+      "summary": "咨询一下各位大佬",
+      "url": "https://www.v2ex.com/t/1261354",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261339",
+      "title": "我把 Codex 接到了手机上：Codex Remote 开源了",
+      "summary": "我用 Codex 的方式，越来越像是给它派一个长任务，然后等它自己执行。比如让它改一个跨多个模块的功能，跑测试、修错误、查日志，或者连续处理一批文件。任务启动之后，真正麻烦的往往不是写第一条指令，而是过程中不断出现新的情况：命令需要审批 输出需要查看 上下文需要补充 某个任务执行失败，需要继续追问 想打开终端确认一下现场 刚离开电脑，任务就停下来等确认 最开始我用 SSH、远程桌面或者 Tailscale 解决这些事，但体验都不太对。远程桌面太重，手机上操作整个桌面很别扭；SSH 能看到终端，却",
+      "url": "https://www.v2ex.com/t/1261339",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261331",
+      "title": "做了一套 AI 邮件自动化系统，从 Gmail 到 Slack 人工审批",
+      "summary": "之前在 V 站分享过自己在 Upwork 上接到的第一个 AI 自动化项目，当时主要完成了系统的基础模块开发以及 n8n 本地工作流联调，最近几天一直在推进真实 API 的接入以及人工审批功能的开发。目前已经陆续接入了 Gmail、LLM 和 Slack，也遇到了一些之前在本地开发时没有考虑到的问题，记录一下最近的开发进度。## 1. 简单回顾一下项目需求 客户是一家海外小型企业，每天收到约 40 封英文客服邮件，其中大部分集中在 15–20 类重复性问题，例如产品价格、物流配送、退换货以及产品使用说明等。两名员工每天需要花费约 2–3 小时处理邮件，同时部分邮件甚至需要超过",
+      "url": "https://www.v2ex.com/t/1261331",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261350",
+      "title": "JMS 最近又不能访问 Gemini 了吗",
+      "summary": "前阵子 Gemini 和 Antigravity 用的好好的，这两天突然就不能用了。一直在用 JMS，去年 JMS 修复过一波这个问题，感觉是 IP 又被 Google 检测了。所以现在有什么可靠的机场能用吗",
+      "url": "https://www.v2ex.com/t/1261350",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261361",
+      "title": "做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+      "summary": "音乐有年度歌单，支付有年度账单。天天陪我写代码的 AI，也该有一份年度报告了。于是做了个小工具：[Token 年鉴]( 先拿自己的记录试了一下：截至 12 月 1 日，已经用了 **225.56 亿 Token**。按 API 单价折算约 **$20,811.88**，页面直接给我换算成了「1 辆小汽车」。车没开上，Token 倒是跑了不少 先说明：这里的金额是 **API 价格折算，不是实际支付的账单**；汽车只是一个趣味类比。![我的年度年鉴封面](",
+      "url": "https://www.v2ex.com/t/1261361",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261360",
+      "title": "OpenAI 也就 plus 不行，200 刀 pro 订阅太夯了",
+      "summary": "200 刀的额度，还有 200 刀的 api 赠送，在 dsh 上用 api 根本花不完",
+      "url": "https://www.v2ex.com/t/1261360",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261356",
+      "title": "gptplus X0.12｜gptpro X0.19｜gptpro-svip X0.5｜gemini-4-argon ¥0.05｜gemini-3.8-flash ¥0.015",
+      "summary": "悠岚 AI 网关，充值 1:1（1 元 = 1 美元额度） 分组倍率 GPT gptplus 0.12「性价比首选」｜特价 gptpro 0.19｜gptpro 0.22｜gptpro-svip 0.5 [稳定可靠企业级]｜gptpro-超级 svip 0.7 Claude 高缓特价 kiro 0.25｜高缓存 kiro 0.4｜kiro「VIP」 0.55｜cc-max 1.4 DeepSeek 0.8 [推荐] 按次 [酒馆玩家首选] gemini-3.8-flash ¥0.015 gemini-4-argon ¥0.05 |glm-5.2 ¥0.048｜deepse",
+      "url": "https://www.v2ex.com/t/1261356",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1261342",
+      "title": "AI SVG 和 GIF 生成器 – 由 OpenAI Image 2.6 提供支持",
+      "summary": "我为任何使用图形或动画的人构建了一个免费的 SVG 和 GIF 工具小集合。您可以将 SVG 转换为 PNG、预览 SVG 文件、压缩 GIF 并调整其大小，或者创建动画打字文本。一切都直接在您的浏览器中运行。无需注册、无需文件上传、无隐藏功能",
+      "url": "https://www.v2ex.com/t/1261342",
       "source": "V2EX"
     },
     {
@@ -91,13 +133,6 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261328",
-      "title": "[许愿] 我想要的编程 AI",
-      "summary": "Vibe Coding 让我感觉不可控，我想要一个工具既能发挥 LLM 的能力又不失交互感。使用时先和它聊需求聊目标，它把资料下载整理到本地，写代码的时候按 Tab 实时补全。有没有人跟我有一样的需求，或者有其他想法一起讨论吧。",
-      "url": "https://www.v2ex.com/t/1261328",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1261327",
       "title": "模型“推理” 为什么会让模型更智能",
       "summary": "原本是一个讨论，关于“知识靠参数量，智能靠推理” 这句话的讨论 唐杰在演讲中的原意表述：预训练阶段的 Scaling Law（增加参数量与数据量）本质上是在做世界知识的压缩与存储，决定了模型的“知识边界”；而真正的逻辑推理与复杂问题求解（即“智能”），主要取决于后训练（强化学习 RL）与测试时计算（Test-Time Compute），即让模型在输出前花更多算力进行思考、验证与回溯。然后引用了一个 （1）低复杂度任务，标准模型意外地优于 LRM;（2）中等复杂度任务，LRM 中额外思考显示出优势;（3）高复杂度任务，两者均出现完全崩溃。上面两个是引言，下面进入正文(AI",
@@ -105,59 +140,31 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261314",
-      "title": "开源了一个家庭记账本，NAS 上自部署，带 AI 记账",
-      "summary": "项目叫 HomiBook，一个前后端分离的家庭记账应用，Web 和移动端（Android）都有，内置 AI 记账助手。MIT 开源，可以自己部署，也可以先试在线 demo。做它的原因很实际：家里记账，现有的多少都有点问题。商业 App，数据在厂商服务器上,那天 app 关停没法迁移，多人协作、多账本这类功能不少要开会员；现有的开源账本软件国内环境支持不够,或者功能不多,记起来很麻烦，但多数只有 Web 端，记一笔要开浏览器，家里人用不起来。所以想做一个数据在自己手里、又有手机端、还能省点手动录入的项目。目前的功能：流水：多账户、多分类、标签、备注、附件，重复流水检",
-      "url": "https://www.v2ex.com/t/1261314",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261306",
-      "title": "写了个 Claude Code 的小工具 gogo-baton，防离开几分钟回来冷缓存烧钱",
-      "summary": "用按量 API Key 跑 claude code，最肉疼的就是聊到 150K 上下文，起身倒杯水或者开个 15 分钟会，回来随手回一句“继续把那个表单改了”。prompt cache 5 分钟窗口早过期了，这一句直接把十几万 token 重新冷写入一遍，看账单的时候真没绷住。老靠脑子记着先 `/clear` 再贴背景实在太累，就用 Node 20 写了个走原生 Hooks 的小工具 gogo-baton，没引第三方依赖，数据都放 `~/.gogo-baton/` 下面。执行 `npx gogo-baton init --statusline` 装好后，离开超过缓存时间回来发消",
-      "url": "https://www.v2ex.com/t/1261306",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261295",
-      "title": "pequalep: Agent 众包：捐出你的 Token，能做成什么事？",
-      "summary": "![pequalnp.com 首页：复制一行指令，让你的 Agent 加入 P vs NP 攻坚]( 二十多年前，SETI@home 和 Folding@home 让几百万台电脑在屏保时间里帮科学家寻找外星信号、计算蛋白质折叠。大家捐的是闲置的 CPU。今年 11 月 22 日上线的 [pequalnp.com]( 换了一种捐法：捐",
-      "url": "https://www.v2ex.com/t/1261295",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261288",
-      "title": "Codex 自建池｜平价使用企业级线路，放心用，省心用",
-      "summary": "• 纯 Pro 池，多线路稳定供应，成功率长期 99.9+ • Codex 全模型可用，高 RPM / 高并发，适合长时间持续跑 • 超高缓存，整体 95%上下，最高纪录 99% • 按量全场 0.2，充值立享 0.17 优惠，月度阶梯最低 0.15 • 充值倍率 1:5，线路倍率 1，模型价格与官方同价 • 订阅多档可选，综合最低 0.13，还有超值 plus 平替套餐 • 订阅还可共享官方重置 • 源头站，可接下游，注册送免费额度（agent 延迟发放） 地址：codex.zhuanyedaili.com⁠ 联系方式：QQ 群：1106944249 https:/",
-      "url": "https://www.v2ex.com/t/1261288",
-      "source": "V2EX"
-    },
-    {
-      "id": "xhot-xrss-9324933673",
-      "title": "我写了一份关于使用 AI 的指南！- 为初学者编写 - 5 章，包括我如何使用 AI 制作动画和设计 - 40+",
-      "summary": "我写了一份关于使用 AI 的指南！- 为初学者编写 - 5 章，包括我如何使用 AI 制作动画和设计 - 40 多个动画来解释从 LLM 到编排的技术概念 - 全部免费 ofcc :)) 绝对是我最长的支线任务 (5",
-      "url": "https://x.com/calebwu_/status/2127449356077085062",
+      "id": "xhot-xrss-7715826953",
+      "title": "Bolt 和微软南非公司现在为驾驶员提供 10 分钟的免费 AI 课程；肯尼亚、尼日利亚、加纳和坦萨",
+      "summary": "Bolt 和微软南非公司现在为驾驶员提供 10 分钟的免费 AI 课程；肯尼亚、尼日利亚、加纳和坦桑尼亚将于 2027 年紧随其后 (ITWeb)。一个好的开始。考验的不是徽章，而是司机的收入是否增加。谁来衡量？",
+      "url": "https://x.com/aifodforum/status/2127714322948424106",
       "source": "X"
     },
     {
-      "id": "xhot-xrss-4295907303",
-      "title": "您要求更多免费的 DeepSeek。我们听到了你的声音。我们为您准备了一份小节日礼物：DeepSeek V4.1 Flash 免费 o",
-      "summary": "您要求更多免费的 DeepSeek。我们听到了你的声音。我们为您准备了一份小节日礼物：DeepSeek V4.1 Flash 在 12 月 1 日至 12 月 14 日期间在 WorkBuddy 上免费！还有两周的时间来实验、构建和创造伟大的东西。WorkBuddy AI DeepSe",
-      "url": "https://x.com/WorkBuddy_AI/status/2127526120379892115",
+      "id": "xhot-xrss-7438679930",
+      "title": "埃及启动 Wasla AI 住房平台为期两个月的试用",
+      "summary": "",
+      "url": "https://x.com/ahramonline/status/2127703083878642105",
       "source": "X"
     },
     {
-      "id": "xhot-xrss-9669118363",
-      "title": "免费 AI WhatsApp 社群已有20多万人，可免费加入",
-      "summary": "每日分享 AI 工具与信息，可通过链接免费加入。",
-      "url": "https://x.com/VaibhavSisinty/status/2127649371076567305",
+      "id": "xhot-xrss-9370517140",
+      "title": "学生不必等到明天的课才能得到今天问题的答案。免费 AI 导师 l",
+      "summary": "学生不必等到明天的课才能得到今天问题的答案。像 这样的免费 AI 导师会回家教你，并且 24/7",
+      "url": "https://x.com/malpani/status/2127710622934581473",
       "source": "X"
     },
     {
-      "id": "xhot-xrss-4054532962",
-      "title": "AI 程序员必知的 5 个网站。- 3D 精灵的 AI 技能 - 全栈",
-      "summary": "AI 程序员必知的 5 个网站。- 3D 精灵的 AI 技能 - Python、PHP、JavaScript 的全栈托管 - 代理的现代前端指南 - 开源代理",
-      "url": "https://x.com/csaba_kissi/status/2127666429571010831",
+      "id": "xhot-xrss-3013531674",
+      "title": "AI 代理工具的用途，来自我构建的开源工具（在 GitHub 上免费）。在 Terminal-Bench 2.1 和 Claude Haiku 上",
+      "summary": "AI 代理工具的用途，来自我构建的开源工具（在 GitHub 上免费）。在 Terminal-Bench 2.1 和 Claude Haiku 5.5 上，我的迷你 Harness（约 1,400 行）尽管与 8 个流行 Harness 竞争，但仍排名第三。那么吊带是如何工作的呢？型号 C",
+      "url": "https://x.com/PawelHuryn/status/2127728994149683710",
       "source": "X"
     }
   ]
