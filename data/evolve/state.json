@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "changes": [
    {
+    "op": "retest",
+    "name": "伯克利 BAIR",
+    "key": "bair-berkeley-edu-blog-feed-xml",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "Synced",
+    "key": "syncedreview-com-feed",
+    "why": ""
+   },
+   {
     "op": "pause",
-    "name": "DEV 社区",
-    "key": "DEV.to",
+    "name": "Lobsters",
+    "key": "Lobsters",
     "why": "复测还是没有内容"
    },
    {
     "op": "pause",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "The Gradient",
-    "key": "thegradient-pub-rss",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "Chromium Blog",
-    "key": "blog-chromium-org-feeds-posts-default",
+    "name": "Martin Fowler",
+    "key": "martinfowler-com-feed-atom",
     "why": "一周都没有新东西"
    },
    {
     "op": "slower",
-    "name": "Martin Fowler",
-    "key": "martinfowler-com-feed-atom",
+    "name": "Meta 工程博客",
+    "key": "engineering-fb-com-feed",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-01.json",
+  "snapshot": "data/evolve/snapshots/2026-12-02.json",
   "baseline": {
-   "kept": 7389,
-   "runs": 25,
+   "kept": 6715,
+   "runs": 23,
    "dead": 18,
-   "checked": 928,
-   "build_ok": 21,
+   "checked": 957,
+   "build_ok": 19,
    "build_bad": 0,
-   "kept_per_run": 295.56,
-   "dead_rate": 0.0194,
+   "kept_per_run": 291.96,
+   "dead_rate": 0.0188,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-02",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-01",
    "verdict_prev": null,
@@ -168,5 +174,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-01"
+ "last_evolve_date": "2026-12-02"
 }
