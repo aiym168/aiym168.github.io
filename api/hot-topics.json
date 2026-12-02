@@ -3,7 +3,7 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 22,
+  "count": 18,
   "items": [
     {
       "id": "hnhot-50718402",
@@ -27,6 +27,20 @@
       "source": "Hacker News"
     },
     {
+      "id": "hnhot-50726701",
+      "title": "CellGemma – 用于帮助加速发现新型癌症疗法的模型",
+      "summary": "",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "v2hot-1261465",
+      "title": "AI 带来平权还是极权？",
+      "summary": "**比尔盖茨曾言：“In terms of equity, AI will either be the greatest equaliser ever invented, or the worst source of injustice.”** **翻译过来：“从公平性的角度来看，AI 要么将成为有史以来最伟大的均衡器，要么会成为不公正的最大源头。”** 大家怎么看？我现在越来越倾向于带来极权。",
+      "url": "https://www.v2ex.com/t/1261465",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1261485",
       "title": "国模要不是自己用 我差点就信了 Deepseek 能胜 grok??",
       "summary": "刷到 grok 比不过 deepseek 的帖子 让 ai 装系统 deepseek v4 pro 折腾了好几个小时，中间频繁提问，最后安装失败 grok 0 人工干预直接到登录界面",
@@ -41,123 +55,81 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261465",
-      "title": "AI 带来平权还是极权？",
-      "summary": "**比尔盖茨曾言：“In terms of equity, AI will either be the greatest equaliser ever invented, or the worst source of injustice.”** **翻译过来：“从公平性的角度来看，AI 要么将成为有史以来最伟大的均衡器，要么会成为不公正的最大源头。”** 大家怎么看？我现在越来越倾向于带来极权。",
-      "url": "https://www.v2ex.com/t/1261465",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261394",
-      "title": "不引战，纯询问各家 AI 效果",
-      "summary": "首先声明，不引战，各家 ai 服务都在尝试使用。目前日常 web 项目用 qoder 极致，qwen4 都可以很好的解决。想问各位 gpt，claude 在普通日常的工作项目上 b2b，b2c 项目上有很明显的差距？是处理速度？还是处理效果上有差距？比如 claude 可以更优的解决需求？主要是因为看很多人都要开 claude，自己被封俩号了，然后换国模也能干活，是我档次太低还是 claude 更优？",
-      "url": "https://www.v2ex.com/t/1261394",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261595",
-      "title": "Gemini 的 Pro 用量情况怎么样？",
-      "summary": "GPT Plus 6.2 sol high 现在 5 小时大概有 40m-50m，查 bug 小改动就够用，要开始实现功能时就只能跑 2-3 个任务就拉闸了。现在都不敢让 sol 直接实现了，只能让他规划和出提示词，公司给的 deepseek flash 去实现，再丢回 codex review，哪怕这样 5h 额度也是 2 小时拉闸。最近开发任务多了，可能要双持订阅才行，看下是不是开个 gemini pro。gemini pro 的 neon 5h 能跑多少量呢？开了个 plus 只能用 hydrogen，周额度实现了一个功能就用完了，不过体感不错，160tokens 速度，",
-      "url": "https://www.v2ex.com/t/1261595",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261598",
-      "title": "在国内，怎么稳定地使用 Claude code 且不被封号，有解决方案吗？",
-      "summary": "我是一直使用 Codex，但是现在的 GPT-6.1 GPT-6.2 在文字输出方面太蠢了，想切换到 Claude。有种说法，大致的意思是，如果一个人在国内可以稳定地使用 Claude 且不被封号，那么这个人已经超过了 99.99% 的人了。请教各位大佬，有稳定使用 Claude 的方案吗？[租用国外的 MAC Mini，然后远程连接] 这种方案除外。",
-      "url": "https://www.v2ex.com/t/1261598",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261597",
-      "title": "AI 已经这样了，那些卷厂还在卷吗？",
-      "summary": "AI 对工程师生产力的提升明显，卷厂的超长工时意义也不大了，以前是为了多压榨多产出，现在不用压榨产出已经成倍提升了。是不是卷厂以后也不卷了，工程师都过上 work lift balance 的生活。",
-      "url": "https://www.v2ex.com/t/1261597",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261594",
-      "title": "[开源] Snow Shot: 目前最好用的 AI 截图翻译？借助神经网络做到最棒的翻译体验",
-      "summary": "上次发帖收到各位佬的各类反馈和支持，这些天都在集中精力攻克软件使用问题。又是一大波更新，借此分享给佬友们~ 项目地址: [Snow Shot 免费开源的截图与录屏工具]( ## Snow Shot 为什么要借助神经网络改进翻译？截图翻译相比普通的文本翻译，能保留住文字的排版，更有助于理解文本内容。但大多数从图片中提取文本的方案都往往将文本划分为独立的一行，导致翻译时很难将各个文本行联系起来组成段落，翻译结果往往不理想。在如 [STranslate](",
-      "url": "https://www.v2ex.com/t/1261594",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261593",
-      "title": "为什么 codex 一重置就喜欢到处发？",
-      "summary": "codex 到底给你们多少钱，我 A/给你双倍 codex 或者 tibo 一重置就马上有人发帖，《codex 重置了！》 《tibo 重置了》 我真的好奇发这个帖子的意义在何处，买了订阅自己就能看到额度，没买订阅的看了也没用 关键是 gpt 自己都没算力卖订阅了还在不停重置，损的还是付费用户，那该死的模型速度都快摸不到 50t/s 了还在死命发重置，我看是真没招了",
-      "url": "https://www.v2ex.com/t/1261593",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1261592",
-      "title": "老铁们 Google AI Pro 额度如何？要不要升级到 Google AI Ultra？",
+      "id": "v2hot-1261651",
+      "title": "40 岁宝妈，想要零基础进入 IT/AI 行业，适合什么岗位或培训课程？",
       "summary": "",
-      "url": "https://www.v2ex.com/t/1261592",
+      "url": "https://www.v2ex.com/t/1261651",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261569",
-      "title": "朋友的 Gemini pro 订阅只需要 $1.99/月，我的要 $20，怎么订阅会更加便宜呢？",
-      "summary": "同一时间订阅 Gemini pro,发现朋友只需要 1.99 美金一个月，但是他也没有弄过学生优惠。。。但是我就得要 20 美金，对于学生党来说，还是有点贵的，有没有朋友知道怎么充值会更加便宜？",
-      "url": "https://www.v2ex.com/t/1261569",
+      "id": "v2hot-1261673",
+      "title": "好几个 google 账号的 gemini ai pro 会员掉了。",
+      "summary": "在闲鱼上找人冲的那种 gemini ai pro 会员，这几天好几个账号都陆续掉了会员。你们有这种情况吗？感觉剩下的 1 个也危险了。",
+      "url": "https://www.v2ex.com/t/1261673",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261611",
-      "title": "只付了 3 个月的钱，WildAI 却帮我支付了 4 个月的 ChatGPT Plus？",
-      "summary": "最近核对之前通过 WildAI 购买 ChatGPT Plus 的订单和 OpenAI 账单时，发现了一件挺有意思的事情。当初我明明只支付了 3 个月的订阅费用，但核对实际付款记录后，却发现 WildAI 似乎帮我支付了 4 个月的订阅费用。也就是说，我这边没有多付一个月的钱，反而多获得了一个月的 Plus 服务；但对于服务商来说，可能就相当于多承担了一个月的订阅成本。后来我又和客服沟通了几轮，还涉及后续的补偿处理。目前我怀疑是订单续订时间或程序逻辑出现了 Bug，不过还不能百分之百确定。整个过程还挺曲折的，我把订单、账单截图以及和客服沟通的过程整理成了",
-      "url": "https://www.v2ex.com/t/1261611",
+      "id": "v2hot-1261657",
+      "title": "AI 时代纯前端越来越卷，给想转全栈/后端的 TS 同学做了个「6 周 Go 交互式学习站」（免登录网页直接跑代码）",
+      "summary": "先说背景：这两年 AI 写前端页面和常规交互实在太快了，身边不少做前端的朋友（包括我自己）多少都有点危机感——纯切图/写业务逻辑的护城河在变窄，往全栈、后端服务或者 AI 应用工程方向多跨一步，几乎是现阶段最稳的破局方式。而在一众后端语言里，**Go** 对前端/Node 开发者来说往往是性价比最高的：语法克制、工程化强、部署简单，很多岗位也在招 Go / 全栈。但我自己和身边人转 Go 的时候发现两个痛点：1. 市面上的教程要么把人当零基础小白，前几章还在讲什么是变量和循环，太啰嗦；2. 要么上来就要本地装环境、啃大部头官方文档，还没写出第一行业务代码就已经劝退了。",
+      "url": "https://www.v2ex.com/t/1261657",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261604",
-      "title": "高价大量收 Claude、GPT、Gemini、AWS 和 Azure 官方 API Key。我们是直台，一手直收，没有任何中介。",
-      "summary": "高价大量收 Claude、GPT、Gemini、AWS 和 Azure 官方 API Key。我们是直台，一手直收，没有任何中介。We buy official API keys for Claude, GPT, Gemini, AWS, and Azure in bulk and pay top rates. We’re the direct buyer. No middlemen.",
-      "url": "https://www.v2ex.com/t/1261604",
+      "id": "v2hot-1261634",
+      "title": "ChatGPT 这个 cloud 会话还不错啊",
+      "summary": "昨天看到 OpenAI 的开发者说他现在工作都在 Cloud 上了 刚好想到一个想做的应用没有时间启动, 直接创建了一个云端会话, 关联了一下 github 仓库, 把需求交给他 大概过了一段时间, 我就得到一个 macOS 上的开发者版本和可以克隆到本地的 git repo 并安装到手机上了 整个过程还是比较丝滑的 目前看这个 Cloud 似乎也不收费, 如果有订阅的话, 不妨用一用, 算是羊毛了, 而且完全不用考虑开发环境科学上网的问题",
+      "url": "https://www.v2ex.com/t/1261634",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261602",
-      "title": "智友社上新啦，Gemini Plus 稳定特殊渠道 6 个月直充服务（质保购买 1 小时内激活成功）上线啦，欢迎您的试用反馈！",
-      "summary": "智友社上新啦，Gemini Plus 稳定特殊渠道 6 个月直充服务（质保购买 1 小时内激活成功）上线啦，欢迎您的试用反馈！本商品为 Gemini Plus 6 个月直充服务，走稳定特殊渠道，质保购买后 1 小时内激活成功。链动小铺商品购买链接：，价格 12.88 元（支持支付宝、微信） 欢迎您加入：我们的官方 QQ 开放交流 3 群：27078264 我们的官方 TG 开放交流群：我们的官方 店铺地址",
-      "url": "https://www.v2ex.com/t/1261602",
+      "id": "v2hot-1261682",
+      "title": "Gemini 学生验证资料，留邮箱就送！",
+      "summary": "随着谷歌的风控日渐收紧，过去 Bot 直过学生认证的盛况已**一去不返**。并且本月将是学生验证领取的**最后一月**，而今年学生验证是 8 月 19 日开启的，错过这个月，很可能再等半年！论坛的普遍方案是 F12 学信网截图或自己 P 一个。但是手艺不好就容易被谷谷歌歌抓，更别说现在内地学校全面拉闸，你想 F12 学信网都不行！去折腾湾湾学校，不了解就容易漏鸡脚。比如你知道他们的学号编码规则吗？条形码呢？缴费记录中的编码？专业分类？现在不用担心了！校长已经收集好 40 所冷门学校，精心编制全套虚拟入学资料，现在给 V2EX 的各位老哥送上福利！前三十名",
+      "url": "https://www.v2ex.com/t/1261682",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261600",
-      "title": "想做个实验，看看 V 站独立开发者的产品在 AI 搜索中的表现",
-      "summary": "前段时间有个朋友告诉我，他在 ChatGPT 上询问有哪些好用的开源 Markdown 编辑器，结果推荐了我之前开发的 MarkText。这件事让我产生了一些好奇：除了 ChatGPT，其他 AI 平台也会推荐 MarkText 吗？换一种提问方式，还能看到 MarkText 吗？AI 更倾向于推荐哪些竞品？AI 是从哪些网站了解到 MarkText 的？AI 对 MarkText 的介绍准确吗？以前做产品，多少会关注一下 Google 的搜索排名，但在 AI 搜索中，自己的产品到底有没有存在感，似乎很难直观地了解。于是最近花",
-      "url": "https://www.v2ex.com/t/1261600",
+      "id": "v2hot-1261672",
+      "title": "大模型语料库",
+      "summary": "最近在用 Hex 的语音输入，使用的是 Qwen3 的语音识别。让 Agy 帮我基于 Qwen3-0.6B 微调了一个模型，效果还可以，想问一下大家，有没有比较完善的语料库可以做训练，或者已经有没有这样的模型可以在端侧实现比较好的润色效果",
+      "url": "https://www.v2ex.com/t/1261672",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261599",
-      "title": "用 AI 重构自己个人很久前的项目时候，那种难以言明的感受才更加强烈。",
-      "summary": "最近需要在机器上用截图插件，突然想到了自己几年前做的一个屏幕分享软件。之前用 Electron 做一个 app，自己查各种接口，实现一些基础的绘图功能，设计乱七八糟的页面，功能思考，下载安装的 github action 配置，然后最后能用，印象中经历了好久。最后做出来还挺有成就感的。后面放在 github 上没管过，但时不时还有人提 issue 来交流。这次突然要用到，想到 Electron 太笨重了，让 ai 考虑用 swift 支持一下。也就 2 小时吧，中间包括我各种对话和等待，就做好了，体积一下子缩小到 1 M，我试了下 各种功能都搬过来了，而且界面和交互都还优化了一",
-      "url": "https://www.v2ex.com/t/1261599",
+      "id": "v2hot-1261665",
+      "title": "codex 写文案/图片的时候，在里面写防御性代码如何解决？",
+      "summary": "最近真的一直在头疼这件事，codex 些文案或者图片的时候总喜欢写防御性代码。比如我想要做一段假 loading 效果，ai 就会写这是假的，仅供参考。我生成图片的时候，也会写流程仅供参考。。。我真的头大了，这些东西有必要写吗？？？？？？后面加了规则约束，改了之后又会莫名其妙把这段话加回去，真厉害！",
+      "url": "https://www.v2ex.com/t/1261665",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261583",
-      "title": "激动兴奋，0 代码基础借助 AI 也搞了一款用手机解锁锁定 PC 的软件",
-      "summary": "请各位大佬轻点拍砖。办公电脑，用的蓝牙动态锁，但每次回来解锁时输如 PIN 很麻烦。所以有了这个想法，让手机通过 WI-FI 配对后用手机解锁、锁定。检查过有同类软件的，含有内购，不确认内购项目，所以自己也试试。全程使用 Gemini Antigravity Orchestrator(Neon)，没留意，大概 5 个小时的额度吧。[仓库地址](",
-      "url": "https://www.v2ex.com/t/1261583",
+      "id": "v2hot-1261659",
+      "title": "[开源] 让 AI 编程 0 帧起手全开新会话：跨工具 .memory/ 记忆 + 手机一屏放行的多项目总控台（dsh-superagent-fleet）",
+      "summary": "分享个自己折腾的开源工具 `dsh-superagent-fleet`（MIT，零第三方运行时依赖）。平时本地挂着十来个目录，Claude Code、Cursor、Codex、Antigravity、DeepSeek Harness（DSH）换着用。最烦的是换工具就失忆、聊久了上下文塞满变笨，出门拿手机看哪个项目卡审批也得一个个翻。装上这套东西后，所有会话从一个固定输入框进，自动找目录、挂上下文。**不管大小任务、新老需求，现在基本都是 0 帧起手默认全开新会话，非常丝滑。** 包含两个模块（**记忆模块可独立安装，不装 DSH 也能用**）：![](https",
+      "url": "https://www.v2ex.com/t/1261659",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1261576",
-      "title": "大家现在每个月在 AI 工具上大概花了多少钱？",
-      "summary": "年底算了下账，感觉现在写代码越来越费钱了，各种订阅加起来每个月都是一笔固定开销。好奇各位老师现在每个月在 AI 或者 API 上大概花多少？是纯白嫖还是买订阅，还是公司给报销啊",
-      "url": "https://www.v2ex.com/t/1261576",
-      "source": "V2EX"
+      "id": "xhot-xrss-9956662624",
+      "title": "不要错过这些 Ricksclips 风格的2.5D 动画，使用 Claude（每月20美元）制作起来非常简单。以下是",
+      "summary": "别错过这些 Ricksclips 风格的2.5D 动画，使用 Claude（每月$20）制作起来非常简单。这是我制作的工具包，可以在 Claude 中完全免费重现这种风格：别错过这些 Ricksclips 风格的2.5D 动画，使用 Claude（每月20美元）制作起来非常简单。这是我制作的工具包，可以在 Claude 中完全免费重现这种风格",
+      "url": "https://x.com/caesarscales/status/2127835377755189335",
+      "source": "X"
     },
     {
-      "id": "v2hot-1261562",
-      "title": "做了一个免注册即可试用的在线 AI 去背与自然语言修图工具 iLoveAIImg",
-      "summary": "最近在做一套面向多语言创作者和电商卖家的在线图片处理工具 **iLoveAIImg**，核心想解决两个日常痛点：不用一上来就被登录墙拦住，也不用对着空白输入框盲猜复杂的提示词。### 主要功能 **免费 AI 去背（支持繁中等 10 种语言）**：上传人像或商品图，直接在浏览器内完成主体抠图，提供透明棋盘格边缘预览并导出透明 PNG，免登录即可先用试用额度实测效果：**自然语言修图与效果配方**：可以从已有的视觉效果示例出发，直接复用配方提示词生成图片，或上传已有照片用自",
-      "url": "https://www.v2ex.com/t/1261562",
-      "source": "V2EX"
+      "id": "xhot-xrss-7054345076",
+      "title": "Enni saarlu 兄弟 ee “Claude Unlimited Free” sollu？Claude Code 利用第三方模型 vaaduthunnav，实际的 Claude",
+      "summary": "Enni saarlu 兄弟 ee “Claude Unlimited Free” sollu？Claude Code 利用第三方模型 vaaduthunnav，实际的 Claude 模型 kaadhu ani 提到 chey。900+ 书签 lo entha mandhiki ee 区别 telusu？Sonnet enti, konni 任务 lo Haiku level kud",
+      "url": "https://x.com/vrunbuilds/status/2127625383076069441/video/1",
+      "source": "X"
+    },
+    {
+      "id": "xhot-xrss-7715389795",
+      "title": "您有 AI 代理的创意吗？构建并发布您的创意，角逐价值 $1,200 的 Claude Max 和 Codex Pro 订阅积分！",
+      "summary": "您有 AI 代理的创意吗？构建它，发布它，并角逐价值 $1,200 的 Claude Max 和 Codex Pro 订阅积分！有 AI 代理的创意吗？构建它，发布它，并争夺价值 $1,200 的 Claude Max 和 Codex Pro 订阅额度！",
+      "url": "https://x.com/hackerrank/status/2127695649340829714",
+      "source": "X"
     }
   ]
 }

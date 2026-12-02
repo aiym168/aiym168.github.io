@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T15:47+08:00",
-  "updated_at_label": "2026-12-02 15:47 Asia/Shanghai",
+  "updated_at": "2026-12-02T19:05+08:00",
+  "updated_at_label": "2026-12-02 19:05 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -35,7 +35,7 @@
       "url": "https://github.com/stageproof/stageproof",
       "posted_at": "2026-12-02 06:18 Asia/Shanghai",
       "engagement": {
-        "points": 2,
+        "points": 3,
         "comments": 0
       },
       "original_title": "Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver",
@@ -55,7 +55,7 @@
       "posted_at": "2026-12-02 05:34 Asia/Shanghai",
       "engagement": {
         "points": 3,
-        "comments": 5
+        "comments": 6
       },
       "original_title": "Ahrefs switched to DR4 today: 183 of 212 startup directories lost rating",
       "original_summary": "Ahrefs switched to DR4 today: 183 of 212 startup directories lost rating Ahrefs made DR4, their new Domain Rating, the default today. I keep a list of 212 startup, SaaS and AI launch directories, so this morning I pulled both DR3 and DR4 for all of them from Ahrefs&#x27; free Domain Rating API.<p>183 went down, 18 went up, 11 didn&#x27;t move. Median DR went from 57 to 49, median change -6. 73 lost 10 points or more. The largest drop was 71 to 13.<p>The part I didn&#x27;t expect: the DR4 numbers people quoted in November, from the preview, are very different from what shipped. In the November numbers 57 of these directories were under DR 10. Today 7 are. Across 208 directories, today&#x27;s DR4 is a median 21 points higher than the preview. If you wrote off directories last month based on",
@@ -339,7 +339,7 @@
       "url": "https://fretlark.com/",
       "posted_at": "2026-12-02 02:22 Asia/Shanghai",
       "engagement": {
-        "points": 5,
+        "points": 6,
         "comments": 0
       },
       "original_title": "Show HN: Fretlark – Turn Guitar Pro files into playable links",
@@ -404,6 +404,25 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "hn-50726814",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：一个带有可选嵌入式 Python 和配置演示的 exp Nvim 分支",
+      "summary": "Show HN：一个带有可选嵌入式 Python 的 exp Nvim 分支和一个配置演示我正在学习 neovim 如何嵌入 luajit，并使用 lua 生成其 C 头文件，然后将所有内容一起编译，这非常有趣。<p>但我不是很喜欢 Lua，所以我想到，如果 Lua 暴露了 Neovim 用于脚本编写的 C API，并让 Lua 调用其编辑器 API，那么 Python 也可以通过 CPython 做到这一点。<p>于是我研究了 neovim 的架构。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mayurathavale",
+      "url": "https://github.com/mayurathavale18/neovim/tree/feat/python-native",
+      "posted_at": "2026-12-02 16:59 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: An exp Nvim fork with opt-in embedded Python and a config demo",
+      "original_summary": "Show HN: An exp Nvim fork with opt-in embedded Python and a config demo I was learning how neovim embeds luajit and uses lua to generate it&#x27;s c headers and then compiles everything together and it was very interesting.<p>But I don&#x27;t like lua that much so I though if lua is exposing C apis which neovim uses for scripting and letting lua call it&#x27;s editor apis, then so does  python with CPython.<p>So I explored the neovim architecture in depth, understanding caller chain, variable values at different stages of various commands like schedule, autocmd, get_current_line, etc.. with lldb and decided on a plan to integrate python natively in the neovim&#x27;s bundle as an optional build dependency with a toggle flag. There already exists a :python3 command but it uses RPC client and",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "hn-50724857",
       "source": "Hacker News",
       "category": "其他科技",
@@ -415,8 +434,8 @@
       "url": "https://tourofpython.dev",
       "posted_at": "2026-12-02 12:05 Asia/Shanghai",
       "engagement": {
-        "points": 10,
-        "comments": 0
+        "points": 13,
+        "comments": 1
       },
       "original_title": "Show HN: Open-Source Tour of Python",
       "original_summary": "Show HN: Open-Source Tour of Python Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms",
@@ -499,202 +518,165 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50716004",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：Claude Code 工具和成本的透明视图",
-      "summary": "显示 HN：Claude Code 工具和成本的透明视图 Hi - TokenTab 是 Claude Code 的免费插件，可以透明地显示会话期间使用的所有工具、模型、bash 调用和令牌。您可以通过在 Claude Code 终端“/plugin install tokentab --marketplace getsupertab/claude-marketplace”中运行它来尝试它。需要 Python。没有数据离开您的机器。<p>首先，我们几个人在远程 All Hands（公司称为 Supertab）休息期间构建了这个，它现在是我们实验室插件市场的一部分。它是开源的。<p>我们的想法是，我们永远不知道 Claude Code 在幕后做了什么（它调用什么工具，调用什么 bash 命令，等等）。我们开始进行实时取景。这很酷，很高兴看到 c",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "cabusto",
-      "url": "https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md",
-      "posted_at": "2026-12-01 23:12 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: A transparent view of Claude Code tooling and cost",
-      "original_summary": "Show HN: A transparent view of Claude Code tooling and cost Hi - TokenTab is a free plugin for Claude Code that transparently shows all the tools, models, bash calls and tokens used during a session. You can try it by running this in claude code terminal `&#x2F;plugin install tokentab --marketplace getsupertab&#x2F;claude-marketplace`. Requires python. No data leaves your machine.<p>First off, a couple of us built this during a remote All Hands (company is called Supertab) during a break, and it&#x27;s now part of our labs plugin marketplace. It&#x27;s open source.<p>The idea is that we never really knew what Claude Code was doing under the hood (what tools it was calling, what bash commands were being called, etc). We set out to make a live view. This was cool and it was neat to see the c",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261603",
+      "id": "v2ex-1261681",
       "source": "V2EX",
-      "category": "其他科技",
-      "title": "Deskbelo：快捷键呼出 / 框选屏幕即问的轻量桌面 AI 助手",
-      "summary": "Deskbelo：快捷键呼出 / 框选屏幕即问的轻量桌面 AI 助手\n![Deskbelo 轻量级桌面 AI 助手](https://deskbelo.com/downloads/media/post-05/00-cover.png)\r\n\r\n大家好，之前用旧名字发过一次介绍（当时没带截图），最近产品正式更名为 **Deskbelo**，主域名也切到了 https://deskbelo.com/ 。这次补上真实的界面和使用截图，重新跟大家聊聊这个小工具。\r\n\r\n### 为什么想做这么个东西\r\n\r\n不管是平时写代码、跑主线任务，还是日常处理办公文档，电脑上总免不了随时冒出一些很碎的单点问题——比如突然弹出来一串英文系统提示、某个软件打开莫名其妙白屏、设置里有个拿不准的选项、或者临时想查个术语、顺手改两句话。\r\n\r\n遇到这种小事，其实只想**当场问清楚，然后马上回到手头正在干的活**。但真要问 AI，手头最常用的两条路用起来都有点别扭：\r\n\r\n- **切去浏览器找网页端 AI**：得先切出当前窗口、开新标签页，遇到界面问题还要手动截图、再切回去粘贴上传。更麻烦的是，**网页端根本不了解本机的桌面环境，很多时候自己也说不清该给它补充哪些背景信息**，来回敲字描述反而更费劲。\r\n- **开重型 AI Agent 工作台（比如 Codex、WorkBuddy 这类）**：它们做深度任务和复杂工程非常强，但每次提问前往往要先选项目目录、新建会话、选模型和思考等级；要是图省事直接在正在跑主线任务的窗口里插问一句无关小事，又容易把原来的长上下文搞乱。为了确认一个临时小问题走这么一套流程，实在太重了。\r\n\r\n所以我自己做了 **Deskbelo**（macOS / Windows 双端客户端）——想法很单纯，就是把它当成放在桌边的一只按铃：平时安静待在后台不占视线，有零碎问题按一下快捷键原地响",
+      "category": "科技软件/App 限免",
+      "title": "做了个朋友一起填的圣诞倒数日历，重点解决了「链接在 Instagram 里打不开」和「换手机找不回」",
+      "summary": "做了个朋友一起填的圣诞倒数日历，重点解决了「链接在 Instagram 里打不开」和「换手机找不回」\n这几天「朋友一起填的圣诞倒数日历」（Advent With Friends）在海外挺火，今天在 V2EX 也刷到好几位做了同类的，我也做了一版。玩法就不多重复了：建一份 24 扇门的日历，把链接发给朋友，每人挑一扇门藏一张纸条，12 月 1 日到 24 日每天拆一扇。\r\n\r\n我这版主要在几个「真会卡住人」的地方下了功夫：\r\n\r\n1. 链接被拦：Instagram、TikTok、Snapchat 里经常点不开外链。所以每份日历都有一个日历码，朋友在首页输入就能进；也能生成一张竖版故事图，配上日历码发到快拍里。\r\n2. 换手机找不回：不用注册，但建好日历时会给你一条「主人专用链接」，换手机、换浏览器打开它就能接着管理。\r\n3. 拆门的仪式感：要先刮开门上的金箔才看得到纸条；朋友可以挑贴纸、选包装、配一首歌，也可以匿名成「Secret friend」。\r\n4. 怕忘了拆：一键把「每天早上 9 点提醒」加进手机日历。\r\n5. 朋友填完一扇，可以顺手一键做一份自己的，让对方也来填。\r\n\r\n免费，不用装 App，不用注册：https://advent-with-friends.me\r\n\r\n几句实话：界面目前只有英文，本来是做给海外朋友用的；刚上线几天，肯定还有没发现的 bug。\r\n\r\n想请大家帮忙看两件事：\r\n\r\n1. 用手机打开，第一眼能不能看懂这是干嘛的、该点哪里？\r\n2. 链接在 Instagram / 微信里被拦这个问题，大家还有更好的办法吗？\r\n\r\n有 bug 直接楼下说，我看到就改。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "ace331",
-      "url": "https://www.v2ex.com/t/1261603",
-      "posted_at": "2026-12-02 15:33 Asia/Shanghai",
+      "author": "ciankl",
+      "url": "https://www.v2ex.com/t/1261681",
+      "posted_at": "2026-12-02 18:44 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "Deskbelo：快捷键呼出 / 框选屏幕即问的轻量桌面 AI 助手",
-      "original_summary": "Deskbelo：快捷键呼出 / 框选屏幕即问的轻量桌面 AI 助手\n![Deskbelo 轻量级桌面 AI 助手](https://deskbelo.com/downloads/media/post-05/00-cover.png)\r\n\r\n大家好，之前用旧名字发过一次介绍（当时没带截图），最近产品正式更名为 **Deskbelo**，主域名也切到了 https://deskbelo.com/ 。这次补上真实的界面和使用截图，重新跟大家聊聊这个小工具。\r\n\r\n### 为什么想做这么个东西\r\n\r\n不管是平时写代码、跑主线任务，还是日常处理办公文档，电脑上总免不了随时冒出一些很碎的单点问题——比如突然弹出来一串英文系统提示、某个软件打开莫名其妙白屏、设置里有个拿不准的选项、或者临时想查个术语、顺手改两句话。\r\n\r\n遇到这种小事，其实只想**当场问清楚，然后马上回到手头正在干的活**。但真要问 AI，手头最常用的两条路用起来都有点别扭：\r\n\r\n- **切去浏览器找网页端 AI**：得先切出当前窗口、开新标签页，遇到界面问题还要手动截图、再切回去粘贴上传。更麻烦的是，**网页端根本不了解本机的桌面环境，很多时候自己也说不清该给它补充哪些背景信息**，来回敲字描述反而更费劲。\r\n- **开重型 AI Agent 工作台（比如 Codex、WorkBuddy 这类）**：它们做深度任务和复杂工程非常强，但每次提问前往往要先选项目目录、新建会话、选模型和思考等级；要是图省事直接在正在跑主线任务的窗口里插问一句无关小事，又容易把原来的长上下文搞乱。为了确认一个临时小问题走这么一套流程，实在太重了。\r\n\r\n所以我自己做了 **Deskbelo**（macOS / Windows 双端客户端）——想法很单纯，就是把它当成放在桌边的一只按铃：平时安静待在后台不占视线，有零碎问题按一下快捷键原地响",
+      "original_title": "做了个朋友一起填的圣诞倒数日历，重点解决了「链接在 Instagram 里打不开」和「换手机找不回」",
+      "original_summary": "做了个朋友一起填的圣诞倒数日历，重点解决了「链接在 Instagram 里打不开」和「换手机找不回」\n这几天「朋友一起填的圣诞倒数日历」（Advent With Friends）在海外挺火，今天在 V2EX 也刷到好几位做了同类的，我也做了一版。玩法就不多重复了：建一份 24 扇门的日历，把链接发给朋友，每人挑一扇门藏一张纸条，12 月 1 日到 24 日每天拆一扇。\r\n\r\n我这版主要在几个「真会卡住人」的地方下了功夫：\r\n\r\n1. 链接被拦：Instagram、TikTok、Snapchat 里经常点不开外链。所以每份日历都有一个日历码，朋友在首页输入就能进；也能生成一张竖版故事图，配上日历码发到快拍里。\r\n2. 换手机找不回：不用注册，但建好日历时会给你一条「主人专用链接」，换手机、换浏览器打开它就能接着管理。\r\n3. 拆门的仪式感：要先刮开门上的金箔才看得到纸条；朋友可以挑贴纸、选包装、配一首歌，也可以匿名成「Secret friend」。\r\n4. 怕忘了拆：一键把「每天早上 9 点提醒」加进手机日历。\r\n5. 朋友填完一扇，可以顺手一键做一份自己的，让对方也来填。\r\n\r\n免费，不用装 App，不用注册：https://advent-with-friends.me\r\n\r\n几句实话：界面目前只有英文，本来是做给海外朋友用的；刚上线几天，肯定还有没发现的 bug。\r\n\r\n想请大家帮忙看两件事：\r\n\r\n1. 用手机打开，第一眼能不能看懂这是干嘛的、该点哪里？\r\n2. 链接在 Instagram / 微信里被拦这个问题，大家还有更好的办法吗？\r\n\r\n有 bug 直接楼下说，我看到就改。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261600",
+      "id": "v2ex-1261677",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "想做个实验，看看 V 站独立开发者的产品在 AI 搜索中的表现",
-      "summary": "想做个实验，看看 V 站独立开发者的产品在 AI 搜索中的表现\n前段时间有个朋友告诉我，他在 ChatGPT 上询问有哪些好用的开源 Markdown 编辑器，结果推荐了我之前开发的 MarkText。\r\n\r\n这件事让我产生了一些好奇：\r\n\r\n- 除了 ChatGPT，其他 AI 平台也会推荐 MarkText 吗？\r\n- 换一种提问方式，还能看到 MarkText 吗？\r\n- AI 更倾向于推荐哪些竞品？\r\n- AI 是从哪些网站了解到 MarkText 的？\r\n- AI 对 MarkText 的介绍准确吗？\r\n\r\n以前做产品，多少会关注一下 Google 的搜索排名，但在 AI 搜索中，自己的产品到底有没有存在感，似乎很难直观地了解。\r\n\r\n于是最近花了一些时间做了一个工具，叫 RankMira，用来分析产品在 AI 搜索中的表现。\r\n\r\n输入产品官网，它会根据产品定位生成一些潜在用户可能向 AI 提出的问题，并在不同的 AI 平台上进行检测，分析产品的提及率、推荐率、竞品表现、引用来源以及知识准确性等。\r\n\r\n目前支持 ChatGPT、Perplexity、豆包、千问和 DeepSeek。\r\n\r\n我先拿自己的 MarkText 做了一次检测，这里分享一下报告：\r\n\r\nhttps://rankmira.cc/shared/571443016b89527a12e54d23f12f1e37a4a482129ef8981b\r\n\r\n也想借此机会做个小实验。V 站有不少独立开发者，挺好奇大家的产品在 AI 搜索中的表现如何，尤其是一些刚上线不久、还比较小众的产品。\r\n\r\n有兴趣的 V 友可以拿自己的产品试试，看看 AI 是否知道你的产品，会不会主动推荐你的产品，以及检测结果和自己的预期有多大差别。\r\n\r\n体验地址：https://rankmira.cc\r\n\r\n**目前免费使用。*",
+      "category": "其他科技",
+      "title": "Friends Advent Calendar 做了个圣诞倒数日历，把朋友写的信藏进 24 扇小门",
+      "summary": "Friends Advent Calendar 做了个圣诞倒数日历，把朋友写的信藏进 24 扇小门\nFriends Advent Calendar\r\n\r\n玩法很简单：建一份日历 Calendar，把邀请链接发到群里。朋友可以选一天，留一句祝福、一个只有你们懂的梗，或者一段共同回忆。等到对应的日期，你就能打开那扇小门，看看里面写了什么。\r\n\r\n12 月 1 日到 24 日各有一扇门。创建免费，也不用注册。想先看看拆信是什么样，首页有一份示例日历。\r\n\r\n体验地址：[Friends Advent Calendar](https://friendsadventcalendar.fun/)\r\n\r\n如果你试了，想听听一个具体的反馈：收到邀请链接后，你能一眼看懂在哪儿写信、这封信什么时候会被打开吗？\r\n\r\n![Friends Advent Calendar](https://i.v2ex.co/I35vbX9N.jpeg)",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "ransixi",
-      "url": "https://www.v2ex.com/t/1261600",
-      "posted_at": "2026-12-02 15:19 Asia/Shanghai",
+      "author": "funet",
+      "url": "https://www.v2ex.com/t/1261677",
+      "posted_at": "2026-12-02 18:25 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "想做个实验，看看 V 站独立开发者的产品在 AI 搜索中的表现",
-      "original_summary": "想做个实验，看看 V 站独立开发者的产品在 AI 搜索中的表现\n前段时间有个朋友告诉我，他在 ChatGPT 上询问有哪些好用的开源 Markdown 编辑器，结果推荐了我之前开发的 MarkText。\r\n\r\n这件事让我产生了一些好奇：\r\n\r\n- 除了 ChatGPT，其他 AI 平台也会推荐 MarkText 吗？\r\n- 换一种提问方式，还能看到 MarkText 吗？\r\n- AI 更倾向于推荐哪些竞品？\r\n- AI 是从哪些网站了解到 MarkText 的？\r\n- AI 对 MarkText 的介绍准确吗？\r\n\r\n以前做产品，多少会关注一下 Google 的搜索排名，但在 AI 搜索中，自己的产品到底有没有存在感，似乎很难直观地了解。\r\n\r\n于是最近花了一些时间做了一个工具，叫 RankMira，用来分析产品在 AI 搜索中的表现。\r\n\r\n输入产品官网，它会根据产品定位生成一些潜在用户可能向 AI 提出的问题，并在不同的 AI 平台上进行检测，分析产品的提及率、推荐率、竞品表现、引用来源以及知识准确性等。\r\n\r\n目前支持 ChatGPT、Perplexity、豆包、千问和 DeepSeek。\r\n\r\n我先拿自己的 MarkText 做了一次检测，这里分享一下报告：\r\n\r\nhttps://rankmira.cc/shared/571443016b89527a12e54d23f12f1e37a4a482129ef8981b\r\n\r\n也想借此机会做个小实验。V 站有不少独立开发者，挺好奇大家的产品在 AI 搜索中的表现如何，尤其是一些刚上线不久、还比较小众的产品。\r\n\r\n有兴趣的 V 友可以拿自己的产品试试，看看 AI 是否知道你的产品，会不会主动推荐你的产品，以及检测结果和自己的预期有多大差别。\r\n\r\n体验地址：https://rankmira.cc\r\n\r\n**目前免费使用。*",
+      "original_title": "Friends Advent Calendar 做了个圣诞倒数日历，把朋友写的信藏进 24 扇小门",
+      "original_summary": "Friends Advent Calendar 做了个圣诞倒数日历，把朋友写的信藏进 24 扇小门\nFriends Advent Calendar\r\n\r\n玩法很简单：建一份日历 Calendar，把邀请链接发到群里。朋友可以选一天，留一句祝福、一个只有你们懂的梗，或者一段共同回忆。等到对应的日期，你就能打开那扇小门，看看里面写了什么。\r\n\r\n12 月 1 日到 24 日各有一扇门。创建免费，也不用注册。想先看看拆信是什么样，首页有一份示例日历。\r\n\r\n体验地址：[Friends Advent Calendar](https://friendsadventcalendar.fun/)\r\n\r\n如果你试了，想听听一个具体的反馈：收到邀请链接后，你能一眼看懂在哪儿写信、这封信什么时候会被打开吗？\r\n\r\n![Friends Advent Calendar](https://i.v2ex.co/I35vbX9N.jpeg)",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261594",
+      "id": "v2ex-1261667",
       "source": "V2EX",
-      "category": "其他科技",
-      "title": "[开源] Snow Shot: 目前最好用的 AI 截图翻译？借助神经网络做到最棒的翻译体验",
-      "summary": "[开源] Snow Shot: 目前最好用的 AI 截图翻译？借助神经网络做到最棒的翻译体验\n上次发帖收到各位佬的各类反馈和支持，这些天都在集中精力攻克软件使用问题。\r\n又是一大波更新，借此分享给佬友们~\r\n\r\n项目地址: [Snow Shot 免费开源的截图与录屏工具](https://github.com/mg-chao/snow-shot)\r\n\r\n## Snow Shot 为什么要借助神经网络改进翻译？\r\n\r\n截图翻译相比普通的文本翻译，能保留住文字的排版，更有助于理解文本内容。\r\n\r\n但大多数从图片中提取文本的方案都往往将文本划分为独立的一行，导致翻译时很难将各个文本行联系起来组成段落，翻译结果往往不理想。\r\n\r\n在如 [STranslate](https://github.com/STranslate/STranslate) 这类翻译工具中，往往通过一系列规则对文本行进行段落分组，可由于文本行的构成往往过于复杂，在部分场景下，其分组效果并不理想，不同段落的文本被意外合并、同一段落的文本被拆分的问题经常出现。\r\n\r\n而从复杂规律中找出规律正是神经网络擅长的事：Snow Shot 使用的 line2para 模型经过数万张图片的训练，果然取得了突破！\r\n\r\n图左侧是 line2para 的段落分组效果，图右侧是 STranslate 的分组效果，统一颜色的文本行视为同一段落。\r\n\r\n可以看出，STranslate 将不同段落的行也进行了合并，而 line2para 完美地将每个文本行进行段落分组。\r\n\r\n![分组效果](https://i.imgur.com/aEFvKcV.png)\r\n\r\n### 一键进行流式翻译\r\n\r\nSnow Shot 充分发挥 AI 模型的优势，能够流式展示翻译结果，更快一步阅读翻译结果\r\n\r\n![翻译演示](https://i.imgur.c",
+      "category": "云服务/GPU/开发者资源",
+      "title": "做了一个 24 小时 ping 工具 PingVitals ，随时查看网络节点稳定性",
+      "summary": "做了一个 24 小时 ping 工具 PingVitals ，随时查看网络节点稳定性\nhttps://i.v2ex.co/T6YqLOpdl.png\r\n\r\n代理节点的稳定性直接影响日常上网和工作体验。有问题的时候总是要先查一下当前的网络状态，是不是网络问题。\r\n\r\n原先的解决方法：打开一个或多个终端（Terminal）窗口 ping 目标地址。\r\n缺点：数据显示不够直观。如果要监测多个地址要开多个窗口。所以做了这个工具。\r\n\r\nPingVitals 的基本功能：\r\n- 可以添加多个目标地址\r\n- 可以设置全局或单个地址的监测频率\r\n- 直观的可视化展示：热力图、折线图\r\n- 数据全部本地保存，除了 ping 之外，不联网、不收集数据\r\n- macOS 原生实现，体积小巧，简单易用\r\n\r\n功能定位：在自己电脑上 7x24h 使用，仅用于了解自己和目标之间的网络情况。并非云监控产品（网站可用性/服务器本身的监测）。 \r\n\r\n安装地址：App Store 搜索 PingVitals , 或访问 https://apps.apple.com/cn/app/id6828100131\r\n价格：限免几天，后面可能收费",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mgchao",
-      "url": "https://www.v2ex.com/t/1261594",
-      "posted_at": "2026-12-02 15:01 Asia/Shanghai",
+      "author": "hanguokai",
+      "url": "https://www.v2ex.com/t/1261667",
+      "posted_at": "2026-12-02 18:01 Asia/Shanghai",
+      "engagement": {
+        "replies": 4
+      },
+      "original_title": "做了一个 24 小时 ping 工具 PingVitals ，随时查看网络节点稳定性",
+      "original_summary": "做了一个 24 小时 ping 工具 PingVitals ，随时查看网络节点稳定性\nhttps://i.v2ex.co/T6YqLOpdl.png\r\n\r\n代理节点的稳定性直接影响日常上网和工作体验。有问题的时候总是要先查一下当前的网络状态，是不是网络问题。\r\n\r\n原先的解决方法：打开一个或多个终端（Terminal）窗口 ping 目标地址。\r\n缺点：数据显示不够直观。如果要监测多个地址要开多个窗口。所以做了这个工具。\r\n\r\nPingVitals 的基本功能：\r\n- 可以添加多个目标地址\r\n- 可以设置全局或单个地址的监测频率\r\n- 直观的可视化展示：热力图、折线图\r\n- 数据全部本地保存，除了 ping 之外，不联网、不收集数据\r\n- macOS 原生实现，体积小巧，简单易用\r\n\r\n功能定位：在自己电脑上 7x24h 使用，仅用于了解自己和目标之间的网络情况。并非云监控产品（网站可用性/服务器本身的监测）。 \r\n\r\n安装地址：App Store 搜索 PingVitals , 或访问 https://apps.apple.com/cn/app/id6828100131\r\n价格：限免几天，后面可能收费",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261666",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "用 Google Flow (Omni 1.2) + ComfyUI 搭了个轻量 AI 商业广告工作室：2 小时出片，先看样片满意再付",
+      "summary": "用 Google Flow (Omni 1.2) + ComfyUI 搭了个轻量 AI 商业广告工作室：2 小时出片，先看样片满意再付\n各位 V 友大家好，\r\n\r\n最近一直在折腾 Google AI Ultra (Flow / Veo 3.1 / Omni 1.2) 和本地 ComfyUI 商业管线，发现很多独立开发者、SaaS 创始人、Web3 项目方和跨境电商卖家都有一个痛点：\r\n上线 Product Hunt、发 X 宣发或者跑信息流广告时，缺一条质感过硬的 15s–30s 宣传片——找外包团队动辄几千刀、排期一两周，自己盲抽又容易出现产品文字变形、音效割裂的问题。\r\n\r\n所以我整理了一套稳定的生产流，顺手做了个极简双语单页站：**Shenfu AI Studio**\r\n在线样片展示 & 报价：https://shenfu1991.github.io/shenfu-ai-studio/\r\n\r\n### 技术方案简述\r\n1. **产品外观锁定**：对于真实产品/硬件/包装，先走 ComfyUI 工作流（BRIA 抠图 + IC-Light 棚拍重打光 + DetailTransfer 保留高频 Logo/文字像素），输出高保真首帧；\r\n2. **原生音画同步**：用 Google Flow（Gemini Omni 1.2 / Veo 3.1）精准控制镜头焦段（如 100mm Macro / 35mm Anamorphic）、布光与原生 Foley/SFX/旁白同步生成；\r\n3. **极速闭环**：单条 15s 广告平均 2 小时内交付。\r\n\r\n### 透明报价（零风险：先看 480p 水印预览，满意再付）\r\n- **Starter（¥99 / $29 USDC）**：15s 1080p 商业广告（含原生音效/配音），2h 交付\r\n- **Launch Pro（¥199 /",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "davinci21s",
+      "url": "https://www.v2ex.com/t/1261666",
+      "posted_at": "2026-12-02 17:59 Asia/Shanghai",
       "engagement": {
         "replies": 2
       },
-      "original_title": "[开源] Snow Shot: 目前最好用的 AI 截图翻译？借助神经网络做到最棒的翻译体验",
-      "original_summary": "[开源] Snow Shot: 目前最好用的 AI 截图翻译？借助神经网络做到最棒的翻译体验\n上次发帖收到各位佬的各类反馈和支持，这些天都在集中精力攻克软件使用问题。\r\n又是一大波更新，借此分享给佬友们~\r\n\r\n项目地址: [Snow Shot 免费开源的截图与录屏工具](https://github.com/mg-chao/snow-shot)\r\n\r\n## Snow Shot 为什么要借助神经网络改进翻译？\r\n\r\n截图翻译相比普通的文本翻译，能保留住文字的排版，更有助于理解文本内容。\r\n\r\n但大多数从图片中提取文本的方案都往往将文本划分为独立的一行，导致翻译时很难将各个文本行联系起来组成段落，翻译结果往往不理想。\r\n\r\n在如 [STranslate](https://github.com/STranslate/STranslate) 这类翻译工具中，往往通过一系列规则对文本行进行段落分组，可由于文本行的构成往往过于复杂，在部分场景下，其分组效果并不理想，不同段落的文本被意外合并、同一段落的文本被拆分的问题经常出现。\r\n\r\n而从复杂规律中找出规律正是神经网络擅长的事：Snow Shot 使用的 line2para 模型经过数万张图片的训练，果然取得了突破！\r\n\r\n图左侧是 line2para 的段落分组效果，图右侧是 STranslate 的分组效果，统一颜色的文本行视为同一段落。\r\n\r\n可以看出，STranslate 将不同段落的行也进行了合并，而 line2para 完美地将每个文本行进行段落分组。\r\n\r\n![分组效果](https://i.imgur.com/aEFvKcV.png)\r\n\r\n### 一键进行流式翻译\r\n\r\nSnow Shot 充分发挥 AI 模型的优势，能够流式展示翻译结果，更快一步阅读翻译结果\r\n\r\n![翻译演示](https://i.imgur.c",
+      "original_title": "用 Google Flow (Omni 1.2) + ComfyUI 搭了个轻量 AI 商业广告工作室：2 小时出片，先看样片满意再付",
+      "original_summary": "用 Google Flow (Omni 1.2) + ComfyUI 搭了个轻量 AI 商业广告工作室：2 小时出片，先看样片满意再付\n各位 V 友大家好，\r\n\r\n最近一直在折腾 Google AI Ultra (Flow / Veo 3.1 / Omni 1.2) 和本地 ComfyUI 商业管线，发现很多独立开发者、SaaS 创始人、Web3 项目方和跨境电商卖家都有一个痛点：\r\n上线 Product Hunt、发 X 宣发或者跑信息流广告时，缺一条质感过硬的 15s–30s 宣传片——找外包团队动辄几千刀、排期一两周，自己盲抽又容易出现产品文字变形、音效割裂的问题。\r\n\r\n所以我整理了一套稳定的生产流，顺手做了个极简双语单页站：**Shenfu AI Studio**\r\n在线样片展示 & 报价：https://shenfu1991.github.io/shenfu-ai-studio/\r\n\r\n### 技术方案简述\r\n1. **产品外观锁定**：对于真实产品/硬件/包装，先走 ComfyUI 工作流（BRIA 抠图 + IC-Light 棚拍重打光 + DetailTransfer 保留高频 Logo/文字像素），输出高保真首帧；\r\n2. **原生音画同步**：用 Google Flow（Gemini Omni 1.2 / Veo 3.1）精准控制镜头焦段（如 100mm Macro / 35mm Anamorphic）、布光与原生 Foley/SFX/旁白同步生成；\r\n3. **极速闭环**：单条 15s 广告平均 2 小时内交付。\r\n\r\n### 透明报价（零风险：先看 480p 水印预览，满意再付）\r\n- **Starter（¥99 / $29 USDC）**：15s 1080p 商业广告（含原生音效/配音），2h 交付\r\n- **Launch Pro（¥199 /",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261581",
+      "id": "v2ex-1261663",
       "source": "V2EX",
-      "category": "其他科技",
-      "title": "写了个轻量的「液态玻璃」UI 组件库 Liquid-Glass-UI",
-      "summary": "写了个轻量的「液态玻璃」UI 组件库 Liquid-Glass-UI\n✨ 轻量级「液态玻璃」UI 组件库，做网页和后台管理系统都能直接用，欢迎体验和 Star 支持\r\n\r\n🌟 主要特点：\r\n🔹 颜值通透高级：纯 CSS 做出来的曲面玻璃质感，放深色、渐变、浅色背景上都很惊艳\r\n🔹 组件超级齐全：内置 35+ 常用组件，像后台常用的表格、分页、弹窗、抽屉、下拉选择、日历、通知提示全都有\r\n🔹 两种用法随便选：既可以直接用最新版 Vue 组件，也可以只复制一段 CSS 贴到普通网页里用\r\n🔹 在线实时调效果：官网自带调参小工具，模糊度、透明度、高光边都能拖动滑块实时预览，调好一键复制代码\r\n🔹 完全免费开源：MIT 协议，个人和商业项目都能放心用\r\n\r\n![image](https://p2.ssl.qhimg.com/t11b673bcd6b7c97d0958d806e7.png)\r\n\r\n![image](https://p1.ssl.qhimg.com/t11b673bcd6a29e36b9779aaa9f.png)\r\n\r\n![image](https://p1.ssl.qhimg.com/t11b673bcd6a64ebe65c585ded9.png)\r\n\r\n📦 GitHub 开源地址：https://github.com/likeyun/liKeYun-Liquid-Glass-UI\r\n🚀 在线预览体验：https://likeyun.github.io/liKeYun-Liquid-Glass-UI/",
+      "category": "科技软件/App 限免",
+      "title": "做了一款免费的收藏管理工具 Stash，统一管理链接、视频和文档",
+      "summary": "做了一款免费的收藏管理工具 Stash，统一管理链接、视频和文档\n最近独立开发了一款产品，叫 **Stash: Bookmark & Link Saver**，目前已经正式上架 Google Play。\r\n\r\n![Stash](http://aicareles.github.io/stash/images/banner.png)\r\n\r\n做它的初衷很简单：\r\n\r\n平时看到有用的网页、视频、文章或者 PDF，总是习惯先收藏起来，但时间久了，收藏的东西越来越多，真正需要的时候却很难找到。\r\n\r\n浏览器书签、社交平台收藏、文件管理器里的 PDF，各种内容分散在不同地方。\r\n\r\n所以我想做一个统一的个人收藏空间，把这些内容集中管理起来。\r\n\r\n**目前 Stash 支持：**\r\n\r\n- 收藏和管理网页链接、视频、PDF 及文档\r\n- AI 自动分类和标签整理\r\n- 搜索和查找收藏内容\r\n- 内置阅读和内容管理\r\n- AI 内容摘要，快速了解收藏资料\r\n\r\n产品演示视频：\r\n\r\nhttps://youtu.be/uGGEZ8PRejQ\r\n\r\n完全免费，没有订阅，也没有付费墙。\r\n\r\n**产品计划：**\r\n\r\n目前优先完善 Android 版本，后续也计划推出 iOS 版本，希望逐步把它做成一个跨平台的个人收藏与知识管理工具。\r\n\r\n**Google Play：**\r\n\r\nhttps://play.google.com/store/apps/details?id=com.aicareles.stash\r\n\r\n这是一个刚刚上线的新项目，功能还会持续完善。\r\n\r\n如果你平时也有收藏大量链接、视频和资料的习惯，欢迎体验，也非常欢迎提出建议和反馈。\r\n\r\n独立开发不容易，希望能认识一些同样喜欢折腾效率工具的朋友。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "liKeYunKeji",
-      "url": "https://www.v2ex.com/t/1261581",
-      "posted_at": "2026-12-02 14:31 Asia/Shanghai",
+      "author": "aicareless",
+      "url": "https://www.v2ex.com/t/1261663",
+      "posted_at": "2026-12-02 17:48 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 1
       },
-      "original_title": "写了个轻量的「液态玻璃」UI 组件库 Liquid-Glass-UI",
-      "original_summary": "写了个轻量的「液态玻璃」UI 组件库 Liquid-Glass-UI\n✨ 轻量级「液态玻璃」UI 组件库，做网页和后台管理系统都能直接用，欢迎体验和 Star 支持\r\n\r\n🌟 主要特点：\r\n🔹 颜值通透高级：纯 CSS 做出来的曲面玻璃质感，放深色、渐变、浅色背景上都很惊艳\r\n🔹 组件超级齐全：内置 35+ 常用组件，像后台常用的表格、分页、弹窗、抽屉、下拉选择、日历、通知提示全都有\r\n🔹 两种用法随便选：既可以直接用最新版 Vue 组件，也可以只复制一段 CSS 贴到普通网页里用\r\n🔹 在线实时调效果：官网自带调参小工具，模糊度、透明度、高光边都能拖动滑块实时预览，调好一键复制代码\r\n🔹 完全免费开源：MIT 协议，个人和商业项目都能放心用\r\n\r\n![image](https://p2.ssl.qhimg.com/t11b673bcd6b7c97d0958d806e7.png)\r\n\r\n![image](https://p1.ssl.qhimg.com/t11b673bcd6a29e36b9779aaa9f.png)\r\n\r\n![image](https://p1.ssl.qhimg.com/t11b673bcd6a64ebe65c585ded9.png)\r\n\r\n📦 GitHub 开源地址：https://github.com/likeyun/liKeYun-Liquid-Glass-UI\r\n🚀 在线预览体验：https://likeyun.github.io/liKeYun-Liquid-Glass-UI/",
+      "original_title": "做了一款免费的收藏管理工具 Stash，统一管理链接、视频和文档",
+      "original_summary": "做了一款免费的收藏管理工具 Stash，统一管理链接、视频和文档\n最近独立开发了一款产品，叫 **Stash: Bookmark & Link Saver**，目前已经正式上架 Google Play。\r\n\r\n![Stash](http://aicareles.github.io/stash/images/banner.png)\r\n\r\n做它的初衷很简单：\r\n\r\n平时看到有用的网页、视频、文章或者 PDF，总是习惯先收藏起来，但时间久了，收藏的东西越来越多，真正需要的时候却很难找到。\r\n\r\n浏览器书签、社交平台收藏、文件管理器里的 PDF，各种内容分散在不同地方。\r\n\r\n所以我想做一个统一的个人收藏空间，把这些内容集中管理起来。\r\n\r\n**目前 Stash 支持：**\r\n\r\n- 收藏和管理网页链接、视频、PDF 及文档\r\n- AI 自动分类和标签整理\r\n- 搜索和查找收藏内容\r\n- 内置阅读和内容管理\r\n- AI 内容摘要，快速了解收藏资料\r\n\r\n产品演示视频：\r\n\r\nhttps://youtu.be/uGGEZ8PRejQ\r\n\r\n完全免费，没有订阅，也没有付费墙。\r\n\r\n**产品计划：**\r\n\r\n目前优先完善 Android 版本，后续也计划推出 iOS 版本，希望逐步把它做成一个跨平台的个人收藏与知识管理工具。\r\n\r\n**Google Play：**\r\n\r\nhttps://play.google.com/store/apps/details?id=com.aicareles.stash\r\n\r\n这是一个刚刚上线的新项目，功能还会持续完善。\r\n\r\n如果你平时也有收藏大量链接、视频和资料的习惯，欢迎体验，也非常欢迎提出建议和反馈。\r\n\r\n独立开发不容易，希望能认识一些同样喜欢折腾效率工具的朋友。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261576",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "大家现在每个月在 AI 工具上大概花了多少钱？",
-      "summary": "大家现在每个月在 AI 工具上大概花了多少钱？\n年底算了下账，感觉现在写代码越来越费钱了，各种订阅加起来每个月都是一笔固定开销。好奇各位老师现在每个月在 AI 或者 API 上大概花多少？是纯白嫖还是买订阅，还是公司给报销啊",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "joexov",
-      "url": "https://www.v2ex.com/t/1261576",
-      "posted_at": "2026-12-02 14:15 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "大家现在每个月在 AI 工具上大概花了多少钱？",
-      "original_summary": "大家现在每个月在 AI 工具上大概花了多少钱？\n年底算了下账，感觉现在写代码越来越费钱了，各种订阅加起来每个月都是一笔固定开销。好奇各位老师现在每个月在 AI 或者 API 上大概花多少？是纯白嫖还是买订阅，还是公司给报销啊",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261575",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "[送码] 500 份 VIP 码免费送，抽 50 个送永久 VIP，一个记录美好生活时刻的 IOS app ，",
-      "summary": "[送码] 500 份 VIP 码免费送，抽 50 个送永久 VIP，一个记录美好生活时刻的 IOS app ，\n大家好，我的新 IOS app 上线了，名字叫 HoMoment，支持全球所有地区下载（不抛弃中国区用户）\r\n\r\n这个 APP 无需注册登录，为了保护大家的隐私，数据完全不经过我们的服务器，也没有任何遥测代码，用户可以选择把内容备份到 iCloud，也可以完全本地保存\r\n\r\n这个 app 支持两种时间线\r\n\r\n影像时间线：可以把照片、视频和 Live Photo 按顺序收好。滑过一张张影像，听见当时的声音，再为那一刻补上一句注解。 每张图片和 Live Photo 都可以备注名字，也可以用默认的\r\n\r\n文字时间线：写下今天最想记住的核心句，再慢慢展开正文。来不及打字时，录下原声，也可以在支持的设备上本机转写。\r\n\r\n这两种 timeline 都支持分享给自己的好朋友，让朋友一起评论，也是不经过我们服务器的方式实现的，每个时间线最多能分享给 9 个好友\r\n\r\n还支持记录自己每天的心情\r\n\r\n放几张 app 截图，看看大家喜不喜欢，支持 5 个颜色主题，下面的截图是默认主题\r\n\r\n![](https://homoment.com/screenshots/zh/home-768.webp)\r\n\r\n![](https://homoment.com/screenshots/zh/timelines-768.webp)\r\n\r\n苹果后台一次能创建 500 个兑换码，所以这次免费送 500 个月度会员（持续 1 个月，用完了还想用的可以发邮件给我），大家留下自己的邮箱，我看到会挨个发送邮件给你们，然后抽 50 个送永久 VIP，希望大家用了有意见和想法能反馈给我，APP 内”我的“ 页面有反馈入口，也有兑换入口",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "onebitbank",
-      "url": "https://www.v2ex.com/t/1261575",
-      "posted_at": "2026-12-02 14:12 Asia/Shanghai",
-      "engagement": {
-        "replies": 18
-      },
-      "original_title": "[送码] 500 份 VIP 码免费送，抽 50 个送永久 VIP，一个记录美好生活时刻的 IOS app ，",
-      "original_summary": "[送码] 500 份 VIP 码免费送，抽 50 个送永久 VIP，一个记录美好生活时刻的 IOS app ，\n大家好，我的新 IOS app 上线了，名字叫 HoMoment，支持全球所有地区下载（不抛弃中国区用户）\r\n\r\n这个 APP 无需注册登录，为了保护大家的隐私，数据完全不经过我们的服务器，也没有任何遥测代码，用户可以选择把内容备份到 iCloud，也可以完全本地保存\r\n\r\n这个 app 支持两种时间线\r\n\r\n影像时间线：可以把照片、视频和 Live Photo 按顺序收好。滑过一张张影像，听见当时的声音，再为那一刻补上一句注解。 每张图片和 Live Photo 都可以备注名字，也可以用默认的\r\n\r\n文字时间线：写下今天最想记住的核心句，再慢慢展开正文。来不及打字时，录下原声，也可以在支持的设备上本机转写。\r\n\r\n这两种 timeline 都支持分享给自己的好朋友，让朋友一起评论，也是不经过我们服务器的方式实现的，每个时间线最多能分享给 9 个好友\r\n\r\n还支持记录自己每天的心情\r\n\r\n放几张 app 截图，看看大家喜不喜欢，支持 5 个颜色主题，下面的截图是默认主题\r\n\r\n![](https://homoment.com/screenshots/zh/home-768.webp)\r\n\r\n![](https://homoment.com/screenshots/zh/timelines-768.webp)\r\n\r\n苹果后台一次能创建 500 个兑换码，所以这次免费送 500 个月度会员（持续 1 个月，用完了还想用的可以发邮件给我），大家留下自己的邮箱，我看到会挨个发送邮件给你们，然后抽 50 个送永久 VIP，希望大家用了有意见和想法能反馈给我，APP 内”我的“ 页面有反馈入口，也有兑换入口",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261571",
-      "source": "V2EX",
-      "category": "AI 开发工具与编程助手",
-      "title": "震惊🤯！这可能是一直在找的远程桌面软件：Pinnace —— 专为触控重塑的远程桌面",
-      "summary": "震惊🤯！这可能是一直在找的远程桌面软件：Pinnace —— 专为触控重塑的远程桌面\n[![](https://i.v2ex.co/mS7H42qA.png)](https://pinnace.app)\r\n# 这是什么？\r\nPinnace 是一套独立协议的远程桌面解决方案，为 iPhone Duo、iPhone 及 iPad 每种形态精心设计，为你带来不一样的操作体验。\r\n\r\n不仅操作体验优秀，也支持高码率以 HDR 的形式展示屏幕内容。\r\n\r\n>在 iPhone Duo 的外屏上，你可以轻松切换应用，并获得舒适的操作体验。\r\n![](https://i.v2ex.co/YMiw2wn7.jpeg)\r\n\r\n\r\n>在大屏模式下，你可以获得“台前调度”般的使用体验。\r\n![](https://i.v2ex.co/TYB4FljM.jpeg)\r\n\r\n# 快速看看\r\nhttps://x.com/aCapyLuLu/status/2127988865755664667/video/1\r\n\r\n我们还为 iPhone Duo 用户添加了独家功能，当应用请求摄像头且使用内屏时，外屏上将可以显示一些内容来提醒他人可能被摄像。\r\n\r\n显示内容可以自定义，也支持在特定角度时不调用摄像头但依然显示此提示。\r\n\r\n# 关于远程\r\nPinnace 支持 Tailscale、Surge ponte 等组网方式来直接连接使用，我们还加入了 Cloudflare Realtime 的支持。\r\n\r\n> 在蜂窝网络下通过 Cloudflare 沟通打洞\r\n![](https://i.v2ex.co/29D0HM3R.png)\r\n\r\n在部分网络环境下，实在无法 P2P 的情况，会自动利用 Cloudflare TURN 服务，免费版账户每个月提供 1TB 流量。\r\n\r\n# 开始使用\r\n\r\n直接访问 [Pinnac",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "outtime",
-      "url": "https://www.v2ex.com/t/1261571",
-      "posted_at": "2026-12-02 14:07 Asia/Shanghai",
-      "engagement": {
-        "replies": 8
-      },
-      "original_title": "震惊🤯！这可能是一直在找的远程桌面软件：Pinnace —— 专为触控重塑的远程桌面",
-      "original_summary": "震惊🤯！这可能是一直在找的远程桌面软件：Pinnace —— 专为触控重塑的远程桌面\n[![](https://i.v2ex.co/mS7H42qA.png)](https://pinnace.app)\r\n# 这是什么？\r\nPinnace 是一套独立协议的远程桌面解决方案，为 iPhone Duo、iPhone 及 iPad 每种形态精心设计，为你带来不一样的操作体验。\r\n\r\n不仅操作体验优秀，也支持高码率以 HDR 的形式展示屏幕内容。\r\n\r\n>在 iPhone Duo 的外屏上，你可以轻松切换应用，并获得舒适的操作体验。\r\n![](https://i.v2ex.co/YMiw2wn7.jpeg)\r\n\r\n\r\n>在大屏模式下，你可以获得“台前调度”般的使用体验。\r\n![](https://i.v2ex.co/TYB4FljM.jpeg)\r\n\r\n# 快速看看\r\nhttps://x.com/aCapyLuLu/status/2127988865755664667/video/1\r\n\r\n我们还为 iPhone Duo 用户添加了独家功能，当应用请求摄像头且使用内屏时，外屏上将可以显示一些内容来提醒他人可能被摄像。\r\n\r\n显示内容可以自定义，也支持在特定角度时不调用摄像头但依然显示此提示。\r\n\r\n# 关于远程\r\nPinnace 支持 Tailscale、Surge ponte 等组网方式来直接连接使用，我们还加入了 Cloudflare Realtime 的支持。\r\n\r\n> 在蜂窝网络下通过 Cloudflare 沟通打洞\r\n![](https://i.v2ex.co/29D0HM3R.png)\r\n\r\n在部分网络环境下，实在无法 P2P 的情况，会自动利用 Cloudflare TURN 服务，免费版账户每个月提供 1TB 流量。\r\n\r\n# 开始使用\r\n\r\n直接访问 [Pinnac",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1261567",
+      "id": "v2ex-1261661",
       "source": "V2EX",
       "category": "云服务/GPU/开发者资源",
-      "title": "做了个纯前端小工具：在线圣诞倒数日历，让朋友把惊喜藏进 24 扇门里",
-      "summary": "做了个纯前端小工具：在线圣诞倒数日历，让朋友把惊喜藏进 24 扇门里\n最近把去年圣诞节和朋友之间的一个小玩法做成了一个可以直接用的小工具，名字叫 Advent With Friends：一个免费的在线圣诞倒数日历（Advent Calendar），24 或 25 扇拱形木门，每天开一扇。\r\n\r\n链接：https://advent-with-friends.us/\r\n\r\n它解决的问题是：实体倒数日历只能自己买、自己开，而节日里真正有意思的部分其实是「别人给你藏东西」。所以这里的流程反过来：\r\n\r\n1. 你输入自己的名字（不用注册、不用邮箱、不用装 App），选一个冬季背景（星夜联排小屋 / 松林小木屋 / 姜饼村 / 北境极光），并决定最后一扇门开在 12 月 24 日还是 25 日。\r\n2. 复制你的 #fill= 邀请链接发给朋友。朋友打开后会看到哪些门已经被占、哪些还是虚线空门，自己挑一扇，从 8 种门板样式里选一个（深红木、松木、象牙木、姜饼、宝石绒、午夜绒、冬霜、金星），在横线信纸上写一段话，还可以附一首歌的链接、一个谜语（带隐藏答案），或者一张手写风格的兑换券（比如「一杯咖啡 + 一个可颂」）。\r\n3. 朋友封好门后，会拿到一个私密的 #drop= 链接回传给你。你点一下或者粘贴进去，这扇门就带着他选的样式锁到你的日历上，但内容在当天之前不会解密显示。到了 12 月对应的那天，点开那扇门，木板会以 3D 的方式向内转开，露出里面的卡片。\r\n\r\n几个我自己比较在意的点：\r\n\r\n- 纯静态、无后端。日历数据、封好的门、整张卡片的分享状态，全部压缩在 URL 的 hash（#fill= / #drop= / #c=）里，同时存在浏览器 localStorage。所以「没有上传到服务器」这句话在这里是字面意思，不是文案。\r\n- Gift Mode：如果你想自己一个人把 2",
+      "title": "圣诞快到了，做了个免登录的在线圣诞盲盒，可以发给朋友一起塞祝福",
+      "summary": "圣诞快到了，做了个免登录的在线圣诞盲盒，可以发给朋友一起塞祝福\n圣诞快到了，最近做了个应景的小网站 **Doors of Christmas**，欢迎大家体验和拍砖：\r\n\r\n链接：[doorsofchristmas.com](https://doorsofchristmas.com)\r\n\r\n**怎么玩？**\r\n类似国外的圣诞倒数日历（Advent Calendar），但做成了一个**让朋友一起填的在线祝福盲盒**，免注册、也不用下 App：\r\n1. 选一个礼盒样式（红 / 绿 / 星空），填名字和管理员密码，生成一个带 12 个小格子的专属礼盒链接（也可以保存成 Story 分享图或口令）。\r\n2. 把链接发给朋友、家人、对象或者远程同事，大家挑一个空格子，塞进一句祝福或今年的回忆，配个圣诞小挂件和包装纸。\r\n3. 只有礼盒主人能拆开格子看里面的内容（随时按任意顺序拆），其他人只能看到哪些格子已经被填了。\r\n\r\n**做的时候顺手考虑的一些细节：**\r\n- **零门槛免登录**：浏览器本地记录进度，换设备可以用「口令 + 管理员密码」找回管理权限。\r\n- **隐私与防垃圾**：分享出去的礼盒默认 `noindex` 不被搜索引擎收录；留言禁止发外链，也加了举报自动隐藏。\r\n- **基础功能全免费**：创建、分享、留言和经典包装纸都免费；另外顺手接了 PayPal 做了个轻量的 Candy 糖果系统，用来换高级包装纸（算是一次完整的海外微支付跑通）。\r\n\r\n**技术栈（给同样折腾全栈的 V 友参考）：**\r\n- 前端 & 框架：`React 19` + `Vite 8` + `vinext`（尝鲜试了下 Cloudflare 生态的 vinext，跑起来很顺滑）\r\n- 后端 & 存储：`Cloudflare Workers` + `Cloudflare D1`\r\n- 支付：`P",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "ElioXu",
-      "url": "https://www.v2ex.com/t/1261567",
-      "posted_at": "2026-12-02 14:03 Asia/Shanghai",
+      "author": "yarkyaonj",
+      "url": "https://www.v2ex.com/t/1261661",
+      "posted_at": "2026-12-02 17:41 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "做了个纯前端小工具：在线圣诞倒数日历，让朋友把惊喜藏进 24 扇门里",
-      "original_summary": "做了个纯前端小工具：在线圣诞倒数日历，让朋友把惊喜藏进 24 扇门里\n最近把去年圣诞节和朋友之间的一个小玩法做成了一个可以直接用的小工具，名字叫 Advent With Friends：一个免费的在线圣诞倒数日历（Advent Calendar），24 或 25 扇拱形木门，每天开一扇。\r\n\r\n链接：https://advent-with-friends.us/\r\n\r\n它解决的问题是：实体倒数日历只能自己买、自己开，而节日里真正有意思的部分其实是「别人给你藏东西」。所以这里的流程反过来：\r\n\r\n1. 你输入自己的名字（不用注册、不用邮箱、不用装 App），选一个冬季背景（星夜联排小屋 / 松林小木屋 / 姜饼村 / 北境极光），并决定最后一扇门开在 12 月 24 日还是 25 日。\r\n2. 复制你的 #fill= 邀请链接发给朋友。朋友打开后会看到哪些门已经被占、哪些还是虚线空门，自己挑一扇，从 8 种门板样式里选一个（深红木、松木、象牙木、姜饼、宝石绒、午夜绒、冬霜、金星），在横线信纸上写一段话，还可以附一首歌的链接、一个谜语（带隐藏答案），或者一张手写风格的兑换券（比如「一杯咖啡 + 一个可颂」）。\r\n3. 朋友封好门后，会拿到一个私密的 #drop= 链接回传给你。你点一下或者粘贴进去，这扇门就带着他选的样式锁到你的日历上，但内容在当天之前不会解密显示。到了 12 月对应的那天，点开那扇门，木板会以 3D 的方式向内转开，露出里面的卡片。\r\n\r\n几个我自己比较在意的点：\r\n\r\n- 纯静态、无后端。日历数据、封好的门、整张卡片的分享状态，全部压缩在 URL 的 hash（#fill= / #drop= / #c=）里，同时存在浏览器 localStorage。所以「没有上传到服务器」这句话在这里是字面意思，不是文案。\r\n- Gift Mode：如果你想自己一个人把 2",
+      "original_title": "圣诞快到了，做了个免登录的在线圣诞盲盒，可以发给朋友一起塞祝福",
+      "original_summary": "圣诞快到了，做了个免登录的在线圣诞盲盒，可以发给朋友一起塞祝福\n圣诞快到了，最近做了个应景的小网站 **Doors of Christmas**，欢迎大家体验和拍砖：\r\n\r\n链接：[doorsofchristmas.com](https://doorsofchristmas.com)\r\n\r\n**怎么玩？**\r\n类似国外的圣诞倒数日历（Advent Calendar），但做成了一个**让朋友一起填的在线祝福盲盒**，免注册、也不用下 App：\r\n1. 选一个礼盒样式（红 / 绿 / 星空），填名字和管理员密码，生成一个带 12 个小格子的专属礼盒链接（也可以保存成 Story 分享图或口令）。\r\n2. 把链接发给朋友、家人、对象或者远程同事，大家挑一个空格子，塞进一句祝福或今年的回忆，配个圣诞小挂件和包装纸。\r\n3. 只有礼盒主人能拆开格子看里面的内容（随时按任意顺序拆），其他人只能看到哪些格子已经被填了。\r\n\r\n**做的时候顺手考虑的一些细节：**\r\n- **零门槛免登录**：浏览器本地记录进度，换设备可以用「口令 + 管理员密码」找回管理权限。\r\n- **隐私与防垃圾**：分享出去的礼盒默认 `noindex` 不被搜索引擎收录；留言禁止发外链，也加了举报自动隐藏。\r\n- **基础功能全免费**：创建、分享、留言和经典包装纸都免费；另外顺手接了 PayPal 做了个轻量的 Candy 糖果系统，用来换高级包装纸（算是一次完整的海外微支付跑通）。\r\n\r\n**技术栈（给同样折腾全栈的 V 友参考）：**\r\n- 前端 & 框架：`React 19` + `Vite 8` + `vinext`（尝鲜试了下 Cloudflare 生态的 vinext，跑起来很顺滑）\r\n- 后端 & 存储：`Cloudflare Workers` + `Cloudflare D1`\r\n- 支付：`P",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261565",
+      "id": "v2ex-1261658",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "Google flow music 的额度不要浪费了",
-      "summary": "Google flow music 的额度不要浪费了\nGoogle AI ultra 送的一堆周边，不要浪费了。 flow music 据哈基米自己计算一个月能生成 6000 首歌。我拿来生成各种风格的纯音乐，然后搞了一个听白噪音和纯音乐的专注网站，同时白嫖 R2 的免费出口流量。YouTube 频道和 App 也同步一起搞上了。\r\n\r\n[https://sonohush.com/](https://sonohush.com/)  左滑不喜欢，右滑喜欢。哈基米说基本上划 10 次以上就能固定住这次专注喜欢的曲风。\r\n\r\n还有 https://flow.google.com/ 视频和图片额度，图片不消耗积分，视频才消耗。怎么才能用完，太愁人了。",
+      "category": "科技软件/App 限免",
+      "title": "做了一款用 ColorChecker 校准的 iPhone 复古 CCD 相机 Pocket CCD（纯本地、无账号、支持买断）",
+      "summary": "做了一款用 ColorChecker 校准的 iPhone 复古 CCD 相机 Pocket CCD（纯本地、无账号、支持买断）\n大家好，最近独立开发并上架了一款 iPhone 复古 CCD / 胶片相机 App：**Pocket CCD**，刚更新到 1.1 版本，发来和大家交流一下。\r\n\r\n- **App Store**：https://apps.apple.com/app/id6834433326 （目前上架美区、港区、台区、日区等外区）\r\n- **官网与样张对比**：https://pocketccd.doublenine.work/\r\n\r\n### 为什么要做这个\r\n用过市面上几款热门 CCD / 胶片相机 App，主要有两个痛点：\r\n1. 很多产品其实是先让 iPhone 拍出高度 HDR 化的照片，再在后期硬叠一层 LUT 滤镜；一到**晚上开直闪拍人像**，高光直接死白，肤色不是偏绿就是发橘。\r\n2. 动辄 ¥200–¥500/年的订阅制，还得注册账号。\r\n\r\n所以干脆自己用 Swift + Core Image 撸了一条纯端侧成像管线，重点把**千禧年卡片机直闪的质感**和**色彩一致性**做扎实。\r\n\r\n### 几个技术与功能点\r\n- **18 台独立性格机身**：涵盖 CCD、中画幅、胶片、电影、拍立得（A7、A8 派对直闪、C1、N2、F1 Classic Neg 等），全部基于 ColorChecker 色卡做过实测校准和 8 场景回归基准。\r\n- **取景即所见**：24fps 实时取景预览和最终成片共用同一套 Core Image 管线；在感知空间做亮度对比、高光沿线性色相做色度压缩，并针对直闪人像做了人脸肤色走廊保护，避免偏绿/偏紫。\r\n- **保留原图无损重洗**：拍完后本地保留原图，随时可以用任意一台机身重新“冲洗”。\r\n- **24 张",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dnbllglbdbbllgtm",
-      "url": "https://www.v2ex.com/t/1261565",
-      "posted_at": "2026-12-02 14:01 Asia/Shanghai",
+      "author": "jiangadam",
+      "url": "https://www.v2ex.com/t/1261658",
+      "posted_at": "2026-12-02 17:26 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 1
       },
-      "original_title": "Google flow music 的额度不要浪费了",
-      "original_summary": "Google flow music 的额度不要浪费了\nGoogle AI ultra 送的一堆周边，不要浪费了。 flow music 据哈基米自己计算一个月能生成 6000 首歌。我拿来生成各种风格的纯音乐，然后搞了一个听白噪音和纯音乐的专注网站，同时白嫖 R2 的免费出口流量。YouTube 频道和 App 也同步一起搞上了。\r\n\r\n[https://sonohush.com/](https://sonohush.com/)  左滑不喜欢，右滑喜欢。哈基米说基本上划 10 次以上就能固定住这次专注喜欢的曲风。\r\n\r\n还有 https://flow.google.com/ 视频和图片额度，图片不消耗积分，视频才消耗。怎么才能用完，太愁人了。",
+      "original_title": "做了一款用 ColorChecker 校准的 iPhone 复古 CCD 相机 Pocket CCD（纯本地、无账号、支持买断）",
+      "original_summary": "做了一款用 ColorChecker 校准的 iPhone 复古 CCD 相机 Pocket CCD（纯本地、无账号、支持买断）\n大家好，最近独立开发并上架了一款 iPhone 复古 CCD / 胶片相机 App：**Pocket CCD**，刚更新到 1.1 版本，发来和大家交流一下。\r\n\r\n- **App Store**：https://apps.apple.com/app/id6834433326 （目前上架美区、港区、台区、日区等外区）\r\n- **官网与样张对比**：https://pocketccd.doublenine.work/\r\n\r\n### 为什么要做这个\r\n用过市面上几款热门 CCD / 胶片相机 App，主要有两个痛点：\r\n1. 很多产品其实是先让 iPhone 拍出高度 HDR 化的照片，再在后期硬叠一层 LUT 滤镜；一到**晚上开直闪拍人像**，高光直接死白，肤色不是偏绿就是发橘。\r\n2. 动辄 ¥200–¥500/年的订阅制，还得注册账号。\r\n\r\n所以干脆自己用 Swift + Core Image 撸了一条纯端侧成像管线，重点把**千禧年卡片机直闪的质感**和**色彩一致性**做扎实。\r\n\r\n### 几个技术与功能点\r\n- **18 台独立性格机身**：涵盖 CCD、中画幅、胶片、电影、拍立得（A7、A8 派对直闪、C1、N2、F1 Classic Neg 等），全部基于 ColorChecker 色卡做过实测校准和 8 场景回归基准。\r\n- **取景即所见**：24fps 实时取景预览和最终成片共用同一套 Core Image 管线；在感知空间做亮度对比、高光沿线性色相做色度压缩，并针对直闪人像做了人脸肤色走廊保护，避免偏绿/偏紫。\r\n- **保留原图无损重洗**：拍完后本地保留原图，随时可以用任意一台机身重新“冲洗”。\r\n- **24 张",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1261562",
+      "id": "v2ex-1261653",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "做了一个免注册即可试用的在线 AI 去背与自然语言修图工具 iLoveAIImg",
-      "summary": "做了一个免注册即可试用的在线 AI 去背与自然语言修图工具 iLoveAIImg\n最近在做一套面向多语言创作者和电商卖家的在线图片处理工具 **iLoveAIImg**，核心想解决两个日常痛点：不用一上来就被登录墙拦住，也不用对着空白输入框盲猜复杂的提示词。\r\n\r\n### 主要功能\r\n- **免费 AI 去背（支持繁中等 10 种语言）**：上传人像或商品图，直接在浏览器内完成主体抠图，提供透明棋盘格边缘预览并导出透明 PNG，免登录即可先用试用额度实测效果：https://iloveaiimg.com/zh-TW/free-remove-background\r\n- **自然语言修图与效果配方**：可以从已有的视觉效果示例出发，直接复用配方提示词生成图片，或上传已有照片用自然语言描述想修改的背景、色调和细节。\r\n\r\n欢迎大家直接打开首页体验并提建议：https://iloveaiimg.com/",
+      "category": "其他科技",
+      "title": "做了个支持长视频分镜拆解的「反推提示词」工具",
+      "summary": "做了个支持长视频分镜拆解的「反推提示词」工具\n大家好，最近给自己的免费提示词分享站 AhaPrompt 增加了反推提示词功能，包括图片反推提示词和视频反推提示词，以后这个站就专注做提示词相关的能力了，希望可以得到大家关注。\r\n\r\n目前反推功能的做法是分两阶段处理：\r\n\r\n- Stage A（视觉/视频结构化提取）：先不绑定具体模型，把画面或视频里的主体、构图、光影、材质、画面文字、以及视频的时间轴分镜（Storyboard）、运镜、音效/对白拆成结构化数据。视频最长支持到 15 分钟。\r\n- Stage B（按目标模型官方规范重写）：根据你选的目标模型，把结构化场景翻译成对应模型偏好的语法格式。目前适配了：\r\n\t- 视频：Seedance 2.5（带时间轴）、Kling 4.0（动作轨迹 + 负向提示词）、MiniMax H3（[Push in] 等内联运镜指令）\r\n\t- 图片：GPT Image 2.6、Nano Banana 2.1、Seedream 5.5、Midjourney（自动带 --ar、--no 和建议参数）\r\n\r\n一次分析，免费切换格式：分析完一次后，可以在不同目标模型之间免费转换格式（单次生成支持最多 5 次免费转换），也可以切换忠实 / 戏剧化 / 极简三种语气。\r\n\r\n![image-to-prompt](https://private-user-images.githubusercontent.com/35557951/726307677-275ace35-b732-4431-bde5-e59434f8f8f8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImt",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "chaoziCoder",
-      "url": "https://www.v2ex.com/t/1261562",
-      "posted_at": "2026-12-02 13:55 Asia/Shanghai",
+      "author": "doudoujiejie",
+      "url": "https://www.v2ex.com/t/1261653",
+      "posted_at": "2026-12-02 17:18 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "做了一个免注册即可试用的在线 AI 去背与自然语言修图工具 iLoveAIImg",
-      "original_summary": "做了一个免注册即可试用的在线 AI 去背与自然语言修图工具 iLoveAIImg\n最近在做一套面向多语言创作者和电商卖家的在线图片处理工具 **iLoveAIImg**，核心想解决两个日常痛点：不用一上来就被登录墙拦住，也不用对着空白输入框盲猜复杂的提示词。\r\n\r\n### 主要功能\r\n- **免费 AI 去背（支持繁中等 10 种语言）**：上传人像或商品图，直接在浏览器内完成主体抠图，提供透明棋盘格边缘预览并导出透明 PNG，免登录即可先用试用额度实测效果：https://iloveaiimg.com/zh-TW/free-remove-background\r\n- **自然语言修图与效果配方**：可以从已有的视觉效果示例出发，直接复用配方提示词生成图片，或上传已有照片用自然语言描述想修改的背景、色调和细节。\r\n\r\n欢迎大家直接打开首页体验并提建议：https://iloveaiimg.com/",
+      "original_title": "做了个支持长视频分镜拆解的「反推提示词」工具",
+      "original_summary": "做了个支持长视频分镜拆解的「反推提示词」工具\n大家好，最近给自己的免费提示词分享站 AhaPrompt 增加了反推提示词功能，包括图片反推提示词和视频反推提示词，以后这个站就专注做提示词相关的能力了，希望可以得到大家关注。\r\n\r\n目前反推功能的做法是分两阶段处理：\r\n\r\n- Stage A（视觉/视频结构化提取）：先不绑定具体模型，把画面或视频里的主体、构图、光影、材质、画面文字、以及视频的时间轴分镜（Storyboard）、运镜、音效/对白拆成结构化数据。视频最长支持到 15 分钟。\r\n- Stage B（按目标模型官方规范重写）：根据你选的目标模型，把结构化场景翻译成对应模型偏好的语法格式。目前适配了：\r\n\t- 视频：Seedance 2.5（带时间轴）、Kling 4.0（动作轨迹 + 负向提示词）、MiniMax H3（[Push in] 等内联运镜指令）\r\n\t- 图片：GPT Image 2.6、Nano Banana 2.1、Seedream 5.5、Midjourney（自动带 --ar、--no 和建议参数）\r\n\r\n一次分析，免费切换格式：分析完一次后，可以在不同目标模型之间免费转换格式（单次生成支持最多 5 次免费转换），也可以切换忠实 / 戏剧化 / 极简三种语气。\r\n\r\n![image-to-prompt](https://private-user-images.githubusercontent.com/35557951/726307677-275ace35-b732-4431-bde5-e59434f8f8f8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImt",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1261640",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "做了个开源 Mac 截图工具，几张参考图可以挂在屏幕顶上",
+      "summary": "做了个开源 Mac 截图工具，几张参考图可以挂在屏幕顶上\n[自用草稿：发布前换成自己的表述，可补一段实际使用场景。]\r\n\r\n做界面时，经常要同时对照两三张图：一个旧版页面、一张配色参考，还有一张要照着改的截图。都贴在桌面上容易挡住手头的窗口，挨个切回去看也麻烦。我给 Pinstill 做了个「晾绳」：框选后点「晾图」，图片就并排放到主屏菜单栏下方。可以拖动换顺序，用完一键收起来，下次启动还在。只想看一张就用普通贴图。\r\n\r\n![几张参考图挂在主屏顶部（演示）](https://pinstill.echovic.com/assets/pinstill/clothesline-mock.png)\r\n\r\nPinstill 本身就是个 Mac 截图工具。按 ⌘⇧1 框选，标两笔，复制或者贴在桌面上。截英文弹窗也可以直接翻译：先在 Mac 上取字，用云端模型时只把识别出来的文字发过去，不上传截图。平时只截图、标注、贴图的话，不用配模型。\r\n\r\n目前是 v0.4.2，免费开源，macOS 13 起，Apple 芯片和 Intel 都能用。下载：https://pinstill.echovic.com/ ｜ 源码：https://github.com/echoVic/Pinstill\r\n\r\n想问下平时用贴图的人：要同时对照好几张时，你会把它们固定挂在屏幕顶上，还是更习惯哪里有空就贴哪里？",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "echoVic",
+      "url": "https://www.v2ex.com/t/1261640",
+      "posted_at": "2026-12-02 16:53 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个开源 Mac 截图工具，几张参考图可以挂在屏幕顶上",
+      "original_summary": "做了个开源 Mac 截图工具，几张参考图可以挂在屏幕顶上\n[自用草稿：发布前换成自己的表述，可补一段实际使用场景。]\r\n\r\n做界面时，经常要同时对照两三张图：一个旧版页面、一张配色参考，还有一张要照着改的截图。都贴在桌面上容易挡住手头的窗口，挨个切回去看也麻烦。我给 Pinstill 做了个「晾绳」：框选后点「晾图」，图片就并排放到主屏菜单栏下方。可以拖动换顺序，用完一键收起来，下次启动还在。只想看一张就用普通贴图。\r\n\r\n![几张参考图挂在主屏顶部（演示）](https://pinstill.echovic.com/assets/pinstill/clothesline-mock.png)\r\n\r\nPinstill 本身就是个 Mac 截图工具。按 ⌘⇧1 框选，标两笔，复制或者贴在桌面上。截英文弹窗也可以直接翻译：先在 Mac 上取字，用云端模型时只把识别出来的文字发过去，不上传截图。平时只截图、标注、贴图的话，不用配模型。\r\n\r\n目前是 v0.4.2，免费开源，macOS 13 起，Apple 芯片和 Intel 都能用。下载：https://pinstill.echovic.com/ ｜ 源码：https://github.com/echoVic/Pinstill\r\n\r\n想问下平时用贴图的人：要同时对照好几张时，你会把它们固定挂在屏幕顶上，还是更习惯哪里有空就贴哪里？",
       "translated_by": "free-translate"
     },
     {
@@ -709,7 +691,7 @@
       "url": "https://www.v2ex.com/t/1261381",
       "posted_at": "2026-12-01 21:38 Asia/Shanghai",
       "engagement": {
-        "replies": 129
+        "replies": 146
       },
       "original_title": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
       "original_summary": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码\n大家好，我是 AuraPlayer 的作者。\r\n\r\n家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\r\n\r\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\r\n\r\n---\r\n\r\n**🎬 刮削是我下力气最多的地方**\r\n\r\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\r\n\r\n**▶️ 播放上该有的都有**\r\n\r\nMKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。\r\n\r\n**🗄 连接 NAS 不折腾**\r\n\r\nSMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。\r\n\r\n**🎵 还做了个音乐库**\r\n\r\nFLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。\r\n\r\n---\r\n\r\n**💰 价格**\r\n\r\n- **终身 98**，一次买断\r\n- **年付 68**，首年 48（到 12 月 30 号）\r\n- **月付 12**，有 7 天免费试用\r\n\r\n哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。\r\n\r\n-",
@@ -727,29 +709,104 @@
       "url": "https://www.v2ex.com/t/1261517",
       "posted_at": "2026-12-02 11:20 Asia/Shanghai",
       "engagement": {
-        "replies": 44
+        "replies": 82
       },
       "original_title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点",
       "original_summary": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点\n## 前言\r\n\r\n支持的平台：macOS、Windows、Android / Android TV\r\n\r\n支持的媒体源：Emby、Jellyfin、Plex、WebDAV、SMB、NFS、FTP\r\n\r\nVidzer 发布后一直在根据用户的反馈进行功能开发和 bug 修复，其中大部分是 v 友提出的，非常感谢！v1.2.2 对比 v1.2.0 新增了如下功能：\r\n\r\n- 支持杜比视界和 HDR，解决画面发紫、发灰问题。\r\n\r\n- 网络代理：应用设置中添加 系统代理、自定义代理、关闭代理 选项，支持为服务器和文件源单独设置代理。\r\n- 免费版媒体服务器数量上限由 1 个提升至 3 个。\r\n- Android TV 支持（第一个版本，遇到 bug 还请见谅，可以提 issue 和反馈）。\r\n- 服务器和文件管理页新增网格卡片，显示媒体数量、上次播放时间和在线状态。\r\n- 电视剧列表支持按「最新一集加入日期」排序。\r\n- 播放设置新增「开始播放时自动全屏」选项，默认关闭。\r\n- Windows 发布包新增免安装 ZIP，解压后可直接运行。\r\n- 服务器管理：新增备注管理和自定义图标。\r\n- 学习模式新增「显示译文」开关，关闭后字幕只显示英文原文。\r\n- 优化第三方 Emby 服务器兼容性。\r\n- 支持视频版本切换及跨服务器搜索其他版本。\r\n- 支持从「继续观看」中移除记录。\r\n\r\n## 链接\r\n\r\n**支持：**\r\n\r\n[官网](https://vidzer.app/zh) [Github](https://github.com/vidzer-app/vidzer-releases) [讨论群](https://t.me/+71lcg5GEq0w5MDhh)",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-mdrizwanulhaque-freellmapi",
+      "id": "ghdeal-arsh624-llm4jobs-v2",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "MdRizwanulHaque/freellmapi",
-      "summary": "MdRizwanulHaque/freellmapi 免费的 LLM API。每月 100 亿个代币。$0。102 家提供商的 1,638 个模型，背后是一个与 OpenAI 兼容的密钥。每月 101 亿个免费 Token，在一个实时目录中跟踪。",
+      "title": "llm4jobs-v2：在 GitHub Actions 上免费运行的岗位雷达",
+      "summary": "从 49 家公司招聘接口抓取应届岗位，按资历和地点筛选，每天邮件推送摘要。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "MdRizwanulHaque",
-      "url": "https://github.com/MdRizwanulHaque/freellmapi",
-      "posted_at": "2026-12-02 15:24 Asia/Shanghai",
+      "author": "Arsh624",
+      "url": "https://github.com/Arsh624/llm4jobs-v2",
+      "posted_at": "2026-11-13 00:31 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "MdRizwanulHaque/freellmapi",
-      "original_summary": "MdRizwanulHaque/freellmapi The free LLM API. 10 billion tokens a month. $0. 1,638 models across 102 providers, behind one OpenAI-compatible key. 10.1 billion free tokens per month, tracked in one live catalog.",
-      "translated_by": "free-translate"
+      "original_title": "Arsh624/llm4jobs-v2",
+      "original_summary": "Arsh624/llm4jobs-v2 Job radar: pulls new-grad roles from 49 company job-board APIs, filters by seniority and location, and emails a daily digest. Runs free on GitHub Actions",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
+      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "zzhhub6",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "posted_at": "2026-11-27 08:53 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "zzhhub6/awesome-verified-free-ai",
+      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
+      "translated_by": "model"
+    },
+    {
+      "id": "disc-zingerlittlebee-heeler",
+      "source": "GitHub 自动发现",
+      "author": "ZingerLittleBee",
+      "url": "https://github.com/ZingerLittleBee/Heeler",
+      "posted_at": "2026-12-02 19:00 Asia/Shanghai",
+      "engagement": {
+        "stars": 961
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：ZingerLittleBee/Heeler",
+      "summary": "适用于 Claude Code、Codex 和其他编码代理的 iPhone 和 iPad 代理控制台，可在您自己的机器上通过 SSH 使用。可与 Herdr TUI、Herdr 桌面（Herdr Core）、Tmux 和 Rex 配合使用。免费且开源。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "ZingerLittleBee/Heeler",
+      "original_summary": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-02 19:05 Asia/Shanghai"
+    },
+    {
+      "id": "disc-aaronstanley78-ffmpeg-forge-desktop",
+      "source": "GitHub 自动发现",
+      "author": "Aaronstanley78",
+      "url": "https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop",
+      "posted_at": "2026-11-29 17:49 Asia/Shanghai",
+      "engagement": {
+        "stars": 152
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：Aaronstanley78/FFmpeg-Forge-Desktop",
+      "summary": "由 FFmpeg 提供支持的免费 Windows 视频、音频和图像转换器，具备 AI 升频、降噪和 GPU 加速功能。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Aaronstanley78/FFmpeg-Forge-Desktop",
+      "original_summary": "Free Windows video, audio and image converter powered by FFmpeg, with AI upscaling, denoising and GPU acceleration.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-02 19:05 Asia/Shanghai"
+    },
+    {
+      "id": "disc-liumowan-free-api",
+      "source": "GitHub 自动发现",
+      "author": "liumowan",
+      "url": "https://github.com/liumowan/Free-API",
+      "posted_at": "2026-11-27 20:25 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：liumowan/Free-API",
+      "summary": "免费 AI 大模型 API 中转站合集 · 注册送额度 · 每日签到续命 · Claude Code / Codex 白嫖指南",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "liumowan/Free-API",
+      "original_summary": "免费 AI 大模型 API 中转站合集 · 注册送额度 · 每日签到续命 · Claude Code / Codex 白嫖指南",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-02 19:05 Asia/Shanghai"
     },
     {
       "id": "disc-ardia-browser-ardia",
@@ -1831,63 +1888,6 @@
       "deadline": null,
       "original_title": "AITabby/dockyard-dsh",
       "original_summary": "A native account-pool and provider plugin for DeepSeek Harness — Codex, Antigravity, Grok, Claude, Cursor, WorkBuddy, Command Code, Hermes and OpenRouter Free, on macOS and Windows.dsh-plugin",
-      "translated_by": "free-translate",
-      "discovered_at": "2026-11-12 08:27 Asia/Shanghai"
-    },
-    {
-      "id": "disc-apimarty19x-llm-api-proxy-free-tier",
-      "source": "GitHub 自动发现",
-      "author": "apimarty19x",
-      "url": "https://github.com/apimarty19x/llm-api-proxy-free-tier",
-      "posted_at": "2026-11-11 22:31 Asia/Shanghai",
-      "engagement": {
-        "stars": 70
-      },
-      "category": "大模型 API 免费额度",
-      "title": "GitHub 开源：apimarty19x/llm-api-proxy-free-tier",
-      "summary": "AI API 网关/中继：一把 OpenAI 兼容密钥背后有 307 个模型。image2.5 $0.0085/图像，Seedance 2.0 Mini $0.01056/秒，LLM 从 $0.0228/M 代币起。美元结算，按需付费，最低充值1美元。",
-      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
-      "deadline": null,
-      "original_title": "apimarty19x/llm-api-proxy-free-tier",
-      "original_summary": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.0228/M tokens. USD settlement, pay-as-you-go, $1 minimum top-up.",
-      "translated_by": "free-translate",
-      "discovered_at": "2026-11-12 08:27 Asia/Shanghai"
-    },
-    {
-      "id": "disc-apimartxoqw4v3q-api-relay-free-tier",
-      "source": "GitHub 自动发现",
-      "author": "apimartxoqw4v3q",
-      "url": "https://github.com/apimartxoqw4v3q/api-relay-free-tier",
-      "posted_at": "2026-11-11 22:31 Asia/Shanghai",
-      "engagement": {
-        "stars": 68
-      },
-      "category": "大模型 API 免费额度",
-      "title": "GitHub 开源：apimartxoqw4v3q/api-relay-free-tier",
-      "summary": "AI API 网关/中继：一把 OpenAI 兼容密钥背后有 307 个模型。image2.5 $0.0085/图像，Seedance 2.0 Mini $0.01056/秒，LLM 从 $0.0228/M 代币起。美元结算，按需付费，最低充值1美元。",
-      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
-      "deadline": null,
-      "original_title": "apimartxoqw4v3q/api-relay-free-tier",
-      "original_summary": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.0228/M tokens. USD settlement, pay-as-you-go, $1 minimum top-up.",
-      "translated_by": "free-translate",
-      "discovered_at": "2026-11-12 08:27 Asia/Shanghai"
-    },
-    {
-      "id": "disc-mr-remon219-search-boost",
-      "source": "GitHub 自动发现",
-      "author": "Mr-remon219",
-      "url": "https://github.com/Mr-remon219/search-boost",
-      "posted_at": "2026-10-18 12:24 Asia/Shanghai",
-      "engagement": {
-        "stars": 61
-      },
-      "category": "大模型 API 免费额度",
-      "title": "GitHub 开源：Mr-remon219/search-boost",
-      "summary": "AI 编码代理的多引擎网络搜索和证据合成。统一 MCP 服务器、Pi 扩展和 DeepSeek Harness 捆绑包 — 免费搜索、X/Twitter、并行研究和 TUI 设置。",
-      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
-      "deadline": null,
-      "original_title": "Mr-remon219/search-boost",
-      "original_summary": "Multi-engine web search and evidence synthesis for AI coding agents. Unified MCP server, Pi extension, and DeepSeek Harness bundle — free search, X/Twitter, parallel research, and TUI setup.",
       "translated_by": "free-translate",
       "discovered_at": "2026-11-12 08:27 Asia/Shanghai"
     }
