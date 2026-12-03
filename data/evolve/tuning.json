@@ -1,9 +1,9 @@
 {
  "news": {
   "nature-com-nature-rss": {
-   "state": "paused",
-   "since": "2026-11-30",
-   "why": "复测还是打不开"
+   "state": "retest",
+   "since": "2026-12-03",
+   "why": ""
   },
   "civitai-models": {
    "state": "active",
@@ -18,18 +18,18 @@
    "why": "被过滤掉的内容太多"
   },
   "bair-berkeley-edu-blog-feed-xml": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-12-02",
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-03",
    "why": "",
-   "state": "retest"
+   "state": "active"
   },
   "syncedreview-com-feed": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-12-02",
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-03",
    "why": "",
-   "state": "retest"
+   "state": "active"
   },
   "lilianweng-github-io-index-xml": {
    "weight": 0.5,
@@ -68,9 +68,9 @@
   "gn-aigc-tut": {
    "weight": 0.75,
    "every": 2,
-   "since": "2026-11-30",
-   "why": "最近总是打不开",
-   "state": "paused"
+   "since": "2026-12-03",
+   "why": "",
+   "state": "retest"
   },
   "qbitai": {
    "weight": 1.25,
@@ -88,8 +88,9 @@
   "comfyui-manager": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-25",
-   "why": "总是重复，没有新东西"
+   "since": "2026-12-03",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "techcrunch-ai": {
    "weight": 1.25,
@@ -123,6 +124,6 @@
    "why": "复测还是没有内容"
   }
  },
- "updated_at": "2026-12-02T14:13+08:00",
+ "updated_at": "2026-12-03T16:25+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }

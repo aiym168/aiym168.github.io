@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "changes": [
    {
-    "op": "retest",
+    "op": "restore",
     "name": "伯克利 BAIR",
     "key": "bair-berkeley-edu-blog-feed-xml",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "Synced",
     "key": "syncedreview-com-feed",
     "why": ""
    },
    {
-    "op": "pause",
-    "name": "Lobsters",
-    "key": "Lobsters",
-    "why": "复测还是没有内容"
+    "op": "retest",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "新闻聚合 · AIGC 教程",
+    "key": "gn-aigc-tut",
+    "why": ""
    },
    {
     "op": "pause",
-    "name": "Martin Fowler",
-    "key": "martinfowler-com-feed-atom",
+    "name": "ComfyUI-Manager 发布",
+    "key": "comfyui-manager",
     "why": "一周都没有新东西"
-   },
-   {
-    "op": "slower",
-    "name": "Meta 工程博客",
-    "key": "engineering-fb-com-feed",
-    "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-02.json",
+  "snapshot": "data/evolve/snapshots/2026-12-03.json",
   "baseline": {
-   "kept": 6715,
-   "runs": 23,
-   "dead": 18,
-   "checked": 957,
-   "build_ok": 19,
+   "kept": 4400,
+   "runs": 16,
+   "dead": 21,
+   "checked": 985,
+   "build_ok": 13,
    "build_bad": 0,
-   "kept_per_run": 291.96,
-   "dead_rate": 0.0188,
+   "kept_per_run": 275.0,
+   "dead_rate": 0.0213,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-02",
    "verdict_prev": null,
@@ -174,5 +180,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-02"
+ "last_evolve_date": "2026-12-03"
 }
