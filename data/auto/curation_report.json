@@ -1,18 +1,22 @@
 {
  "counts": {
-  "archived": 38,
+  "archived": 40,
   "deadline_extracted": 7,
-  "drop:duplicate": 917,
+  "drop:duplicate": 943,
   "drop:empty_summary": 119,
-  "drop:negative_signal": 255,
-  "drop:no_clear_offer": 1130,
-  "drop:not_ai": 972,
+  "drop:negative_signal": 270,
+  "drop:no_clear_offer": 1165,
+  "drop:not_ai": 1016,
   "drop:too_old_pre2025": 62,
-  "google_news_resolved": 1152,
-  "google_news_total": 1152,
-  "kept_total": 291,
+  "google_news_resolved": 1177,
+  "google_news_total": 1177,
+  "kept_total": 295,
   "net:gnews_cache_hit": 1152,
-  "raw_total": 3746
+  "net:gnews_resolved_net": 25,
+  "net:tco_expanded": 3,
+  "net:tco_failed": 15,
+  "new_this_run": 4,
+  "raw_total": 3870
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -20,15 +24,15 @@
    "@AndrewBolis 分享：十大免费 AI 课程，可提升您的技能",
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
-   "Qualia：真实、富有创意的自动研究代理和 50 个免费 GPU 小时",
-   "awesome-verified-free-ai：核实过的 301 个免费 AI 目录",
+   "FreeHand：Freehand 是一种代理工具",
+   "Upscayl：适用于 Windows 的免费 AI 图像放大器",
+   "reverse-video：将任何视频拆解开来，具体了解其制作过程",
    "FFmpeg-Forge-Desktop：由 FFmpeg 提供支持的免费 Windows 视频、音频和图像转换器",
    "GPT-SoVITS-Fabric：基于 GPT-SoVITS 的免费开源 Windows 文本转语音和语音克隆应用程序",
    "mobile-agent-testers：20 位 AI 测试人员在 20 部不同的手机上并行地在 GitHub 的免费",
    "ai-dev-director：本地编排器",
    "duskbot：在您自己的模型上运行的免费 G​​rok Bot 替代方案",
-   "Sol-Next：Sol Next 9.0.4",
-   "kllm：在免费的 Kaggle GPU 上运行开放权重 LLM（Qwen、GGUF、abliterated）"
+   "Sol-Next：Sol Next 9.0.4"
   ],
   "empty_summary": [
    "ScaleDown 将在 12 月之前免费提供所有 AI 模型，无需信用卡，其中包括用于 AI 代理的新工具调用模型",
@@ -45,34 +49,37 @@
    "所有 Claude 免费套餐用户现在都能使用网页搜索"
   ],
   "negative_signal": [
+   "@CoinDesk 分享：亚马逊推出一款免费的 AI 模型，与 Anthropic 竞争",
+   "今晚别看 Netflix 了",
+   ".@OpenEvidence 让医疗系统和医疗机构能够免费集成企业级 AI",
+   "@mdancho84 分享：面向数据科学家的免费 AI 网络研讨会，今天美国东部时间下午 2:00 举行",
+   "温馨提醒：面向数据科学家的免费 AI 网络研讨会，今天美国东部时间下午 2:00 举行",
+   "@CoinDesk 分享：亚马逊推出一款免费的 AI 模型，与 Anthropic 竞争",
+   "Logits 现已成为 Paseo 的赞助商",
+   "@katienotopoulos 分享：他们这轮终于把我搞定了……好处是现在我有更多空闲时间来做我真正热爱的事情（在 X",
    "@Stefan_3D_AI 分享：全新 AI 动作捕捉，免费且本地化",
    "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
    "@OmmcomNews 分享：奥里萨邦的大学生将获得 AI（AI）方面的免费培训，并有机会参加 NASSCOM 一项旨在",
-   "@GovPressOffice 分享：AI 公司不应该获得免费的问责制",
-   "@free_ai_guides 分享：如果您觉得这有用，请查看下面的时事通讯，我每周分享一个 AI 超能力，订阅，免费 ",
-   "ScaleDown 在由 Menlo Ventures 领投的种子前融资中筹集了 500 万美元",
-   "@GovPressOffice 分享：AI 公司不应该获得免费的问责制",
-   "ScaleDown 在由 Menlo Ventures 领投的种子前融资中筹集了 500 万美元",
-   "@free_ai_guides 分享：如果您觉得这有用，请查看下面的时事通讯，我每周分享一个 AI 超能力，订阅，免费 ",
-   "@MaliceDaFirenze 分享：至少，让我们互相扶持吧，在回复中发布您的游戏并重新发布该主题",
-   "@free_ai_guides 分享：如果您觉得这有用，请查看下面的时事通讯，我每周分享一个 AI 超能力，订阅，免费 ",
-   "这是一段关于腾讯 WorkBuddy 的短视频，WorkBuddy 是一款 AI 办公效率工具"
+   "@GovPressOffice 分享：AI 公司不应该获得免费的问责制"
   ],
   "no_clear_offer": [
-   "@Ronycoder 分享：大多数人并不需要为每项 AI 任务都使用前沿模型",
-   "GPT-6.2 Sol 将成为所有付费套餐的默认 ChatGPT 聊天模型",
-   "@malpani 分享：许多聪明的女孩没能在会考中取得优异成绩，因为她们的父母不让她们参加辅导班",
-   "@hackerrank 分享：构建它，发布它，并角逐价值 $1,200 的 Claude Max 和 Codex Pro",
-   "Claude Code 利用第三方模型 vaaduthunnav，实际的 Claude 模型 kaadhu ani 提到",
-   "EISPATCH 是一款适用于 AI 代理的免费开源视觉提示编辑器",
-   "[暂停，镜子，让他详细说明] 我：“听起来你在看着这个并想，这 3 万美元感觉就像是在花钱买一些你可以免费得到的东西",
-   "埃隆·马斯克 (Elon Musk) 表示，AI 应该反映美国自由思想、行动自由和精英统治的价值观",
-   "停止为 AI Agent 付费，通过反复试验来学习您的数据",
-   "@designtaxi 分享：状态问题与工作密切相关，启动状态为“关闭” MCP 免费，具有 Claude、ChatGP",
-   "@katibmoe 分享：我们为此筹集了 700 万美元",
-   "ScaleDown 刚刚筹集了由 Menlo Ventures 领投的 500 万美元种子前资金，用于构建特定任务的 A"
+   "Google 推出用于癌症研究的免费 AI 工具 CellGemma Google DeeMind 已推出免费 AI 工",
+   "如何获取您的2026年 Claude Wrapped 我开发了一款免费的 Claude Code 技能",
+   "@viktoroddy 分享：让网络远离 AI 垃圾，将您的 AI 代理连接到 1,000 多个高级网站设计提示",
+   "Pocketful 推出免费的 AI 驱动的图表平台 Photon - 科技新闻 科技 未来科技",
+   "我试用了@GeminiApp 的新款免费 AI 代理 Gemini Tasks",
+   "使用 Blender 生成所有资产",
+   "@tibo_maker 分享：不要为您的 AI 产品推出推荐计划",
+   "这个 GitHub 仓库的时机再好不过了",
+   "@OpenAIDevs 分享：12月10日，欢迎您来旧金山参加“Built for @ChatGPT”黑客马拉松，与我们",
+   "接下来是 Gemini 4实时翻译：— 启动速度更快，将初始翻译等待时间缩短约一半 — 改进的回声处理功能",
+   "@rauchg 分享：我很高兴与内塔尼亚胡总理讨论了 AI 教育和素养如何使我们的自由社会保持领先地位",
+   "@aisolopreneur 分享：这是我今年看到的最蠢的天才想法，哈哈"
   ],
   "not_ai": [
+   "@Bruce_Markets 分享：在信用市场，凡事总有第一次",
+   "Jev 现已免费纳入 Exa Search",
+   "Devin 刚刚配备了 GPU 使用 Unity、Unreal Engine、Godot 等引擎，随时随地开发、测试和发",
    "@malpani 分享：印度理工学院女生人数如此之少的原因之一是，她们的父母不允许她们参加辅导班来攻克联合入学考试（JE",
    "在 YouTube 上加入我们 + 欢迎随时提问",
    "@testingcatalog 分享：用户最多可节省 30% 的音频生成积分",
@@ -81,10 +88,7 @@
    "Denis Villeneuve says \"Dune: Part Three\" is a \"free adaptati",
    "Breaking News Ai is now free in clash royale ",
    "不，这真的太疯狂了 《GTA》刚刚被移植到你的浏览器上，无需下载",
-   "@RishiSunak 分享：企业受冲击更大，制造业竞争力将持续下降",
-   "作者为摆脱 Adobe 订阅而自建，后决定免费开源发布，含常用合成工具",
-   "@malpani 分享：邀请他们的朋友过来，给他们爆米花、三明治和薯条，这样他们就可以一起学习",
-   "@shafu0x 分享：作者认为面试无法判断能力，只需确认合得来、有行动力、懂行，一周试用更有效"
+   "@RishiSunak 分享：企业受冲击更大，制造业竞争力将持续下降"
   ],
   "too_old_pre2025": [
    "谷歌NotebookLM上线免费「音频概览」：文本变双人播客",
@@ -101,27 +105,28 @@
    "Stability AI 推出 Stable Diffusion XL 1.0，现已在 Amazon Bedrock 上"
   ]
  },
- "generated_at": "2026-12-03T21:40:46+08:00",
+ "generated_at": "2026-12-04T15:08:52+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-03T21:40:46+08:00",
+  "checked_at": "2026-12-04T15:08:46+08:00",
   "counts": {
-   "gone": 3,
-   "ok": 251,
-   "recheck": 1
+   "gone": 1,
+   "ok": 246,
+   "recheck": 3,
+   "unsure": 1
   },
-  "hidden": 3
+  "hidden": 1
  },
- "seconds": 1.6,
+ "seconds": 13.9,
  "side": {
   "github_hot": {
    "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 6,
-   "drop:not_ai": 14,
-   "drop:not_ai_strict": 4,
-   "kept": 16,
+   "drop:negative_signal": 9,
+   "drop:not_ai": 11,
+   "drop:not_ai_strict": 5,
+   "kept": 15,
    "raw": 40
   }
  }

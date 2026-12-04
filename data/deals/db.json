@@ -1,11 +1,10 @@
 {
- "updated_at": "2026-12-03T21:37:16+08:00",
+ "updated_at": "2026-12-04T14:59:00+08:00",
  "counts": {
-  "active": 311,
-  "expiring": 13,
-  "expired": 61,
-  "upcoming": 1,
-  "archived": 28
+  "active": 309,
+  "expired": 64,
+  "expiring": 12,
+  "archived": 35
  },
  "dedupe_merged": 0,
  "items": [
@@ -50,14 +49,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "googlecloud新用户300美元免费额度20多项免费层",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"$300 in free credit\", \"free usage limit\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 75.79
@@ -104,17 +103,123 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "oraclecloud免费套餐300美元试用额度永久免费服务",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"US$300\", \"Always Free\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 75.79
+  },
+  {
+   "id": "ed-mox-creator-referral",
+   "title": "Mox 组队开户：用推荐码组队最高 HKD 9,200 迎新赏",
+   "category": "bank",
+   "offer": "即日起至 2026 年 12 月 20 日，使用 content creator 的专属推荐码开户组成「共赏联盟」，联盟达到指定开户人数后，所有队员可解锁最高 HKD 9,200 迎新赏。",
+   "value": {
+    "amount": 9200,
+    "currency": "HKD",
+    "kind": "per_user_max",
+    "label": "最高 HKD 9,200（需联盟达到指定人数）",
+    "usd": 1177.6
+   },
+   "conditions": [
+    "使用指定推荐码开户",
+    "联盟需达到指定开户人数",
+    "受推荐共赏计划条款约束"
+   ],
+   "region": "中国香港",
+   "regions": [
+    "中国香港"
+   ],
+   "start_at": null,
+   "end_at": "2026-12-20T23:59:00+08:00",
+   "deadline_note": "官网写明即日起至 2026 年 12 月 20 日",
+   "steps": [
+    "在官网活动页了解组队规则",
+    "使用推荐码在 Mox App 开户",
+    "等待联盟人数达标后领取奖赏"
+   ],
+   "official_url": "https://mox.com/zh/promotions/",
+   "source_url": "https://mox.com/zh/promotions/",
+   "source_name": "Mox Bank 官方",
+   "source_kind": "curated",
+   "adapter": "curated",
+   "type_tags": [
+    "invite"
+   ],
+   "risks": [
+    "最高金额需满足全部条件，多数人拿不到上限",
+    "不要把账户或验证码交给所谓“带队人”"
+   ],
+   "verify_status": "verified",
+   "verify_note": "已对照官方页面核实关键条款",
+   "verified_at": "2026-12-04T14:59:00+08:00",
+   "published_at": null,
+   "fp": "mox组队开户用推荐码组队最高hkd9200迎新赏",
+   "lang_note": "",
+   "checked_at": "2026-12-04T14:59:00+08:00",
+   "_verify_sig": "[\"HKD9,200\", \"2026\\u5e7412\\u670820\\u65e5\"]",
+   "first_seen": "2026-11-10T01:41:46+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": 63.3
+  },
+  {
+   "id": "ed-github-student-pack",
+   "title": "GitHub 学生开发者包：Azure 100 美元额度 + 免费域名",
+   "category": "cloud",
+   "offer": "通过 GitHub 学生认证可领取大量开发者福利，其中包括 Microsoft Azure 100 美元额度与 25 项以上免费服务（无需信用卡）、Namecheap 1 年 .me 域名与 1 年 SSL 证书等。",
+   "value": {
+    "amount": 100,
+    "currency": "USD",
+    "kind": "credit",
+    "label": "至少 100 美元（仅 Azure 额度，另有域名等多项福利）",
+    "usd": 100.0
+   },
+   "conditions": [
+    "需通过 GitHub 学生身份认证",
+    "Azure 福利限 18 岁以上学生"
+   ],
+   "region": "全球（需学生身份）",
+   "regions": [],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "学生身份有效期内可领取",
+   "steps": [
+    "打开官方页面申请 Student Developer Pack",
+    "提交学生身份证明等待审核",
+    "通过后在页面里逐项领取福利"
+   ],
+   "official_url": "https://education.github.com/pack",
+   "source_url": "https://education.github.com/pack",
+   "source_name": "GitHub Education 官方",
+   "source_kind": "curated",
+   "adapter": "curated",
+   "type_tags": [
+    "free"
+   ],
+   "risks": [
+    "各合作方福利可能随时调整，领取前看对应条款"
+   ],
+   "verify_status": "verified",
+   "verify_note": "已对照官方页面核实关键条款",
+   "verified_at": "2026-12-04T14:59:00+08:00",
+   "published_at": null,
+   "fp": "github学生开发者包azure100美元额度免费域名",
+   "lang_note": "",
+   "checked_at": "2026-12-04T14:59:00+08:00",
+   "_verify_sig": "[\"$100 in Azure credit\", \".me TLD\"]",
+   "first_seen": "2026-11-10T01:41:46+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": 63.26
   },
   {
    "id": "bn-e6f82532912f",
@@ -166,115 +271,9 @@
    "_body_ok": true,
    "first_seen": "2026-11-10T10:27:05+08:00",
    "last_seen": "2026-11-18T15:55:03+08:00",
-   "state": "expiring",
-   "archived_reason": "",
-   "score": 66.6
-  },
-  {
-   "id": "ed-mox-creator-referral",
-   "title": "Mox 组队开户：用推荐码组队最高 HKD 9,200 迎新赏",
-   "category": "bank",
-   "offer": "即日起至 2026 年 12 月 20 日，使用 content creator 的专属推荐码开户组成「共赏联盟」，联盟达到指定开户人数后，所有队员可解锁最高 HKD 9,200 迎新赏。",
-   "value": {
-    "amount": 9200,
-    "currency": "HKD",
-    "kind": "per_user_max",
-    "label": "最高 HKD 9,200（需联盟达到指定人数）",
-    "usd": 1177.6
-   },
-   "conditions": [
-    "使用指定推荐码开户",
-    "联盟需达到指定开户人数",
-    "受推荐共赏计划条款约束"
-   ],
-   "region": "中国香港",
-   "regions": [
-    "中国香港"
-   ],
-   "start_at": null,
-   "end_at": "2026-12-20T23:59:00+08:00",
-   "deadline_note": "官网写明即日起至 2026 年 12 月 20 日",
-   "steps": [
-    "在官网活动页了解组队规则",
-    "使用推荐码在 Mox App 开户",
-    "等待联盟人数达标后领取奖赏"
-   ],
-   "official_url": "https://mox.com/zh/promotions/",
-   "source_url": "https://mox.com/zh/promotions/",
-   "source_name": "Mox Bank 官方",
-   "source_kind": "curated",
-   "adapter": "curated",
-   "type_tags": [
-    "invite"
-   ],
-   "risks": [
-    "最高金额需满足全部条件，多数人拿不到上限",
-    "不要把账户或验证码交给所谓“带队人”"
-   ],
-   "verify_status": "verified",
-   "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
-   "published_at": null,
-   "fp": "mox组队开户用推荐码组队最高hkd9200迎新赏",
-   "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
-   "_verify_sig": "[\"HKD9,200\", \"2026\\u5e7412\\u670820\\u65e5\"]",
-   "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
-   "state": "active",
-   "archived_reason": "",
-   "score": 63.3
-  },
-  {
-   "id": "ed-github-student-pack",
-   "title": "GitHub 学生开发者包：Azure 100 美元额度 + 免费域名",
-   "category": "cloud",
-   "offer": "通过 GitHub 学生认证可领取大量开发者福利，其中包括 Microsoft Azure 100 美元额度与 25 项以上免费服务（无需信用卡）、Namecheap 1 年 .me 域名与 1 年 SSL 证书等。",
-   "value": {
-    "amount": 100,
-    "currency": "USD",
-    "kind": "credit",
-    "label": "至少 100 美元（仅 Azure 额度，另有域名等多项福利）",
-    "usd": 100.0
-   },
-   "conditions": [
-    "需通过 GitHub 学生身份认证",
-    "Azure 福利限 18 岁以上学生"
-   ],
-   "region": "全球（需学生身份）",
-   "regions": [],
-   "start_at": null,
-   "end_at": null,
-   "deadline_note": "学生身份有效期内可领取",
-   "steps": [
-    "打开官方页面申请 Student Developer Pack",
-    "提交学生身份证明等待审核",
-    "通过后在页面里逐项领取福利"
-   ],
-   "official_url": "https://education.github.com/pack",
-   "source_url": "https://education.github.com/pack",
-   "source_name": "GitHub Education 官方",
-   "source_kind": "curated",
-   "adapter": "curated",
-   "type_tags": [
-    "free"
-   ],
-   "risks": [
-    "各合作方福利可能随时调整，领取前看对应条款"
-   ],
-   "verify_status": "verified",
-   "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
-   "published_at": null,
-   "fp": "github学生开发者包azure100美元额度免费域名",
-   "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
-   "_verify_sig": "[\"$100 in Azure credit\", \".me TLD\"]",
-   "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
-   "state": "active",
-   "archived_reason": "",
-   "score": 63.26
+   "state": "expired",
+   "archived_reason": "已过截止时间，自动归档",
+   "score": 61.6
   },
   {
    "id": "ed-gemini-ai-pro-students",
@@ -319,14 +318,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "googleaipro学生版免费1年",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"Free student plan for 1 year\", \"December 31, 2026\", \"$19.99/month\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 60.87
@@ -379,7 +378,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-12-03T21:37:16+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 60.6
@@ -423,14 +422,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "claude免费版网页app与桌面端均可用",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"Free for everyone\", \"Voice mode\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 58.0
@@ -473,14 +472,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "cloudflareworkers免费版每天10万次请求",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"100k / day\", \"no credit card required\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 58.0
@@ -522,14 +521,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "figma教育版学生和老师免费用",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"free for education\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 58.0
@@ -572,14 +571,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "githubcopilotfree每月2000次代码补全免绑卡",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"2,000 completions per month\", \"No credit card required\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 58.0
@@ -622,14 +621,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "renderhobby静态网站永久免费部署",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"Deploy websites for free, forever\", \"5 GB of bandwidth included\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 58.0
@@ -678,14 +677,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "sofi支票账户直接存款奖励最高400美元",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"$5,000.00 or more $400\", \"12/31/27\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 57.86
@@ -906,14 +905,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "mox6周年新客户开户送电子刮刮卡最高hkd6000现金",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"\\u8fce\\u65b0\\u522e\\u522e\\u8cde\", \"12\\u670820\\u65e5\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 51.17
@@ -970,7 +969,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-12-01T00:08:49+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 45.02
@@ -1026,7 +1025,7 @@
    "lang_note": "ChartControl AI x KuCoin Special Trading Competition Is Live!",
    "_body_ok": true,
    "first_seen": "2026-11-17T11:09:28+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 44.36
@@ -1280,7 +1279,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-30T09:29:55+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 41.26
@@ -1327,14 +1326,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "wise多币种卡每月250美元以内atm取现免手续费美国",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"ATM withdrawals up to a total of 250 USD per calendar month will not have an ATM withdrawal fee\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 40.59
@@ -1389,16 +1388,16 @@
    "score": 39.19
   },
   {
-   "id": "epic-f3e0b38623",
-   "title": "Epic 喜加一：《Bread and Fred》限时免费领取",
+   "id": "epic-e9798d559b",
+   "title": "Epic 喜加一：《Strange Antiquities》限时免费领取",
    "category": "software",
-   "offer": "Epic Games 商店限时免费领取《Bread and Fred》，领取后永久保留在账号库中。原价 ¥47.00。",
+   "offer": "Epic Games 商店限时免费领取《Strange Antiquities》，领取后永久保留在账号库中。原价 ¥56.00。",
    "value": {
-    "amount": 47.0,
+    "amount": 56.0,
     "currency": "CNY",
     "kind": "retail",
-    "label": "原价 ¥47.00（中国区标价）",
-    "usd": 6.58
+    "label": "原价 ¥56.00（中国区标价）",
+    "usd": 7.84
    },
    "conditions": [
     "需要 Epic Games 账号",
@@ -1406,15 +1405,15 @@
    ],
    "region": "全球多数地区（以 Epic 商店显示为准）",
    "regions": [],
-   "start_at": "2026-11-27T00:00:00+08:00",
-   "end_at": "2026-12-04T00:00:00+08:00",
+   "start_at": "2026-12-04T00:00:00+08:00",
+   "end_at": "2026-12-11T00:00:00+08:00",
    "deadline_note": "Epic 官方接口给出的活动起止时间",
    "steps": [
     "打开 Epic 商店游戏页面",
     "登录账号点击「获取」并完成下单（0 元）",
     "领取后在游戏库中永久保留"
    ],
-   "official_url": "https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362",
+   "official_url": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
    "source_url": "https://store.epicgames.com/zh-CN/free-games",
    "source_name": "Epic Games 官方商店",
    "source_kind": "official_api",
@@ -1428,16 +1427,16 @@
    ],
    "verify_status": "official",
    "verify_note": "Epic 官方接口实时数据",
-   "verified_at": "2026-12-03T21:37:17+08:00",
+   "verified_at": "2026-12-04T14:59:19+08:00",
    "published_at": null,
-   "fp": "epic喜加一breadandfred限时免费领取",
+   "fp": "epic喜加一strangeantiquities限时免费领取",
    "lang_note": "",
    "upcoming": false,
-   "first_seen": "2026-11-20T03:13:53+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "first_seen": "2026-11-26T20:54:35+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
-   "score": 37.34
+   "score": 38.51
   },
   {
    "id": "kc-f8213429e3",
@@ -1485,7 +1484,7 @@
    "lang_note": "Copy Trade for Chances to Win iPhone and BTC",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 36.14
@@ -1640,57 +1639,6 @@
    "score": 35.97
   },
   {
-   "id": "epic-e9798d559b",
-   "title": "Epic 喜加一：《Strange Antiquities》限时免费领取（即将开始）",
-   "category": "software",
-   "offer": "Epic Games 商店限时免费领取《Strange Antiquities》，领取后永久保留在账号库中。原价 ¥56.00。",
-   "value": {
-    "amount": 56.0,
-    "currency": "CNY",
-    "kind": "retail",
-    "label": "原价 ¥56.00（中国区标价）",
-    "usd": 7.84
-   },
-   "conditions": [
-    "需要 Epic Games 账号",
-    "在活动时间内点击「获取」"
-   ],
-   "region": "全球多数地区（以 Epic 商店显示为准）",
-   "regions": [],
-   "start_at": "2026-12-04T00:00:00+08:00",
-   "end_at": "2026-12-11T00:00:00+08:00",
-   "deadline_note": "Epic 官方接口给出的活动起止时间",
-   "steps": [
-    "打开 Epic 商店游戏页面",
-    "登录账号点击「获取」并完成下单（0 元）",
-    "领取后在游戏库中永久保留"
-   ],
-   "official_url": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
-   "source_url": "https://store.epicgames.com/zh-CN/free-games",
-   "source_name": "Epic Games 官方商店",
-   "source_kind": "official_api",
-   "adapter": "epic",
-   "type_tags": [
-    "free"
-   ],
-   "risks": [
-    "只在活动时间内点「获取」才算入库",
-    "个别地区可能不参与"
-   ],
-   "verify_status": "official",
-   "verify_note": "Epic 官方接口实时数据；尚未开始",
-   "verified_at": "2026-12-03T21:37:17+08:00",
-   "published_at": null,
-   "fp": "epic喜加一strangeantiquities限时免费领取即将开始",
-   "lang_note": "",
-   "upcoming": true,
-   "first_seen": "2026-11-26T20:54:35+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
-   "state": "upcoming",
-   "archived_reason": "",
-   "score": 33.51
-  },
-  {
    "id": "epic-942c0ec448",
    "title": "Epic 喜加一：《Mark of the Deep》限时免费领取",
    "category": "software",
@@ -1793,6 +1741,57 @@
    "score": 32.34
   },
   {
+   "id": "epic-f3e0b38623",
+   "title": "Epic 喜加一：《Bread and Fred》限时免费领取",
+   "category": "software",
+   "offer": "Epic Games 商店限时免费领取《Bread and Fred》，领取后永久保留在账号库中。原价 ¥47.00。",
+   "value": {
+    "amount": 47.0,
+    "currency": "CNY",
+    "kind": "retail",
+    "label": "原价 ¥47.00（中国区标价）",
+    "usd": 6.58
+   },
+   "conditions": [
+    "需要 Epic Games 账号",
+    "在活动时间内点击「获取」"
+   ],
+   "region": "全球多数地区（以 Epic 商店显示为准）",
+   "regions": [],
+   "start_at": "2026-11-27T00:00:00+08:00",
+   "end_at": "2026-12-04T00:00:00+08:00",
+   "deadline_note": "Epic 官方接口给出的活动起止时间",
+   "steps": [
+    "打开 Epic 商店游戏页面",
+    "登录账号点击「获取」并完成下单（0 元）",
+    "领取后在游戏库中永久保留"
+   ],
+   "official_url": "https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362",
+   "source_url": "https://store.epicgames.com/zh-CN/free-games",
+   "source_name": "Epic Games 官方商店",
+   "source_kind": "official_api",
+   "adapter": "epic",
+   "type_tags": [
+    "free"
+   ],
+   "risks": [
+    "只在活动时间内点「获取」才算入库",
+    "个别地区可能不参与"
+   ],
+   "verify_status": "official",
+   "verify_note": "Epic 官方接口实时数据",
+   "verified_at": "2026-12-03T21:37:17+08:00",
+   "published_at": null,
+   "fp": "epic喜加一breadandfred限时免费领取",
+   "lang_note": "",
+   "upcoming": false,
+   "first_seen": "2026-11-20T03:13:53+08:00",
+   "last_seen": "2026-12-03T21:37:16+08:00",
+   "state": "expired",
+   "archived_reason": "已过截止时间，自动归档",
+   "score": 32.34
+  },
+  {
    "id": "ed-azure-free-account",
    "title": "Azure 免费账户：30 天免费试用 + 12 个月热门服务免费",
    "category": "cloud",
@@ -1830,14 +1829,14 @@
    ],
    "verify_status": "verified",
    "verify_note": "已对照官方页面核实关键条款",
-   "verified_at": "2026-12-03T16:14:15+08:00",
+   "verified_at": "2026-12-04T14:59:00+08:00",
    "published_at": null,
    "fp": "azure免费账户30天免费试用12个月热门服务免费",
    "lang_note": "",
-   "checked_at": "2026-12-03T16:14:15+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"Free monthly amounts of 20+ popular services for 12 months\", \"65+ always-free services\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 32.0
@@ -1883,10 +1882,10 @@
    "published_at": null,
    "fp": "suno免费版每天50积分生成歌曲",
    "lang_note": "",
-   "checked_at": "2026-12-03T21:37:16+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"50 credits per day\", \"Free forever\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 30.0
@@ -1933,10 +1932,10 @@
    "published_at": null,
    "fp": "vercelhobby个人项目免费部署",
    "lang_note": "",
-   "checked_at": "2026-12-03T21:37:16+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"Hobby\", \"The perfect starting place for your web app or personal project\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 30.0
@@ -2178,7 +2177,7 @@
    "lang_note": "KuMining Black Friday: Mine More, Get More!",
    "_body_ok": true,
    "first_seen": "2026-11-16T19:48:39+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 24.62
@@ -2228,61 +2227,67 @@
    "lang_note": "KuMining Halloween · Keep the Mine Lit — 50,000+ USDT in Rewards",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 24.14
   },
   {
-   "id": "epic-2a8ca52ee0",
-   "title": "Epic 喜加一：《火之石 – 放置点击英雄RPG》限时免费领取",
-   "category": "software",
-   "offer": "Epic Games 商店限时免费领取《火之石 – 放置点击英雄RPG》，领取后永久保留在账号库中。",
+   "id": "bn-8be1bfef0e9b",
+   "title": "十一月推荐有礼：邀1人最高领$25，拍立得、茅台、羊毛围巾任你选！",
+   "category": "crypto",
+   "offer": "感谢您一路以来对币安的支持！本次特别推出【免费领礼品】活动，邀好友解锁多重好礼！",
    "value": {
-    "amount": null,
-    "currency": "CNY",
-    "kind": "retail",
-    "label": "原价未注明",
-    "usd": null
+    "amount": 25.0,
+    "currency": "USD",
+    "usd": 25.0,
+    "kind": "per_user_max",
+    "label": "个人最高 25 USD"
    },
    "conditions": [
-    "需要 Epic Games 账号",
-    "在活动时间内点击「获取」"
+    "需完成实名 / 身份认证（KYC）",
+    "仅限新用户 / 首次参与",
+    "名额有限，先到先得"
    ],
-   "region": "全球多数地区（以 Epic 商店显示为准）",
+   "region": "未注明（待核实）",
    "regions": [],
-   "start_at": "2026-11-27T00:00:00+08:00",
-   "end_at": "2026-12-04T00:00:00+08:00",
-   "deadline_note": "Epic 官方接口给出的活动起止时间",
+   "start_at": "2026-11-11T16:00:00+08:00",
+   "end_at": "2026-12-10T23:59:00+08:00",
+   "deadline_note": "活动时间： 2026年11月11日16:00:00至2026年12月10日23:59:00（东八区时间） 如何参与： 1、 确认参与： 访问 活动页面 ，点击【邀请好友】确认参与。 2、 邀请好友： 活动期间，受邀人需要通过您的活动专属邀请",
    "steps": [
-    "打开 Epic 商店游戏页面",
-    "登录账号点击「获取」并完成下单（0 元）",
-    "领取后在游戏库中永久保留"
+    "打开币安官方公告阅读完整条款",
+    "在活动页点击报名/参与",
+    "完成公告列出的任务，奖励按公告时间发放"
    ],
-   "official_url": "https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-bfd04b",
-   "source_url": "https://store.epicgames.com/zh-CN/free-games",
-   "source_name": "Epic Games 官方商店",
+   "official_url": "https://www.binance.com/zh-CN/support/announcement/detail/8be1bfef0e9b4b02a729c367fedef759",
+   "source_url": "https://www.binance.com/zh-CN/support/announcement/detail/8be1bfef0e9b4b02a729c367fedef759",
+   "source_name": "币安官方公告",
    "source_kind": "official_api",
-   "adapter": "epic",
+   "adapter": "binance",
    "type_tags": [
-    "free"
+    "volume",
+    "deposit",
+    "invite",
+    "lottery"
    ],
    "risks": [
-    "只在活动时间内点「获取」才算入库",
-    "个别地区可能不参与"
+    "币安近期官方公告：「恢复进展更新：更多网络已重新开放提现（2026年11月14日）」，参与前留意资金与提现状态",
+    "加密资产价格波动大，奖励可能是代币券或锁仓资产",
+    "交易所服务在部分国家/地区（含中国大陆）受限，参与前确认当地法规",
+    "谨防冒充官方的钓鱼链接，只从官方页面进入"
    ],
    "verify_status": "official",
-   "verify_note": "Epic 官方接口实时数据",
-   "verified_at": "2026-12-03T21:37:17+08:00",
-   "published_at": null,
-   "fp": "epic喜加一火之石放置点击英雄rpg限时免费领取",
+   "verify_note": "程序从币安官方公告正文自动提取，以公告原文为准",
+   "verified_at": "2026-11-17T21:03:24+08:00",
+   "published_at": "2026-11-17T16:00:00+08:00",
+   "fp": "十一月推荐有礼邀1人最高领25拍立得茅台羊毛围巾任你选",
    "lang_note": "",
-   "upcoming": false,
-   "first_seen": "2026-11-19T01:33:45+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "_body_ok": true,
+   "first_seen": "2026-11-17T21:03:06+08:00",
+   "last_seen": "2026-11-30T11:42:35+08:00",
    "state": "expiring",
    "archived_reason": "",
-   "score": 23.0
+   "score": 21.67
   },
   {
    "id": "doc-11214cd039",
@@ -2442,6 +2447,57 @@
    "score": 20.39
   },
   {
+   "id": "epic-2a8ca52ee0",
+   "title": "Epic 喜加一：《火之石 – 放置点击英雄RPG》限时免费领取",
+   "category": "software",
+   "offer": "Epic Games 商店限时免费领取《火之石 – 放置点击英雄RPG》，领取后永久保留在账号库中。",
+   "value": {
+    "amount": null,
+    "currency": "CNY",
+    "kind": "retail",
+    "label": "原价未注明",
+    "usd": null
+   },
+   "conditions": [
+    "需要 Epic Games 账号",
+    "在活动时间内点击「获取」"
+   ],
+   "region": "全球多数地区（以 Epic 商店显示为准）",
+   "regions": [],
+   "start_at": "2026-11-27T00:00:00+08:00",
+   "end_at": "2026-12-04T00:00:00+08:00",
+   "deadline_note": "Epic 官方接口给出的活动起止时间",
+   "steps": [
+    "打开 Epic 商店游戏页面",
+    "登录账号点击「获取」并完成下单（0 元）",
+    "领取后在游戏库中永久保留"
+   ],
+   "official_url": "https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-bfd04b",
+   "source_url": "https://store.epicgames.com/zh-CN/free-games",
+   "source_name": "Epic Games 官方商店",
+   "source_kind": "official_api",
+   "adapter": "epic",
+   "type_tags": [
+    "free"
+   ],
+   "risks": [
+    "只在活动时间内点「获取」才算入库",
+    "个别地区可能不参与"
+   ],
+   "verify_status": "official",
+   "verify_note": "Epic 官方接口实时数据",
+   "verified_at": "2026-12-03T21:37:17+08:00",
+   "published_at": null,
+   "fp": "epic喜加一火之石放置点击英雄rpg限时免费领取",
+   "lang_note": "",
+   "upcoming": false,
+   "first_seen": "2026-11-19T01:33:45+08:00",
+   "last_seen": "2026-12-03T21:37:16+08:00",
+   "state": "expired",
+   "archived_reason": "已过截止时间，自动归档",
+   "score": 18.0
+  },
+  {
    "id": "epic-6ce1d09a0a",
    "title": "Epic 喜加一：《Idle Champions of the Forgotten Realms》限时免费领取",
    "category": "software",
@@ -2535,66 +2591,9 @@
    "lang_note": "Chase Offers/BofA: Get 10% Back At Marriott, Up To $85 Cashback",
    "first_seen": "2026-11-12T05:01:30+08:00",
    "last_seen": "2026-11-13T07:52:38+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": 16.89
-  },
-  {
-   "id": "bn-8be1bfef0e9b",
-   "title": "十一月推荐有礼：邀1人最高领$25，拍立得、茅台、羊毛围巾任你选！",
-   "category": "crypto",
-   "offer": "感谢您一路以来对币安的支持！本次特别推出【免费领礼品】活动，邀好友解锁多重好礼！",
-   "value": {
-    "amount": 25.0,
-    "currency": "USD",
-    "usd": 25.0,
-    "kind": "per_user_max",
-    "label": "个人最高 25 USD"
-   },
-   "conditions": [
-    "需完成实名 / 身份认证（KYC）",
-    "仅限新用户 / 首次参与",
-    "名额有限，先到先得"
-   ],
-   "region": "未注明（待核实）",
-   "regions": [],
-   "start_at": "2026-11-11T16:00:00+08:00",
-   "end_at": "2026-12-10T23:59:00+08:00",
-   "deadline_note": "活动时间： 2026年11月11日16:00:00至2026年12月10日23:59:00（东八区时间） 如何参与： 1、 确认参与： 访问 活动页面 ，点击【邀请好友】确认参与。 2、 邀请好友： 活动期间，受邀人需要通过您的活动专属邀请",
-   "steps": [
-    "打开币安官方公告阅读完整条款",
-    "在活动页点击报名/参与",
-    "完成公告列出的任务，奖励按公告时间发放"
-   ],
-   "official_url": "https://www.binance.com/zh-CN/support/announcement/detail/8be1bfef0e9b4b02a729c367fedef759",
-   "source_url": "https://www.binance.com/zh-CN/support/announcement/detail/8be1bfef0e9b4b02a729c367fedef759",
-   "source_name": "币安官方公告",
-   "source_kind": "official_api",
-   "adapter": "binance",
-   "type_tags": [
-    "volume",
-    "deposit",
-    "invite",
-    "lottery"
-   ],
-   "risks": [
-    "币安近期官方公告：「恢复进展更新：更多网络已重新开放提现（2026年11月14日）」，参与前留意资金与提现状态",
-    "加密资产价格波动大，奖励可能是代币券或锁仓资产",
-    "交易所服务在部分国家/地区（含中国大陆）受限，参与前确认当地法规",
-    "谨防冒充官方的钓鱼链接，只从官方页面进入"
-   ],
-   "verify_status": "official",
-   "verify_note": "程序从币安官方公告正文自动提取，以公告原文为准",
-   "verified_at": "2026-11-17T21:03:24+08:00",
-   "published_at": "2026-11-17T16:00:00+08:00",
-   "fp": "十一月推荐有礼邀1人最高领25拍立得茅台羊毛围巾任你选",
-   "lang_note": "",
-   "_body_ok": true,
-   "first_seen": "2026-11-17T21:03:06+08:00",
-   "last_seen": "2026-11-30T11:42:35+08:00",
-   "state": "active",
-   "archived_reason": "",
-   "score": 16.67
   },
   {
    "id": "doc-58656d5e33",
@@ -2691,10 +2690,10 @@
    "published_at": null,
    "fp": "elebank大象银行推荐好友开户被推荐人最高hkd1136迎新奖赏",
    "lang_note": "",
-   "checked_at": "2026-12-03T21:37:16+08:00",
+   "checked_at": "2026-12-04T14:59:00+08:00",
    "_verify_sig": "[\"HKD 1,136\", \"2026 \\u5e74 11 \\u6708 30 \\u65e5\"]",
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 16.02
@@ -2748,7 +2747,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-23T23:21:39+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 15.89
@@ -2991,7 +2990,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-20T03:13:53+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 12.0
@@ -3237,7 +3236,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-12-02T19:06:12+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 11.0
@@ -3288,7 +3287,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-12-02T19:06:12+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 11.0
@@ -3340,7 +3339,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-27T22:03:59+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 11.0
@@ -3392,7 +3391,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-12-03T18:05:11+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 11.0
@@ -3705,7 +3704,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-20T16:45:25+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 9.0
@@ -3914,7 +3913,7 @@
    "lang_note": "Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-27T15:53:55+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 9.0
@@ -3969,7 +3968,7 @@
    "lang_note": "GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-27T17:01:39+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 9.0
@@ -4024,7 +4023,7 @@
    "lang_note": "Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway",
    "_body_ok": true,
    "first_seen": "2026-12-03T18:05:11+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expiring",
    "archived_reason": "",
    "score": 9.0
@@ -4079,7 +4078,7 @@
    "lang_note": "KuCoin PROOF: Tis the Season — Win Your Share of 550,000 USDT",
    "_body_ok": true,
    "first_seen": "2026-11-16T15:13:41+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 8.0
@@ -4393,7 +4392,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-25T19:42:01+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 6.0
@@ -4549,7 +4548,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-26T20:54:35+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 6.0
@@ -4757,7 +4756,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-20T19:14:58+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 6.0
@@ -4912,7 +4911,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-24T23:15:54+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 6.0
@@ -5435,7 +5434,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-25T19:42:01+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 4.0
@@ -5648,7 +5647,7 @@
    "lang_note": "VAYLA (VAYLA) Listing Campaign, 1,920,000 VAYLA to Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -5703,7 +5702,7 @@
    "lang_note": "infiniFi (INFI) Listing Campaign — 46,000 INFI Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-17T21:49:34+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -5813,7 +5812,7 @@
    "lang_note": "VerityAI (VERITY) Listing Campaign — 92,000 VERITY Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-26T12:23:17+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -5923,7 +5922,7 @@
    "lang_note": "Kor Protocol (KOR) Listing Campaign — 1,800,000 KOR Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -5978,7 +5977,7 @@
    "lang_note": "Matrix (MTX) Listing Campaign — 70,000 MTX Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-11T17:01:50+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -6033,7 +6032,7 @@
    "lang_note": "NaoX Protocol (NAORIS) Listing Campaign — 1,583,000 NAORIS Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -6088,7 +6087,7 @@
    "lang_note": "Incentiv (CENT) Listing Campaign — 17,241,380 CENT to Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -6198,7 +6197,7 @@
    "lang_note": "Ritual (RITUAL) Listing Campaign — 2,300,000 RITUAL Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -6306,7 +6305,7 @@
    "lang_note": "KuCoin PROOF Futures Showdown: Win Your Share of 560,000 USDT!",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 4.0
@@ -6412,7 +6411,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-18T20:24:03+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 3.0
@@ -6519,7 +6518,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-24T23:15:54+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 3.0
@@ -6673,7 +6672,7 @@
    "lang_note": "Introducing KuCoin Futures Arena: Earn Ongoing Futures Points & Boost Your Multiplier Up to 1.10x",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "archived",
    "archived_reason": "发布超过 30 天且未找到截止时间，自动归档（不代表活动已结束）",
    "score": 3.0
@@ -6939,7 +6938,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-30T15:42:38+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 1.0
@@ -6993,7 +6992,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-11-26T12:23:17+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": 1.0
@@ -7106,7 +7105,7 @@
    "lang_note": "NeoSoul (DNA) Listing Campaign — 440,000 DNA Giveaway",
    "_body_ok": true,
    "first_seen": "2026-11-10T01:41:46+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "expired",
    "archived_reason": "已过截止时间，自动归档",
    "score": 1.0
@@ -7328,7 +7327,7 @@
    "lang_note": "",
    "_body_ok": true,
    "first_seen": "2026-12-01T00:08:49+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -1.0
@@ -7470,7 +7469,7 @@
    "fp": "topcashback订阅quickbooks即可赚钱60美元以上",
    "lang_note": "Topcashback $60+ Moneymaker With Quickbooks Subscription",
    "first_seen": "2026-12-01T05:08:42+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -4.0
@@ -7524,7 +7523,7 @@
    "lang_note": "Buy USDT with Pix Now Available! Enjoy Zero Fees!",
    "_body_ok": true,
    "first_seen": "2026-12-02T14:07:48+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -4.0
@@ -7763,8 +7762,8 @@
    "lang_note": "Rakuten: $150 Bonus For Citi Strata Premier Signup",
    "first_seen": "2026-11-10T01:41:46+08:00",
    "last_seen": "2026-11-13T02:35:27+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": -8.0
   },
   {
@@ -8282,7 +8281,7 @@
    "fp": "ubereats促销代码折扣和其他优惠满18美元可减1125美元",
    "lang_note": "UberEats: Promo Codes, Discounts & Other Savings: $11.25 off $18+",
    "first_seen": "2026-11-23T08:09:49+08:00",
-   "last_seen": "2026-11-30T09:29:55+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -8.0
@@ -8377,6 +8376,52 @@
    "lang_note": "Chase Adds Spending Trackers For Various Cards – Hyatt, Marriott, United & More",
    "first_seen": "2026-11-20T03:13:53+08:00",
    "last_seen": "2026-11-20T21:33:01+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": -8.0
+  },
+  {
+   "id": "doc-1f70a8f585",
+   "title": "$50 Giftcard Bonus for Opening a 529 Plan with ScholarShare529",
+   "category": "other",
+   "offer": "Update 11/25/24: Deal is back on Edvest for $100 this time, from 11/25/24 - 12/13/24",
+   "value": {
+    "amount": 50.0,
+    "currency": "USD",
+    "usd": 50.0,
+    "kind": "mentioned",
+    "label": "公告提到 50 USD（具体个人所得见条款）"
+   },
+   "conditions": [],
+   "region": "美国（来源主要覆盖美国，以官方条款为准）",
+   "regions": [
+    "美国"
+   ],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "来源未写明截止时间（待核实）",
+   "steps": [
+    "阅读来源文章了解活动",
+    "从银行/服务商官网核对最新条款（本站尚未核实）",
+    "确认资格后按官网流程参与"
+   ],
+   "official_url": null,
+   "source_url": "https://www.doctorofcredit.com/50-bonus-for-opening-529-plan-with-scholarshare-and-virginia529/",
+   "source_name": "Doctor of Credit（第三方）",
+   "source_kind": "third_party",
+   "adapter": "doc",
+   "type_tags": [],
+   "risks": [
+    "参与前请阅读官方条款"
+   ],
+   "verify_status": "pending",
+   "verify_note": "第三方聚合信息，尚未对照官方页面核实",
+   "verified_at": null,
+   "published_at": "2026-12-04T01:00:48+08:00",
+   "fp": "50giftcardbonusforopeninga529planwithscholarshare529",
+   "lang_note": "$50 Giftcard Bonus for Opening a 529 Plan with ScholarShare529",
+   "first_seen": "2026-12-04T14:59:00+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -8.0
@@ -8566,6 +8611,55 @@
    "lang_note": "Target.com: Buy $100 Apple Giftcard & Get $15 Target Giftcard Bonus (11/22 – 11/28)",
    "first_seen": "2026-11-19T04:46:11+08:00",
    "last_seen": "2026-11-25T01:25:19+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": -8.0
+  },
+  {
+   "id": "doc-27eddcecad",
+   "title": "[Targeted] Chase Amazon Visa: Spend $30 On Select AI Tools & Get $10 Back (ChatGPT, Claude, Perplexity & More)",
+   "category": "card",
+   "offer": "Chase Amazon card: get $10 back after spending $30 on select AI tools, including ChatGPT, Claude, Perplexity, and more, through February 28, 2027",
+   "value": {
+    "amount": 30.0,
+    "currency": "USD",
+    "usd": 30.0,
+    "kind": "mentioned",
+    "label": "公告提到 30 USD（具体个人所得见条款）"
+   },
+   "conditions": [],
+   "region": "美国（来源主要覆盖美国，以官方条款为准）",
+   "regions": [
+    "美国"
+   ],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "来源未写明截止时间（待核实）",
+   "steps": [
+    "阅读来源文章了解活动",
+    "从银行/服务商官网核对最新条款（本站尚未核实）",
+    "确认资格后按官网流程参与"
+   ],
+   "official_url": null,
+   "source_url": "https://www.doctorofcredit.com/targeted-chase-amazon-visa-spend-30-on-select-ai-tools-get-10-back-chatgpt-claude-perplexity-more/",
+   "source_name": "Doctor of Credit（第三方）",
+   "source_kind": "third_party",
+   "adapter": "doc",
+   "type_tags": [
+    "paid"
+   ],
+   "risks": [
+    "卡片费用、汇率与地区限制以发卡方条款为准",
+    "U卡涉及加密资产出入金，注意资金与合规风险"
+   ],
+   "verify_status": "pending",
+   "verify_note": "第三方聚合信息，尚未对照官方页面核实",
+   "verified_at": null,
+   "published_at": "2026-12-04T05:05:57+08:00",
+   "fp": "targetedchaseamazonvisaspend30onselectaitoolsget10backchatgptclaudeperplexitymor",
+   "lang_note": "[Targeted] Chase Amazon Visa: Spend $30 On Select AI Tools & Get $10 Back (ChatGPT, Claude, Perplexity & More)",
+   "first_seen": "2026-12-04T14:59:00+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -8.0
@@ -8805,6 +8899,53 @@
    "lang_note": "CVS: Get $15 ExtraBucks When You Spend $75 On Select Gift Cards (Zillions, Chipotle, DoorDash & More)",
    "first_seen": "2026-11-30T05:56:53+08:00",
    "last_seen": "2026-12-01T00:08:49+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": -8.0
+  },
+  {
+   "id": "doc-2e6fead871",
+   "title": "Credit Cards Increasing Priority Pass Guest Fees (From $35 To $38)",
+   "category": "card",
+   "offer": "Several premium credit cards are increasing the fee guests pay when accessing priority pass lounges.",
+   "value": {
+    "amount": 38.0,
+    "currency": "USD",
+    "usd": 38.0,
+    "kind": "mentioned",
+    "label": "公告提到 38 USD（具体个人所得见条款）"
+   },
+   "conditions": [],
+   "region": "美国（来源主要覆盖美国，以官方条款为准）",
+   "regions": [
+    "美国"
+   ],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "来源未写明截止时间（待核实）",
+   "steps": [
+    "阅读来源文章了解活动",
+    "从银行/服务商官网核对最新条款（本站尚未核实）",
+    "确认资格后按官网流程参与"
+   ],
+   "official_url": null,
+   "source_url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
+   "source_name": "Doctor of Credit（第三方）",
+   "source_kind": "third_party",
+   "adapter": "doc",
+   "type_tags": [],
+   "risks": [
+    "卡片费用、汇率与地区限制以发卡方条款为准",
+    "U卡涉及加密资产出入金，注意资金与合规风险"
+   ],
+   "verify_status": "pending",
+   "verify_note": "第三方聚合信息，尚未对照官方页面核实",
+   "verified_at": null,
+   "published_at": "2026-12-04T08:09:33+08:00",
+   "fp": "creditcardsincreasingprioritypassguestfeesfrom35to38",
+   "lang_note": "Credit Cards Increasing Priority Pass Guest Fees (From $35 To $38)",
+   "first_seen": "2026-12-04T14:59:00+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -8.0
@@ -9609,7 +9750,7 @@
    "fp": "meijer购买50的第三方礼品卡即可获得5000积分上限5万",
    "lang_note": "Meijer: Purchase $50 In Third Party Giftcards, Get 5,000 Points (50k Cap)",
    "first_seen": "2026-11-19T08:44:11+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -8.0
@@ -10077,7 +10218,7 @@
    "fp": "定向美国运通优惠万豪消费满450即可返200",
    "lang_note": "[Targeted] AmEx Offers: Marriott, Spend $450 & Get $200 Back",
    "first_seen": "2026-12-03T16:14:15+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -8.0
@@ -10500,8 +10641,8 @@
    "lang_note": "7-Eleven/Speedway: $0.5 Off Per Gallon On 7th & 11th Each Month Through 12/11/26",
    "first_seen": "2026-11-11T14:25:48+08:00",
    "last_seen": "2026-11-13T00:55:02+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": -8.0
   },
   {
@@ -11644,6 +11785,55 @@
    "score": -8.0
   },
   {
+   "id": "doc-7ff27f9b4c",
+   "title": "AmEx/Chase Offer: Turo, Spend $150+ & Receive $30 Statement Credit",
+   "category": "card",
+   "offer": "Get a one-time $30 statement credit by using your enrolled card to spend a minimum of $150 in one or more transactions with Turo",
+   "value": {
+    "amount": 150.0,
+    "currency": "USD",
+    "usd": 150.0,
+    "kind": "mentioned",
+    "label": "公告提到 150 USD（具体个人所得见条款）"
+   },
+   "conditions": [],
+   "region": "美国（来源主要覆盖美国，以官方条款为准）",
+   "regions": [
+    "美国"
+   ],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "来源未写明截止时间（待核实）",
+   "steps": [
+    "阅读来源文章了解活动",
+    "从银行/服务商官网核对最新条款（本站尚未核实）",
+    "确认资格后按官网流程参与"
+   ],
+   "official_url": null,
+   "source_url": "https://www.doctorofcredit.com/targeted-amex-offer-turo-spend-150-receive-30-statement-credit/",
+   "source_name": "Doctor of Credit（第三方）",
+   "source_kind": "third_party",
+   "adapter": "doc",
+   "type_tags": [
+    "paid"
+   ],
+   "risks": [
+    "卡片费用、汇率与地区限制以发卡方条款为准",
+    "U卡涉及加密资产出入金，注意资金与合规风险"
+   ],
+   "verify_status": "pending",
+   "verify_note": "第三方聚合信息，尚未对照官方页面核实",
+   "verified_at": null,
+   "published_at": "2026-12-04T02:00:36+08:00",
+   "fp": "amexchaseofferturospend150receive30statementcredit",
+   "lang_note": "AmEx/Chase Offer: Turo, Spend $150+ & Receive $30 Statement Credit",
+   "first_seen": "2026-12-04T14:59:00+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": -8.0
+  },
+  {
    "id": "doc-82c8185825",
    "title": "[目标] Chase/Wells Fargo 优惠：AT&T Wireless，消费 100 美元返 75 美元",
    "category": "card",
@@ -12591,6 +12781,54 @@
    "score": -8.0
   },
   {
+   "id": "doc-975ab282be",
+   "title": "Southwest Shopping Portal: Spend $200 & Earn 2,000 Points (11/30-12/6)",
+   "category": "other",
+   "offer": "Southwest Rapid Rewards Shopping is offering 2,000 bonus points when you shop $200 or more through the portal by 12/6/26.",
+   "value": {
+    "amount": 200.0,
+    "currency": "USD",
+    "usd": 200.0,
+    "kind": "mentioned",
+    "label": "公告提到 200 USD（具体个人所得见条款）"
+   },
+   "conditions": [],
+   "region": "美国（来源主要覆盖美国，以官方条款为准）",
+   "regions": [
+    "美国"
+   ],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "来源未写明截止时间（待核实）",
+   "steps": [
+    "阅读来源文章了解活动",
+    "从银行/服务商官网核对最新条款（本站尚未核实）",
+    "确认资格后按官网流程参与"
+   ],
+   "official_url": null,
+   "source_url": "https://www.doctorofcredit.com/southwest-shopping-portal-spend-200-earn-2000-points-11-30-12-6/",
+   "source_name": "Doctor of Credit（第三方）",
+   "source_kind": "third_party",
+   "adapter": "doc",
+   "type_tags": [
+    "paid"
+   ],
+   "risks": [
+    "参与前请阅读官方条款"
+   ],
+   "verify_status": "pending",
+   "verify_note": "第三方聚合信息，尚未对照官方页面核实",
+   "verified_at": null,
+   "published_at": "2026-12-04T01:04:47+08:00",
+   "fp": "southwestshoppingportalspend200earn2000points1130126",
+   "lang_note": "Southwest Shopping Portal: Spend $200 & Earn 2,000 Points (11/30-12/6)",
+   "first_seen": "2026-12-04T14:59:00+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": -8.0
+  },
+  {
    "id": "doc-98cbbfcc77",
    "title": "[因人而异] AAA 会员：指定礼品卡、游乐园、电影和活动门票满$200立减$80",
    "category": "other",
@@ -12920,8 +13158,8 @@
    "lang_note": "[Targeted] AmEx Offer: Use Apple Pay Three Times & Receive $10 Statement Credit",
    "first_seen": "2026-11-12T05:01:30+08:00",
    "last_seen": "2026-11-13T07:52:38+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": -8.0
   },
   {
@@ -14435,8 +14673,8 @@
    "lang_note": "Citi Offers: $5 off $25 Starbucks eGiftcard (Can Be Done 3 Times)",
    "first_seen": "2026-11-12T01:50:00+08:00",
    "last_seen": "2026-11-13T02:35:27+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": -8.0
   },
   {
@@ -15384,8 +15622,8 @@
    "lang_note": "[Targeted] U.S. Bank Smartly Savings $500 Bonus",
    "first_seen": "2026-11-12T05:01:30+08:00",
    "last_seen": "2026-11-13T07:52:38+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": -11.0
   },
   {
@@ -15529,8 +15767,8 @@
    "lang_note": "Revolut $100 Bonus Via Finder, Direct Deposit Not Required",
    "first_seen": "2026-11-12T01:50:00+08:00",
    "last_seen": "2026-11-13T02:35:27+08:00",
-   "state": "active",
-   "archived_reason": "",
+   "state": "archived",
+   "archived_reason": "超过 21 天未在来源中出现，自动归档（不代表活动已结束）",
    "score": -11.0
   },
   {
@@ -15770,7 +16008,7 @@
    "fp": "黑色星期五在lowendtalk上赢得jonbiloh的100美元",
    "lang_note": "[BLACK FRIDAY] Win $100 from Jon Biloh on LowEndTalk!",
    "first_seen": "2026-11-29T02:10:50+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -15914,7 +16152,7 @@
    "fp": "cybermondaythevenushostscrystalcleardealisstillavailablegreatdealonsharedhosting",
    "lang_note": "[CYBER MONDAY] The Venus Host’s Crystal Clear Deal is Still Available! Great Deal on Shared Hosting!",
    "first_seen": "2026-12-03T16:14:15+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -16106,7 +16344,7 @@
    "fp": "黑色星期五namecrane推出箱子支持sftprsyncborgresticwebdav等的廉价存储",
    "lang_note": "[BLACK FRIDAY] NameCrane Launches Crates! Cheap Storage That Speaks SFTP/Rsync/Borg/Restic/WebDAV/and More!",
    "first_seen": "2026-11-29T05:06:17+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -16250,7 +16488,7 @@
    "fp": "网络星期一以低于18美元年的价格从hostsailor获取1gb还有大量其他超值优惠",
    "lang_note": "[CYBER MONDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
    "first_seen": "2026-12-01T05:08:42+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -16490,7 +16728,7 @@
    "fp": "黑色星期五servercrate黑色星期五促销活动上线备份节省30",
    "lang_note": "[BLACK FRIDAY] ServerCrate’s Black Friday Sale is Live! Save 30% on Your Backups!",
    "first_seen": "2026-11-29T08:22:54+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -16682,7 +16920,7 @@
    "fp": "网络星期一hostnamaste网络星期一2026kvmvps起价1499年永久免费1gb内存",
    "lang_note": "[CYBER MONDAY] HostNamaste Cyber Monday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
    "first_seen": "2026-12-01T00:08:49+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -16778,7 +17016,7 @@
    "fp": "网络星期一cloudserver在洛杉矶和纽约的每月一美元的vps优惠仍然可用但还能持续多久",
    "lang_note": "[CYBER MONDAY] CloudServer’s Dollar-a-Month VPS Deals in LA and NY are Still Available…But For How Much Longer?!?",
    "first_seen": "2026-12-01T05:08:42+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -16972,7 +17210,7 @@
    "fp": "黑色星期五从mailafiniti获取廉价邮件托管",
    "lang_note": "[BLACK FRIDAY] Get Cheap Mail Hosting from MailAfiniti!",
    "first_seen": "2026-11-30T01:38:39+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -17116,7 +17354,7 @@
    "fp": "黑色星期五pomelohost佛罗里达州博卡拉顿vps系统大优惠8gb每月5美元16gb每月8美元",
    "lang_note": "[BLACK FRIDAY] PomeloHost has Great Deals on VPS Systems in Boca Raton, Florida! 8 GB for $5/Month, 16 GB for $8/Month!",
    "first_seen": "2026-11-29T05:06:17+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -17212,7 +17450,7 @@
    "fp": "网络星期一我们告诉过您这会很划算clouvider提供超便宜的专用服务器让这场盛宴正式开启",
    "lang_note": "[CYBER MONDAY] We Told You This Would Be Good: Clouvider has Dirt Cheap Dedicated Servers to Get This Party Started!",
    "first_seen": "2026-12-01T00:08:49+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -17308,7 +17546,7 @@
    "fp": "黑色星期五rackgenius优惠3of3在密歇根州获得带有专用核心的2gbvps",
    "lang_note": "[BLACK FRIDAY] RackGenius Deal 3 of 3: Get a 2GB VPS with Dedicated Cores in Michigan!",
    "first_seen": "2026-11-30T01:38:39+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -12.0
@@ -17931,7 +18169,7 @@
    "fp": "capitalone优惠在cvs消费可享18返现在walgreens消费可享10返现",
    "lang_note": "Capital One Offers: 18% Back at CVS & 10% Back at Walgreens",
    "first_seen": "2026-11-17T04:13:52+08:00",
-   "last_seen": "2026-11-23T04:50:18+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
@@ -18071,6 +18309,53 @@
    "lang_note": "Dollar General: Save 15% On Lowe’s Giftcards (Valid 11/27 Only)",
    "first_seen": "2026-11-27T06:05:52+08:00",
    "last_seen": "2026-11-27T12:21:14+08:00",
+   "state": "active",
+   "archived_reason": "",
+   "score": -14.0
+  },
+  {
+   "id": "doc-50d9ff8b01",
+   "title": "Delta To Look At ‘Second Chance’ Credit Cards & Launch New Debit Card",
+   "category": "card",
+   "offer": "Delta Airlines presented at the Morgan Stanley Global Consumer & Retail Conference. From my perspective the main points of interest were as follows: Agreement with American Express ends in 2029, asked if they would renew a year early and stated that those disc",
+   "value": {
+    "amount": null,
+    "currency": null,
+    "usd": null,
+    "kind": "unknown",
+    "label": "未注明金额（待核实）"
+   },
+   "conditions": [],
+   "region": "美国（来源主要覆盖美国，以官方条款为准）",
+   "regions": [
+    "美国"
+   ],
+   "start_at": null,
+   "end_at": null,
+   "deadline_note": "来源未写明截止时间（待核实）",
+   "steps": [
+    "阅读来源文章了解活动",
+    "从银行/服务商官网核对最新条款（本站尚未核实）",
+    "确认资格后按官网流程参与"
+   ],
+   "official_url": null,
+   "source_url": "https://www.doctorofcredit.com/delta-to-look-at-second-chance-credit-cards-launch-new-debit-card/",
+   "source_name": "Doctor of Credit（第三方）",
+   "source_kind": "third_party",
+   "adapter": "doc",
+   "type_tags": [],
+   "risks": [
+    "卡片费用、汇率与地区限制以发卡方条款为准",
+    "U卡涉及加密资产出入金，注意资金与合规风险"
+   ],
+   "verify_status": "pending",
+   "verify_note": "第三方聚合信息，尚未对照官方页面核实",
+   "verified_at": null,
+   "published_at": "2026-12-03T22:00:51+08:00",
+   "fp": "deltatolookatsecondchancecreditcardslaunchnewdebitcard",
+   "lang_note": "Delta To Look At ‘Second Chance’ Credit Cards & Launch New Debit Card",
+   "first_seen": "2026-12-04T14:59:00+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
@@ -19705,7 +19990,7 @@
    "fp": "amexgiftcardcom购买费用100折扣",
    "lang_note": "AmExGiftCard.com: 100% Off Purchase Fees",
    "first_seen": "2026-11-28T18:05:52+08:00",
-   "last_seen": "2026-11-30T01:38:39+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
@@ -19944,7 +20229,7 @@
    "fp": "黑色星期五zenlayer在迈阿密胡志明市洛杉矶法兰克福新加坡和伦敦设有廉价专用服务器",
    "lang_note": "[BLACK FRIDAY] Zenlayer has Cheap Dedicated Servers in Miami, Ho Chi Minh City, Los Angeles, Frankfurt, Singapore, and London!",
    "first_seen": "2026-11-29T02:10:50+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
@@ -19994,7 +20279,7 @@
    "fp": "黑色星期五hostitsmart在印度提供共享和vps托管超值优惠",
    "lang_note": "[BLACK FRIDAY] Host IT Smart has Great Deals on Shared and VPS Hosting in India!",
    "first_seen": "2026-11-29T02:10:50+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
@@ -20095,7 +20380,7 @@
    "fp": "黑色星期五从infrawire获取位于七座城市之一的超值vps香港巴黎伊斯坦布尔伦敦阿姆斯特丹新泽西和法兰克福",
    "lang_note": "[BLACK FRIDAY] Get a Cheap VPS in One of Seven Cities from Infrawire! Hong Kong, Paris, Istanbul, London Amsterdam, New Jersey, and Frankfurt!",
    "first_seen": "2026-11-30T05:56:53+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
@@ -20146,7 +20431,7 @@
    "fp": "黑色星期五starrynetwork在日本香港等地推出每年20美元的vps特别优惠哇",
    "lang_note": "[BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE! Wow!",
    "first_seen": "2026-11-30T01:38:39+08:00",
-   "last_seen": "2026-12-03T21:37:16+08:00",
+   "last_seen": "2026-12-04T14:59:00+08:00",
    "state": "active",
    "archived_reason": "",
    "score": -14.0
