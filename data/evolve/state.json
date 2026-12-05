@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "changes": [
    {
-    "op": "retest",
+    "op": "restore",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
+    "why": ""
+   },
+   {
+    "op": "restore",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
+    "why": ""
+   },
+   {
+    "op": "restore",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
+    "why": ""
+   },
+   {
+    "op": "restore",
     "name": "Martin Fowler",
     "key": "martinfowler-com-feed-atom",
     "why": ""
    },
    {
     "op": "retest",
-    "name": "Lobsters",
-    "key": "Lobsters",
+    "name": "ComfyUI-Manager 发布",
+    "key": "comfyui-manager",
     "why": ""
-   },
-   {
-    "op": "slower",
-    "name": "行星学会",
-    "key": "planetary-org-rss-articles",
-    "why": "总是重复，没有新东西"
-   },
-   {
-    "op": "slower",
-    "name": "Netflix 技术博客",
-    "key": "netflixtechblog-com-feed",
-    "why": "总是重复，没有新东西"
-   },
-   {
-    "op": "slower",
-    "name": "Meta 工程博客",
-    "key": "engineering-fb-com-feed",
-    "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-05.json",
+  "snapshot": "data/evolve/snapshots/2026-12-06.json",
   "baseline": {
-   "kept": 1528,
-   "runs": 6,
-   "dead": 20,
-   "checked": 1013,
-   "build_ok": 4,
+   "kept": 1870,
+   "runs": 11,
+   "dead": 17,
+   "checked": 1032,
+   "build_ok": 9,
    "build_bad": 0,
-   "kept_per_run": 254.67,
-   "dead_rate": 0.0197,
+   "kept_per_run": 170.0,
+   "dead_rate": 0.0165,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-06",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-05",
    "verdict_prev": null,
@@ -192,5 +198,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-05"
+ "last_evolve_date": "2026-12-06"
 }
