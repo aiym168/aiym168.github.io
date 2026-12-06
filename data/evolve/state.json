@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "changes": [
    {
     "op": "restore",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
-    "why": ""
-   },
-   {
-    "op": "restore",
-    "name": "The Gradient",
-    "key": "thegradient-pub-rss",
-    "why": ""
-   },
-   {
-    "op": "restore",
-    "name": "Chromium Blog",
-    "key": "blog-chromium-org-feeds-posts-default",
-    "why": ""
-   },
-   {
-    "op": "restore",
-    "name": "Martin Fowler",
-    "key": "martinfowler-com-feed-atom",
-    "why": ""
-   },
-   {
-    "op": "retest",
     "name": "ComfyUI-Manager 发布",
     "key": "comfyui-manager",
     "why": ""
+   },
+   {
+    "op": "restore",
+    "name": "新闻聚合 · AIGC 教程",
+    "key": "gn-aigc-tut",
+    "why": ""
+   },
+   {
+    "op": "pause",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": "复测还是打不开"
+   },
+   {
+    "op": "pause",
+    "name": "Lobsters",
+    "key": "Lobsters",
+    "why": "复测还是没有内容"
+   },
+   {
+    "op": "pause",
+    "name": "Netflix 技术博客",
+    "key": "netflixtechblog-com-feed",
+    "why": "一周都没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-06.json",
+  "snapshot": "data/evolve/snapshots/2026-12-07.json",
   "baseline": {
-   "kept": 1870,
-   "runs": 11,
-   "dead": 17,
-   "checked": 1032,
-   "build_ok": 9,
+   "kept": 2422,
+   "runs": 16,
+   "dead": 25,
+   "checked": 1055,
+   "build_ok": 13,
    "build_bad": 0,
-   "kept_per_run": 170.0,
-   "dead_rate": 0.0165,
+   "kept_per_run": 151.38,
+   "dead_rate": 0.0237,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-07",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-06",
    "verdict_prev": null,
@@ -198,5 +204,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-06"
+ "last_evolve_date": "2026-12-07"
 }
