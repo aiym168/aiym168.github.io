@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T06:02+08:00",
-  "updated_at_label": "2026-12-07 06:02 Asia/Shanghai",
+  "updated_at": "2026-12-07T10:58+08:00",
+  "updated_at_label": "2026-12-07 10:58 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -36,7 +36,7 @@
       "posted_at": "2026-12-06 23:14 Asia/Shanghai",
       "engagement": {
         "points": 1,
-        "comments": 6
+        "comments": 7
       },
       "original_title": "Ask HN: Worth open sourcing my workout app?",
       "original_summary": "Ask HN: Worth open sourcing my workout app? Hey HN,<p>I made a workout app to generate plans and go through them at my home gym. I’ve been improving it for over 6 months now. It’s all on LAN and doesn’t need AI or anything external to run. It’s imperfect but super helpful and has saved me a boat load in subscriptions &#x2F; trainers. It’s science based to build a 4 day workout with the core movement patterns and a bunch of accessory work for injury prevention (but other plans can be generated eg change workout count, time per session, etc.)<p>There are a ton of workout apps. Is it worth spending energy to release this for free? Would anyone actually use it or is it just a waste of time? I only have the code for now so I’d need to package it in Docker and maybe make an iPhone app to make it",
@@ -111,7 +111,7 @@
       "url": "https://superdurable.io/",
       "posted_at": "2026-12-05 05:39 Asia/Shanghai",
       "engagement": {
-        "points": 14,
+        "points": 15,
         "comments": 12
       },
       "original_title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
@@ -252,22 +252,22 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50721854",
+      "id": "hn-50789261",
       "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：Stageproof – 根据本地 kube-apiserver 检查 Helm 图表升级",
-      "summary": "Show HN：Stageproof – 根据本地 kube-apiserver 检查 Helm 图表升级情况 您好！我构建了一个二进制文件来解决我最大的难题 - 在集群中的 Helm 版本升级之前进行检查。它扫描当前与所需的 Helm 图表版本，并提供有关静默删除的值、无法更改的选择器、新的必需值、已弃用的 API、CRD 问题等的输出，以及通过 helm 3 与 4 等附加标志提供的更多可选内容。我设计它的方式是它从不直接与您的 Kuberentes 集群通信 - 您可以导出事实并使用它们，但否则您可以只解析 helm 图表，指定版本并提供您使用的特定 value.yaml （您甚至可以跳过如果你愿意的话）它会进行比较。<p>对于最常见的舵图，你甚至可以在",
+      "category": "其他科技",
+      "title": "Periodicle – 免费的元素周期表连线益智游戏",
+      "summary": "Periodicle – 免费的元素周期表连线益智游戏",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "kodka",
-      "url": "https://github.com/stageproof/stageproof",
-      "posted_at": "2026-12-02 06:18 Asia/Shanghai",
+      "author": "patrckod",
+      "url": "https://www.periodicle.io",
+      "posted_at": "2026-12-07 08:03 Asia/Shanghai",
       "engagement": {
-        "points": 3,
+        "points": 1,
         "comments": 0
       },
-      "original_title": "Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver",
-      "original_summary": "Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver Hi there! I build a single binary to solve my biggest pain - checks before Helm version upgrades in my cluster. It scans current vs desired Helm chart version and gives an output about silently dropped values, selectors that cannot change, new required values, deprecated APIs, CRD issues, etc. and many more optional via additional flags like helm 3 vs 4. I designed it on a way that it never communicates directly with your Kuberentes cluster - you can export facts and use them, but otherwise you can just parse the helm chart, specify versions and provide your specific values.yaml that you use (you can even skip that if you want) and it will do the comparison.<p>For the most common helm chart you can even do it on",
+      "original_title": "Periodicle – a free periodic table chain puzzle",
+      "original_summary": "Periodicle – a free periodic table chain puzzle",
       "translated_by": "free-translate"
     },
     {
@@ -301,8 +301,8 @@
       "url": "https://thomask.github.io/WaveformQL/",
       "posted_at": "2026-12-06 23:07 Asia/Shanghai",
       "engagement": {
-        "points": 5,
-        "comments": 0
+        "points": 6,
+        "comments": 1
       },
       "original_title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
       "original_summary": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look Hey HN!<p>WaveformQL is a drop-in replacement for Finder&#x27;s Quick Look preview for audio files. It has a soundcloud-style wafeform preview (for finding breaks) and shows a spectrogram (for finding transcodes). Next to that, it allows converting between lossless formats.<p>The preview extension is sandboxed and can only read the file you&#x27;re previewing, so it can&#x27;t write a converted copy next to it. Conversion runs in a small XPC service embedded in the extension. Only the extension can reach it: there&#x27;s no URL scheme and no launch rights.<p>It&#x27;s about 2,200 lines of Swift on Apple&#x27;s frameworks, with no dependencies, built by Claude with swiftc. Free, GPL-3.0, macOS 14 or later, Apple silicon and",
@@ -366,22 +366,22 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50753393",
+      "id": "hn-50789756",
       "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：DNey Guard – 在敏感数据被发送到 ChatGPT 或 Claude 之前将其截获",
-      "summary": "Show HN：DNey Guard – 在敏感数据被发送到 ChatGPT 或 Claude 之前将其拦截大家好，HN！！&#10;我叫 Gautham（GK），我开发了 DNey Guard 来保护我和我的家人（包括孩子），我们每天都在使用 ChatGPT 和 Claude。<p>今年年初，我发现自己将个人身份信息（电子邮件等）输入到 Claude 中，以帮助撰写电子邮件。然后我意识到，虽然我使用的是 Max 套餐，并启用了“不使用数据”设置，但我还是给了 Claude 足够的信息来……",
+      "category": "其他科技",
+      "title": "Show HN：Ayigora – 按需提供苏格拉底式提问",
+      "summary": "Show HN：Ayigora – 按需提供苏格拉底式提问。请带上您持有的信念或您难以抉择的决定。Ayigora 不会给您建议。它一次只问一个问题，直到您知道自己是否真的相信它。&#10;完成后，您可以分享：<p>* 对话：经过整理的对话。&#10;* 文章：围绕您真正提出的问题展开的思考，去掉了弯路。示例：&lt;a href=\"https://read.ayigora.com",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "gauthamkasinath",
-      "url": "https://github.com/gkasinath2020/dney-guard-chrome",
-      "posted_at": "2026-12-04 06:28 Asia/Shanghai",
+      "author": "still_me",
+      "url": "https://ayigora.com",
+      "posted_at": "2026-12-07 09:08 Asia/Shanghai",
       "engagement": {
-        "points": 1,
+        "points": 2,
         "comments": 0
       },
-      "original_title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
-      "original_summary": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude Hi HN!! \nI&#x27;m Gautham (GK), and I built DNey Guard to protect me and my fam (with kids) who use ChatGPT and Claude everyday.<p>Early this year, I caught myself entering my PII information (email and such) into Claude to help compose an email. Then I realized that though I was in the Max plan with Do not use data setting, I was giving Claude enough information to piece together me. Alarmingly, my fam &amp; kids also were giving bits of information here and there.<p>So, I had Claude Agents build DNey Guard. A mechanism to stop the leaks dead in its tracks. Slowly the mechanism became a tool and the tool a platform.<p>Today, DNey Guard is a free platform with a free Google Chrome Extension. You sign up and get",
+      "original_title": "Show HN: Ayigora – Socratic Questioning, on Demand",
+      "original_summary": "Show HN: Ayigora – Socratic Questioning, on Demand Bring a belief you hold or a decision you&#x27;re stuck on. Ayigora won&#x27;t advise you. It asks, one question at a time, until you know whether you really believe it.\nWhen you&#x27;re done, you can share it:<p>* Dialogue: the conversation, tidied.\n* Essay: your thinking, built around the question you were really asking, with the detours cut. Example: <a href=\"https:&#x2F;&#x2F;read.ayigora.com&#x2F;ToDwb_U2Ex2Wv9ub-EhtsA\" rel=\"nofollow\">https:&#x2F;&#x2F;read.ayigora.com&#x2F;ToDwb_U2Ex2Wv9ub-EhtsA</a><p>Private by construction: it runs in an AWS Nitro Enclave. The code is open source and builds reproducibly [github.com&#x2F;stillme1&#x2F;symposium-core]. Your browser checks the enclave&#x27;s attestation before you type, and it says &q",
       "translated_by": "free-translate"
     },
     {
@@ -442,166 +442,165 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50764907",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Show HN：浏览器、手机和笔记本电脑上的免费派对游戏",
-      "summary": "Show HN：浏览器、手机和笔记本电脑上的免费派对游戏。我制作这款游戏是为了和妻子及孩子们一起度过游戏之夜。我的孩子们有大有小。它让我们所有人都能建立联系。<p>一个人主持一个房间，其他人使用代码加入，无需下载。您也可以独自玩游戏，空位将由机器人填补。<p>房主让人们加入其大厅，然后选择一款游戏，所有人都被带入其中。机器人会在房主的设备上运行，这就是……",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "beapped",
-      "url": "https://joinme.games",
-      "posted_at": "2026-12-05 02:35 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Free party games in the browser, phone and laptops",
-      "original_summary": "Show HN: Free party games in the browser, phone and laptops I built this for game nights with my wife and kids.  My kids are mixed between younger and older. It allows us all to connect.<p>One person hosts a room, others join with a code, no download. You can also play by yourself and it fills empty seats with bots.<p>The host has people join their lobby, then picks a game and they are all taken into it. Bots run on the hosts device which is how I keep it free.<p>I come from a software background, but have also used AI tools to help build the games. I play them daily with my family and am always improving them and making new ones. They all run off of a core engine built for handling the multi-player sessions to make them all work together.<p>I would love feedback on which games you played,",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1262596",
+      "id": "v2ex-1262672",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "[godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容",
-      "summary": "[godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容\n这俩天 很多 v 友在等 `godsagent-ace` 的公益邀请码，现在不用蹲了——**免码自助开通 + 老带新自动扩容 + 15 秒一键安装台** 刚刚全部上线！\r\n\r\n在其他地方看到说我发邀请码 [抠门] :anxious_face_with_sweat:，我也是想保证每个注册的佬的体验度，我深刻反思了下，决定实施动态免码注册和禁号（一周无使用记录）的策略\r\n\r\n\r\n\r\n#### **一、全新三轨免码直通（每天 100 个免费名额，北京时间 00:00 刷新）**\r\n\r\n* **GitHub（注册满 14 天）**：一键授权，免邀请码直接开通；\r\n* **常用邮箱自助注册**：过一道无感 Cloudflare Turnstile 验证即可直接开通；\r\n* **有码直通不排队**：如果当天 100 个免码名额领完了，手里有**好友推荐码（`GA-R...`）或管理员邀请码**依然随时免排队直通，不占每日名额。\r\n\r\n还有很多佬说 **3 个代码库不够用**， **单库太小** ， **每天次数太少** ，如果全部升级的情况下对服务器负担太大，所以增加一点点难度扩容，完全免费，自己就能扩\r\n \r\n#### **二、全新玩法：老带新「双向自动扩容」**\r\n1. 你完成**首个代码库索引**后，控制台「邀请好友扩容」页会自动解锁你的专属链接和 `GA-R...` 推荐码；\r\n2. 好友通过你的链接或推荐码开通（不占当天 100 人免码池），完成至少 1 个 `≥ 500 行` 代码库索引并真实检索 `3` 次后：\r\n   * **好友立得**：永久 `+15 次/天` 欢迎检索额度（直接 `65 次/天` 起步）；\r\n   * **你自动升级**：阶梯实时扩容，最高免费扩到 **5 个代",
+      "title": "Stashwick —— 一个 IDEA 用户可以无缝使用的 Git GUI",
+      "summary": "Stashwick —— 一个 IDEA 用户可以无缝使用的 Git GUI\n## 起因\r\n\r\nGit 很好用，但是 Git 命令用起来很复杂。terminal 版本的解决方案是 lazygit，但是作为老 Java 人，我被 JetBrains 惯得太坏了，完全无法离开那套 Git GUI 体验。\r\n\r\n这一切在过去的好几年里都没有任何问题，直到现在这个 AI 时代，我不再手写代码，对 IDE 的需求变成以打开大量 repository/worktree 进行查看和对比为主。这意味着， JetBrains IDEA 这类很好用的 IDE 已经不再适合我了——太重了。出于对性能的考虑，我需要的是更轻量化的解决方案。\r\n\r\n在过去的几个月里我逐渐迁移到了 Zed 。Zed 不错，但是面对 git 操作，特别是变基、合并提交等，哪怕我自定义了右键菜单，也还是差点儿意思。我早期通过是 Zed 搭配 SourceTree 使用的，但事实上 SourceTree 也并不那么好用。而其他据说更好用的 GUI 工具如 Fork, SmartGit 等，不一定免费不说，有的甚至还需要登录。 \r\n\r\n都快 7202 年了，这我是忍不住的？于是我让我的 Claude 上了，基于我的日常使用习惯，贴合 JetBrains 的交互体验，我 vibe 了一个。\r\n\r\n自己用了一段时间了，突发奇想跑来发个帖，万一有人跟我有一样的需求呢。\r\n\r\n## 介绍\r\n\r\nStashwick 是一个小型、快速的轻量桌面 Git 客户端，以 JetBrains IDE 中的 Git 工具为模型，适用于编辑器（Zed、Helix、Neovim...）仅支持基本 Git 的情况。据说 Mac, Linux, Win 三端都支持。\r\n\r\n没有帐户，没有订阅，没有遥测。 它运行本机已安装的 git，因此您现有的配置、SSH",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "lukaktus6768",
-      "url": "https://www.v2ex.com/t/1262596",
-      "posted_at": "2026-12-07 03:46 Asia/Shanghai",
+      "author": "Kenyore",
+      "url": "https://www.v2ex.com/t/1262672",
+      "posted_at": "2026-12-07 10:33 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "[godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容",
-      "original_summary": "[godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容\n这俩天 很多 v 友在等 `godsagent-ace` 的公益邀请码，现在不用蹲了——**免码自助开通 + 老带新自动扩容 + 15 秒一键安装台** 刚刚全部上线！\r\n\r\n在其他地方看到说我发邀请码 [抠门] :anxious_face_with_sweat:，我也是想保证每个注册的佬的体验度，我深刻反思了下，决定实施动态免码注册和禁号（一周无使用记录）的策略\r\n\r\n\r\n\r\n#### **一、全新三轨免码直通（每天 100 个免费名额，北京时间 00:00 刷新）**\r\n\r\n* **GitHub（注册满 14 天）**：一键授权，免邀请码直接开通；\r\n* **常用邮箱自助注册**：过一道无感 Cloudflare Turnstile 验证即可直接开通；\r\n* **有码直通不排队**：如果当天 100 个免码名额领完了，手里有**好友推荐码（`GA-R...`）或管理员邀请码**依然随时免排队直通，不占每日名额。\r\n\r\n还有很多佬说 **3 个代码库不够用**， **单库太小** ， **每天次数太少** ，如果全部升级的情况下对服务器负担太大，所以增加一点点难度扩容，完全免费，自己就能扩\r\n \r\n#### **二、全新玩法：老带新「双向自动扩容」**\r\n1. 你完成**首个代码库索引**后，控制台「邀请好友扩容」页会自动解锁你的专属链接和 `GA-R...` 推荐码；\r\n2. 好友通过你的链接或推荐码开通（不占当天 100 人免码池），完成至少 1 个 `≥ 500 行` 代码库索引并真实检索 `3` 次后：\r\n   * **好友立得**：永久 `+15 次/天` 欢迎检索额度（直接 `65 次/天` 起步）；\r\n   * **你自动升级**：阶梯实时扩容，最高免费扩到 **5 个代",
+      "original_title": "Stashwick —— 一个 IDEA 用户可以无缝使用的 Git GUI",
+      "original_summary": "Stashwick —— 一个 IDEA 用户可以无缝使用的 Git GUI\n## 起因\r\n\r\nGit 很好用，但是 Git 命令用起来很复杂。terminal 版本的解决方案是 lazygit，但是作为老 Java 人，我被 JetBrains 惯得太坏了，完全无法离开那套 Git GUI 体验。\r\n\r\n这一切在过去的好几年里都没有任何问题，直到现在这个 AI 时代，我不再手写代码，对 IDE 的需求变成以打开大量 repository/worktree 进行查看和对比为主。这意味着， JetBrains IDEA 这类很好用的 IDE 已经不再适合我了——太重了。出于对性能的考虑，我需要的是更轻量化的解决方案。\r\n\r\n在过去的几个月里我逐渐迁移到了 Zed 。Zed 不错，但是面对 git 操作，特别是变基、合并提交等，哪怕我自定义了右键菜单，也还是差点儿意思。我早期通过是 Zed 搭配 SourceTree 使用的，但事实上 SourceTree 也并不那么好用。而其他据说更好用的 GUI 工具如 Fork, SmartGit 等，不一定免费不说，有的甚至还需要登录。 \r\n\r\n都快 7202 年了，这我是忍不住的？于是我让我的 Claude 上了，基于我的日常使用习惯，贴合 JetBrains 的交互体验，我 vibe 了一个。\r\n\r\n自己用了一段时间了，突发奇想跑来发个帖，万一有人跟我有一样的需求呢。\r\n\r\n## 介绍\r\n\r\nStashwick 是一个小型、快速的轻量桌面 Git 客户端，以 JetBrains IDE 中的 Git 工具为模型，适用于编辑器（Zed、Helix、Neovim...）仅支持基本 Git 的情况。据说 Mac, Linux, Win 三端都支持。\r\n\r\n没有帐户，没有订阅，没有遥测。 它运行本机已安装的 git，因此您现有的配置、SSH",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1262590",
+      "id": "v2ex-1262666",
       "source": "V2EX",
       "category": "科技软件/App 限免",
-      "title": "推荐一款免费桌面壁纸软件 BingScape",
-      "summary": "推荐一款免费桌面壁纸软件 BingScape\n## [BingScape](https://bingscape.app)\r\n## 一款支持 mac 和 windows 的桌面壁纸软件，每天自动从 bing 下载最新壁纸，文件保存在本地，免费无广告\r\n![软件截图](https://gh-proxy.com/https://github.com/tuhao1020/bingscape/blob/main/assets/screenshot.png)",
+      "title": "原生 Mac 监控工具 Ebb 更新到 v0.15：能抓「更新后变重」的 App 了，还补了 SSD 写入榜、空间透镜和僵尸自启审计（6 折最后 7 天）",
+      "summary": "原生 Mac 监控工具 Ebb 更新到 v0.15：能抓「更新后变重」的 App 了，还补了 SSD 写入榜、空间透镜和僵尸自启审计（6 折最后 7 天）\n距离上次发帖又过了十来天，跟着大家的反馈连更了 `v0.12`、`v0.13`、`v0.14`、`v0.15` 四个版本。趁着之前给 V 友开的 **6 折优惠码还剩最后 7 天**，集中汇报一下最近加的功能。\r\n\r\n没看过的 V 友可以先翻一下前两帖：\r\n- 初版发布：https://v2ex.com/t/1256714\r\n- 磁盘清理更新：https://v2ex.com/t/1259642\r\n\r\n简单回顾下，Ebb 是一个 SwiftUI 原生写的 macOS 系统监控工具（macOS 13+，Apple 芯片和 Intel 通用，数据全部存在本地不上传），除了看实时指标和 24 小时时间环回放，一直在往「**Mac 出了状况时能把原因说清楚**」这个方向补东西。\r\n\r\n### 最近几版主要加了这些\r\n\r\n**1. App 更新变重主动预警（v0.15）**\r\n\r\n平时升级完某个软件，总觉得「好像比上一版更吃内存 / 更耗电了」，但又说不清是不是错觉。\r\n\r\n现在 Ebb 会利用本地记下来的分版本历史数据，自动对比每个 App 最近 14 天内升级前后各 7 天的平均占用（新旧版本各自至少攒够 2 天、累计 5 分钟以上样本才参与对比，避免短时启动造成误报）。\r\n\r\n一旦满足门槛——比如平均内存涨了 ≥ 25% 且 ≥ 150 MB、CPU 涨了 ≥ 35% 且 ≥ 5%，或者实测功耗涨了 ≥ 35% 且 ≥ 0.5 W——Ebb 会在「总览」页主动点名提醒，并把升级前后的实测数据列出来，点开能直接进档案看细节。\r\n\r\n**2. 查谁在狂写 SSD / 把内存挤进 Swap（v0.14）**\r\n\r\n在「磁盘」页里，",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "sylaince",
-      "url": "https://www.v2ex.com/t/1262590",
-      "posted_at": "2026-12-07 00:46 Asia/Shanghai",
+      "author": "murongxdb",
+      "url": "https://www.v2ex.com/t/1262666",
+      "posted_at": "2026-12-07 10:29 Asia/Shanghai",
       "engagement": {
         "replies": 1
       },
-      "original_title": "推荐一款免费桌面壁纸软件 BingScape",
-      "original_summary": "推荐一款免费桌面壁纸软件 BingScape\n## [BingScape](https://bingscape.app)\r\n## 一款支持 mac 和 windows 的桌面壁纸软件，每天自动从 bing 下载最新壁纸，文件保存在本地，免费无广告\r\n![软件截图](https://gh-proxy.com/https://github.com/tuhao1020/bingscape/blob/main/assets/screenshot.png)",
+      "original_title": "原生 Mac 监控工具 Ebb 更新到 v0.15：能抓「更新后变重」的 App 了，还补了 SSD 写入榜、空间透镜和僵尸自启审计（6 折最后 7 天）",
+      "original_summary": "原生 Mac 监控工具 Ebb 更新到 v0.15：能抓「更新后变重」的 App 了，还补了 SSD 写入榜、空间透镜和僵尸自启审计（6 折最后 7 天）\n距离上次发帖又过了十来天，跟着大家的反馈连更了 `v0.12`、`v0.13`、`v0.14`、`v0.15` 四个版本。趁着之前给 V 友开的 **6 折优惠码还剩最后 7 天**，集中汇报一下最近加的功能。\r\n\r\n没看过的 V 友可以先翻一下前两帖：\r\n- 初版发布：https://v2ex.com/t/1256714\r\n- 磁盘清理更新：https://v2ex.com/t/1259642\r\n\r\n简单回顾下，Ebb 是一个 SwiftUI 原生写的 macOS 系统监控工具（macOS 13+，Apple 芯片和 Intel 通用，数据全部存在本地不上传），除了看实时指标和 24 小时时间环回放，一直在往「**Mac 出了状况时能把原因说清楚**」这个方向补东西。\r\n\r\n### 最近几版主要加了这些\r\n\r\n**1. App 更新变重主动预警（v0.15）**\r\n\r\n平时升级完某个软件，总觉得「好像比上一版更吃内存 / 更耗电了」，但又说不清是不是错觉。\r\n\r\n现在 Ebb 会利用本地记下来的分版本历史数据，自动对比每个 App 最近 14 天内升级前后各 7 天的平均占用（新旧版本各自至少攒够 2 天、累计 5 分钟以上样本才参与对比，避免短时启动造成误报）。\r\n\r\n一旦满足门槛——比如平均内存涨了 ≥ 25% 且 ≥ 150 MB、CPU 涨了 ≥ 35% 且 ≥ 5%，或者实测功耗涨了 ≥ 35% 且 ≥ 0.5 W——Ebb 会在「总览」页主动点名提醒，并把升级前后的实测数据列出来，点开能直接进档案看细节。\r\n\r\n**2. 查谁在狂写 SSD / 把内存挤进 Swap（v0.14）**\r\n\r\n在「磁盘」页里，",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1262588",
+      "id": "v2ex-1262658",
       "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "[开源] CFDeck：Cloudflare 管理控制台",
-      "summary": "[开源] CFDeck：Cloudflare 管理控制台\n# [开源] CFDeck：桌面端 & Android Cloudflare 管理控制台\r\n\r\nCFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记录，查看 Tunnel 状态和 Workers 部署。R2、Tailscale 和 Resend 可以按需接入，用于上传文件、查询内网设备和发送测试邮件。\r\n\r\n## 管域名和邮件\r\n\r\n在「域名」里可以更新 A 记录的 IP 地址，或添加 TXT 记录完成域名验证。列表显示 TTL 和 Cloudflare 代理状态，也可直接切换代理。通过 Cloudflare Registrar 注册的域名可以查看到期日。\r\n\r\n域名启用 Cloudflare Email Routing 后，可以按用途生成转发别名，例如用 `shop` 作为前缀生成一个带随机后缀的地址。接入 Resend 后也可以发送测试邮件。CFDeck 会显示 Resend 是否接收了请求，是否送达以收件箱为准。\r\n\r\n## 把截图传到 R2\r\n\r\n在桌面端，把截图粘贴或拖进 R2 页面，确认存储桶和目录后上传。配置了可访问的图床域名后，应用会在上传成功时尝试把 Markdown 图片链接复制到剪贴板，回编辑器就能粘贴。要分享直链，可以点「复制链接」。\r\n\r\n在 Android 上，从相册或文件管理器的分享菜单把文件交给 CFDeck，再到「工具」确认上传位置。上传文件不会把私有桶变成公开桶；手动填写的域名只用于生成链接。\r\n\r\n## 查内网设备和部署状态\r\n\r\n在「网络」里按名字找到 Tailscale 或 Headscale 上的设备，复制内网 IP，就能拿去连 SSH 或远程桌面。列表里的「在线」表示设备已连到组网控制服务，两端之间是否连得通还要实际确认",
+      "category": "大模型 API 免费额度",
+      "title": "做了个把 PPT/架构图截图转成原生可编辑 .pptx 和 SVG 的在线工具",
+      "summary": "做了个把 PPT/架构图截图转成原生可编辑 .pptx 和 SVG 的在线工具\n最近用 NotebookLM 做汇报 PPT，排版确实挺好看，但导出来全是死图，改个错别字或者换下公司配色都得重画。看论文里的架构图也是同理，想借用结构改几个模块名特别费劲。\r\n\r\n这两周抽空基于百度开源的 Unlimited-SVG 模型，搭了个 Serverless 的小工具 SlideSVG：\r\nhttps://slidesvg.com/?utm_source=v2ex\r\n\r\n前端放 Cloudflare Workers，推理挂在 Modal Serverless L4 上（闲时零成本，冷启动大概等一两分钟）。主要补了几个我自己的痛点：\r\n1. 转出来后直接在网页里就能双击改字、换色、拖动、缩放和展开图层树\r\n2. 写了个纯前端 OOXML 导出，导出的 .pptx 第 1 页会把矩形、圆角卡片、线条和文字还原成原生可编辑形状和文本框，WPS / Keynote / PowerPoint 打开都能直接改，第 2 页留了张高清备份对照\r\n3. 同一份转换结果也能直接下 SVG 或者一键复制到 Figma\r\n\r\n首页放了 3 个现成示例，不用登录可以直接点开试编辑和导出 .pptx 效果。注册送 2 次免费转换额度，后面是按次付费。欢迎 V 友试玩拍砖，有转换翻车的图也可以发我看看怎么调优。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "jonny6015",
-      "url": "https://www.v2ex.com/t/1262588",
-      "posted_at": "2026-12-07 00:11 Asia/Shanghai",
+      "author": "bearcatty",
+      "url": "https://www.v2ex.com/t/1262658",
+      "posted_at": "2026-12-07 10:22 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "[开源] CFDeck：Cloudflare 管理控制台",
-      "original_summary": "[开源] CFDeck：Cloudflare 管理控制台\n# [开源] CFDeck：桌面端 & Android Cloudflare 管理控制台\r\n\r\nCFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记录，查看 Tunnel 状态和 Workers 部署。R2、Tailscale 和 Resend 可以按需接入，用于上传文件、查询内网设备和发送测试邮件。\r\n\r\n## 管域名和邮件\r\n\r\n在「域名」里可以更新 A 记录的 IP 地址，或添加 TXT 记录完成域名验证。列表显示 TTL 和 Cloudflare 代理状态，也可直接切换代理。通过 Cloudflare Registrar 注册的域名可以查看到期日。\r\n\r\n域名启用 Cloudflare Email Routing 后，可以按用途生成转发别名，例如用 `shop` 作为前缀生成一个带随机后缀的地址。接入 Resend 后也可以发送测试邮件。CFDeck 会显示 Resend 是否接收了请求，是否送达以收件箱为准。\r\n\r\n## 把截图传到 R2\r\n\r\n在桌面端，把截图粘贴或拖进 R2 页面，确认存储桶和目录后上传。配置了可访问的图床域名后，应用会在上传成功时尝试把 Markdown 图片链接复制到剪贴板，回编辑器就能粘贴。要分享直链，可以点「复制链接」。\r\n\r\n在 Android 上，从相册或文件管理器的分享菜单把文件交给 CFDeck，再到「工具」确认上传位置。上传文件不会把私有桶变成公开桶；手动填写的域名只用于生成链接。\r\n\r\n## 查内网设备和部署状态\r\n\r\n在「网络」里按名字找到 Tailscale 或 Headscale 上的设备，复制内网 IP，就能拿去连 SSH 或远程桌面。列表里的「在线」表示设备已连到组网控制服务，两端之间是否连得通还要实际确认",
+      "original_title": "做了个把 PPT/架构图截图转成原生可编辑 .pptx 和 SVG 的在线工具",
+      "original_summary": "做了个把 PPT/架构图截图转成原生可编辑 .pptx 和 SVG 的在线工具\n最近用 NotebookLM 做汇报 PPT，排版确实挺好看，但导出来全是死图，改个错别字或者换下公司配色都得重画。看论文里的架构图也是同理，想借用结构改几个模块名特别费劲。\r\n\r\n这两周抽空基于百度开源的 Unlimited-SVG 模型，搭了个 Serverless 的小工具 SlideSVG：\r\nhttps://slidesvg.com/?utm_source=v2ex\r\n\r\n前端放 Cloudflare Workers，推理挂在 Modal Serverless L4 上（闲时零成本，冷启动大概等一两分钟）。主要补了几个我自己的痛点：\r\n1. 转出来后直接在网页里就能双击改字、换色、拖动、缩放和展开图层树\r\n2. 写了个纯前端 OOXML 导出，导出的 .pptx 第 1 页会把矩形、圆角卡片、线条和文字还原成原生可编辑形状和文本框，WPS / Keynote / PowerPoint 打开都能直接改，第 2 页留了张高清备份对照\r\n3. 同一份转换结果也能直接下 SVG 或者一键复制到 Figma\r\n\r\n首页放了 3 个现成示例，不用登录可以直接点开试编辑和导出 .pptx 效果。注册送 2 次免费转换额度，后面是按次付费。欢迎 V 友试玩拍砖，有转换翻车的图也可以发我看看怎么调优。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1262587",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "做了一个在线 AI 音乐分轨工具 ToneStave，可以把歌曲拆分成人声、鼓、贝斯和钢琴，每天免费体验一次",
-      "summary": "做了一个在线 AI 音乐分轨工具 ToneStave，可以把歌曲拆分成人声、鼓、贝斯和钢琴，每天免费体验一次\n大家好，最近做了一个和音乐处理有关的在线工具，叫 ToneStave，主要解决音乐分轨（Stem Separation）的问题，来 V 站分享一下，也想听听大家的意见。\r\n\r\n### 为什么做这个工具？\r\n\r\n平时接触音乐的时候，其实有不少场景需要把一首完整的歌曲拆开。\r\n\r\n比如想翻唱一首歌，但是找不到合适的伴奏；练习吉他或者贝斯的时候，想单独听一下某个乐器的演奏；学钢琴的时候，背景里的其他乐器又干扰了扒谱；或者做视频剪辑时，只需要一段人声或者纯音乐。\r\n\r\n但我们平时拿到的音乐文件，大多数都是已经混音完成的 MP3 或 WAV，并没有原始的独立音轨。\r\n\r\n现在 AI 音频分离技术已经可以解决其中不少问题。不过对于偶尔有这类需求的用户来说，安装本地软件、配置 Python 环境、下载模型，还是有一定的使用门槛。\r\n\r\n所以做了一个可以直接在浏览器中使用的 [AI Stem Splitter](https://tonestave.com/)，不需要安装软件，也不需要自己配置运行环境。\r\n\r\n### 目前实现了哪些功能？\r\n\r\n现在支持三种音乐分轨模式：\r\n\r\n**1. 双音轨分离**\r\n\r\n- Vocals：人声\r\n- Instrumental：伴奏\r\n\r\n主要适合翻唱、K 歌、提取人声、制作伴奏等场景。\r\n\r\n如果只是想去掉一首歌中的人声，可以直接使用 [Vocal Remover](https://tonestave.com/vocal-remover)。\r\n\r\n**2. 四音轨分离**\r\n\r\n- Vocals：人声\r\n- Drums：鼓\r\n- Bass：贝斯\r\n- Other：其他乐器\r\n\r\n比较适合音乐制作、乐器练习、扒谱以及 Remix。\r\n\r\n**3.",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "digiplanp",
-      "url": "https://www.v2ex.com/t/1262587",
-      "posted_at": "2026-12-07 00:10 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了一个在线 AI 音乐分轨工具 ToneStave，可以把歌曲拆分成人声、鼓、贝斯和钢琴，每天免费体验一次",
-      "original_summary": "做了一个在线 AI 音乐分轨工具 ToneStave，可以把歌曲拆分成人声、鼓、贝斯和钢琴，每天免费体验一次\n大家好，最近做了一个和音乐处理有关的在线工具，叫 ToneStave，主要解决音乐分轨（Stem Separation）的问题，来 V 站分享一下，也想听听大家的意见。\r\n\r\n### 为什么做这个工具？\r\n\r\n平时接触音乐的时候，其实有不少场景需要把一首完整的歌曲拆开。\r\n\r\n比如想翻唱一首歌，但是找不到合适的伴奏；练习吉他或者贝斯的时候，想单独听一下某个乐器的演奏；学钢琴的时候，背景里的其他乐器又干扰了扒谱；或者做视频剪辑时，只需要一段人声或者纯音乐。\r\n\r\n但我们平时拿到的音乐文件，大多数都是已经混音完成的 MP3 或 WAV，并没有原始的独立音轨。\r\n\r\n现在 AI 音频分离技术已经可以解决其中不少问题。不过对于偶尔有这类需求的用户来说，安装本地软件、配置 Python 环境、下载模型，还是有一定的使用门槛。\r\n\r\n所以做了一个可以直接在浏览器中使用的 [AI Stem Splitter](https://tonestave.com/)，不需要安装软件，也不需要自己配置运行环境。\r\n\r\n### 目前实现了哪些功能？\r\n\r\n现在支持三种音乐分轨模式：\r\n\r\n**1. 双音轨分离**\r\n\r\n- Vocals：人声\r\n- Instrumental：伴奏\r\n\r\n主要适合翻唱、K 歌、提取人声、制作伴奏等场景。\r\n\r\n如果只是想去掉一首歌中的人声，可以直接使用 [Vocal Remover](https://tonestave.com/vocal-remover)。\r\n\r\n**2. 四音轨分离**\r\n\r\n- Vocals：人声\r\n- Drums：鼓\r\n- Bass：贝斯\r\n- Other：其他乐器\r\n\r\n比较适合音乐制作、乐器练习、扒谱以及 Remix。\r\n\r\n**3.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1262568",
+      "id": "v2ex-1262655",
       "source": "V2EX",
       "category": "AI 产品会员/试用",
-      "title": "〖开发者自荐〗聊记｜微信聊天记录 · 远程归档、搜索与导出",
-      "summary": "〖开发者自荐〗聊记｜微信聊天记录 · 远程归档、搜索与导出\n## 软件名称\r\n聊记\r\n\r\n## 一句简介\r\n在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。\r\n\r\n## 应用平台\r\nWindows x64。Mac 测试版支持 macOS 14 及以上的 M 系列电脑。桌面端可在本机使用，首次建档需要电脑微信处于登录状态。\r\n\r\n## 是否收费\r\n目前官网安装包可免费下载。\r\n\r\n## 应用简介\r\n\r\n大家好，我是聊记的开发者。比如想把一次旅行群里约好的集合地点和发过的路线图留一份，以后记得一句话时，也能搜到当时的上下文。\r\n在聊记里可以按关键词找对话。想带走某段记录时，选一个联系人或群、设定日期范围、勾选要保留的附件，然后导出 ZIP。解压后打开「打开聊天记录.html」，浏览器就能翻阅和搜索。把整个文件夹拷到移动硬盘，断网也能打开。\r\n\r\n## 远程备份和预览\r\n\r\n如果希望在另一台设备上留一份，可以把电脑里的聊天档案同步备份到自己部署的服务。同步以后，用手机或另一台电脑的浏览器登录，就能在线预览和回看已经同步的聊天记录。\r\n\r\n官网首页有合成聊天示例，可以先搜「旅行」试一下。试用过离线导出的朋友，欢迎告诉我哪一步最容易卡住，是选日期、选附件，还是解压后打开网页。\r\n\r\n## 官方网站\r\n[https://liaoji.gcdev.dev/](https://liaoji.gcdev.dev/)",
+      "title": "纯净原生住宅 IP，AI 也能用，独享稳定，免费兑换码来就领🎁",
+      "summary": "纯净原生住宅 IP，AI 也能用，独享稳定，免费兑换码来就领🎁\n**ZooProxy 一站式原生 IP 代理**  \r\n适合数据采集、跨境电商、社媒多账号运营。\r\n\r\n**核心优势**\r\n- 1.1 亿+ 真实住宅 IP，覆盖 195+ 地区\r\n- 城市级精准定位\r\n- 99.92% 稳定运行率，跨境延迟低至 0.3s\r\n\r\n**四种套餐**\r\n- **动态住宅**：按流量，低至 **$0.46/GB**，适合网页抓取、价格监控、大规模采集\r\n- **静态 ISP**：独享固定 IP，低至 **$0.9/IP**，适合跨境电商店铺、社媒账号长期运营\r\n- **无限流量（按端口）**：**$0.38/端口**，不限速不限量，适合 7×24 采集、多账号自动化\r\n- **无限流量（按带宽）**：**$19.67/天**，按 Mbps 选，适合高流量、高并发任务\r\n\r\n**开发者友好**  \r\n支持 HTTP / HTTPS / Socks5，Python、Scrapy、Playwright 快速接入。\r\n\r\n**优惠**\r\n- 新用户首单 5 折\r\n- 静态预存阶梯折扣：$200→9 折，$500→8.5 折，$1000→8 折，$3000→7.5 折，$5000→7 折\r\n- 免费试用 200MB：注册后进控制台「CDK 兑换」领取\r\n\r\n```\r\nRYB5-HM5P-8ZCZ\r\nL6WX-U489-MDHQ\r\nHTK-6TFW-27T9\r\n77D7-XNXQ-CHMK\r\nQBMP-D454-FV7M\r\nMKT7-JZF6-Y9RL\r\nJWRT-8NMG-V2NW\r\nT43T-EL3T-BSGC\r\nA4SR-BLMJ-FKXT\r\n5A4Q-BFHG-XFH3\r\n```\r\n👉https://zooproxy.com/?kwd=zsy-v2ex\r\n\r\n领不到的留言，注册即可享",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mic0601",
-      "url": "https://www.v2ex.com/t/1262568",
-      "posted_at": "2026-12-06 21:28 Asia/Shanghai",
+      "author": "0livia",
+      "url": "https://www.v2ex.com/t/1262655",
+      "posted_at": "2026-12-07 10:16 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "〖开发者自荐〗聊记｜微信聊天记录 · 远程归档、搜索与导出",
-      "original_summary": "〖开发者自荐〗聊记｜微信聊天记录 · 远程归档、搜索与导出\n## 软件名称\r\n聊记\r\n\r\n## 一句简介\r\n在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。\r\n\r\n## 应用平台\r\nWindows x64。Mac 测试版支持 macOS 14 及以上的 M 系列电脑。桌面端可在本机使用，首次建档需要电脑微信处于登录状态。\r\n\r\n## 是否收费\r\n目前官网安装包可免费下载。\r\n\r\n## 应用简介\r\n\r\n大家好，我是聊记的开发者。比如想把一次旅行群里约好的集合地点和发过的路线图留一份，以后记得一句话时，也能搜到当时的上下文。\r\n在聊记里可以按关键词找对话。想带走某段记录时，选一个联系人或群、设定日期范围、勾选要保留的附件，然后导出 ZIP。解压后打开「打开聊天记录.html」，浏览器就能翻阅和搜索。把整个文件夹拷到移动硬盘，断网也能打开。\r\n\r\n## 远程备份和预览\r\n\r\n如果希望在另一台设备上留一份，可以把电脑里的聊天档案同步备份到自己部署的服务。同步以后，用手机或另一台电脑的浏览器登录，就能在线预览和回看已经同步的聊天记录。\r\n\r\n官网首页有合成聊天示例，可以先搜「旅行」试一下。试用过离线导出的朋友，欢迎告诉我哪一步最容易卡住，是选日期、选附件，还是解压后打开网页。\r\n\r\n## 官方网站\r\n[https://liaoji.gcdev.dev/](https://liaoji.gcdev.dev/)",
+      "original_title": "纯净原生住宅 IP，AI 也能用，独享稳定，免费兑换码来就领🎁",
+      "original_summary": "纯净原生住宅 IP，AI 也能用，独享稳定，免费兑换码来就领🎁\n**ZooProxy 一站式原生 IP 代理**  \r\n适合数据采集、跨境电商、社媒多账号运营。\r\n\r\n**核心优势**\r\n- 1.1 亿+ 真实住宅 IP，覆盖 195+ 地区\r\n- 城市级精准定位\r\n- 99.92% 稳定运行率，跨境延迟低至 0.3s\r\n\r\n**四种套餐**\r\n- **动态住宅**：按流量，低至 **$0.46/GB**，适合网页抓取、价格监控、大规模采集\r\n- **静态 ISP**：独享固定 IP，低至 **$0.9/IP**，适合跨境电商店铺、社媒账号长期运营\r\n- **无限流量（按端口）**：**$0.38/端口**，不限速不限量，适合 7×24 采集、多账号自动化\r\n- **无限流量（按带宽）**：**$19.67/天**，按 Mbps 选，适合高流量、高并发任务\r\n\r\n**开发者友好**  \r\n支持 HTTP / HTTPS / Socks5，Python、Scrapy、Playwright 快速接入。\r\n\r\n**优惠**\r\n- 新用户首单 5 折\r\n- 静态预存阶梯折扣：$200→9 折，$500→8.5 折，$1000→8 折，$3000→7.5 折，$5000→7 折\r\n- 免费试用 200MB：注册后进控制台「CDK 兑换」领取\r\n\r\n```\r\nRYB5-HM5P-8ZCZ\r\nL6WX-U489-MDHQ\r\nHTK-6TFW-27T9\r\n77D7-XNXQ-CHMK\r\nQBMP-D454-FV7M\r\nMKT7-JZF6-Y9RL\r\nJWRT-8NMG-V2NW\r\nT43T-EL3T-BSGC\r\nA4SR-BLMJ-FKXT\r\n5A4Q-BFHG-XFH3\r\n```\r\n👉https://zooproxy.com/?kwd=zsy-v2ex\r\n\r\n领不到的留言，注册即可享",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1262565",
+      "id": "v2ex-1262647",
       "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "项目落地 25 天后：Super Agent 做了什么、推翻了什么",
-      "summary": "项目落地 25 天后：Super Agent 做了什么、推翻了什么\n11 月 11 日我在这里发过一篇[《我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品》](https://edge.v2ex.com/t/1256266)。那篇讲的是架构和落地过程，结尾列了三条后续规划。25 天过去了，回来交作业。\r\n\r\n这次不讲架构，只讲作为第一个用户，我自己用下来有什么变化。先报几个数：\r\n(1)这 25 天提交了将近 180 次。全部在 super-agent 上开发完成，用 super-agent 开发它自己，感觉挺奇妙的。\r\n(2)增加桌面端从没有做到 0.1.6。\r\n\r\n## 上次说要做的三件事\r\n\r\n### 1. 给 Router 配更多的信息渠道：做了微信和 Telegram\r\n\r\n现在我在微信里就能找到 Super Agent。发一句“看下昨晚的测试为什么挂了”，它把活交给我电脑上对口的 bot，做完把结论发回微信。发语音也行，它收到的是转好的文字。绑定就是扫个码。\r\n![](https://i.v2ex.co/N30ohvOx.png)\r\n\r\nTelegram 多一样：可以把它拉进群。群里谁的话算数、哪些活它可以不等人 @ 就接，由我写规则来定。默认是“只观察”：它只记下“这条我本来会接”，不动手，看几天觉得靠谱再放开。另外，群里只被允许提问的人，问不出我有哪些 bot、哪些电脑、哪些项目。\r\n![](https://i.v2ex.co/5J99nF24.png)\r\n\r\n### 2. 桌面版：做了 MacOS 和 Windows\r\n\r\n上一篇里接入电脑要装 Node、敲命令，当时写了一句“后期可能集成进桌面版”。现在是一个安装包，macOS（Apple 芯片和 Intel）和 Windows 都有，装好登录，电脑就接入了。\r\n\r\n桌",
+      "category": "AI 产品会员/试用",
+      "title": "Chatgpt 官网随机优惠，获得了免费 1 个月 Plus",
+      "summary": "Chatgpt 官网随机优惠，获得了免费 1 个月 Plus\n链接如下：\r\nhttps://chatgpt.com/?cta_tab=personal&highlight_plan=pro&pro_variant=2x#pricing\r\n\r\n https://i.imgur.com/tyi75zF.png \r\n本来都好几个月没开了，今天突然发现有免费试用一个月，那就还是白嫖一下吧，每个人优惠估计不一样，还有人是 20 开 Pro，快来薅吧。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "nifengfei",
-      "url": "https://www.v2ex.com/t/1262565",
-      "posted_at": "2026-12-06 20:54 Asia/Shanghai",
+      "author": "Grefer",
+      "url": "https://www.v2ex.com/t/1262647",
+      "posted_at": "2026-12-07 10:11 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 8
       },
-      "original_title": "项目落地 25 天后：Super Agent 做了什么、推翻了什么",
-      "original_summary": "项目落地 25 天后：Super Agent 做了什么、推翻了什么\n11 月 11 日我在这里发过一篇[《我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品》](https://edge.v2ex.com/t/1256266)。那篇讲的是架构和落地过程，结尾列了三条后续规划。25 天过去了，回来交作业。\r\n\r\n这次不讲架构，只讲作为第一个用户，我自己用下来有什么变化。先报几个数：\r\n(1)这 25 天提交了将近 180 次。全部在 super-agent 上开发完成，用 super-agent 开发它自己，感觉挺奇妙的。\r\n(2)增加桌面端从没有做到 0.1.6。\r\n\r\n## 上次说要做的三件事\r\n\r\n### 1. 给 Router 配更多的信息渠道：做了微信和 Telegram\r\n\r\n现在我在微信里就能找到 Super Agent。发一句“看下昨晚的测试为什么挂了”，它把活交给我电脑上对口的 bot，做完把结论发回微信。发语音也行，它收到的是转好的文字。绑定就是扫个码。\r\n![](https://i.v2ex.co/N30ohvOx.png)\r\n\r\nTelegram 多一样：可以把它拉进群。群里谁的话算数、哪些活它可以不等人 @ 就接，由我写规则来定。默认是“只观察”：它只记下“这条我本来会接”，不动手，看几天觉得靠谱再放开。另外，群里只被允许提问的人，问不出我有哪些 bot、哪些电脑、哪些项目。\r\n![](https://i.v2ex.co/5J99nF24.png)\r\n\r\n### 2. 桌面版：做了 MacOS 和 Windows\r\n\r\n上一篇里接入电脑要装 Node、敲命令，当时写了一句“后期可能集成进桌面版”。现在是一个安装包，macOS（Apple 芯片和 Intel）和 Windows 都有，装好登录，电脑就接入了。\r\n\r\n桌",
+      "original_title": "Chatgpt 官网随机优惠，获得了免费 1 个月 Plus",
+      "original_summary": "Chatgpt 官网随机优惠，获得了免费 1 个月 Plus\n链接如下：\r\nhttps://chatgpt.com/?cta_tab=personal&highlight_plan=pro&pro_variant=2x#pricing\r\n\r\n https://i.imgur.com/tyi75zF.png \r\n本来都好几个月没开了，今天突然发现有免费试用一个月，那就还是白嫖一下吧，每个人优惠估计不一样，还有人是 20 开 Pro，快来薅吧。",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-dorkagent-free-llm-models",
+      "id": "v2ex-1262641",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "1024proxy 免费发放 cdk，不白来，人均一个",
+      "summary": "1024proxy 免费发放 cdk，不白来，人均一个\n简单介绍下 1024Proxy✨\r\n主打全球住宅代理资源，覆盖众多国家与地区，拥有海量真实住宅 IP 池，支持动态轮转、长效静态 ISP 等多种类型，适配测试、市场调研、自动化业务等场景。面板操作简单，支持 API 对接，会话时长可自定义，整体稳定性不错，很多做相关业务的都在用来测试环境。\r\n\r\n✅ 活动说明\r\n今天继续放 CDK，还没体验的可以领取兑换免费流量测试，先上手感受 IP 质量、连通速度是否符合自己需求。\r\n\r\n📌 兑换提示\r\n注册账号后，到后台兑换 CDK 即可到账，先到先得。\r\n⚠️ 仅用于合法合规业务测试，请勿用于违规用途。\r\n\r\n✅ cdk 兑换\r\n\r\nFE7J-3FYD-PXJQ\r\nYWEB-DVXW-TJ7Q\r\nWEF2-PHHN-FG8S\r\nKFB5-6XRY-APWR\r\n89LV-M47L-9V6V\r\nTUF2-BHHY-FREU\r\nX93G-WHYG-97KV\r\nLPMH-3ZSR-E8U9\r\nF9H4-G7Y4-YAFF\r\nLCJN-W3CM-NQMN\r\nWFUZ-F26C-LZHU\r\nGSML-KR7P-VRFK\r\n4LCL-U42F-LQ97\r\nWPCJ-8UAT-J8BK\r\nNB3A-NWHJ-MXMK\r\nYQMU-NVNY-4RYG\r\n7Z4Y-M7WV-ZH6G\r\nVR3P-JAMY-GJJV\r\nX6NS-XR6Q-EBAD\r\n4KEJ-BR7U-4XY7\r\n\r\n兑换链接：[https://1024proxy.com/?kwd=channel-2e](https://1024proxy.com/?kwd=channel-2e)\r\n\r\n\r\n有使用疑问可以回帖交流，祝大家测试顺利👍",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "tanghuai139",
+      "url": "https://www.v2ex.com/t/1262641",
+      "posted_at": "2026-12-07 09:54 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "1024proxy 免费发放 cdk，不白来，人均一个",
+      "original_summary": "1024proxy 免费发放 cdk，不白来，人均一个\n简单介绍下 1024Proxy✨\r\n主打全球住宅代理资源，覆盖众多国家与地区，拥有海量真实住宅 IP 池，支持动态轮转、长效静态 ISP 等多种类型，适配测试、市场调研、自动化业务等场景。面板操作简单，支持 API 对接，会话时长可自定义，整体稳定性不错，很多做相关业务的都在用来测试环境。\r\n\r\n✅ 活动说明\r\n今天继续放 CDK，还没体验的可以领取兑换免费流量测试，先上手感受 IP 质量、连通速度是否符合自己需求。\r\n\r\n📌 兑换提示\r\n注册账号后，到后台兑换 CDK 即可到账，先到先得。\r\n⚠️ 仅用于合法合规业务测试，请勿用于违规用途。\r\n\r\n✅ cdk 兑换\r\n\r\nFE7J-3FYD-PXJQ\r\nYWEB-DVXW-TJ7Q\r\nWEF2-PHHN-FG8S\r\nKFB5-6XRY-APWR\r\n89LV-M47L-9V6V\r\nTUF2-BHHY-FREU\r\nX93G-WHYG-97KV\r\nLPMH-3ZSR-E8U9\r\nF9H4-G7Y4-YAFF\r\nLCJN-W3CM-NQMN\r\nWFUZ-F26C-LZHU\r\nGSML-KR7P-VRFK\r\n4LCL-U42F-LQ97\r\nWPCJ-8UAT-J8BK\r\nNB3A-NWHJ-MXMK\r\nYQMU-NVNY-4RYG\r\n7Z4Y-M7WV-ZH6G\r\nVR3P-JAMY-GJJV\r\nX6NS-XR6Q-EBAD\r\n4KEJ-BR7U-4XY7\r\n\r\n兑换链接：[https://1024proxy.com/?kwd=channel-2e](https://1024proxy.com/?kwd=channel-2e)\r\n\r\n\r\n有使用疑问可以回帖交流，祝大家测试顺利👍",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-xgbtxy-tokenradar",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "free-llm-models：每日自动验证可用的免费 LLM API 模型清单",
-      "summary": "该仓库由自动化程序每天更新，收录实测确实可用的免费 LLM API 模型。",
+      "title": "xgbtxy/tokenradar",
+      "summary": "xgbtxy/tokenradar 免费零登录 LLM API 成本计算器、80/20混合模型路由器、官方白帽免费积分雷达和 x402 JSON 索引",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dorkagent",
-      "url": "https://github.com/dorkagent/free-llm-models",
-      "posted_at": "2026-11-16 21:12 Asia/Shanghai",
+      "author": "xgbtxy",
+      "url": "https://github.com/xgbtxy/tokenradar",
+      "posted_at": "2026-12-06 22:01 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "stars": 0
       },
-      "original_title": "dorkagent/free-llm-models",
-      "original_summary": "dorkagent/free-llm-models Daily-verified registry of free LLM API models that actually work. Updated by automation.",
+      "original_title": "xgbtxy/tokenradar",
+      "original_summary": "xgbtxy/tokenradar Free zero-login LLM API cost calculator, 80/20 hybrid model router, official white-hat free-credits radar & x402 JSON index",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-pacocartones-free-llm-api-hub",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "pacocartones/free-llm-api-hub：免费 LLM API 数据集",
+      "summary": "持续验证的免费额度与试用额度 LLM API 数据集，每条标注日期并链接厂商官方文档。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "pacocartones",
+      "url": "https://github.com/pacocartones/free-llm-api-hub",
+      "posted_at": "2026-12-07 10:43 Asia/Shanghai",
+      "engagement": {
+        "stars": 143
+      },
+      "original_title": "pacocartones/free-llm-api-hub",
+      "original_summary": "pacocartones/free-llm-api-hub A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-enapt-swarmllm",
+      "id": "ghdeal-saksham10arora-dotcom-lmex",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
-      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
+      "title": "lmex：把免费层 LLM API 当行情看，延迟越低越好",
+      "summary": "以股票代码形式展示各家免费 LLM API，价格指标取首字延迟 p99，数值越低越好。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "enapt",
-      "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-12-07 03:19 Asia/Shanghai",
+      "author": "saksham10arora-dotcom",
+      "url": "https://github.com/saksham10arora-dotcom/lmex",
+      "posted_at": "2026-11-12 19:57 Asia/Shanghai",
       "engagement": {
-        "stars": 98
+        "stars": 2
       },
-      "original_title": "enapt/SwarmLLM",
-      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "original_title": "saksham10arora-dotcom/lmex",
+      "original_summary": "saksham10arora-dotcom/lmex The LLM Latency Exchange. Free-tier LLM APIs trade as tickers, price is TTFT p99, down is good.",
       "translated_by": "model"
     },
     {
@@ -623,22 +622,76 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-821920046-free-llm-platforms-hub",
+      "id": "ghdeal-sandbaseai-sandbase",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "821920046/free-llm-platforms-hub：免费大模型 API 平台导航对比网页",
-      "summary": "单文件静态网页，汇总并对比国内外免费大模型 API 平台，方便查找可用免费资源。",
+      "title": "sandbaseai/sandbase",
+      "summary": "sandbaseai/sandbase One API 密钥。构建您的个人代理。代理和沙盒均免费，代理可以调用2,900多个 AI 模型和数据 API（LLM、图像、视频、TikTok、YouTube、SEO、金融）。OpenAI Agents API，兼容 E2B 和 OpenAI。Python、TypeScript、Go。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "821920046",
-      "url": "https://github.com/821920046/free-llm-platforms-hub",
-      "posted_at": "2026-11-13 00:24 Asia/Shanghai",
+      "author": "sandbaseai",
+      "url": "https://github.com/sandbaseai/sandbase",
+      "posted_at": "2026-12-06 23:17 Asia/Shanghai",
+      "engagement": {
+        "stars": 6
+      },
+      "original_title": "sandbaseai/sandbase",
+      "original_summary": "sandbaseai/sandbase One API key. Build your personal agent. Agents and sandboxes are free, and agents can call 2,900+ AI models and data APIs (LLM, image, video, TikTok, YouTube, SEO, finance). OpenAI Agents API, E2B and OpenAI compatible. Python, TypeScript, Go.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-beyenai-awesome-free-llm-api-2026",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "BeyenAI/awesome-free-llm-api-2026",
+      "summary": "BeyenAI/awesome-free-llm-api-2026",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "BeyenAI",
+      "url": "https://github.com/BeyenAI/awesome-free-llm-api-2026",
+      "posted_at": "2026-11-24 15:35 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "821920046/free-llm-platforms-hub",
-      "original_summary": "821920046/free-llm-platforms-hub 国内外免费大模型 API 平台导航与对比，单文件静态网页",
-      "translated_by": "model"
+      "original_title": "BeyenAI/awesome-free-llm-api-2026",
+      "original_summary": "BeyenAI/awesome-free-llm-api-2026",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-aifast-com-free-llm-api-tiers",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "aifast-com/免费-llm-api-套餐",
+      "summary": "aifast-com/free-llm-api-tiers 免费 LLM API 等级和试用额度，均已对照供应商的官方页面进行核实",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "aifast-com",
+      "url": "https://github.com/aifast-com/free-llm-api-tiers",
+      "posted_at": "2026-12-07 08:02 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "aifast-com/free-llm-api-tiers",
+      "original_summary": "aifast-com/free-llm-api-tiers Free LLM API tiers and trial credits, each checked against the vendor's official page",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-henzen3d-nexus-local",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Henzen3d/nexus-local",
+      "summary": "Henzen3d/nexus-local 再也不会遇到“已达上限”的阻碍。一款以本地为先的聊天界面，可并行协调免费的 LLM API（Gemini、Groq、SambaNova），绕过商业 Web UI 的每小时限制。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Henzen3d",
+      "url": "https://github.com/Henzen3d/nexus-local",
+      "posted_at": "2026-10-29 03:15 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "Henzen3d/nexus-local",
+      "original_summary": "Henzen3d/nexus-local Never hit a 'limit reached' block again. A local-first chat interface that orchestrates free LLM APIs (Gemini, Groq, SambaNova) in parallel, bypassing the hourly restrictions of commercial web UIs.",
+      "translated_by": "free-translate"
     },
     {
       "id": "ghdeal-vlad61758-eng-awesome-free-ai-agents-2026",
@@ -659,60 +712,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-sandbaseai-sandbase",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "sandbaseai/sandbase",
-      "summary": "sandbaseai/sandbase One API 密钥。构建您的个人代理。代理和沙盒均免费，代理可以调用2,900多个 AI 模型和数据 API（LLM、图像、视频、TikTok、YouTube、SEO、金融）。OpenAI Agents API，兼容 E2B 和 OpenAI。Python、TypeScript、Go。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "sandbaseai",
-      "url": "https://github.com/sandbaseai/sandbase",
-      "posted_at": "2026-12-06 23:17 Asia/Shanghai",
-      "engagement": {
-        "stars": 6
-      },
-      "original_title": "sandbaseai/sandbase",
-      "original_summary": "sandbaseai/sandbase One API key. Build your personal agent. Agents and sandboxes are free, and agents can call 2,900+ AI models and data APIs (LLM, image, video, TikTok, YouTube, SEO, finance). OpenAI Agents API, E2B and OpenAI compatible. Python, TypeScript, Go.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-sufianweb3-keyrouter",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "sufianweb3/KeyRouter",
-      "summary": "sufianweb3/KeyRouter 一个适用于所有 AI 代理的 OpenAI 兼容 API 密钥，可在免费和付费 LLM 提供商之间路由。首先免费模型，速率限制自动故障转移。在 Cloudflare Workers 或 Vercel 上自托管。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "sufianweb3",
-      "url": "https://github.com/sufianweb3/KeyRouter",
-      "posted_at": "2026-11-28 18:33 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "sufianweb3/KeyRouter",
-      "original_summary": "sufianweb3/KeyRouter One OpenAI-compatible API key for all your AI agents, routed across free and paid LLM providers. Free models first, automatic failover on rate limits. Self-hosted on Cloudflare Workers or Vercel.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-ner-kun-table-llm-providers",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Ner-Kun/Table_LLM_providers：免费与付费 LLM API 提供商对比表",
-      "summary": "汇总各家免费、限免与付费 LLM API 的额度限制、注册要求、Base URL 及获取密钥的链接。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Ner-Kun",
-      "url": "https://github.com/Ner-Kun/Table_LLM_providers",
-      "posted_at": "2026-11-26 20:12 Asia/Shanghai",
-      "engagement": {
-        "stars": 11
-      },
-      "original_title": "Ner-Kun/Table_LLM_providers",
-      "original_summary": "Ner-Kun/Table_LLM_providers A comprehensive table of free, freemium, and paid LLM API providers with detailed information about limits, registration requirements, Base URLs, and direct links to obtain API keys.",
-      "translated_by": "model"
-    },
-    {
       "id": "ghdeal-mnfst-awesome-free-llm-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
@@ -722,9 +721,9 @@
       "deadline": null,
       "author": "mnfst",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "posted_at": "2026-12-07 05:57 Asia/Shanghai",
+      "posted_at": "2026-12-07 10:51 Asia/Shanghai",
       "engagement": {
-        "stars": 14799
+        "stars": 14809
       },
       "original_title": "mnfst/awesome-free-llm-apis",
       "original_summary": "mnfst/awesome-free-llm-apis List of Permanent Free LLM API  (API Keys)",
