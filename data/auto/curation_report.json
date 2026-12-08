@@ -1,19 +1,22 @@
 {
  "counts": {
-  "archived": 56,
+  "archived": 57,
   "deadline_extracted": 7,
-  "drop:duplicate": 1058,
+  "drop:duplicate": 1059,
   "drop:empty_summary": 126,
-  "drop:negative_signal": 309,
-  "drop:no_clear_offer": 1291,
-  "drop:not_ai": 1205,
+  "drop:negative_signal": 312,
+  "drop:no_clear_offer": 1305,
+  "drop:not_ai": 1201,
   "drop:too_old_pre2025": 63,
-  "google_news_resolved": 1285,
-  "google_news_total": 1285,
-  "kept_total": 338,
+  "google_news_resolved": 1303,
+  "google_news_total": 1303,
+  "kept_total": 342,
   "net:gnews_cache_hit": 1285,
-  "new_this_run": 1,
-  "raw_total": 4390
+  "net:gnews_resolved_net": 18,
+  "net:tco_expanded": 2,
+  "net:tco_failed": 16,
+  "new_this_run": 7,
+  "raw_total": 4408
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -24,12 +27,12 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
+   "LK-47：一款使用 Rust 从头编写的~3,393 Elo NNUE 国际象棋引擎",
    "trouteai：免费的自托管 AI 网关，一个与 OpenAI 和 Anthropic 兼容的 API",
    "free-fire-uid-checker-api：免费且不限次数的 Free Fire UID 查询 REST API",
    "freellmapi-hub：FreeLLMAPI 的社区分支",
    "openleads：提供您的网站，获得您的客户",
-   "FreeHand：Freehand 是一种代理工具",
-   "Upscayl：适用于 Windows 的免费 AI 图像放大器"
+   "FreeHand：Freehand 是一种代理工具"
   ],
   "empty_summary": [
    "@flaviocopes 分享：AI 编码工具免费套餐概览 AI 编程工具免费套餐概览",
@@ -46,6 +49,7 @@
    "WeatherWise 免费开放 ECMWF AI 模型，显示12月前10天大范围2至6英寸降雨"
   ],
   "negative_signal": [
+   "在《美国医学会杂志》（JAMA）的一项试验中，GPT-4单枪匹马就胜过了医生",
    "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
    "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
    "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
@@ -56,24 +60,26 @@
    "@dr_cintas 分享：本周发布了大量开源 AI",
    "@rubenhassid 分享：AI 正在抢走你的工作，所以不妨了解一下如何使用它（免费）",
    "” 别再问 ChatGPT“给我写一篇 SEO 文章”",
-   "@oguzerkan 分享：刚才和一位来自 OpenAI 的朋友聊了聊",
-   "@mdancho84 分享：面向数据科学家的免费 AI 网络研讨会 我正在使用 Python 实时构建一个真正的 AI "
+   "@oguzerkan 分享：刚才和一位来自 OpenAI 的朋友聊了聊"
   ],
   "no_clear_offer": [
-   "@neal_k_patel 分享：我们将在整个 12 月份为每个人提供免费 AI，以庆祝由 @MenloVentures",
-   "Crowe 谈 AI，Thomas 谈免议价，Pearlman 谈客户期望",
+   "@NC_Renic 分享：请欣赏我的初稿，它100%由人类撰写，不含 AI，内容杂乱无章，读起来非常糟糕 请欣赏我的这份",
+   "@boona11 分享：移除一本免费的 AI 教材不会拖慢 OpenAI、Anthropic 或 Google 的步伐",
+   "@boona11 分享：移除一本免费的 AI 教材不会拖慢 OpenAI、Anthropic 或 Google 的步伐",
+   "免费工具：ML Motion Inbetweener 将 AI 补帧技术引入 Blender 和 Maya",
+   "免费工具：ML Motion Inbetweener 将 AI 补帧技术引入 Blender 和 Maya",
+   "@slashfilm 分享：漫威曾因在《秘密入侵》的片尾字幕中使用 AI 而臭名昭著，但凯文·费奇表示",
+   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
+   "交易平台 SAHI 推出了 Kyro，这是一款内置于其应用程序和网页终端的免费 AI 助手，旨在帮助交易者和投资者做出明",
    "@chatgptricks 分享：10款超实用的免费 AI 工具，专为内容创作者打造，值得更多关注",
-   "观看 Crowe 谈论 AI、Thomas 谈论免议价、Pearlman 谈论客户期望 Daily Dealer Liv",
-   "@tristandross 分享：我们打造了全球首款无 AI 的 AI 约会应用",
-   "隆重推出 Devin 红队：一个代理群，可模拟对您正在运行的应用程序的攻击，验证每个漏洞，并提交 PR 以修复漏洞",
-   "如何使用 Claude + Blender 制作顶级1%的3D 动画（50多个免费提示）目前",
-   "@AndrewBolis 分享：涵盖内容、视觉与编程的 11 款 Google 免费 AI 工具，适合专业人士、创作者和",
-   "在30天内学习30款免费 AI 工具：关注我@AndrewBolis 以获取更多信息，并 转发此帖，帮助其他人了解 AI",
-   "@clcoding 分享：2027年每位 AI、机器学习和数据科学爱好者都应该阅读的10本免费书籍",
-   "@spiritsbusiness 分享：关于 AI、苏格兰威士忌和旅游业的免费活动尚有空位",
-   "@alex_verem 分享：在您自己的电脑上运行 AI 的十大应用程序，按 GitHub 星标排名 18.9 万 · "
+   "@elliscrosby 分享：每个人都能看出您的电子邮件、客服回复或帖子是由 AI 撰写的",
+   "@neal_k_patel 分享：我们将在整个 12 月份为每个人提供免费 AI，以庆祝由 @MenloVentures",
+   "Crowe 谈 AI，Thomas 谈免议价，Pearlman 谈客户期望"
   ],
   "not_ai": [
+   "HappyWan 已上线 Pika 每天最多可免费生成10次 —> 一次性生成45秒视频 —> 最多可使用70个参考 —",
+   "@UnderdogNBA 分享：斯科蒂·巴恩斯在得知自己只差 1 分就追平猛龙队单场得分最高纪录后表示：“我本该投进最后",
+   "@AnwarRichardson 分享：长角牛队球迷们，请放心，德州四分卫阿奇·曼宁外出用餐，一位球迷要求合影，他礼貌地",
    "一本免费的在线书籍：《1000 行代码的操作系统》，作者：Seiya Nuta（2024 年）",
    "暮色竞技场来了，我们的免费 DLC 包括：大量全新战斗挑战，包括更难的 Boss 复仇战 全新成就 基础游戏内容扩充",
    "@github 分享：两个新的开源项目正在帮助开发者共同构建、分享和成长",
@@ -82,10 +88,7 @@
    "@higgsfield 分享：您提出了要求，我们听到了",
    "oMLX 是一款面向 Apple Silicon 的高性能且广受欢迎的 MLX 引擎，由 @jundotkim 创建并领",
    "温馨提示：Netlify 即将实现全栈 使用 Netlify Server，您可以像处理其他 Netlify 项目一样",
-   "在 Together GPU 集群上，节点会发出一个标准的 Kubernetes 事件",
-   "转发 @cassidoo：这真是太棒了",
-   "别再将您的私人 PDF 上传到不知名的网站了",
-   "Devin 刚刚配备了 GPU 使用 Unity、Unreal Engine、Godot 等引擎，随时随地构建、测试和发"
+   "在 Together GPU 集群上，节点会发出一个标准的 Kubernetes 事件"
   ],
   "too_old_pre2025": [
    "🎨 5款免费 AI 工具，助您激发创意 🎵 本周的#周二教程#略有不同——我们来看看#AI#。",
@@ -102,17 +105,18 @@
    "公告"
   ]
  },
- "generated_at": "2026-12-08T13:29:44+08:00",
+ "generated_at": "2026-12-08T22:51:23+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-08T13:29:44+08:00",
+  "checked_at": "2026-12-08T22:51:22+08:00",
   "counts": {
-   "gone": 1,
-   "ok": 273,
-   "recheck": 3
+   "gone": 3,
+   "ok": 271,
+   "recheck": 5,
+   "unsure": 3
   },
-  "hidden": 1
+  "hidden": 3
  },
- "seconds": 1.4,
+ "seconds": 14.6,
  "side": {
   "github_hot": {
    "kept": 30,
@@ -120,9 +124,9 @@
   },
   "hot_topics": {
    "drop:negative_signal": 5,
-   "drop:not_ai": 12,
-   "drop:not_ai_strict": 2,
-   "kept": 21,
+   "drop:not_ai": 11,
+   "drop:not_ai_strict": 6,
+   "kept": 18,
    "raw": 40
   }
  }
