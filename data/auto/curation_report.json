@@ -1,19 +1,23 @@
 {
  "counts": {
-  "archived": 59,
+  "archived": 60,
   "deadline_extracted": 7,
-  "drop:duplicate": 1088,
+  "drop:duplicate": 1086,
   "drop:empty_summary": 126,
-  "drop:negative_signal": 322,
-  "drop:no_clear_offer": 1322,
-  "drop:not_ai": 1244,
+  "drop:google_news_unresolved": 1,
+  "drop:negative_signal": 324,
+  "drop:no_clear_offer": 1328,
+  "drop:not_ai": 1245,
   "drop:too_old_pre2025": 63,
-  "google_news_resolved": 1303,
-  "google_news_total": 1303,
-  "kept_total": 343,
+  "google_news_resolved": 1314,
+  "google_news_total": 1315,
+  "kept_total": 347,
   "net:gnews_cache_hit": 1303,
-  "new_this_run": 1,
-  "raw_total": 4508
+  "net:gnews_failed_net": 1,
+  "net:gnews_resolved_net": 11,
+  "net:tco_expanded": 2,
+  "new_this_run": 4,
+  "raw_total": 4520
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -45,7 +49,12 @@
    "@jasonlk 分享：帖子提供 AI 智能体详情链接，并可免费领取 AI 销售智能体指南",
    "WeatherWise 免费开放 ECMWF AI 模型，显示12月前10天大范围2至6英寸降雨"
   ],
+  "google_news_unresolved": [
+   "Muse Ember 1.1 改进了编码和 AI 代理，12 月 15 日前免费 https://t.co/9kg5Ct"
+  ],
   "negative_signal": [
+   "Anthropic 向400名社会科学家免费提供了 Claude Code",
+   "热门提示：订阅 Lenny's Newsletter Insider，即可免费获得一整年的 Google AI Pro",
    "在《美国医学会杂志》（JAMA）的一项试验中，GPT-4单枪匹马就胜过了医生",
    "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
    "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
@@ -55,23 +64,21 @@
    "热门观点：如果 OAI 想生存下去，就需要放弃免费用户，专注于企业客户",
    "@dr_cintas 分享：本周发布了大量开源 AI",
    "@dr_cintas 分享：本周发布了大量开源 AI",
-   "@rubenhassid 分享：AI 正在抢走你的工作，所以不妨了解一下如何使用它（免费）",
-   "” 别再问 ChatGPT“给我写一篇 SEO 文章”",
-   "@oguzerkan 分享：刚才和一位来自 OpenAI 的朋友聊了聊"
+   "@rubenhassid 分享：AI 正在抢走你的工作，所以不妨了解一下如何使用它（免费）"
   ],
   "no_clear_offer": [
+   "@tomik99 分享：AI 可以免费为我构建发票应用程序",
+   "@rubenhassid 分享：15款（看似）不那么吸引人但确实管用的 AI 工具",
+   "@chatgptricks 分享：10款超实用的免费 AI 工具，专为内容创作者打造，值得更多关注",
+   "SAHI 推出免费 AI 助手 Kyro，帮助交易者和投资者保持纪律，并以九种地区语言做出明智的决策 SAHI 交易者 ",
+   "@APompliano 分享：我现在有一个小时的空闲时间",
+   "它来了，全新模型系列，全新 BigLab 大语言模型",
    "@NC_Renic 分享：请欣赏我的初稿，它100%由人类撰写，不含 AI，内容杂乱无章，读起来非常糟糕 请欣赏我的这份",
    "@boona11 分享：移除一本免费的 AI 教材不会拖慢 OpenAI、Anthropic 或 Google 的步伐",
    "@boona11 分享：移除一本免费的 AI 教材不会拖慢 OpenAI、Anthropic 或 Google 的步伐",
    "免费工具：ML Motion Inbetweener 将 AI 补帧技术引入 Blender 和 Maya",
    "免费工具：ML Motion Inbetweener 将 AI 补帧技术引入 Blender 和 Maya",
-   "@slashfilm 分享：漫威曾因在《秘密入侵》的片尾字幕中使用 AI 而臭名昭著，但凯文·费奇表示",
-   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
-   "交易平台 SAHI 推出了 Kyro，这是一款内置于其应用程序和网页终端的免费 AI 助手，旨在帮助交易者和投资者做出明",
-   "@chatgptricks 分享：10款超实用的免费 AI 工具，专为内容创作者打造，值得更多关注",
-   "@elliscrosby 分享：每个人都能看出您的电子邮件、客服回复或帖子是由 AI 撰写的",
-   "@neal_k_patel 分享：我们将在整个 12 月份为每个人提供免费 AI，以庆祝由 @MenloVentures",
-   "Crowe 谈 AI，Thomas 谈免议价，Pearlman 谈客户期望"
+   "@slashfilm 分享：漫威曾因在《秘密入侵》的片尾字幕中使用 AI 而臭名昭著，但凯文·费奇表示"
   ],
   "not_ai": [
    "HappyWan 已上线 Pika 每天最多可免费生成10次 —> 一次性生成45秒视频 —> 最多可使用70个参考 —",
@@ -102,27 +109,29 @@
    "公告"
   ]
  },
- "generated_at": "2026-12-09T00:35:47+08:00",
+ "generated_at": "2026-12-09T03:11:35+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-09T00:35:41+08:00",
+  "checked_at": "2026-12-09T03:11:34+08:00",
   "counts": {
-   "gone": 5,
-   "ok": 277,
-   "recheck": 1
+   "gone": 1,
+   "ok": 275,
+   "recheck": 3,
+   "unsure": 1
   },
-  "hidden": 5
+  "hidden": 1
  },
- "seconds": 2.8,
+ "seconds": 8.2,
  "side": {
   "github_hot": {
    "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 4,
-   "drop:not_ai": 14,
-   "drop:not_ai_strict": 4,
-   "kept": 18,
+   "drop:negative_signal": 5,
+   "drop:not_ai": 10,
+   "drop:not_ai_strict": 5,
+   "drop:unresolved_redirect": 1,
+   "kept": 19,
    "raw": 40
   }
  }
