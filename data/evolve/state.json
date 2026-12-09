@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "changes": [
    {
-    "op": "pause",
-    "name": "Civitai 热门模型",
-    "key": "civitai-models",
-    "why": "最近总是打不开"
+    "op": "retest",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "Netflix 技术博客",
+    "key": "netflixtechblog-com-feed",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "Lobsters",
+    "key": "Lobsters",
+    "why": ""
    },
    {
     "op": "pause",
-    "name": "DEV 社区",
-    "key": "DEV.to",
-    "why": "复测还是没有内容"
-   },
-   {
-    "op": "pause",
-    "name": "Synced",
-    "key": "syncedreview-com-feed",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
     "why": "一周都没有新东西"
    },
    {
-    "op": "pause",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "The Gradient",
-    "key": "thegradient-pub-rss",
-    "why": "一周都没有新东西"
+    "op": "slower",
+    "name": "Go 博客",
+    "key": "go-dev-blog-feed-atom",
+    "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-09.json",
+  "snapshot": "data/evolve/snapshots/2026-12-10.json",
   "baseline": {
-   "kept": 3612,
-   "runs": 21,
-   "dead": 29,
-   "checked": 1105,
-   "build_ok": 17,
+   "kept": 3544,
+   "runs": 20,
+   "dead": 32,
+   "checked": 1107,
+   "build_ok": 16,
    "build_bad": 0,
-   "kept_per_run": 172.0,
-   "dead_rate": 0.0262,
+   "kept_per_run": 177.2,
+   "dead_rate": 0.0289,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-10",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-09",
    "verdict_prev": null,
@@ -216,5 +222,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-09"
+ "last_evolve_date": "2026-12-10"
 }
