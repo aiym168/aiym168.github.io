@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T14:43+08:00",
-  "updated_at_label": "2026-12-10 14:43 Asia/Shanghai",
+  "updated_at": "2026-12-10T18:45+08:00",
+  "updated_at_label": "2026-12-10 18:45 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -245,7 +245,7 @@
       "posted_at": "2026-12-08 20:47 Asia/Shanghai",
       "engagement": {
         "points": 52,
-        "comments": 32
+        "comments": 33
       },
       "original_title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
       "original_summary": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.<p>It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;Codex when I need them. It&#x27;s free and open source.<p>How I use it:<p>1. All my Gmail accounts sit in one inbox<p>2. From time to time I ask Claude or Codex to read, draft or send something over MCP<p>3. Claude CLI does summaries, tags, drafts and auto-spam<p>4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don&#x27;t know I opened it<p>What it can&#x27;t, yet:<p>1. It&#x27;s local, so no mobile support<p>2. Gmail only<p>3. No loca",
@@ -287,6 +287,25 @@
       },
       "original_title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
       "original_summary": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution<p>These are small services agents can use through HTTP APIs or MCP. Free forever. No signup, API key, and No LLM inside.<p>Polls and forms: let your agent create forms, a&#x2F;b tests, polls to ask real people instead of guessing what they want. It creates a live url. No account needed to respond. Agents can decide if polls stay private or public.<p>Run Page: Ask your agent working on a long task to push progress status to the run endpoint, it gets a live URL, that can be followed by you or multiple people from anywhere.<p>Fair Dice Roll: Imagine a bunch of agents need a coin",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50835013",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：用于获取 Google Play 应用数据的免费 MCP 服务器",
+      "summary": "Show HN：用于获取 Google Play 应用数据的免费 MCP 服务器我多年来一直在运营 Android 应用目录 andro.io。我将其作为\n公共 MCP 服务器，以便您可以通过自己的代理（如\nClaude、ChatGPT、Cursor 或任何 MCP 客户端。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "tkachenko",
+      "url": "https://mcp.andro.io/",
+      "posted_at": "2026-12-10 15:53 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: Free MCP server for getting Google Play appdata",
+      "original_summary": "Show HN: Free MCP server for getting Google Play appdata I&#x27;ve run andro.io an Android apps catalog for years. I exposed it as a\npublic MCP server so you can analyse Google Play from your own agent like\nClaude, ChatGPT, Cursor or any MCP client.",
       "translated_by": "free-translate"
     },
     {
@@ -499,185 +518,148 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50823048",
-      "source": "Hacker News",
+      "id": "v2ex-1263710",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "[自荐 / 送码] 不想认真记账，也想有账可查：Trackly 得意記",
+      "summary": "[自荐 / 送码] 不想认真记账，也想有账可查：Trackly 得意記\n我只是偶然想查詢一下以前發生過的消費紀錄，我曾經在 2020 年的時候，我就有這個想法了。\r\n\r\n可是那時候的原型，並不是現在的基於智能 LLM 的樣子，而是，只是一個簡單的分類選擇後，紀錄一筆支出而已。\r\n\r\n![2020 年的記帳原型](https://trackly.ronniewong.cc/social/v2ex/trackly-2020-prototype.png)\r\n\r\n## 平時怎麼做\r\n\r\n平時就是，Action Button 按一下，然後看到捷徑運行。就可以不管了。\r\n\r\n### 用更完整的話說一下\r\n\r\n平时只做一件事：付款完成后，停留在有实付金额和时间的页面，运行「截图捷径」。\r\n支持操作按钮（Action Button）的 iPhone，可以把捷径绑到按钮上，付款后按一下；\r\n也可以在 App 里选择图片记账。\r\n\r\n\r\n![Trackly：流水、记录详情、原始截图与概览。](https://trackly.ronniewong.cc/social/v2ex/trackly-iphone-template.png)\r\n\r\nTrackly：流水、记录详情、原始截图与概览。\r\n\r\n过几天想起来，再打开 App。先看本月总支出，往下是按时间排列的流水。想确认某笔消费，就点进去看详情和当时的截图。\r\n\r\n我希望它留下的是这样一份消费历史：平时不用专门整理，需要时又能翻到。如果你也不想经营一本很完整的账，只愿意在花钱的时候顺手留一下，可能会喜欢这种用法。\r\n\r\n## 使用前交代几件事\r\n\r\n记账需要你主动截图或运行捷径。Trackly 不会在后台读取或同步微信、支付宝和银行流水。需要全自动同步、严格预算或专业财务分析的朋友，可能需要另一类工具。\r\n\r\n\r\n### 捷徑工作\r\n\r\n第一次要",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "cctrv",
+      "url": "https://www.v2ex.com/t/1263710",
+      "posted_at": "2026-12-10 18:08 Asia/Shanghai",
+      "engagement": {
+        "replies": 3
+      },
+      "original_title": "[自荐 / 送码] 不想认真记账，也想有账可查：Trackly 得意記",
+      "original_summary": "[自荐 / 送码] 不想认真记账，也想有账可查：Trackly 得意記\n我只是偶然想查詢一下以前發生過的消費紀錄，我曾經在 2020 年的時候，我就有這個想法了。\r\n\r\n可是那時候的原型，並不是現在的基於智能 LLM 的樣子，而是，只是一個簡單的分類選擇後，紀錄一筆支出而已。\r\n\r\n![2020 年的記帳原型](https://trackly.ronniewong.cc/social/v2ex/trackly-2020-prototype.png)\r\n\r\n## 平時怎麼做\r\n\r\n平時就是，Action Button 按一下，然後看到捷徑運行。就可以不管了。\r\n\r\n### 用更完整的話說一下\r\n\r\n平时只做一件事：付款完成后，停留在有实付金额和时间的页面，运行「截图捷径」。\r\n支持操作按钮（Action Button）的 iPhone，可以把捷径绑到按钮上，付款后按一下；\r\n也可以在 App 里选择图片记账。\r\n\r\n\r\n![Trackly：流水、记录详情、原始截图与概览。](https://trackly.ronniewong.cc/social/v2ex/trackly-iphone-template.png)\r\n\r\nTrackly：流水、记录详情、原始截图与概览。\r\n\r\n过几天想起来，再打开 App。先看本月总支出，往下是按时间排列的流水。想确认某笔消费，就点进去看详情和当时的截图。\r\n\r\n我希望它留下的是这样一份消费历史：平时不用专门整理，需要时又能翻到。如果你也不想经营一本很完整的账，只愿意在花钱的时候顺手留一下，可能会喜欢这种用法。\r\n\r\n## 使用前交代几件事\r\n\r\n记账需要你主动截图或运行捷径。Trackly 不会在后台读取或同步微信、支付宝和银行流水。需要全自动同步、严格预算或专业财务分析的朋友，可能需要另一类工具。\r\n\r\n\r\n### 捷徑工作\r\n\r\n第一次要",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263707",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具",
+      "summary": "做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具\n作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路\r\n\r\n\r\n---\r\n\r\n已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。\r\n\r\nhttps://trowlet.com/x-wrapped-2026.gif\r\n\r\n\r\n---\r\n\r\n目前该工具是纯前端处理，不保存任何数据。\r\n\r\n但有个最大的缺点，就是无法针对普通 X 用户来进行数据分析。\r\n\r\n因为是基于 X 中 analytics 中的总览与内容数据来分析的尼。\r\n\r\n工具链接：https://trowlet.com/tools/twitter-wrapped\r\n\r\n欢迎大家来尝试获提意见哈。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "lmh19941113",
+      "url": "https://www.v2ex.com/t/1263707",
+      "posted_at": "2026-12-10 17:59 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具",
+      "original_summary": "做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具\n作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路\r\n\r\n\r\n---\r\n\r\n已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下面 gif 就是我的数据尼。\r\n\r\nhttps://trowlet.com/x-wrapped-2026.gif\r\n\r\n\r\n---\r\n\r\n目前该工具是纯前端处理，不保存任何数据。\r\n\r\n但有个最大的缺点，就是无法针对普通 X 用户来进行数据分析。\r\n\r\n因为是基于 X 中 analytics 中的总览与内容数据来分析的尼。\r\n\r\n工具链接：https://trowlet.com/tools/twitter-wrapped\r\n\r\n欢迎大家来尝试获提意见哈。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263695",
+      "source": "V2EX",
       "category": "其他科技",
-      "title": "Show HN：KleanStack – 免费的本地优先开发者磁盘清理工具（Windows 和 Mac）",
-      "summary": "Show HN：KleanStack – 免费的本地优先开发者磁盘清理工具（Windows 和 Mac）",
+      "title": "嫌英文 AI 长文太长、普通摘要太水，我做了一个忠实原文的 AI RSS 阅读台（免登录试读 + 开源 24 源 OPML）",
+      "summary": "嫌英文 AI 长文太长、普通摘要太水，我做了一个忠实原文的 AI RSS 阅读台（免登录试读 + 开源 24 源 OPML）\n平时每天要追不少英文工程博客（OpenAI、Lil'Log、Simon Willison、Hacker News 等），痛点一直很明确：\r\n\r\n1. 直接刷二手快讯和算法推荐流，标题党多、信息密度低；\r\n2. 订阅一手 RSS，动辄五六千字英文长文，通勤时根本啃不动，收藏夹越积越厚；\r\n3. 很多套壳 AI 摘要喜欢瞎编或浓缩成三句正确的废话，把最值钱的推导和反例全丢了。\r\n\r\n于是给自己打磨了一个克制的个人阅读台 **RSS Pal**：https://rss.morefreeze.top/?utm_source=v2ex\r\n\r\n### 几个能直接白嫖和体验的点：\r\n\r\n- **免登录实时试读任意长文**：首页直接贴一篇公开英文/中文长文链接（或者点预设的 Lil'Log / Paul Graham / Simon Willison 文章），不用注册就能看忠实原文的 30 秒结构化中文要点：https://rss.morefreeze.top/#try-now\r\n- **开源 24 源标准 OPML 清单（零锁定）**：把 6 大类共 24 个实测可抓取的一手源整理成了开源仓库（含标准 OPML 2.0，可直接导入 NetNewsWire / Miniflux / Folo 等任意客户端）：https://github.com/morefreeze/awesome-ai-engineering-rss\r\n  也可以免登录直接在这里逛 6 组精选合集或一键导出 OPML：https://rss.morefreeze.top/packs?utm_source=v2ex\r\n- **RSS + 网摘 + 公开精读短链**：平时刷到不想立刻看的单篇长文，支持",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mtahir27",
-      "url": "https://kleanstack.vercel.app/download",
-      "posted_at": "2026-12-09 22:32 Asia/Shanghai",
+      "author": "morefreeze",
+      "url": "https://www.v2ex.com/t/1263695",
+      "posted_at": "2026-12-10 17:38 Asia/Shanghai",
       "engagement": {
-        "points": 1,
-        "comments": 0
+        "replies": 0
       },
-      "original_title": "Show HN: KleanStack – free local-first developer disk cleaner (Windows and Mac)",
-      "original_summary": "Show HN: KleanStack – free local-first developer disk cleaner (Windows and Mac)",
+      "original_title": "嫌英文 AI 长文太长、普通摘要太水，我做了一个忠实原文的 AI RSS 阅读台（免登录试读 + 开源 24 源 OPML）",
+      "original_summary": "嫌英文 AI 长文太长、普通摘要太水，我做了一个忠实原文的 AI RSS 阅读台（免登录试读 + 开源 24 源 OPML）\n平时每天要追不少英文工程博客（OpenAI、Lil'Log、Simon Willison、Hacker News 等），痛点一直很明确：\r\n\r\n1. 直接刷二手快讯和算法推荐流，标题党多、信息密度低；\r\n2. 订阅一手 RSS，动辄五六千字英文长文，通勤时根本啃不动，收藏夹越积越厚；\r\n3. 很多套壳 AI 摘要喜欢瞎编或浓缩成三句正确的废话，把最值钱的推导和反例全丢了。\r\n\r\n于是给自己打磨了一个克制的个人阅读台 **RSS Pal**：https://rss.morefreeze.top/?utm_source=v2ex\r\n\r\n### 几个能直接白嫖和体验的点：\r\n\r\n- **免登录实时试读任意长文**：首页直接贴一篇公开英文/中文长文链接（或者点预设的 Lil'Log / Paul Graham / Simon Willison 文章），不用注册就能看忠实原文的 30 秒结构化中文要点：https://rss.morefreeze.top/#try-now\r\n- **开源 24 源标准 OPML 清单（零锁定）**：把 6 大类共 24 个实测可抓取的一手源整理成了开源仓库（含标准 OPML 2.0，可直接导入 NetNewsWire / Miniflux / Folo 等任意客户端）：https://github.com/morefreeze/awesome-ai-engineering-rss\r\n  也可以免登录直接在这里逛 6 组精选合集或一键导出 OPML：https://rss.morefreeze.top/packs?utm_source=v2ex\r\n- **RSS + 网摘 + 公开精读短链**：平时刷到不想立刻看的单篇长文，支持",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1263620",
+      "id": "v2ex-1263692",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "Runner 0.21.3 发布：终端换上 libghostty-vt，加上新侧边栏、右侧 Diff、命令面板和 Worktree 支持",
+      "summary": "Runner 0.21.3 发布：终端换上 libghostty-vt，加上新侧边栏、右侧 Diff、命令面板和 Worktree 支持\n距上次在 V 站发桌面端更新（[0.18 远程控制](https://www.v2ex.com/t/1251677)）已经过了一个多月。这段时间从 0.19 一路更新到了 0.21.3，底层和界面都改了不少，整理一下近期的主要进展。\r\n\r\n第一次看到这个项目的朋友，Runner 是我做的一个管理 CLI agent 的开源桌面工具（Rust + GPUI），支持在同一个窗口里并行跑 Claude Code、Codex、Antigravity CLI、pi 等终端 agent，也可以把不同 agent 配成 crew 一起做任务，每个 agent 都保留自己的真实终端。\r\n\r\n![Runner 0.21.3 工作区：新的深色层级、侧边栏任务关联、Markdown mission feed 与右侧精简面板](https://raw.githubusercontent.com/yicheng47/runner/08a9de8db0d4abfe3c5336b7830855c094391876/assets/mission_feed.png)\r\n\r\n### 1. 终端引擎换成了 libghostty-vt\r\n\r\n之前内置终端用的是 `alacritty_terminal`，从 0.21.0 开始整体换成了 Ghostty 的 `libghostty-vt`。渲染也改到了整数设备像素网格（`DeviceGrid`），高分屏和不同缩放比例下不会再出现 1px 接缝，拖拽侧边栏或分屏线保持面板宽度不变时，也不会反复触发 `SIGWINCH`。\r\n\r\n顺带支持了本地 Kitty Graphics Protocol（终端里可以直接渲染图片和动画）、真实像素尺",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "yicheng47",
+      "url": "https://www.v2ex.com/t/1263692",
+      "posted_at": "2026-12-10 17:25 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "Runner 0.21.3 发布：终端换上 libghostty-vt，加上新侧边栏、右侧 Diff、命令面板和 Worktree 支持",
+      "original_summary": "Runner 0.21.3 发布：终端换上 libghostty-vt，加上新侧边栏、右侧 Diff、命令面板和 Worktree 支持\n距上次在 V 站发桌面端更新（[0.18 远程控制](https://www.v2ex.com/t/1251677)）已经过了一个多月。这段时间从 0.19 一路更新到了 0.21.3，底层和界面都改了不少，整理一下近期的主要进展。\r\n\r\n第一次看到这个项目的朋友，Runner 是我做的一个管理 CLI agent 的开源桌面工具（Rust + GPUI），支持在同一个窗口里并行跑 Claude Code、Codex、Antigravity CLI、pi 等终端 agent，也可以把不同 agent 配成 crew 一起做任务，每个 agent 都保留自己的真实终端。\r\n\r\n![Runner 0.21.3 工作区：新的深色层级、侧边栏任务关联、Markdown mission feed 与右侧精简面板](https://raw.githubusercontent.com/yicheng47/runner/08a9de8db0d4abfe3c5336b7830855c094391876/assets/mission_feed.png)\r\n\r\n### 1. 终端引擎换成了 libghostty-vt\r\n\r\n之前内置终端用的是 `alacritty_terminal`，从 0.21.0 开始整体换成了 Ghostty 的 `libghostty-vt`。渲染也改到了整数设备像素网格（`DeviceGrid`），高分屏和不同缩放比例下不会再出现 1px 接缝，拖拽侧边栏或分屏线保持面板宽度不变时，也不会反复触发 `SIGWINCH`。\r\n\r\n顺带支持了本地 Kitty Graphics Protocol（终端里可以直接渲染图片和动画）、真实像素尺",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263679",
       "source": "V2EX",
       "category": "科技软件/App 限免",
-      "title": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M",
-      "summary": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M\n用 **Pure AppKit (Swift 6) + Go (sing-box 1.14.8)** 写了个开源 Mac 代理客户端（Pax Connect，GPL-3.0）。\r\n\r\n刚发 `v1.0` 时其实挺劝退的：三进程加起来吃 **~960 MB 内存**（峰值破 1.1 GB），DMG 66 MB，日志一多就超时，切后台 CPU 还会莫名飙高。\r\n\r\n这 3 天用 **Gemini 4 Neon** 一路改到了 `v1.6.2`，没写什么长篇 Prompt 模板，每次基本就是一句话丢过去。先把 `v1.0 → v1.6.2` 的**真实物理数据、产品体验和工程效率**三张表摊开，再贴 3 个我这 3 天真实发过的原话例子。\r\n\r\n---\r\n\r\n### 1. 真实物理数据对比（Apple M1 `darwin/arm64` 实机测量）\r\n\r\n| 物理指标 | `v1.0` | `v1.6.2` | 变化 |\r\n| :--- | ---: | ---: | :--- |\r\n| **三进程总物理内存**（App + Daemon + Core） | **~960 MB**（峰值 >1.1 GB） | **~223–238 MB** | **-75%（省 720+ MB）** |\r\n| ↳ 后台 `pax-connectd` | 683 MB（峰值 845 MB） | **115 MB** | **-83.2%** |\r\n| ↳ 前端 `PaxConnect` App | 195 MB（峰值 250 MB） | **63–97 MB**（`leaks` 0 泄漏） | **-50%–68%** |\r\n| **后台静默 CPU** | 偶发飙高 26%–1",
+      "title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "summary": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)\n很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\r\n\r\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\r\n\r\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\r\n\r\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\r\n\r\n## 解决的两个痛点\r\n\r\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\r\n\r\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。**举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳**\r\n\r\n\r\n## 📌 怎么存\r\n* Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\r\n* iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\r\n* 也可以自己输入单词和例句\r\n\r\n## 📌 怎",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "m175075367",
-      "url": "https://www.v2ex.com/t/1263620",
-      "posted_at": "2026-12-10 14:37 Asia/Shanghai",
+      "author": "birdplane",
+      "url": "https://www.v2ex.com/t/1263679",
+      "posted_at": "2026-12-10 16:53 Asia/Shanghai",
+      "engagement": {
+        "replies": 29
+      },
+      "original_title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "original_summary": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)\n很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\r\n\r\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\r\n\r\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\r\n\r\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子里想它是什么意思，想不起来再翻面。\r\n\r\n## 解决的两个痛点\r\n\r\n1.可以在电脑和手机的几乎任意地方采集生词，而且带着例句和出处。电脑可以用全局快捷键，浏览器可以用浏览器插件。手机可以用系统分享菜单，截图，拍照收集。\r\n\r\n2.采集到的生词，用 FSRS 间隔复习，复习过程中可以看原文的例句，原文的出处。**举个例子，假如你在 Mac Apple Podcasts 的文字稿里添加了一个生词，在复习的时候，你除了可以直接看到例句，甚至可以点击播客链接跳转到这个单词所在的时间戳**\r\n\r\n\r\n## 📌 怎么存\r\n* Mac：在浏览器、PDF、电子书里选中单词，按 ⌃⌥W 查释义，回车存下。也可以安装浏览器扩展，更准确高效，也会带上单词的原始出处，比如文章链接，可以随时在复习单词的时候查看。\r\n* iPhone / iPad：选中文字，从分享菜单存；纸质书拍一页，点一下要学的词（文字识别在手机上做，照片不上传）\r\n* 也可以自己输入单词和例句\r\n\r\n## 📌 怎",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263668",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "9HTTP 官方活动✅动态静态 7 折优惠✅免费 cdk 兑换测试代理 IP",
+      "summary": "9HTTP 官方活动✅动态静态 7 折优惠✅免费 cdk 兑换测试代理 IP\n9HTTP 全球代理 IP 以下产品 7 折：\r\n\r\n- 动态住宅代理 高级版、企业版\r\n- 长效静态 ISP\r\n\r\n下单时在结算页填写优惠码**[9HTTP.COM](https://www.9http.com?ref=v2ex)** 即可抵扣。\r\n\r\n通过 CDK 兑换测试，先验证连通性与目标站点表现，再决定套餐。\r\n\r\nXPDM5PF3USQPDVKZAIUABRSF30T5S43Q\r\nJR4RZSH4JLBXAW63U7CGBNA0I8FH0GUN\r\nYUKZ9NZQYM6KYA5TQZ36083FF26ZOXZ9\r\nWM286Q8WYVHFTZC5C541YTG2PSL51BH5\r\nIOENUWQ82Q7T0VI0CS9XZEXCUST9MA2U\r\n\r\n## 在售产品\r\n\r\n- 动态住宅代理：按流量计费，IP 轮换，适合采集、比价等高请求量场景\r\n- 长效静态 ISP：独享固定 IP，30 天有效期，可选原生或广播\r\n- 无限住宅代理（带宽）：按天计费，不限流量\r\n- 无限住宅代理（端口）：按端口按天计费，适合并发固定的长期业务\r\n\r\n## 选型建议\r\n\r\n需要高频轮换出口的选动态住宅；\r\n要固定出口、长期稳定运行的选择长效静态 ISP；\r\n并发固定、长期占用端口的用无限住宅端口套餐；\r\n流量大且出口不固定的用带宽套餐。\r\n\r\n业务范围限公开数据与合法用途。\r\n\r\n官网：[9http.com](https://www.9http.com?ref=v2ex)",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "9HTTP",
+      "url": "https://www.v2ex.com/t/1263668",
+      "posted_at": "2026-12-10 16:16 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M",
-      "original_summary": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M\n用 **Pure AppKit (Swift 6) + Go (sing-box 1.14.8)** 写了个开源 Mac 代理客户端（Pax Connect，GPL-3.0）。\r\n\r\n刚发 `v1.0` 时其实挺劝退的：三进程加起来吃 **~960 MB 内存**（峰值破 1.1 GB），DMG 66 MB，日志一多就超时，切后台 CPU 还会莫名飙高。\r\n\r\n这 3 天用 **Gemini 4 Neon** 一路改到了 `v1.6.2`，没写什么长篇 Prompt 模板，每次基本就是一句话丢过去。先把 `v1.0 → v1.6.2` 的**真实物理数据、产品体验和工程效率**三张表摊开，再贴 3 个我这 3 天真实发过的原话例子。\r\n\r\n---\r\n\r\n### 1. 真实物理数据对比（Apple M1 `darwin/arm64` 实机测量）\r\n\r\n| 物理指标 | `v1.0` | `v1.6.2` | 变化 |\r\n| :--- | ---: | ---: | :--- |\r\n| **三进程总物理内存**（App + Daemon + Core） | **~960 MB**（峰值 >1.1 GB） | **~223–238 MB** | **-75%（省 720+ MB）** |\r\n| ↳ 后台 `pax-connectd` | 683 MB（峰值 845 MB） | **115 MB** | **-83.2%** |\r\n| ↳ 前端 `PaxConnect` App | 195 MB（峰值 250 MB） | **63–97 MB**（`leaks` 0 泄漏） | **-50%–68%** |\r\n| **后台静默 CPU** | 偶发飙高 26%–1",
+      "original_title": "9HTTP 官方活动✅动态静态 7 折优惠✅免费 cdk 兑换测试代理 IP",
+      "original_summary": "9HTTP 官方活动✅动态静态 7 折优惠✅免费 cdk 兑换测试代理 IP\n9HTTP 全球代理 IP 以下产品 7 折：\r\n\r\n- 动态住宅代理 高级版、企业版\r\n- 长效静态 ISP\r\n\r\n下单时在结算页填写优惠码**[9HTTP.COM](https://www.9http.com?ref=v2ex)** 即可抵扣。\r\n\r\n通过 CDK 兑换测试，先验证连通性与目标站点表现，再决定套餐。\r\n\r\nXPDM5PF3USQPDVKZAIUABRSF30T5S43Q\r\nJR4RZSH4JLBXAW63U7CGBNA0I8FH0GUN\r\nYUKZ9NZQYM6KYA5TQZ36083FF26ZOXZ9\r\nWM286Q8WYVHFTZC5C541YTG2PSL51BH5\r\nIOENUWQ82Q7T0VI0CS9XZEXCUST9MA2U\r\n\r\n## 在售产品\r\n\r\n- 动态住宅代理：按流量计费，IP 轮换，适合采集、比价等高请求量场景\r\n- 长效静态 ISP：独享固定 IP，30 天有效期，可选原生或广播\r\n- 无限住宅代理（带宽）：按天计费，不限流量\r\n- 无限住宅代理（端口）：按端口按天计费，适合并发固定的长期业务\r\n\r\n## 选型建议\r\n\r\n需要高频轮换出口的选动态住宅；\r\n要固定出口、长期稳定运行的选择长效静态 ISP；\r\n并发固定、长期占用端口的用无限住宅端口套餐；\r\n流量大且出口不固定的用带宽套餐。\r\n\r\n业务范围限公开数据与合法用途。\r\n\r\n官网：[9http.com](https://www.9http.com?ref=v2ex)",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1263614",
-      "source": "V2EX",
-      "category": "AI 开发工具与编程助手",
-      "title": "Dynamic Residence Proxy · 动态海外 IP 代理",
-      "summary": "Dynamic Residence Proxy · 动态海外 IP 代理\n▪️ kookeey · 711proxy · cliproxy · udealproxy\r\n\r\n▪️ 1024proxy · proxydeal · IPWO · Decodo\r\n\r\n▪️ ipdealproxy · hubproxy · bunnyproxy 等\r\n\r\n🔰 动态资源按需补充；静态为各国原生 IP，可按目标地区选\r\n\r\n⚙️ 原生 SOCKS5 / HTTP 双协议通用，适配常见工具\r\n\r\n💰 价格有优势，服务稳定可靠\r\n\r\n**📩 TG 客服：https://t.me/dailiIP666888**\r\n\r\n🎁 欢迎免费测试",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "dailiip1688",
-      "url": "https://www.v2ex.com/t/1263614",
-      "posted_at": "2026-12-10 14:15 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "Dynamic Residence Proxy · 动态海外 IP 代理",
-      "original_summary": "Dynamic Residence Proxy · 动态海外 IP 代理\n▪️ kookeey · 711proxy · cliproxy · udealproxy\r\n\r\n▪️ 1024proxy · proxydeal · IPWO · Decodo\r\n\r\n▪️ ipdealproxy · hubproxy · bunnyproxy 等\r\n\r\n🔰 动态资源按需补充；静态为各国原生 IP，可按目标地区选\r\n\r\n⚙️ 原生 SOCKS5 / HTTP 双协议通用，适配常见工具\r\n\r\n💰 价格有优势，服务稳定可靠\r\n\r\n**📩 TG 客服：https://t.me/dailiIP666888**\r\n\r\n🎁 欢迎免费测试",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1263610",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "做了一个用 AirPods 提醒驼背的 Mac App",
-      "summary": "做了一个用 AirPods 提醒驼背的 Mac App\n因为用电脑时不自觉会驼背，于是做了一个脖子前倾提醒小工具。试了一些利用 AirPods 空间能力纠正体态的 App，但它们几乎都没有“持续学习”能力：我经常在不同咖啡店办公，每换一种桌椅组合，驼背判定就不准。我想到利用 Macbook 本地机器学习能力，训练一个很小的判别模型，每次提醒的时候，你可以点“对了”或“没驼背”，模型就能持续学习，让不同高度的桌椅组合的判定越来越准。\r\n\r\n目前还在 Beta 测试阶段，完全免费(需要安装 TestFlight)，感兴趣请：https://sitpretty.app/zh-hans/\r\n\r\n![SitPretty-promo-card-zh-hans-2560x1920.png](https://raw.githubusercontent.com/mazzzystar/tinymind-blog/2bf17f69ce2ea9ec0522502fcc17488d157829a3/assets/images/2026-12-10/1796882803682.png)",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "wseani",
-      "url": "https://www.v2ex.com/t/1263610",
-      "posted_at": "2026-12-10 14:09 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了一个用 AirPods 提醒驼背的 Mac App",
-      "original_summary": "做了一个用 AirPods 提醒驼背的 Mac App\n因为用电脑时不自觉会驼背，于是做了一个脖子前倾提醒小工具。试了一些利用 AirPods 空间能力纠正体态的 App，但它们几乎都没有“持续学习”能力：我经常在不同咖啡店办公，每换一种桌椅组合，驼背判定就不准。我想到利用 Macbook 本地机器学习能力，训练一个很小的判别模型，每次提醒的时候，你可以点“对了”或“没驼背”，模型就能持续学习，让不同高度的桌椅组合的判定越来越准。\r\n\r\n目前还在 Beta 测试阶段，完全免费(需要安装 TestFlight)，感兴趣请：https://sitpretty.app/zh-hans/\r\n\r\n![SitPretty-promo-card-zh-hans-2560x1920.png](https://raw.githubusercontent.com/mazzzystar/tinymind-blog/2bf17f69ce2ea9ec0522502fcc17488d157829a3/assets/images/2026-12-10/1796882803682.png)",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1263597",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧",
-      "summary": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧\n各位 V 友好！这次给有 API 需求的朋友准备了三份福利\r\n注册即送 ¥5 额度，进群另送 ¥5 额度，回帖再获得一次抽奖资格\r\n\r\n🔥🔥🔥 📋 怎么参与？\r\n1️⃣ 打开官网 https://gptzzz.ai/i/v ，完成注册\r\n2️⃣ 在本帖评论区留下站内用户名，送 ¥5 额度，同时获得 1 次抽奖资格\r\n3️⃣ 官方 QQ 群：103966538，加群内客服可在领取 ¥5\r\n💬 评论格式：站内用户名+参与抽奖\r\n\r\n🎰 抽奖规则\r\n· 奖品设置：\r\n一等奖 {100 API 额度} × {1} 名\r\n二等奖 {30 API 额度} × {3} 名\r\n三等奖 {10 API 额度} × {10} 名\r\n· 开奖时间：{12/12 20:00} {或参与人数满 100} {站内公告 + QQ 群} 同步公布中奖用户名单\r\n· 开奖方式：{按回帖用户名随机抽取，结果公示 {24} 小时}\r\n· 兑付方式：中奖后把站内用户名发客服核对，额度 {24 小时内} 到账\r\n· 参与限制：每个账号限参与一次，小号重复回帖不计入\r\n\r\n🧰 GPTZZZ 能做什么？\r\n· 多模型调用：GPT、Codex、Claude 等主流模型，按实际任务挑选分组\r\n· 价格可查：模型广场直接展示输入、输出单价，选模型前先比一比\r\n· 多路上游：单条线路异常自动切换，状态页实时公开可用性\r\n· 效果自测：站内放了实测记录，回复质量、响应速度、实际扣费都能自己验证\r\n\r\n💡 额度怎么用：抽到的和注册送的那份没有区别，都进站内余额，按 token 实扣，用多少算多少。想控制成本，先把分组标的是几倍看清楚，再决定跑多大的任务\r\n📌 回帖只给用户名，别的都不用：中奖名单只会出现在站内公告和群里",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "kainkidd",
-      "url": "https://www.v2ex.com/t/1263597",
-      "posted_at": "2026-12-10 13:31 Asia/Shanghai",
-      "engagement": {
-        "replies": 11
-      },
-      "original_title": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧",
-      "original_summary": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧\n各位 V 友好！这次给有 API 需求的朋友准备了三份福利\r\n注册即送 ¥5 额度，进群另送 ¥5 额度，回帖再获得一次抽奖资格\r\n\r\n🔥🔥🔥 📋 怎么参与？\r\n1️⃣ 打开官网 https://gptzzz.ai/i/v ，完成注册\r\n2️⃣ 在本帖评论区留下站内用户名，送 ¥5 额度，同时获得 1 次抽奖资格\r\n3️⃣ 官方 QQ 群：103966538，加群内客服可在领取 ¥5\r\n💬 评论格式：站内用户名+参与抽奖\r\n\r\n🎰 抽奖规则\r\n· 奖品设置：\r\n一等奖 {100 API 额度} × {1} 名\r\n二等奖 {30 API 额度} × {3} 名\r\n三等奖 {10 API 额度} × {10} 名\r\n· 开奖时间：{12/12 20:00} {或参与人数满 100} {站内公告 + QQ 群} 同步公布中奖用户名单\r\n· 开奖方式：{按回帖用户名随机抽取，结果公示 {24} 小时}\r\n· 兑付方式：中奖后把站内用户名发客服核对，额度 {24 小时内} 到账\r\n· 参与限制：每个账号限参与一次，小号重复回帖不计入\r\n\r\n🧰 GPTZZZ 能做什么？\r\n· 多模型调用：GPT、Codex、Claude 等主流模型，按实际任务挑选分组\r\n· 价格可查：模型广场直接展示输入、输出单价，选模型前先比一比\r\n· 多路上游：单条线路异常自动切换，状态页实时公开可用性\r\n· 效果自测：站内放了实测记录，回复质量、响应速度、实际扣费都能自己验证\r\n\r\n💡 额度怎么用：抽到的和注册送的那份没有区别，都进站内余额，按 token 实扣，用多少算多少。想控制成本，先把分组标的是几倍看清楚，再决定跑多大的任务\r\n📌 回帖只给用户名，别的都不用：中奖名单只会出现在站内公告和群里",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1263595",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型",
-      "summary": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型\n市面上翻译插件不少，但很多产品是带着「商业化互联网应用」的心态在做，为了留存和变现加入了强制登录、社交属性、付费解锁自带模型、弹窗营销等设计，反而把一个本该轻巧的工具做重了，痛点不少。\r\n\r\n我做 Beyond Translate 的出发点很纯粹：回归浏览器扩展本身，做到安静、安全、好看、好用，且克制。\r\n\r\n它和常见翻译扩展的几个核心区别：\r\n\r\n1.  自由接入翻译服务：内置 Google / Bing 免费翻译，支持自由接入机器翻译、大模型。\r\n2.  译文存档复用：英文技术文档、标准规范等稳定页面，译完后可本地存档，再次打开直接上屏，省时间，也省 Token。\r\n3.  隐私边界清晰：无社交属性、无账号体系、无遥测统计、不记录浏览页面。\r\n4.  备份和云同步：支持 Gist / 网盘 (Dropbox、OneDrive、Google Drive) / WebDAV，并且，强制使用 AES-256-GCM 加密。\r\n5.  定价克制：自由接入模型、生词本、译文存档等核心功能，免费，不搞订阅制。\r\n6.  好看好用：界面和图标简洁，侵入感弱，无营销弹窗，不强制注册登录。\r\n\r\n欢迎体验评测。\r\n\r\n为了方便了解，相关链接整理如下：\r\n\r\n*   官网：<https://beyond-translate.xinlu.ink/zh-cn/>\r\n*   界面截图：<https://beyond-translate.xinlu.ink/zh-cn/screenshots/>\r\n*   隐私说明：<https://beyond-translate.xinlu.ink/zh-cn/help/privacy/>\r\n*   商店入口：\r\n    *   Chrome",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "NicholasHsiang",
-      "url": "https://www.v2ex.com/t/1263595",
-      "posted_at": "2026-12-10 13:26 Asia/Shanghai",
-      "engagement": {
-        "replies": 6
-      },
-      "original_title": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型",
-      "original_summary": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型\n市面上翻译插件不少，但很多产品是带着「商业化互联网应用」的心态在做，为了留存和变现加入了强制登录、社交属性、付费解锁自带模型、弹窗营销等设计，反而把一个本该轻巧的工具做重了，痛点不少。\r\n\r\n我做 Beyond Translate 的出发点很纯粹：回归浏览器扩展本身，做到安静、安全、好看、好用，且克制。\r\n\r\n它和常见翻译扩展的几个核心区别：\r\n\r\n1.  自由接入翻译服务：内置 Google / Bing 免费翻译，支持自由接入机器翻译、大模型。\r\n2.  译文存档复用：英文技术文档、标准规范等稳定页面，译完后可本地存档，再次打开直接上屏，省时间，也省 Token。\r\n3.  隐私边界清晰：无社交属性、无账号体系、无遥测统计、不记录浏览页面。\r\n4.  备份和云同步：支持 Gist / 网盘 (Dropbox、OneDrive、Google Drive) / WebDAV，并且，强制使用 AES-256-GCM 加密。\r\n5.  定价克制：自由接入模型、生词本、译文存档等核心功能，免费，不搞订阅制。\r\n6.  好看好用：界面和图标简洁，侵入感弱，无营销弹窗，不强制注册登录。\r\n\r\n欢迎体验评测。\r\n\r\n为了方便了解，相关链接整理如下：\r\n\r\n*   官网：<https://beyond-translate.xinlu.ink/zh-cn/>\r\n*   界面截图：<https://beyond-translate.xinlu.ink/zh-cn/screenshots/>\r\n*   隐私说明：<https://beyond-translate.xinlu.ink/zh-cn/help/privacy/>\r\n*   商店入口：\r\n    *   Chrome",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1263589",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流",
-      "summary": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流\n前前后后用过 Tailscale、ZeroTier 和 EasyTier，基本把异地组网的坑都踩了一遍：\r\n\r\n- **Tailscale** 的控制面、MagicDNS 和 Exit Node 体验很好，但在国内三网（电信/联通/移动）多层对称 CGNAT\r\n环境下，一旦打洞失败退回海外官方 DERP，晚高峰延迟直接飙升；自己建私有 DERP 又得折腾域名、证书和防白嫖。\r\n- **ZeroTier** 的多网络隔离很顺手，但国内 Planet 握手偏慢，对称 NAT 打洞成功率也不理想。\r\n- 家里有 NAS、手里有几台国内轻量云和海外小鸡时，一直想要一个**把三网打洞、抗 UDP\r\nQoS、自建中继极简化、多网络隔离和精细分流整合在一起**的工具。\r\n\r\n于是干脆用 **纯 Rust** 从头写了一套 Layer-3 加密异地组网与智能路由工具 —— **RedPot Zero**，目前刚迭代到\r\n`v0.4.0`，发来 V 站请大家拍砖、帮忙测测各种奇葩网络环境。\r\n\r\n体验 / 控制台入口：`https://redpot.top/zero-cloud/console`\r\n问题反馈地址：`https://t.me/redpot_top`\r\n\r\n![image](https://pbs.twimg.com/media/HZJeST9bkAAX7pj?format=jpg&name=4096x4096)\r\n---",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "zsai010",
-      "url": "https://www.v2ex.com/t/1263589",
-      "posted_at": "2026-12-10 12:46 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流",
-      "original_summary": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流\n前前后后用过 Tailscale、ZeroTier 和 EasyTier，基本把异地组网的坑都踩了一遍：\r\n\r\n- **Tailscale** 的控制面、MagicDNS 和 Exit Node 体验很好，但在国内三网（电信/联通/移动）多层对称 CGNAT\r\n环境下，一旦打洞失败退回海外官方 DERP，晚高峰延迟直接飙升；自己建私有 DERP 又得折腾域名、证书和防白嫖。\r\n- **ZeroTier** 的多网络隔离很顺手，但国内 Planet 握手偏慢，对称 NAT 打洞成功率也不理想。\r\n- 家里有 NAS、手里有几台国内轻量云和海外小鸡时，一直想要一个**把三网打洞、抗 UDP\r\nQoS、自建中继极简化、多网络隔离和精细分流整合在一起**的工具。\r\n\r\n于是干脆用 **纯 Rust** 从头写了一套 Layer-3 加密异地组网与智能路由工具 —— **RedPot Zero**，目前刚迭代到\r\n`v0.4.0`，发来 V 站请大家拍砖、帮忙测测各种奇葩网络环境。\r\n\r\n体验 / 控制台入口：`https://redpot.top/zero-cloud/console`\r\n问题反馈地址：`https://t.me/redpot_top`\r\n\r\n![image](https://pbs.twimg.com/media/HZJeST9bkAAX7pj?format=jpg&name=4096x4096)\r\n---",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1263588",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。",
-      "summary": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。\n这几个月我用纯原生 UIKit + Core Animation + Metal 把它从零重做成了一款商业级 iOS App——「词光」（App Store 搜索「词光」或直达 https://apps.apple.com/app/id6827459612 ）。\r\n\r\n技术与产品上我最在意的几件事：\r\n\r\n一词一画 + 真实语境：7,298 个雅思高频词，每词配有专属场景插画（3 套画风）与 14,596 句英美真人音色例句；\r\n第四代 Metal 3D 星图：19 个主题星座、7,298 颗星，基于 Metal + CoreMotion 陀螺仪视差，推近星海时已学会的亮星会同帧平滑绽开成拱窗插画，120Hz 零掉帧；\r\n记忆与数据归你所有：开源 FSRS 间隔重复算法（事件日志架构 + 网页版进度导入）、无广告、支持本机语音识别跟读（录音不上传）；\r\nPro 进阶能力：中英对照原版书（《小王子》全本等）、732 篇分级短文、视频语境精学「光影」、AI 雅思口语模考与写作批改。\r\n关于收费与本周活动：\r\n免费下载，第一课免费，学过的词复习始终免费。\r\n1.2.3 刚过审上线，12 月 10 日 — 12 月 16 日开了一周全员限时终身 Pro ¥198（活动结束后恢复 ¥498；平时年付 ¥198）。网页版老用户可以直接导入进度。\r\n\r\n回馈 V 站老哥：\r\n楼里随机抽 5 位送终身 Pro 兑换码（按楼层抽，明晚开奖，不要求好评，真实反馈 bug 或 UI 建议就行）。欢迎大家体验拍砖！",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "gheiisiei",
-      "url": "https://www.v2ex.com/t/1263588",
-      "posted_at": "2026-12-10 12:40 Asia/Shanghai",
-      "engagement": {
-        "replies": 2
-      },
-      "original_title": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。",
-      "original_summary": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。\n这几个月我用纯原生 UIKit + Core Animation + Metal 把它从零重做成了一款商业级 iOS App——「词光」（App Store 搜索「词光」或直达 https://apps.apple.com/app/id6827459612 ）。\r\n\r\n技术与产品上我最在意的几件事：\r\n\r\n一词一画 + 真实语境：7,298 个雅思高频词，每词配有专属场景插画（3 套画风）与 14,596 句英美真人音色例句；\r\n第四代 Metal 3D 星图：19 个主题星座、7,298 颗星，基于 Metal + CoreMotion 陀螺仪视差，推近星海时已学会的亮星会同帧平滑绽开成拱窗插画，120Hz 零掉帧；\r\n记忆与数据归你所有：开源 FSRS 间隔重复算法（事件日志架构 + 网页版进度导入）、无广告、支持本机语音识别跟读（录音不上传）；\r\nPro 进阶能力：中英对照原版书（《小王子》全本等）、732 篇分级短文、视频语境精学「光影」、AI 雅思口语模考与写作批改。\r\n关于收费与本周活动：\r\n免费下载，第一课免费，学过的词复习始终免费。\r\n1.2.3 刚过审上线，12 月 10 日 — 12 月 16 日开了一周全员限时终身 Pro ¥198（活动结束后恢复 ¥498；平时年付 ¥198）。网页版老用户可以直接导入进度。\r\n\r\n回馈 V 站老哥：\r\n楼里随机抽 5 位送终身 Pro 兑换码（按楼层抽，明晚开奖，不要求好评，真实反馈 bug 或 UI 建议就行）。欢迎大家体验拍砖！",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1263575",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "最近 claude 封号又严重了，如果你手头有正在跑的工作，欢迎来试用下藕片 api，接入非常简单，不用中断手头上的工作，新用户充值还有活动，相当于免费体验",
-      "summary": "最近 claude 封号又严重了，如果你手头有正在跑的工作，欢迎来试用下藕片 api，接入非常简单，不用中断手头上的工作，新用户充值还有活动，相当于免费体验\n藕片 API 支持 Claude 模型接入，配置流程比较简单，不需要因为反复更换 API 就中断手头的工作。新用户目前还有充值赠送额度的活动，可以先用赠送额度跑几个实际任务，体验一下调用速度和使用情况。\r\n\r\n如果你正在找一个备用的 Claude API 接入方案，可以了解一下：\r\n\r\nhttps://eopt.ai/docs\r\n\r\n也欢迎大家多多提优化意见",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "yxy19980304",
-      "url": "https://www.v2ex.com/t/1263575",
-      "posted_at": "2026-12-10 11:47 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "最近 claude 封号又严重了，如果你手头有正在跑的工作，欢迎来试用下藕片 api，接入非常简单，不用中断手头上的工作，新用户充值还有活动，相当于免费体验",
-      "original_summary": "最近 claude 封号又严重了，如果你手头有正在跑的工作，欢迎来试用下藕片 api，接入非常简单，不用中断手头上的工作，新用户充值还有活动，相当于免费体验\n藕片 API 支持 Claude 模型接入，配置流程比较简单，不需要因为反复更换 API 就中断手头的工作。新用户目前还有充值赠送额度的活动，可以先用赠送额度跑几个实际任务，体验一下调用速度和使用情况。\r\n\r\n如果你正在找一个备用的 Claude API 接入方案，可以了解一下：\r\n\r\nhttps://eopt.ai/docs\r\n\r\n也欢迎大家多多提优化意见",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-nirholas-vid2context",
+      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "nirholas/vid2context：把任意视频转为 AI 上下文的免费工具，支持 MCP、CLI 和 HTTP API",
-      "summary": "开源工具，可将 YouTube 转录、字幕、语音转文字等视频信息转为 AI 智能体和 LLM 可用的上下文。",
+      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
+      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "nirholas",
-      "url": "https://github.com/nirholas/vid2context",
-      "posted_at": "2026-11-19 12:43 Asia/Shanghai",
+      "author": "zzhhub6",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "posted_at": "2026-12-04 09:12 Asia/Shanghai",
       "engagement": {
-        "stars": 3
+        "stars": 2
       },
-      "original_title": "nirholas/vid2context",
-      "original_summary": "nirholas/vid2context MCP server, CLI and HTTP API that turn any video into context for AI agents and LLMs: YouTube transcripts, captions, speech-to-text, metadata, chapters and cited research briefs. Free-first, works with local LLMs or hosted AI.",
+      "original_title": "zzhhub6/awesome-verified-free-ai",
+      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
       "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-manishmaurya89-synthetic-data-generator",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Manishmaurya89/Synthetic-data-generator-",
+      "summary": "Manishmaurya89/Synthetic-data-generator- 通过 Ollama 使用任何本地 LLM 生成印度语和南亚语言的免费合成训练数据。无需 API 密钥，无令牌限制。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Manishmaurya89",
+      "url": "https://github.com/Manishmaurya89/Synthetic-data-generator-",
+      "posted_at": "2026-11-06 15:37 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "Manishmaurya89/Synthetic-data-generator-",
+      "original_summary": "Manishmaurya89/Synthetic-data-generator- Generate free synthetic training data in Indian & South Asian languages with any local LLM via Ollama. No API keys, no token limits.",
+      "translated_by": "free-translate"
     },
     {
       "id": "ghdeal-luocuiyu-privateserve",
@@ -716,40 +698,58 @@
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-dexterresurrection-free-llm-list",
+      "id": "ghdeal-enapt-swarmllm",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "dexterresurrection/免费-llm-列表",
-      "summary": "dexterresurrection/free-llm-list 免费 LLM API 等级的每日列表（官方，带个人密钥）：来自开放式订阅源的候选者，经过检查和筛选",
+      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
+      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dexterresurrection",
-      "url": "https://github.com/dexterresurrection/free-llm-list",
-      "posted_at": "2026-12-04 15:07 Asia/Shanghai",
+      "author": "enapt",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "posted_at": "2026-12-08 18:58 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 98
       },
-      "original_title": "dexterresurrection/free-llm-list",
-      "original_summary": "dexterresurrection/free-llm-list Daily list of free LLM API tiers (official, with personal keys): candidates from open feeds, checked and filtered",
-      "translated_by": "free-translate"
+      "original_title": "enapt/SwarmLLM",
+      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "translated_by": "model"
     },
     {
-      "id": "ghdeal-2troll-kansai-radar",
+      "id": "ghdeal-c00lpeace-free-llm-tracker",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "2troll/kansai-radar：免费无服务器的活动机器人",
-      "summary": "每日自动抓取公开活动信息，用 OpenStreetMap 地理编码后推送 Telegram，无需付费 API。",
+      "title": "c00lpeace/free-llm-tracker：追踪免费LLM API提供者的项目",
+      "summary": "为Hermes Agent追踪免费LLM API提供者的基准线，定期自动更新。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "2troll",
-      "url": "https://github.com/2troll/kansai-radar",
-      "posted_at": "2026-11-12 20:41 Asia/Shanghai",
+      "author": "c00lpeace",
+      "url": "https://github.com/c00lpeace/free-llm-tracker",
+      "posted_at": "2026-11-12 18:14 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "2troll/kansai-radar",
-      "original_summary": "2troll/kansai-radar Autonomous daily event bot. Runs free on GitHub Actions, collects from keyless public sources, geocodes with OpenStreetMap, and pushes to Telegram. No servers, no database, no paid APIs, no LLM.",
+      "original_title": "c00lpeace/free-llm-tracker",
+      "original_summary": "c00lpeace/free-llm-tracker Hermes Agent용 무료 LLM API 제공자 추적 기준선 (정기 자동 갱신)",
       "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-kings84716-a11y-free-llm-api-zh",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "kings84716-a11y/free-llm-api-zh",
+      "summary": "kings84716-a11y/free-llm-api-zh 每日实测全网免费大模型API",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "kings84716-a11y",
+      "url": "https://github.com/kings84716-a11y/free-llm-api-zh",
+      "posted_at": "2026-11-12 10:00 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "kings84716-a11y/free-llm-api-zh",
+      "original_summary": "kings84716-a11y/free-llm-api-zh 每日实测全网免费大模型API",
+      "translated_by": "free-translate"
     },
     {
       "id": "disc-wynx1123-ai-welfare-hub",
