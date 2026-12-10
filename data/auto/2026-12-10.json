@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T12:20+08:00",
-  "updated_at_label": "2026-12-10 12:20 Asia/Shanghai",
+  "updated_at": "2026-12-10T14:43+08:00",
+  "updated_at_label": "2026-12-10 14:43 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -244,8 +244,8 @@
       "url": "https://github.com/riseandignite/minimail",
       "posted_at": "2026-12-08 20:47 Asia/Shanghai",
       "engagement": {
-        "points": 51,
-        "comments": 30
+        "points": 52,
+        "comments": 32
       },
       "original_title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
       "original_summary": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.<p>It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;Codex when I need them. It&#x27;s free and open source.<p>How I use it:<p>1. All my Gmail accounts sit in one inbox<p>2. From time to time I ask Claude or Codex to read, draft or send something over MCP<p>3. Claude CLI does summaries, tags, drafts and auto-spam<p>4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don&#x27;t know I opened it<p>What it can&#x27;t, yet:<p>1. It&#x27;s local, so no mobile support<p>2. Gmail only<p>3. No loca",
@@ -301,7 +301,7 @@
       "url": "https://news.ycombinator.com/item?id=50831570",
       "posted_at": "2026-12-10 08:33 Asia/Shanghai",
       "engagement": {
-        "points": 1,
+        "points": 2,
         "comments": 0
       },
       "original_title": "A Free Cobalt Instance",
@@ -518,6 +518,132 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "v2ex-1263620",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M",
+      "summary": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M\n用 **Pure AppKit (Swift 6) + Go (sing-box 1.14.8)** 写了个开源 Mac 代理客户端（Pax Connect，GPL-3.0）。\r\n\r\n刚发 `v1.0` 时其实挺劝退的：三进程加起来吃 **~960 MB 内存**（峰值破 1.1 GB），DMG 66 MB，日志一多就超时，切后台 CPU 还会莫名飙高。\r\n\r\n这 3 天用 **Gemini 4 Neon** 一路改到了 `v1.6.2`，没写什么长篇 Prompt 模板，每次基本就是一句话丢过去。先把 `v1.0 → v1.6.2` 的**真实物理数据、产品体验和工程效率**三张表摊开，再贴 3 个我这 3 天真实发过的原话例子。\r\n\r\n---\r\n\r\n### 1. 真实物理数据对比（Apple M1 `darwin/arm64` 实机测量）\r\n\r\n| 物理指标 | `v1.0` | `v1.6.2` | 变化 |\r\n| :--- | ---: | ---: | :--- |\r\n| **三进程总物理内存**（App + Daemon + Core） | **~960 MB**（峰值 >1.1 GB） | **~223–238 MB** | **-75%（省 720+ MB）** |\r\n| ↳ 后台 `pax-connectd` | 683 MB（峰值 845 MB） | **115 MB** | **-83.2%** |\r\n| ↳ 前端 `PaxConnect` App | 195 MB（峰值 250 MB） | **63–97 MB**（`leaks` 0 泄漏） | **-50%–68%** |\r\n| **后台静默 CPU** | 偶发飙高 26%–1",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "m175075367",
+      "url": "https://www.v2ex.com/t/1263620",
+      "posted_at": "2026-12-10 14:37 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M",
+      "original_summary": "用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M\n用 **Pure AppKit (Swift 6) + Go (sing-box 1.14.8)** 写了个开源 Mac 代理客户端（Pax Connect，GPL-3.0）。\r\n\r\n刚发 `v1.0` 时其实挺劝退的：三进程加起来吃 **~960 MB 内存**（峰值破 1.1 GB），DMG 66 MB，日志一多就超时，切后台 CPU 还会莫名飙高。\r\n\r\n这 3 天用 **Gemini 4 Neon** 一路改到了 `v1.6.2`，没写什么长篇 Prompt 模板，每次基本就是一句话丢过去。先把 `v1.0 → v1.6.2` 的**真实物理数据、产品体验和工程效率**三张表摊开，再贴 3 个我这 3 天真实发过的原话例子。\r\n\r\n---\r\n\r\n### 1. 真实物理数据对比（Apple M1 `darwin/arm64` 实机测量）\r\n\r\n| 物理指标 | `v1.0` | `v1.6.2` | 变化 |\r\n| :--- | ---: | ---: | :--- |\r\n| **三进程总物理内存**（App + Daemon + Core） | **~960 MB**（峰值 >1.1 GB） | **~223–238 MB** | **-75%（省 720+ MB）** |\r\n| ↳ 后台 `pax-connectd` | 683 MB（峰值 845 MB） | **115 MB** | **-83.2%** |\r\n| ↳ 前端 `PaxConnect` App | 195 MB（峰值 250 MB） | **63–97 MB**（`leaks` 0 泄漏） | **-50%–68%** |\r\n| **后台静默 CPU** | 偶发飙高 26%–1",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263614",
+      "source": "V2EX",
+      "category": "AI 开发工具与编程助手",
+      "title": "Dynamic Residence Proxy · 动态海外 IP 代理",
+      "summary": "Dynamic Residence Proxy · 动态海外 IP 代理\n▪️ kookeey · 711proxy · cliproxy · udealproxy\r\n\r\n▪️ 1024proxy · proxydeal · IPWO · Decodo\r\n\r\n▪️ ipdealproxy · hubproxy · bunnyproxy 等\r\n\r\n🔰 动态资源按需补充；静态为各国原生 IP，可按目标地区选\r\n\r\n⚙️ 原生 SOCKS5 / HTTP 双协议通用，适配常见工具\r\n\r\n💰 价格有优势，服务稳定可靠\r\n\r\n**📩 TG 客服：https://t.me/dailiIP666888**\r\n\r\n🎁 欢迎免费测试",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "dailiip1688",
+      "url": "https://www.v2ex.com/t/1263614",
+      "posted_at": "2026-12-10 14:15 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "Dynamic Residence Proxy · 动态海外 IP 代理",
+      "original_summary": "Dynamic Residence Proxy · 动态海外 IP 代理\n▪️ kookeey · 711proxy · cliproxy · udealproxy\r\n\r\n▪️ 1024proxy · proxydeal · IPWO · Decodo\r\n\r\n▪️ ipdealproxy · hubproxy · bunnyproxy 等\r\n\r\n🔰 动态资源按需补充；静态为各国原生 IP，可按目标地区选\r\n\r\n⚙️ 原生 SOCKS5 / HTTP 双协议通用，适配常见工具\r\n\r\n💰 价格有优势，服务稳定可靠\r\n\r\n**📩 TG 客服：https://t.me/dailiIP666888**\r\n\r\n🎁 欢迎免费测试",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263610",
+      "source": "V2EX",
+      "category": "AI 产品会员/试用",
+      "title": "做了一个用 AirPods 提醒驼背的 Mac App",
+      "summary": "做了一个用 AirPods 提醒驼背的 Mac App\n因为用电脑时不自觉会驼背，于是做了一个脖子前倾提醒小工具。试了一些利用 AirPods 空间能力纠正体态的 App，但它们几乎都没有“持续学习”能力：我经常在不同咖啡店办公，每换一种桌椅组合，驼背判定就不准。我想到利用 Macbook 本地机器学习能力，训练一个很小的判别模型，每次提醒的时候，你可以点“对了”或“没驼背”，模型就能持续学习，让不同高度的桌椅组合的判定越来越准。\r\n\r\n目前还在 Beta 测试阶段，完全免费(需要安装 TestFlight)，感兴趣请：https://sitpretty.app/zh-hans/\r\n\r\n![SitPretty-promo-card-zh-hans-2560x1920.png](https://raw.githubusercontent.com/mazzzystar/tinymind-blog/2bf17f69ce2ea9ec0522502fcc17488d157829a3/assets/images/2026-12-10/1796882803682.png)",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "wseani",
+      "url": "https://www.v2ex.com/t/1263610",
+      "posted_at": "2026-12-10 14:09 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了一个用 AirPods 提醒驼背的 Mac App",
+      "original_summary": "做了一个用 AirPods 提醒驼背的 Mac App\n因为用电脑时不自觉会驼背，于是做了一个脖子前倾提醒小工具。试了一些利用 AirPods 空间能力纠正体态的 App，但它们几乎都没有“持续学习”能力：我经常在不同咖啡店办公，每换一种桌椅组合，驼背判定就不准。我想到利用 Macbook 本地机器学习能力，训练一个很小的判别模型，每次提醒的时候，你可以点“对了”或“没驼背”，模型就能持续学习，让不同高度的桌椅组合的判定越来越准。\r\n\r\n目前还在 Beta 测试阶段，完全免费(需要安装 TestFlight)，感兴趣请：https://sitpretty.app/zh-hans/\r\n\r\n![SitPretty-promo-card-zh-hans-2560x1920.png](https://raw.githubusercontent.com/mazzzystar/tinymind-blog/2bf17f69ce2ea9ec0522502fcc17488d157829a3/assets/images/2026-12-10/1796882803682.png)",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263597",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧",
+      "summary": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧\n各位 V 友好！这次给有 API 需求的朋友准备了三份福利\r\n注册即送 ¥5 额度，进群另送 ¥5 额度，回帖再获得一次抽奖资格\r\n\r\n🔥🔥🔥 📋 怎么参与？\r\n1️⃣ 打开官网 https://gptzzz.ai/i/v ，完成注册\r\n2️⃣ 在本帖评论区留下站内用户名，送 ¥5 额度，同时获得 1 次抽奖资格\r\n3️⃣ 官方 QQ 群：103966538，加群内客服可在领取 ¥5\r\n💬 评论格式：站内用户名+参与抽奖\r\n\r\n🎰 抽奖规则\r\n· 奖品设置：\r\n一等奖 {100 API 额度} × {1} 名\r\n二等奖 {30 API 额度} × {3} 名\r\n三等奖 {10 API 额度} × {10} 名\r\n· 开奖时间：{12/12 20:00} {或参与人数满 100} {站内公告 + QQ 群} 同步公布中奖用户名单\r\n· 开奖方式：{按回帖用户名随机抽取，结果公示 {24} 小时}\r\n· 兑付方式：中奖后把站内用户名发客服核对，额度 {24 小时内} 到账\r\n· 参与限制：每个账号限参与一次，小号重复回帖不计入\r\n\r\n🧰 GPTZZZ 能做什么？\r\n· 多模型调用：GPT、Codex、Claude 等主流模型，按实际任务挑选分组\r\n· 价格可查：模型广场直接展示输入、输出单价，选模型前先比一比\r\n· 多路上游：单条线路异常自动切换，状态页实时公开可用性\r\n· 效果自测：站内放了实测记录，回复质量、响应速度、实际扣费都能自己验证\r\n\r\n💡 额度怎么用：抽到的和注册送的那份没有区别，都进站内余额，按 token 实扣，用多少算多少。想控制成本，先把分组标的是几倍看清楚，再决定跑多大的任务\r\n📌 回帖只给用户名，别的都不用：中奖名单只会出现在站内公告和群里",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "kainkidd",
+      "url": "https://www.v2ex.com/t/1263597",
+      "posted_at": "2026-12-10 13:31 Asia/Shanghai",
+      "engagement": {
+        "replies": 11
+      },
+      "original_title": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧",
+      "original_summary": "🎁[GPTZZZ API 双 12 福利] 新用户 ¥10 体验额度直接领，回帖最高再抽 ¥100 额度大奖🧧🧧\n各位 V 友好！这次给有 API 需求的朋友准备了三份福利\r\n注册即送 ¥5 额度，进群另送 ¥5 额度，回帖再获得一次抽奖资格\r\n\r\n🔥🔥🔥 📋 怎么参与？\r\n1️⃣ 打开官网 https://gptzzz.ai/i/v ，完成注册\r\n2️⃣ 在本帖评论区留下站内用户名，送 ¥5 额度，同时获得 1 次抽奖资格\r\n3️⃣ 官方 QQ 群：103966538，加群内客服可在领取 ¥5\r\n💬 评论格式：站内用户名+参与抽奖\r\n\r\n🎰 抽奖规则\r\n· 奖品设置：\r\n一等奖 {100 API 额度} × {1} 名\r\n二等奖 {30 API 额度} × {3} 名\r\n三等奖 {10 API 额度} × {10} 名\r\n· 开奖时间：{12/12 20:00} {或参与人数满 100} {站内公告 + QQ 群} 同步公布中奖用户名单\r\n· 开奖方式：{按回帖用户名随机抽取，结果公示 {24} 小时}\r\n· 兑付方式：中奖后把站内用户名发客服核对，额度 {24 小时内} 到账\r\n· 参与限制：每个账号限参与一次，小号重复回帖不计入\r\n\r\n🧰 GPTZZZ 能做什么？\r\n· 多模型调用：GPT、Codex、Claude 等主流模型，按实际任务挑选分组\r\n· 价格可查：模型广场直接展示输入、输出单价，选模型前先比一比\r\n· 多路上游：单条线路异常自动切换，状态页实时公开可用性\r\n· 效果自测：站内放了实测记录，回复质量、响应速度、实际扣费都能自己验证\r\n\r\n💡 额度怎么用：抽到的和注册送的那份没有区别，都进站内余额，按 token 实扣，用多少算多少。想控制成本，先把分组标的是几倍看清楚，再决定跑多大的任务\r\n📌 回帖只给用户名，别的都不用：中奖名单只会出现在站内公告和群里",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263595",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型",
+      "summary": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型\n市面上翻译插件不少，但很多产品是带着「商业化互联网应用」的心态在做，为了留存和变现加入了强制登录、社交属性、付费解锁自带模型、弹窗营销等设计，反而把一个本该轻巧的工具做重了，痛点不少。\r\n\r\n我做 Beyond Translate 的出发点很纯粹：回归浏览器扩展本身，做到安静、安全、好看、好用，且克制。\r\n\r\n它和常见翻译扩展的几个核心区别：\r\n\r\n1.  自由接入翻译服务：内置 Google / Bing 免费翻译，支持自由接入机器翻译、大模型。\r\n2.  译文存档复用：英文技术文档、标准规范等稳定页面，译完后可本地存档，再次打开直接上屏，省时间，也省 Token。\r\n3.  隐私边界清晰：无社交属性、无账号体系、无遥测统计、不记录浏览页面。\r\n4.  备份和云同步：支持 Gist / 网盘 (Dropbox、OneDrive、Google Drive) / WebDAV，并且，强制使用 AES-256-GCM 加密。\r\n5.  定价克制：自由接入模型、生词本、译文存档等核心功能，免费，不搞订阅制。\r\n6.  好看好用：界面和图标简洁，侵入感弱，无营销弹窗，不强制注册登录。\r\n\r\n欢迎体验评测。\r\n\r\n为了方便了解，相关链接整理如下：\r\n\r\n*   官网：<https://beyond-translate.xinlu.ink/zh-cn/>\r\n*   界面截图：<https://beyond-translate.xinlu.ink/zh-cn/screenshots/>\r\n*   隐私说明：<https://beyond-translate.xinlu.ink/zh-cn/help/privacy/>\r\n*   商店入口：\r\n    *   Chrome",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "NicholasHsiang",
+      "url": "https://www.v2ex.com/t/1263595",
+      "posted_at": "2026-12-10 13:26 Asia/Shanghai",
+      "engagement": {
+        "replies": 6
+      },
+      "original_title": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型",
+      "original_summary": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型\n市面上翻译插件不少，但很多产品是带着「商业化互联网应用」的心态在做，为了留存和变现加入了强制登录、社交属性、付费解锁自带模型、弹窗营销等设计，反而把一个本该轻巧的工具做重了，痛点不少。\r\n\r\n我做 Beyond Translate 的出发点很纯粹：回归浏览器扩展本身，做到安静、安全、好看、好用，且克制。\r\n\r\n它和常见翻译扩展的几个核心区别：\r\n\r\n1.  自由接入翻译服务：内置 Google / Bing 免费翻译，支持自由接入机器翻译、大模型。\r\n2.  译文存档复用：英文技术文档、标准规范等稳定页面，译完后可本地存档，再次打开直接上屏，省时间，也省 Token。\r\n3.  隐私边界清晰：无社交属性、无账号体系、无遥测统计、不记录浏览页面。\r\n4.  备份和云同步：支持 Gist / 网盘 (Dropbox、OneDrive、Google Drive) / WebDAV，并且，强制使用 AES-256-GCM 加密。\r\n5.  定价克制：自由接入模型、生词本、译文存档等核心功能，免费，不搞订阅制。\r\n6.  好看好用：界面和图标简洁，侵入感弱，无营销弹窗，不强制注册登录。\r\n\r\n欢迎体验评测。\r\n\r\n为了方便了解，相关链接整理如下：\r\n\r\n*   官网：<https://beyond-translate.xinlu.ink/zh-cn/>\r\n*   界面截图：<https://beyond-translate.xinlu.ink/zh-cn/screenshots/>\r\n*   隐私说明：<https://beyond-translate.xinlu.ink/zh-cn/help/privacy/>\r\n*   商店入口：\r\n    *   Chrome",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263589",
+      "source": "V2EX",
+      "category": "云服务/GPU/开发者资源",
+      "title": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流",
+      "summary": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流\n前前后后用过 Tailscale、ZeroTier 和 EasyTier，基本把异地组网的坑都踩了一遍：\r\n\r\n- **Tailscale** 的控制面、MagicDNS 和 Exit Node 体验很好，但在国内三网（电信/联通/移动）多层对称 CGNAT\r\n环境下，一旦打洞失败退回海外官方 DERP，晚高峰延迟直接飙升；自己建私有 DERP 又得折腾域名、证书和防白嫖。\r\n- **ZeroTier** 的多网络隔离很顺手，但国内 Planet 握手偏慢，对称 NAT 打洞成功率也不理想。\r\n- 家里有 NAS、手里有几台国内轻量云和海外小鸡时，一直想要一个**把三网打洞、抗 UDP\r\nQoS、自建中继极简化、多网络隔离和精细分流整合在一起**的工具。\r\n\r\n于是干脆用 **纯 Rust** 从头写了一套 Layer-3 加密异地组网与智能路由工具 —— **RedPot Zero**，目前刚迭代到\r\n`v0.4.0`，发来 V 站请大家拍砖、帮忙测测各种奇葩网络环境。\r\n\r\n体验 / 控制台入口：`https://redpot.top/zero-cloud/console`\r\n问题反馈地址：`https://t.me/redpot_top`\r\n\r\n![image](https://pbs.twimg.com/media/HZJeST9bkAAX7pj?format=jpg&name=4096x4096)\r\n---",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "zsai010",
+      "url": "https://www.v2ex.com/t/1263589",
+      "posted_at": "2026-12-10 12:46 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流",
+      "original_summary": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流\n前前后后用过 Tailscale、ZeroTier 和 EasyTier，基本把异地组网的坑都踩了一遍：\r\n\r\n- **Tailscale** 的控制面、MagicDNS 和 Exit Node 体验很好，但在国内三网（电信/联通/移动）多层对称 CGNAT\r\n环境下，一旦打洞失败退回海外官方 DERP，晚高峰延迟直接飙升；自己建私有 DERP 又得折腾域名、证书和防白嫖。\r\n- **ZeroTier** 的多网络隔离很顺手，但国内 Planet 握手偏慢，对称 NAT 打洞成功率也不理想。\r\n- 家里有 NAS、手里有几台国内轻量云和海外小鸡时，一直想要一个**把三网打洞、抗 UDP\r\nQoS、自建中继极简化、多网络隔离和精细分流整合在一起**的工具。\r\n\r\n于是干脆用 **纯 Rust** 从头写了一套 Layer-3 加密异地组网与智能路由工具 —— **RedPot Zero**，目前刚迭代到\r\n`v0.4.0`，发来 V 站请大家拍砖、帮忙测测各种奇葩网络环境。\r\n\r\n体验 / 控制台入口：`https://redpot.top/zero-cloud/console`\r\n问题反馈地址：`https://t.me/redpot_top`\r\n\r\n![image](https://pbs.twimg.com/media/HZJeST9bkAAX7pj?format=jpg&name=4096x4096)\r\n---",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1263588",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。",
+      "summary": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。\n这几个月我用纯原生 UIKit + Core Animation + Metal 把它从零重做成了一款商业级 iOS App——「词光」（App Store 搜索「词光」或直达 https://apps.apple.com/app/id6827459612 ）。\r\n\r\n技术与产品上我最在意的几件事：\r\n\r\n一词一画 + 真实语境：7,298 个雅思高频词，每词配有专属场景插画（3 套画风）与 14,596 句英美真人音色例句；\r\n第四代 Metal 3D 星图：19 个主题星座、7,298 颗星，基于 Metal + CoreMotion 陀螺仪视差，推近星海时已学会的亮星会同帧平滑绽开成拱窗插画，120Hz 零掉帧；\r\n记忆与数据归你所有：开源 FSRS 间隔重复算法（事件日志架构 + 网页版进度导入）、无广告、支持本机语音识别跟读（录音不上传）；\r\nPro 进阶能力：中英对照原版书（《小王子》全本等）、732 篇分级短文、视频语境精学「光影」、AI 雅思口语模考与写作批改。\r\n关于收费与本周活动：\r\n免费下载，第一课免费，学过的词复习始终免费。\r\n1.2.3 刚过审上线，12 月 10 日 — 12 月 16 日开了一周全员限时终身 Pro ¥198（活动结束后恢复 ¥498；平时年付 ¥198）。网页版老用户可以直接导入进度。\r\n\r\n回馈 V 站老哥：\r\n楼里随机抽 5 位送终身 Pro 兑换码（按楼层抽，明晚开奖，不要求好评，真实反馈 bug 或 UI 建议就行）。欢迎大家体验拍砖！",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "gheiisiei",
+      "url": "https://www.v2ex.com/t/1263588",
+      "posted_at": "2026-12-10 12:40 Asia/Shanghai",
+      "engagement": {
+        "replies": 2
+      },
+      "original_title": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。",
+      "original_summary": "大家好，之前做的开源项目 word-atlas（https://github.com/designfuchen/word-atlas）在 GitHub 拿到了 5,800+ Star，网页端累计有几十万人用过。\n这几个月我用纯原生 UIKit + Core Animation + Metal 把它从零重做成了一款商业级 iOS App——「词光」（App Store 搜索「词光」或直达 https://apps.apple.com/app/id6827459612 ）。\r\n\r\n技术与产品上我最在意的几件事：\r\n\r\n一词一画 + 真实语境：7,298 个雅思高频词，每词配有专属场景插画（3 套画风）与 14,596 句英美真人音色例句；\r\n第四代 Metal 3D 星图：19 个主题星座、7,298 颗星，基于 Metal + CoreMotion 陀螺仪视差，推近星海时已学会的亮星会同帧平滑绽开成拱窗插画，120Hz 零掉帧；\r\n记忆与数据归你所有：开源 FSRS 间隔重复算法（事件日志架构 + 网页版进度导入）、无广告、支持本机语音识别跟读（录音不上传）；\r\nPro 进阶能力：中英对照原版书（《小王子》全本等）、732 篇分级短文、视频语境精学「光影」、AI 雅思口语模考与写作批改。\r\n关于收费与本周活动：\r\n免费下载，第一课免费，学过的词复习始终免费。\r\n1.2.3 刚过审上线，12 月 10 日 — 12 月 16 日开了一周全员限时终身 Pro ¥198（活动结束后恢复 ¥498；平时年付 ¥198）。网页版老用户可以直接导入进度。\r\n\r\n回馈 V 站老哥：\r\n楼里随机抽 5 位送终身 Pro 兑换码（按楼层抽，明晚开奖，不要求好评，真实反馈 bug 或 UI 建议就行）。欢迎大家体验拍砖！",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "v2ex-1263575",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
@@ -536,219 +662,93 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1263548",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "[清华中转站] 官方直连｜Codex / Claude 双渠道自由切换 | 0.18 倍率｜注册赠送 5 刀",
-      "summary": "[清华中转站] 官方直连｜Codex / Claude 双渠道自由切换 | 0.18 倍率｜注册赠送 5 刀\n重磅更新：Claude 全系列正式上线！购买同一个套餐，即可根据使用需求随时切换 Codex 或 Claude Code，无需重复购买两份订阅。\r\n\r\n站点：https://token4research.cn \r\n邀请码：https://token4research.cn/register?promo=JIANGREC （注册赠送 5 刀，按 0.5 倍率实际为 10 刀试用所有模型，通过链接注册使用的用户后期可能随机赠送 token）\r\n文档：https://docs.qq.com/doc/DQ2drZnl6a2JrZ3pN \r\n\r\n自建 API 中转站，由几位高校博士共同运营，站长为清华博士，我来自中大，目前已稳定运行半年，目前基础用户是我们身边的高校硕博研究生。主打稳定、可靠、长期使用，满足科研实验的标准。站点由我们自己长期维护，不是短期套利项目。遇到问题可以直接在群里找站长沟通。\r\n\r\n中转站要点：\r\n- **官方直连**：官方账号直连，非多层转发，支持各种测试验证。\r\n- **双渠道自由切换（新增）**：同一份套餐同时支持 Codex 和 Claude Code，可随时切换渠道，无需分别购买订阅。\r\n- **订阅/余额双模式**：订阅月度会员 0.18 倍率，另提供单日加油包，适合突发高用量需求。\r\n- **支持开票**：但税点得自己出（利润微薄）\r\n\r\n- **稳定性**：已稳定运行半年，支持高并发，持续优化。基础用户为周围同门，不用担心跑路。\r\n- **新用户福利**：链接注册赠送试用额度 5 刀，可先体验再决定是否充值\r\n- **提供模型**：主要提供 OpenAI API，支持 gpt 所有模型，通过 CC Switch 导入 Key 使用\r\n-",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "MichealJY",
-      "url": "https://www.v2ex.com/t/1263548",
-      "posted_at": "2026-12-10 10:55 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "[清华中转站] 官方直连｜Codex / Claude 双渠道自由切换 | 0.18 倍率｜注册赠送 5 刀",
-      "original_summary": "[清华中转站] 官方直连｜Codex / Claude 双渠道自由切换 | 0.18 倍率｜注册赠送 5 刀\n重磅更新：Claude 全系列正式上线！购买同一个套餐，即可根据使用需求随时切换 Codex 或 Claude Code，无需重复购买两份订阅。\r\n\r\n站点：https://token4research.cn \r\n邀请码：https://token4research.cn/register?promo=JIANGREC （注册赠送 5 刀，按 0.5 倍率实际为 10 刀试用所有模型，通过链接注册使用的用户后期可能随机赠送 token）\r\n文档：https://docs.qq.com/doc/DQ2drZnl6a2JrZ3pN \r\n\r\n自建 API 中转站，由几位高校博士共同运营，站长为清华博士，我来自中大，目前已稳定运行半年，目前基础用户是我们身边的高校硕博研究生。主打稳定、可靠、长期使用，满足科研实验的标准。站点由我们自己长期维护，不是短期套利项目。遇到问题可以直接在群里找站长沟通。\r\n\r\n中转站要点：\r\n- **官方直连**：官方账号直连，非多层转发，支持各种测试验证。\r\n- **双渠道自由切换（新增）**：同一份套餐同时支持 Codex 和 Claude Code，可随时切换渠道，无需分别购买订阅。\r\n- **订阅/余额双模式**：订阅月度会员 0.18 倍率，另提供单日加油包，适合突发高用量需求。\r\n- **支持开票**：但税点得自己出（利润微薄）\r\n\r\n- **稳定性**：已稳定运行半年，支持高并发，持续优化。基础用户为周围同门，不用担心跑路。\r\n- **新用户福利**：链接注册赠送试用额度 5 刀，可先体验再决定是否充值\r\n- **提供模型**：主要提供 OpenAI API，支持 gpt 所有模型，通过 CC Switch 导入 Key 使用\r\n-",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-cybird-d-free-llm-api-provider",
+      "id": "ghdeal-nirholas-vid2context",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "CYBIRD-D/免费-LLM-API-提供商",
-      "summary": "CYBIRD-D/FREE-LLM-API-Provider This is a list of free LLM provider resources accessible via API. Including some cn platform  免费llm api平台（包括cn平台）",
+      "title": "nirholas/vid2context：把任意视频转为 AI 上下文的免费工具，支持 MCP、CLI 和 HTTP API",
+      "summary": "开源工具，可将 YouTube 转录、字幕、语音转文字等视频信息转为 AI 智能体和 LLM 可用的上下文。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "CYBIRD-D",
-      "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider",
-      "posted_at": "2026-12-06 04:16 Asia/Shanghai",
+      "author": "nirholas",
+      "url": "https://github.com/nirholas/vid2context",
+      "posted_at": "2026-11-19 12:43 Asia/Shanghai",
       "engagement": {
-        "stars": 128
+        "stars": 3
       },
-      "original_title": "CYBIRD-D/FREE-LLM-API-Provider",
-      "original_summary": "CYBIRD-D/FREE-LLM-API-Provider This is a list of free LLM provider resources accessible via API. Including some cn platform  免费llm api平台（包括cn平台）",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
-      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "zzhhub6",
-      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
-      "posted_at": "2026-12-04 09:12 Asia/Shanghai",
-      "engagement": {
-        "stars": 2
-      },
-      "original_title": "zzhhub6/awesome-verified-free-ai",
-      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
+      "original_title": "nirholas/vid2context",
+      "original_summary": "nirholas/vid2context MCP server, CLI and HTTP API that turn any video into context for AI agents and LLMs: YouTube transcripts, captions, speech-to-text, metadata, chapters and cited research briefs. Free-first, works with local LLMs or hosted AI.",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-romeroyang-free-llm-api-deals",
+      "id": "ghdeal-luocuiyu-privateserve",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "RomeroYang/free-llm-api-deals",
-      "summary": "RomeroYang/free-llm-api-deals 每日刷新、链接源代码的列表，包含 LLM API 提供商的免费等级、试用积分和降价",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "RomeroYang",
-      "url": "https://github.com/RomeroYang/free-llm-api-deals",
-      "posted_at": "2026-12-09 12:10 Asia/Shanghai",
-      "engagement": {
-        "stars": 10
-      },
-      "original_title": "RomeroYang/free-llm-api-deals",
-      "original_summary": "RomeroYang/free-llm-api-deals Daily-refreshed, source-linked list of free tiers, trial credits and price cuts across LLM API providers",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-ronin-117-freellm",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Ronin-117/FreeLLM",
-      "summary": "Ronin-117/FreeLLM 用于连接免费 LLM 提供商凭据并通过统一 API 使用它们的内部路由器",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Ronin-117",
-      "url": "https://github.com/Ronin-117/FreeLLM",
-      "posted_at": "2026-04-24 15:52 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Ronin-117/FreeLLM",
-      "original_summary": "Ronin-117/FreeLLM An internal router for connecting free LLM providers credentials and use them via a unified API",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-enapt-swarmllm",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
-      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "enapt",
-      "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-12-08 18:58 Asia/Shanghai",
-      "engagement": {
-        "stars": 98
-      },
-      "original_title": "enapt/SwarmLLM",
-      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-821920046-free-llm-platforms-hub",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "821920046/free-llm-platforms-hub：免费大模型 API 平台导航对比网页",
-      "summary": "单文件静态网页，汇总并对比国内外免费大模型 API 平台，方便查找可用免费资源。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "821920046",
-      "url": "https://github.com/821920046/free-llm-platforms-hub",
-      "posted_at": "2026-11-13 00:24 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "821920046/free-llm-platforms-hub",
-      "original_summary": "821920046/free-llm-platforms-hub 国内外免费大模型 API 平台导航与对比，单文件静态网页",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-luocuiyu-localmodelgateway",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "luocuiyu/本地模型网关",
-      "summary": "luocuiyu/LocalModelGateway 本机多 CLI 模型 API 网关，支持 WorkBuddy、Kilo、OpenCode 和 Free-LLM Router",
+      "title": "luocuiyu/PrivateServe",
+      "summary": "luocuiyu/PrivateServe 本机多 CLI 模型 API 网关，支持 WorkBuddy、Kilo、OpenCode 和 Free-LLM Router",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
       "author": "luocuiyu",
-      "url": "https://github.com/luocuiyu/LocalModelGateway",
-      "posted_at": "2026-12-03 14:21 Asia/Shanghai",
+      "url": "https://github.com/luocuiyu/PrivateServe",
+      "posted_at": "2026-12-10 14:18 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "luocuiyu/LocalModelGateway",
-      "original_summary": "luocuiyu/LocalModelGateway 本机多 CLI 模型 API 网关，支持 WorkBuddy、Kilo、OpenCode 和 Free-LLM Router",
+      "original_title": "luocuiyu/PrivateServe",
+      "original_summary": "luocuiyu/PrivateServe 本机多 CLI 模型 API 网关，支持 WorkBuddy、Kilo、OpenCode 和 Free-LLM Router",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-i-comply-the-gate-action",
+      "id": "ghdeal-yangmaoswitch-catalog",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "I-comply/门禁操作",
-      "summary": "I-comply/the-gate-action The Gate — 用于 AI 构建产品的发布就绪性检查。免费的 GitHub Action：对密钥、个人数据、许可证和 README 声明进行确定性检查，仅生成报告。无需 LLM，无需 API 密钥。",
+      "title": "YangmaoSwitch/catalog：各平台大模型免费额度目录",
+      "summary": "结构化收录各平台大模型免费 API 额度，平台可提 PR 入驻。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "I-comply",
-      "url": "https://github.com/I-comply/the-gate-action",
-      "posted_at": "2026-12-10 03:37 Asia/Shanghai",
+      "author": "YangmaoSwitch",
+      "url": "https://github.com/YangmaoSwitch/catalog",
+      "posted_at": "2026-11-19 16:58 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "I-comply/the-gate-action",
-      "original_summary": "I-comply/the-gate-action The Gate — Release Readiness Check for AI-Built Products. Free GitHub Action: deterministic, report-only checks for secrets, personal data, licence and README claims. No LLM, no API key.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-vlad61758-eng-awesome-free-ai-agents-2026",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "vlad61758-eng/awesome-free-ai-agents-2026",
-      "summary": "vlad61758-eng/awesome-free-ai-agents-2026 免费开源 AI 代理、Claude Code 规则集、免费 LLM API（635+ 模型）和 369+ n8n JSON 工作流程的每日精选列表 — 由 VibeNode AI 24/7 更新。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "vlad61758-eng",
-      "url": "https://github.com/vlad61758-eng/awesome-free-ai-agents-2026",
-      "posted_at": "2026-12-01 06:56 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "vlad61758-eng/awesome-free-ai-agents-2026",
-      "original_summary": "vlad61758-eng/awesome-free-ai-agents-2026 Curated daily list of FREE open-source AI agents, Claude Code rulesets, free LLM APIs (635+ models), and 369+ n8n JSON workflows — updated 24/7 by VibeNode AI.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-open-free-llm-api-awesome-freellm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-freellm-apis：134+ 免费 LLM API 合集",
-      "summary": "汇总 40 多家提供方的 134+ 免费 LLM API 密钥，可一键配置 Claude Code、Cursor 和 Codex。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "open-free-llm-api",
-      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "posted_at": "2026-12-10 11:48 Asia/Shanghai",
-      "engagement": {
-        "stars": 6617
-      },
-      "original_title": "open-free-llm-api/awesome-freellm-apis",
-      "original_summary": "open-free-llm-api/awesome-freellm-apis 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
+      "original_title": "YangmaoSwitch/catalog",
+      "original_summary": "YangmaoSwitch/catalog 羊毛switch 额度目录：各平台大模型免费额度的结构化数据，平台可提 PR 入驻 / Free LLM API quota catalog",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
+      "id": "ghdeal-dexterresurrection-free-llm-list",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
-      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
+      "title": "dexterresurrection/免费-llm-列表",
+      "summary": "dexterresurrection/free-llm-list 免费 LLM API 等级的每日列表（官方，带个人密钥）：来自开放式订阅源的候选者，经过检查和筛选",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mvalentsev",
-      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "posted_at": "2026-12-10 11:49 Asia/Shanghai",
+      "author": "dexterresurrection",
+      "url": "https://github.com/dexterresurrection/free-llm-list",
+      "posted_at": "2026-12-04 15:07 Asia/Shanghai",
       "engagement": {
-        "stars": 323
+        "stars": 0
       },
-      "original_title": "mvalentsev/awesome-free-ai-coding",
-      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
+      "original_title": "dexterresurrection/free-llm-list",
+      "original_summary": "dexterresurrection/free-llm-list Daily list of free LLM API tiers (official, with personal keys): candidates from open feeds, checked and filtered",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-2troll-kansai-radar",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "2troll/kansai-radar：免费无服务器的活动机器人",
+      "summary": "每日自动抓取公开活动信息，用 OpenStreetMap 地理编码后推送 Telegram，无需付费 API。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "2troll",
+      "url": "https://github.com/2troll/kansai-radar",
+      "posted_at": "2026-11-12 20:41 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "2troll/kansai-radar",
+      "original_summary": "2troll/kansai-radar Autonomous daily event bot. Runs free on GitHub Actions, collects from keyless public sources, geocodes with OpenStreetMap, and pushes to Telegram. No servers, no database, no paid APIs, no LLM.",
       "translated_by": "model"
     },
     {
