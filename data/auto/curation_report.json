@@ -1,20 +1,22 @@
 {
  "counts": {
-  "archived": 88,
+  "archived": 110,
   "deadline_extracted": 7,
-  "drop:duplicate": 1111,
-  "drop:empty_summary": 129,
-  "drop:negative_signal": 333,
-  "drop:no_clear_offer": 1405,
-  "drop:not_ai": 1290,
+  "drop:duplicate": 1135,
+  "drop:empty_summary": 131,
+  "drop:negative_signal": 339,
+  "drop:no_clear_offer": 1440,
+  "drop:not_ai": 1333,
   "drop:too_old_pre2025": 63,
-  "google_news_resolved": 1379,
-  "google_news_total": 1379,
-  "kept_total": 354,
+  "google_news_resolved": 1402,
+  "google_news_total": 1402,
+  "kept_total": 367,
   "net:gnews_cache_hit": 1379,
-  "net:tco_failed": 17,
-  "new_this_run": 1,
-  "raw_total": 4685
+  "net:gnews_resolved_net": 23,
+  "net:tco_expanded": 17,
+  "net:tco_failed": 19,
+  "new_this_run": 12,
+  "raw_total": 4808
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -26,13 +28,14 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
    "面向 AI 代理的免费工具——投票、密封竞标、时间胶囊等",
+   "SwarmLLM：多台电脑可经互联网联手运行单机跑不动的大模型",
    "freelane：面向开发人员的免费 AI API",
    "trouteai：免费的自托管 AI 网关，一个与 OpenAI 和 Anthropic 兼容的 API",
    "free-fire-uid-checker-api：免费且不限次数的 Free Fire UID 查询 REST API",
-   "freellmapi-hub：FreeLLMAPI 的社区分支",
-   "openleads：提供您的网站，获得您的客户"
+   "freellmapi-hub：FreeLLMAPI 的社区分支"
   ],
   "empty_summary": [
+   "@josesilesdata 分享：8门免费课程 1. 2. 3. 4. 5. 6. 7. 8",
    "Muse Ember 1.1 改进了编码和 AI 代理，12 月 15 日前免费使用 来自 @apollozac Mus",
    "@flaviocopes 分享：AI 编码工具免费套餐概览 AI 编程工具免费套餐概览",
    "以下是 DeepLearning AI 和 Microsoft Learn 提供的 10 门免费 AI 课程",
@@ -43,8 +46,7 @@
    "ScaleDown 将在 12 月之前免费提供所有 AI 模型，无需信用卡，其中包括用于 AI 代理的新工具调用模型",
    "@yangzhouy 分享：我们推出免费在线课程分布式机器学习系统 (DistML)，该课程讨论所有隐藏但性能关键的低级",
    "探索这个免费的 PDF 内容，内容包括：代理 AI 架构 ReAct 循环 MCP (MCP) 使用 Python",
-   "Google 工程师刚刚放弃了关于在 Gemini 4 Neon - X 中构建 AI 代理的免费最佳 1 小时课程",
-   "@jasonlk 分享：帖子提供 AI 智能体详情链接，并可免费领取 AI 销售智能体指南"
+   "Google 工程师刚刚放弃了关于在 Gemini 4 Neon - X 中构建 AI 代理的免费最佳 1 小时课程"
   ],
   "negative_signal": [
    "@sridharfyi 分享：并非每家初创公司都得到风险投资的支持",
@@ -61,20 +63,21 @@
    "热门观点：如果 OAI 想生存下去，就需要放弃免费用户，专注于企业客户"
   ],
   "no_clear_offer": [
-   "@GuardianDigital 分享：免费 AI 培训再度上线，助力英国小企业释放增长潜力 免费 AI 培训回归，帮助",
+   "@GrowthX_Club 分享：亚马逊刚刚推出了美国最大的免费 AI 模型",
    "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
-   "@theinformation 分享：OpenAI 正在向一些早期网络安全测试人员赠送数百万美元的 AI 积分",
+   "@GroupIB 分享：银行在网络安全上投入了数年时间和数十亿美元",
+   "ChatGPT 连续第二年成为苹果在美国下载量最高的免费 iPhone 应用 ​ Google Gemini 位居第二",
+   "GitHub 上 51 款免费应用程序，可替代您已付费的订阅服务：AI 1",
+   "1) Hire Your McK 将一个业务问题转化为顾问风格的演示文稿",
+   "@josesilesdata 分享：别再花500美元上 AI 课程了",
+   "@GrowthX_Club 分享：亚马逊刚刚推出了美国最大的免费 AI 模型",
    "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
-   "@theinformation 分享：OpenAI 正在向一些早期网络安全测试人员赠送数百万美元的 AI 积分",
-   "您现在可以在 AI Studio 中试用此应用",
-   "GOOGLE：漫画功能正在 Gemini Notebook 上向 Pro 和 Ultra 用户推出",
-   "About two-thirds of the cost of drug development goes into",
-   "P.S，Every week I send one email on how to make money with AI",
-   "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
-   "Our free eBook, Build Your Own AI Agents, explores tool",
-   "@SAVAGEAIDOTCOM I like the free class option"
+   "@khaleejtimes 分享：阿布扎比将试用自动驾驶 AI 停车巡逻车和智能摄像头来保护 PoD 停车位",
+   "消息：这款免费的 Claude 技能可以制作顾问风格的幻灯片，每个数字都有出处",
+   "Cloudflare 重建了其免费的 AI 安全审计技能"
   ],
   "not_ai": [
+   "bbno$在 VRCHAT 直播 跨年夜：12月31日免费",
    "使用 Neon 和免费的 Google GPU 积分来数陀螺的数量",
    "Three-year-old GPUs are getting more expensive to rent, not",
    "HappyWan 已上线 Pika 每天最多可免费生成10次 —> 一次性生成45秒视频 —> 最多可使用70个参考 —",
@@ -85,8 +88,7 @@
    "@github 分享：两个新的开源项目正在帮助开发者共同构建、分享和成长",
    "以下是 Seedance 2.5 100%返现的实际运作方式：> 使用您的积分在 Seedance 2.5上生成视频 >",
    "免费在线教材：《现代操作系统》，作者：董岱（2026 年）",
-   "@higgsfield 分享：您提出了要求，我们听到了",
-   "oMLX 是一款面向 Apple Silicon 的高性能且广受欢迎的 MLX 引擎，由 @jundotkim 创建并领"
+   "@higgsfield 分享：您提出了要求，我们听到了"
   ],
   "too_old_pre2025": [
    "🎨 5款免费 AI 工具，助您激发创意 🎵 本周的#周二教程#略有不同——我们来看看#AI#。",
@@ -103,17 +105,17 @@
    "公告"
   ]
  },
- "generated_at": "2026-12-10T18:53:34+08:00",
+ "generated_at": "2026-12-11T04:13:59+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-10T18:53:34+08:00",
+  "checked_at": "2026-12-11T04:13:38+08:00",
   "counts": {
-   "gone": 1,
-   "ok": 265,
-   "recheck": 2
+   "gone": 2,
+   "ok": 258,
+   "recheck": 6
   },
-  "hidden": 1
+  "hidden": 2
  },
- "seconds": 4.0,
+ "seconds": 16.3,
  "side": {
   "github_hot": {
    "kept": 30,
@@ -121,10 +123,10 @@
   },
   "hot_topics": {
    "drop:negative_signal": 3,
-   "drop:not_ai": 7,
-   "drop:not_ai_strict": 8,
-   "kept": 18,
-   "raw": 36
+   "drop:not_ai": 9,
+   "drop:not_ai_strict": 4,
+   "kept": 24,
+   "raw": 40
   }
  }
 }

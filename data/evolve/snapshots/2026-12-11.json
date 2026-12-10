@@ -1,14 +1,14 @@
 {
  "news": {
   "nature-com-nature-rss": {
-   "state": "paused",
-   "since": "2026-11-30",
-   "why": "复测还是打不开"
+   "state": "retest",
+   "since": "2026-12-10",
+   "why": ""
   },
   "civitai-models": {
-   "state": "active",
-   "since": "2026-11-25",
-   "why": "",
+   "state": "paused",
+   "since": "2026-12-09",
+   "why": "最近总是打不开",
    "weight": 0.75,
    "every": 1
   },
@@ -18,39 +18,39 @@
    "why": "被过滤掉的内容太多"
   },
   "bair-berkeley-edu-blog-feed-xml": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-11-29",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-03",
+   "why": "",
+   "state": "active"
   },
   "syncedreview-com-feed": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-29",
+   "since": "2026-12-09",
    "why": "一周都没有新东西",
    "state": "paused"
   },
   "lilianweng-github-io-index-xml": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-29",
-   "why": "总是重复，没有新东西",
-   "state": "active"
+   "since": "2026-12-09",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "thegradient-pub-rss": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-30",
-   "why": "总是重复，没有新东西",
-   "state": "active"
+   "since": "2026-12-09",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "blog-chromium-org-feeds-posts-default": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-30",
-   "why": "总是重复，没有新东西",
-   "state": "active"
+   "since": "2026-12-10",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "kubernetes-io-feed-xml": {
    "weight": 0.5,
@@ -67,10 +67,10 @@
   },
   "gn-aigc-tut": {
    "weight": 0.75,
-   "every": 2,
-   "since": "2026-11-30",
-   "why": "最近总是打不开",
-   "state": "paused"
+   "every": 1,
+   "since": "2026-12-07",
+   "why": "",
+   "state": "active"
   },
   "qbitai": {
    "weight": 1.25,
@@ -86,10 +86,11 @@
    "every": 1
   },
   "comfyui-manager": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-11-25",
-   "why": "总是重复，没有新东西"
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-07",
+   "why": "",
+   "state": "active"
   },
   "techcrunch-ai": {
    "weight": 1.25,
@@ -99,23 +100,49 @@
   },
   "martinfowler-com-feed-atom": {
    "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-06",
+   "why": "",
+   "state": "active"
+  },
+  "engineering-fb-com-feed": {
+   "weight": 0.5,
    "every": 2,
-   "since": "2026-11-30",
+   "since": "2026-12-05",
+   "why": "总是重复，没有新东西"
+  },
+  "netflixtechblog-com-feed": {
+   "weight": 0.5,
+   "every": 2,
+   "since": "2026-12-10",
+   "why": "",
+   "state": "retest"
+  },
+  "planetary-org-rss-articles": {
+   "weight": 0.75,
+   "every": 2,
+   "since": "2026-12-05",
+   "why": "总是重复，没有新东西"
+  },
+  "go-dev-blog-feed-atom": {
+   "weight": 0.5,
+   "every": 2,
+   "since": "2026-12-10",
    "why": "总是重复，没有新东西"
   }
  },
  "deals": {
   "DEV.to": {
-   "state": "retest",
-   "since": "2026-11-28",
-   "why": ""
+   "state": "paused",
+   "since": "2026-12-09",
+   "why": "复测还是没有内容"
   },
   "Lobsters": {
    "state": "retest",
-   "since": "2026-11-29",
+   "since": "2026-12-10",
    "why": ""
   }
  },
- "updated_at": "2026-11-30T01:41+08:00",
+ "updated_at": "2026-12-10T00:28+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }

@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-10T00:28+08:00",
+ "updated_at": "2026-12-11T04:13+08:00",
  "days": [
+  {
+   "date": "2026-12-11",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 474 条新内容，最靠谱。",
+    "我调整了：React 博客、Python 博客 等 3 个来源总是重复，我放慢了去看它的频率。",
+    "我淘汰了：Go 博客最近不太行，先歇几天，之后我再去试。",
+    "Netflix 技术博客重新能用了，我把它请了回来。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "Netflix 技术博客",
+     "key": "netflixtechblog-com-feed",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "Go 博客",
+     "key": "go-dev-blog-feed-atom",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "React 博客",
+     "key": "react-dev-rss-xml",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "Python 博客",
+     "key": "blog-python-org-feeds-posts-default",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "ComfyUI 发布",
+     "key": "comfyui-releases",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "reject",
+     "name": "science.nasa.gov",
+     "why": "试用不合格"
+    }
+   ],
+   "at": "2026-12-11T04:13+08:00"
+  },
   {
    "date": "2026-12-10",
    "lines": [
@@ -604,50 +652,6 @@
     }
    ],
    "at": "2026-11-28T02:09+08:00"
-  },
-  {
-   "date": "2026-11-27",
-   "lines": [
-    "我恢复了 Synced 的抓取，想看看它后续的表现",
-    "我把 Lilian Weng 重新放回来源里继续观察",
-    "我让 The Gradient 重新上线，先积累几天数据",
-    "我复测了 Chromium Blog 和 Nature，还在等结果"
-   ],
-   "by": "model",
-   "events": [
-    {
-     "op": "restore",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "The Gradient",
-     "key": "thegradient-pub-rss",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Chromium Blog",
-     "key": "blog-chromium-org-feeds-posts-default",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Nature",
-     "key": "nature-com-nature-rss",
-     "why": ""
-    }
-   ],
-   "at": "2026-11-27T07:17+08:00",
-   "model_tried": true
   }
  ]
 }

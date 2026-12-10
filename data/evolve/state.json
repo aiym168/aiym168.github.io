@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "changes": [
    {
-    "op": "retest",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
-    "why": ""
-   },
-   {
-    "op": "retest",
+    "op": "restore",
     "name": "Netflix 技术博客",
     "key": "netflixtechblog-com-feed",
     "why": ""
    },
    {
-    "op": "retest",
-    "name": "Lobsters",
-    "key": "Lobsters",
-    "why": ""
-   },
-   {
     "op": "pause",
-    "name": "Chromium Blog",
-    "key": "blog-chromium-org-feeds-posts-default",
+    "name": "Go 博客",
+    "key": "go-dev-blog-feed-atom",
     "why": "一周都没有新东西"
    },
    {
     "op": "slower",
-    "name": "Go 博客",
-    "key": "go-dev-blog-feed-atom",
+    "name": "React 博客",
+    "key": "react-dev-rss-xml",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "Python 博客",
+    "key": "blog-python-org-feeds-posts-default",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "ComfyUI 发布",
+    "key": "comfyui-releases",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-10.json",
+  "snapshot": "data/evolve/snapshots/2026-12-11.json",
   "baseline": {
-   "kept": 3544,
-   "runs": 20,
-   "dead": 32,
-   "checked": 1107,
-   "build_ok": 16,
+   "kept": 2821,
+   "runs": 16,
+   "dead": 30,
+   "checked": 1096,
+   "build_ok": 13,
    "build_bad": 0,
-   "kept_per_run": 177.2,
-   "dead_rate": 0.0289,
+   "kept_per_run": 176.31,
+   "dead_rate": 0.0274,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-11",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-10",
    "verdict_prev": null,
@@ -222,5 +228,5 @@
    "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-10"
+ "last_evolve_date": "2026-12-11"
 }
