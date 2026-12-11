@@ -1,19 +1,24 @@
 {
  "counts": {
-  "archived": 109,
+  "archived": 115,
   "deadline_extracted": 7,
-  "drop:duplicate": 1137,
+  "drop:duplicate": 1134,
   "drop:empty_summary": 131,
-  "drop:negative_signal": 339,
-  "drop:no_clear_offer": 1439,
-  "drop:not_ai": 1332,
+  "drop:google_news_unresolved": 3,
+  "drop:negative_signal": 351,
+  "drop:no_clear_offer": 1445,
+  "drop:not_ai": 1330,
   "drop:too_old_pre2025": 63,
-  "google_news_resolved": 1402,
-  "google_news_total": 1402,
-  "kept_total": 367,
+  "google_news_resolved": 1416,
+  "google_news_total": 1419,
+  "kept_total": 368,
   "net:gnews_cache_hit": 1402,
+  "net:gnews_failed_net": 3,
+  "net:gnews_resolved_net": 14,
+  "net:tco_expanded": 4,
+  "net:tco_failed": 19,
   "new_this_run": 1,
-  "raw_total": 4808
+  "raw_total": 4825
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -25,11 +30,11 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
    "面向 AI 代理的免费工具——投票、密封竞标、时间胶囊等",
+   "SwarmLLM：多台电脑可经互联网联手运行单机跑不动的大模型",
    "freelane：面向开发人员的免费 AI API",
    "trouteai：免费的自托管 AI 网关，一个与 OpenAI 和 Anthropic 兼容的 API",
    "free-fire-uid-checker-api：免费且不限次数的 Free Fire UID 查询 REST API",
-   "freellmapi-hub：FreeLLMAPI 的社区分支",
-   "openleads：提供您的网站，获得您的客户"
+   "freellmapi-hub：FreeLLMAPI 的社区分支"
   ],
   "empty_summary": [
    "@josesilesdata 分享：8门免费课程 1. 2. 3. 4. 5. 6. 7. 8",
@@ -45,35 +50,41 @@
    "探索这个免费的 PDF 内容，内容包括：代理 AI 架构 ReAct 循环 MCP (MCP) 使用 Python",
    "Google 工程师刚刚放弃了关于在 Gemini 4 Neon - X 中构建 AI 代理的免费最佳 1 小时课程"
   ],
+  "google_news_unresolved": [
+   "来自招聘人员已知的公司的 4 项免费 AI 认证：Anthropic：AI Fluency，3-4 小时 OpenAI：",
+   "@theo 值得一提的是，Google AI Pro、Ultra $100和 Ultra $200订阅均包含 API 积",
+   "使用 Neon 和免费的 Google GPU 积分来数陀螺的数量。我希望我们能赢得比赛！- X"
+  ],
   "negative_signal": [
+   "4 项来自招聘人员已知的公司的免费 AI 认证：Anthropic：AI 熟练度，3-4 小时 OpenAI：AI 基础",
+   "Claude Explore 刚刚让您的免费 SEO 工具变得可替代 许多 SaaS SEO 都依赖于免费工具：ROI ",
+   "@RaziaAliani 分享：加入1.8万名研究人员的行列",
+   "GEMINI ADVANCED（GOOGLE AI PRO）– 1年免费赠送",
+   "如何使用 Claude Code 免费制作爆款视频（完整指南）一个剖开的后院视频获得了 1310 万次观看",
    "@sridharfyi 分享：并非每家初创公司都得到风险投资的支持",
    "@danielhayesmith 分享：当有人使用 AI 写作时，这一点正变得越来越明显",
    "@IrenaCronin and I write a free newsletter every week on",
    "Anthropic 向400名社会科学家免费提供了 Claude Code",
    "热门提示：订阅 Lenny's Newsletter Insider，即可免费获得一整年的 Google AI Pro",
    "在《美国医学会杂志》（JAMA）的一项试验中，GPT-4单枪匹马就胜过了医生",
-   "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
-   "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
-   "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯",
-   "@free_ai_guides 分享：如果您觉得这有用，请查看下面的时事通讯，我每周分享一个 AI 超能力，订阅，免费 ",
-   "@zachmoskow 分享：” 顺便说一句，就连实验室都不会给任何人这样的折扣",
-   "热门观点：如果 OAI 想生存下去，就需要放弃免费用户，专注于企业客户"
+   "@alex_verem 分享：如果您觉得此内容有用，请查看我下面的时事通讯"
   ],
   "no_clear_offer": [
+   "在此处预约您的免费 AI 评估：在此预约您的免费 AI 评估",
+   "AWS Skill Builder 是免费的",
+   "@journalupdate 分享：数字营销机构将强劲的年度增长和扩张归功于 AI 创新",
+   "Jakeschincariol / founder-skill 十一项免费的 Claude 技能",
+   "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
+   "@josesilesdata 分享：不用买了，以下是另外 4 款无需付费的 AI 工具：Grammarly 将文本粘贴到",
+   "@BrettBusby 分享：普通公众负担不起你们的服务，所以他们正尝试使用 AI——只需问问美国的任何审判法官，他们的",
    "@GrowthX_Club 分享：亚马逊刚刚推出了美国最大的免费 AI 模型",
    "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
    "@GroupIB 分享：银行在网络安全上投入了数年时间和数十亿美元",
    "ChatGPT 连续第二年成为苹果在美国下载量最高的免费 iPhone 应用 ​ Google Gemini 位居第二",
-   "GitHub 上 51 款免费应用程序，可替代您已付费的订阅服务：AI 1",
-   "1) Hire Your McK 将一个业务问题转化为顾问风格的演示文稿",
-   "@josesilesdata 分享：别再花500美元上 AI 课程了",
-   "@GrowthX_Club 分享：亚马逊刚刚推出了美国最大的免费 AI 模型",
-   "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
-   "@khaleejtimes 分享：阿布扎比将试用自动驾驶 AI 停车巡逻车和智能摄像头来保护 PoD 停车位",
-   "消息：这款免费的 Claude 技能可以制作顾问风格的幻灯片，每个数字都有出处",
-   "Cloudflare 重建了其免费的 AI 安全审计技能"
+   "GitHub 上 51 款免费应用程序，可替代您已付费的订阅服务：AI 1"
   ],
   "not_ai": [
+   "@a16z 分享：他们在外面等着，” 加州大学旧金山分校神经外科医生 Eddie Chang 的实验室进行了该项试验",
    "bbno$在 VRCHAT 直播 跨年夜：12月31日免费",
    "使用 Neon 和免费的 Google GPU 积分来数陀螺的数量",
    "Three-year-old GPUs are getting more expensive to rent, not",
@@ -84,8 +95,7 @@
    "暮色竞技场来了，我们的免费 DLC 包括：大量全新战斗挑战，包括更难的 Boss 复仇战 全新成就 基础游戏内容扩充",
    "@github 分享：两个新的开源项目正在帮助开发者共同构建、分享和成长",
    "以下是 Seedance 2.5 100%返现的实际运作方式：> 使用您的积分在 Seedance 2.5上生成视频 >",
-   "免费在线教材：《现代操作系统》，作者：董岱（2026 年）",
-   "@higgsfield 分享：您提出了要求，我们听到了"
+   "免费在线教材：《现代操作系统》，作者：董岱（2026 年）"
   ],
   "too_old_pre2025": [
    "🎨 5款免费 AI 工具，助您激发创意 🎵 本周的#周二教程#略有不同——我们来看看#AI#。",
@@ -102,28 +112,28 @@
    "公告"
   ]
  },
- "generated_at": "2026-12-11T08:03:12+08:00",
+ "generated_at": "2026-12-11T14:15:59+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-11T08:03:11+08:00",
+  "checked_at": "2026-12-11T14:15:59+08:00",
   "counts": {
-   "gone": 6,
-   "ok": 246,
-   "recheck": 1,
-   "unsure": 3
+   "gone": 1,
+   "ok": 250,
+   "recheck": 2
   },
-  "hidden": 6
+  "hidden": 1
  },
- "seconds": 2.4,
+ "seconds": 10.3,
  "side": {
   "github_hot": {
    "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 3,
-   "drop:not_ai": 10,
-   "drop:not_ai_strict": 4,
-   "kept": 23,
+   "drop:negative_signal": 9,
+   "drop:not_ai": 9,
+   "drop:not_ai_strict": 9,
+   "drop:unresolved_redirect": 1,
+   "kept": 12,
    "raw": 40
   }
  }
