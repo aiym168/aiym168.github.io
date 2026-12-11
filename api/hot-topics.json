@@ -3,7 +3,7 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 24,
+  "count": 23,
   "items": [
     {
       "id": "hnhot-50837516",
@@ -14,30 +14,16 @@
     },
     {
       "id": "hnhot-50841026",
-      "title": "Gemini Transcribe 1",
+      "title": "Gemini 转录 1",
       "summary": "",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-50835309",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "id": "hnhot-50843120",
+      "title": "Grafana 推出可观测性开放权重模型",
       "summary": "",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-50842707",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "summary": "",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-50840177",
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=50840177",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
       "source": "Hacker News"
     },
     {
@@ -48,17 +34,17 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1263712",
-      "title": "claude pro vs claude max 哪个更划算",
-      "summary": "目前开通了一个 Claude pro、token 不够用 多开几个 Claude pro 账号划算、还是直接升级 Claude max 哪个划算呢",
-      "url": "https://www.v2ex.com/t/1263712",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1263754",
       "title": "claude-cage 10 号凌晨有被封的吗",
       "summary": "内容 RT",
       "url": "https://www.v2ex.com/t/1263754",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1263742",
+      "title": "把 Qwen4-35B-A3B 和 Inkling 2 Mini 放进本地 Agent 跑了一遍：4090 D / M5 Ultra / 8G 笔记本实测",
+      "summary": "Hi V 友们，最近 Qwen4-35B-A3B 和 Inkling 2 Mini 这批开源 MoE 模型出来后，大家在本地消费级电脑上跑大模型的热情高了很多。不过不少开发朋友反馈：真要在 8G 显卡或 16G Mac 上跑起来，往往要手动拼十几行 llama-server 参数、反复防 OOM，折腾半天 TPS 也就二三十，最后拿到的还是一个裸接口。为了省掉这套折腾，我们做了 Linger 和 MIT 开源推理引擎 PolyStrata。你不用手动调这些参数，它开箱就支持 Qwen4-35B-A3B、Inkling 2 Mini 等 12+ 开源 MoE 模型。在 8G 显卡 + 3",
+      "url": "https://www.v2ex.com/t/1263742",
       "source": "V2EX"
     },
     {
@@ -83,6 +69,20 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1263762",
+      "title": "有没有什么比较安全的办法获取 Claude 订阅里的 fable 模型的剩余额度？",
+      "summary": "自己写了个小工具，获取 claude 订阅的剩余额度，但是看了一圈，似乎只有获取到 5 小时和 7 天的额度，没有合规且公开的方法来获取 fable 的剩余额度？``` 我查了 Claude Code 的官方文档，按安全程度从高到低，可以这样查：1. 官方界面（最安全） Claude Code 里运行 /usage：Pro、Max、Ultra 订阅用户会看到额度进度条，包括 5 小时的会话窗口和每周窗口，还有重置时间。如果你的套餐给 Fable 单独设了周额度，它会显示成单独的一条。网页版：打开 claude.ai Settings Us",
+      "url": "https://www.v2ex.com/t/1263762",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1263760",
+      "title": "Refuseless：去审查版 GLM 5.3、DeepSeek V4.1、Kimi K3.1 API",
+      "summary": "大家好 Refuseless ( ) 提供开源大模型的托管 API，所有模型都经过 abliteration（去拒绝化） 处理，也就是把权重里的\"拒绝方向\"去掉了。做安全研究、渗透测试、逆向工程、红队演练这类正当工作时，不会再碰到\"抱歉，我无法帮助你\"，模型能力完整可用。模型与价格（每百万 tokens，输入 / 输出）：模型 适用场景 上下文 速度 价格 GLM 5.3 Abliterated 高难度编程、Agent、安全任务 1M 75 tok/s $1.00 / $2.00 GLM 5.3 Flash Abliter",
+      "url": "https://www.v2ex.com/t/1263760",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1263753",
       "title": "CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 资源长期稳定",
       "summary": "阿里云 7 折 腾讯云 7 折 华为云 7 折 阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P 谷歌云 GCP65 折 亚马逊云 AWS 新号 65 折/老号无需迁移 85 折 腾讯云国际 55 折 阿里云国际 65 折 华为云国际 65 折 AWS 全球节点 CDN 加速 1 折 Ai 模型低至 4 折 火山国际 7 折 TG 详聊：@Tiangua7",
@@ -94,13 +94,6 @@
       "title": "科研成功:Claude/Chatgpt 风控环境修改器",
       "summary": "目前 claude 封号严重，我收集到的信息是大家开号（主要 Claude），不是特别明确自己的环境信息，网上说的对齐 ip 时区语言支付卡只是一小部分，被封号也是封的不清不楚的。所以做了环境可视化可修改的 app ClaudeWilson 是一个 Claude/Chatgpt 安卓端环境观测与修改工具。能力：1.修改 SIM 国家码运营商码 SIM 国家 SIM 运营商 SIM 拜访网络 SIM 漫游状态关闭 2.修改它读取到的系统语言/时间/时区 3.修改它读取到的系统定位 GPS/wifi/蓝牙(最好不给定位权",
       "url": "https://www.v2ex.com/t/1263746",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1263742",
-      "title": "把 Qwen4-35B-A3B 和 Inkling 2 Mini 放进本地 Agent 跑了一遍：4090 D / M5 Ultra / 8G 笔记本实测",
-      "summary": "Hi V 友们，最近 Qwen4-35B-A3B 和 Inkling 2 Mini 这批开源 MoE 模型出来后，大家在本地消费级电脑上跑大模型的热情高了很多。不过不少开发朋友反馈：真要在 8G 显卡或 16G Mac 上跑起来，往往要手动拼十几行 llama-server 参数、反复防 OOM，折腾半天 TPS 也就二三十，最后拿到的还是一个裸接口。为了省掉这套折腾，我们做了 Linger 和 MIT 开源推理引擎 PolyStrata。你不用手动调这些参数，它开箱就支持 Qwen4-35B-A3B、Inkling 2 Mini 等 12+ 开源 MoE 模型。在 8G 显卡 + 3",
-      "url": "https://www.v2ex.com/t/1263742",
       "source": "V2EX"
     },
     {

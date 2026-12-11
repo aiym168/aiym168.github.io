@@ -25943,51 +25943,1238 @@
    }
   },
   "2026-12-11": {
-   "news": {},
-   "deals": {
-    "HN": {
+   "news": {
+    "techcrunch-ai": {
      "runs": 1,
      "ok_runs": 1,
-     "found": 39,
+     "found": 20,
+     "kept": 2,
+     "blocked": 6,
+     "dup_or_old": 12
+    },
+    "verge-ai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 1,
+     "dup_or_old": 7
+    },
+    "openai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 27
+    },
+    "deepmind": {
+     "runs": 1,
+     "ok_runs": 0,
+     "found": 0,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 0,
+     "fails": 1
+    },
+    "google-ai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 18
+    },
+    "huggingface": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 28
+    },
+    "decoder": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 8
+    },
+    "mittr-ai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 1,
+     "dup_or_old": 7
+    },
+    "wired-ai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 5,
+     "dup_or_old": 4
+    },
+    "qbitai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 8,
+     "blocked": 0,
+     "dup_or_old": 2
+    },
+    "marktechpost-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 8
+    },
+    "bair-berkeley-edu-blog-feed-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 8
+    },
+    "aws-amazon-com-blogs-machine-learning-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 18
+    },
+    "blogs-nvidia-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 18,
+     "kept": 2,
+     "blocked": 6,
+     "dup_or_old": 10
+    },
+    "news-mit-edu-topic-mitartificial-intellige": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 3,
+     "dup_or_old": 26
+    },
+    "machinelearning-apple-com-rss-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 8
+    },
+    "microsoft-com-en-us-research-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 10
+    },
+    "simonw": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 28
+    },
+    "latent-space-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 18
+    },
+    "jack-clark-net-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "gsmarena-com-rss-news-reviews-php3": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 4,
+     "dup_or_old": 14
+    },
+    "androidauthority-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 28
+    },
+    "9to5mac-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 28
+    },
+    "9to5google-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 2,
+     "dup_or_old": 26
+    },
+    "macrumors-com-macrumors-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 18
+    },
+    "androidpolice-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 8
+    },
+    "xda-developers-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 8
+    },
+    "ifanr": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 4,
+     "dup_or_old": 15
+    },
+    "appinn-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 1,
+     "dup_or_old": 9
+    },
+    "rss-mydrivers-com-rss-aspx": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 28
+    },
+    "engadget": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 4,
+     "dup_or_old": 14
+    },
+    "digitaltrends-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 3,
+     "dup_or_old": 25
+    },
+    "notebookcheck-net-news-152-100-html-type-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 27
+    },
+    "semiengineering-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "eetimes-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 8
+    },
+    "semiwiki-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 5,
+     "kept": 0,
+     "blocked": 2,
+     "dup_or_old": 3
+    },
+    "wccftech-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 4,
+     "dup_or_old": 15
+    },
+    "servethehome-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 6,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 6
+    },
+    "techpowerup-com-rss-news": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 6,
+     "dup_or_old": 23
+    },
+    "semiconductor-today-com-rss-news-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 28
+    },
+    "ithome": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 8,
+     "blocked": 3,
+     "dup_or_old": 19
+    },
+    "sspai": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 4,
+     "blocked": 2,
+     "dup_or_old": 4
+    },
+    "geekpark": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 8,
+     "blocked": 5,
+     "dup_or_old": 17
+    },
+    "tmtpost-com-rss-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 19,
+     "kept": 8,
+     "blocked": 2,
+     "dup_or_old": 9
+    },
+    "cnbeta-com-tw-backend-php": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 8,
+     "blocked": 7,
+     "dup_or_old": 15
+    },
+    "leiphone-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 8,
+     "blocked": 2,
+     "dup_or_old": 10
+    },
+    "199it-com-feed": {
+     "runs": 1,
+     "ok_runs": 0,
+     "found": 0,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 0,
+     "fails": 1
+    },
+    "36kr-com-feed-newsflash": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 8,
+     "blocked": 3,
+     "dup_or_old": 9
+    },
+    "woshipm-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 15,
+     "kept": 6,
+     "blocked": 1,
+     "dup_or_old": 8
+    },
+    "ars": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 5,
+     "dup_or_old": 14
+    },
+    "verge": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 7
+    },
+    "techcrunch-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 4,
+     "dup_or_old": 15
+    },
+    "wired-com-feed-category-business-latest": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 0,
+     "blocked": 7,
+     "dup_or_old": 13
+    },
+    "zdnet-com-news-rss-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 25,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 24
+    },
+    "cnet-com-rss-news": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 25,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 23
+    },
+    "fastcompany-com-technology-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 7,
+     "dup_or_old": 12
+    },
+    "theregister-com-headlines-atom": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 3,
+     "dup_or_old": 26
+    },
+    "mashable-com-feeds-rss-tech": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 28
+    },
+    "oschina": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 0,
+     "blocked": 2,
+     "dup_or_old": 28
+    },
+    "github-blog-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 1,
+     "dup_or_old": 9
+    },
+    "linuxcompatible-org-news-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 19
+    },
+    "lwn-net-headlines-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 15,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 14
+    },
+    "phoronix-com-rss-php": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 29
+    },
+    "omgubuntu-co-uk-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 18,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 17
+    },
+    "itsfoss-com-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 15,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 13
+    },
+    "bleepingcomputer-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 15,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 13
+    },
+    "blog-mozilla-org-en-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 21,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 20
+    },
+    "ghacks-net-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 6,
+     "dup_or_old": 23
+    },
+    "neowin-net-news-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 28
+    },
+    "howtogeek-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "mshibanami-github-io-githubtrendingrss-daily-all": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 12,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 12
+    },
+    "landiannews-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 0,
+     "blocked": 4,
+     "dup_or_old": 16
+    },
+    "gamespot-com-feeds-news": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 4,
+     "dup_or_old": 25
+    },
+    "eurogamer-net-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 7,
+     "dup_or_old": 22
+    },
+    "pcgamer-com-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 29
+    },
+    "rockpapershotgun-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 6,
+     "dup_or_old": 23
+    },
+    "kotaku-com-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 17
+    },
+    "gcores-com-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 3,
+     "blocked": 2,
+     "dup_or_old": 15
+    },
+    "yystv-cn-rss-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 12,
+     "kept": 0,
+     "blocked": 1,
+     "dup_or_old": 11
+    },
+    "electrek-co-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 6,
+     "dup_or_old": 23
+    },
+    "teslarati-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 8
+    },
+    "cleantechnica-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 8,
+     "dup_or_old": 21
+    },
+    "cnevpost-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 14,
+     "dup_or_old": 15
+    },
+    "thedrive-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 13,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 11
+    },
+    "spacenews-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 13,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 10
+    },
+    "nasa-gov-news-release-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "nasaspaceflight-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 10
+    },
+    "spaceflightnow-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "universetoday-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 3,
+     "dup_or_old": 16
+    },
+    "sciencedaily-com-rss-top-technology-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 5,
+     "dup_or_old": 24
+    },
+    "sciencedaily-com-rss-top-science-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 3,
+     "dup_or_old": 26
+    },
+    "phys-org-rss-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 28
+    },
+    "newscientist-com-feed-home": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 8
+    },
+    "quantamagazine-org-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 5,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 3
+    },
+    "sciencenews-org-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 4,
+     "dup_or_old": 15
+    },
+    "nature-com-nature-rss": {
+     "runs": 1,
+     "ok_runs": 0,
+     "found": 0,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 0,
+     "fails": 1
+    },
+    "scitechdaily-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 24,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 21
+    },
+    "scientificamerican-com-platform-syndication-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 4,
+     "dup_or_old": 25
+    },
+    "news-mit-edu-rss-research": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 27
+    },
+    "spectrum-ieee-org-feeds-feed-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 0,
+     "blocked": 2,
+     "dup_or_old": 28
+    },
+    "infoq": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 5,
+     "blocked": 1,
+     "dup_or_old": 14
+    },
+    "hn": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 19,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 16
+    },
+    "v2ex-com-api-topics-hot-json": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 2,
+     "blocked": 1,
+     "dup_or_old": 7
+    },
+    "dev-to-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 12,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 10
+    },
+    "stackoverflow-blog-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 28
+    },
+    "infoq-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 15,
+     "kept": 0,
+     "blocked": 2,
+     "dup_or_old": 13
+    },
+    "martinfowler-com-feed-atom": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 30
+    },
+    "blog-cloudflare-com-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 19
+    },
+    "netflixtechblog-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "tech-meituan-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 4,
+     "blocked": 0,
+     "dup_or_old": 6
+    },
+    "ruanyifeng-com-blog-atom-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 3,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 2
+    },
+    "blog-rust-lang-org-feed-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 10
+    },
+    "devblogs-microsoft-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 10
+    },
+    "lobste-rs-rss": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 25,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 23
+    },
+    "thenewstack-io-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 26,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 25
+    },
+    "blog-jetbrains-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 12,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 11
+    },
+    "docker-com-blog-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 9
+    },
+    "nodejs-org-en-feed-blog-xml": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 29
+    },
+    "producthunt-com-feed": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 29
+    },
+    "hnrss-org-show": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 18
+    },
+    "hnrss-org-launches": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 30
+    },
+    "rsshub-rssforever-com-github-trending-daily-any": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 12,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 12
+    },
+    "huawei-newsroom": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 2,
+     "blocked": 0,
+     "dup_or_old": 18
+    },
+    "comfyui-manager": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 10,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 10
+    },
+    "comfyui-blog": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 20,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 20
+    },
+    "civitai-workflows": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 8,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 8
+    },
+    "hf-trending": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 16,
+     "blocked": 0,
+     "dup_or_old": 14
+    },
+    "gh-comfyui": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 29,
+     "kept": 3,
+     "blocked": 0,
+     "dup_or_old": 26
+    },
+    "gh-aivideo": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 19,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 19
+    },
+    "gh-aigc": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 19,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 19
+    },
+    "gn-aidrama": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 27
+    },
+    "gn-aiduanju": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 2,
+     "dup_or_old": 26
+    },
+    "gn-aianime": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 28,
+     "kept": 0,
+     "blocked": 11,
+     "dup_or_old": 17
+    },
+    "gn-aimanhua": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 27
+    },
+    "gn-aivideo": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 2,
+     "dup_or_old": 26
+    },
+    "gn-kling": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 2,
+     "blocked": 3,
+     "dup_or_old": 25
+    },
+    "gn-sora": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 18,
+     "kept": 1,
+     "blocked": 2,
+     "dup_or_old": 15
+    },
+    "gn-aivideo-en": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 1,
+     "blocked": 0,
+     "dup_or_old": 29
+    },
+    "gn-comfyui": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 11,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 11
+    },
+    "gn-comfyui-en": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 9,
+     "kept": 1,
+     "blocked": 1,
+     "dup_or_old": 7
+    },
+    "gn-aigc-tut": {
+     "runs": 1,
+     "ok_runs": 0,
+     "found": 0,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 0,
+     "fails": 1
+    },
+    "gn-aipaint-tut": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 1,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 1
+    },
+    "gn-llm-tut": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 22,
+     "kept": 0,
+     "blocked": 2,
+     "dup_or_old": 20
+    },
+    "gn-harmony": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 5,
+     "blocked": 4,
+     "dup_or_old": 21
+    },
+    "gn-huawei-phone": {
+     "runs": 1,
+     "ok_runs": 1,
+     "found": 30,
+     "kept": 7,
+     "blocked": 1,
+     "dup_or_old": 22
+    },
+    "gn-ascend": {
+     "runs": 1,
+     "ok_runs": 0,
+     "found": 0,
+     "kept": 0,
+     "blocked": 0,
+     "dup_or_old": 0,
+     "fails": 1
+    }
+   },
+   "deals": {
+    "HN": {
+     "runs": 2,
+     "ok_runs": 2,
+     "found": 80,
      "kept": 0,
      "dead_links": 0
     },
     "V2EX": {
-     "runs": 1,
-     "ok_runs": 1,
-     "found": 8,
-     "kept": 8,
+     "runs": 2,
+     "ok_runs": 2,
+     "found": 15,
+     "kept": 7,
      "dead_links": 0
     },
     "GitHub": {
+     "runs": 2,
+     "ok_runs": 2,
+     "found": 40,
+     "kept": 7,
+     "dead_links": 0
+    },
+    "Lobsters": {
      "runs": 1,
-     "ok_runs": 1,
-     "found": 20,
-     "kept": 6,
+     "ok_runs": 0,
+     "found": 0,
+     "fails": 1,
+     "kept": 0,
      "dead_links": 0
     }
    },
    "site": {
-    "checked": 266,
-    "dead": 8,
-    "updated_at": "2026-12-11T04:13+08:00"
+    "checked": 256,
+    "dead": 10,
+    "updated_at": "2026-12-11T08:03+08:00",
+    "news_kept": 232,
+    "news_runs": 1,
+    "added": 14,
+    "runs": 1,
+    "build_ok": 1
    }
   }
  },
  "seen": {
   "deals": {
-   "HN": "2026-12-11T03:59:32+08:00",
-   "V2EX": "2026-12-11T03:59:34+08:00",
-   "GitHub": "2026-12-11T03:59:39+08:00",
+   "HN": "2026-12-11T07:55:34+08:00",
+   "V2EX": "2026-12-11T07:55:36+08:00",
+   "GitHub": "2026-12-11T07:55:40+08:00",
    "DEV.to": "2026-12-08T11:16:38+08:00",
-   "Lobsters": "2026-12-10T05:42:59+08:00"
+   "Lobsters": "2026-12-11T07:55:41+08:00"
   },
-  "update_at": "2026-12-10T14:52:58+08:00",
-  "build_A": "2026-12-10T14:52:58+08:00",
+  "update_at": "2026-12-11T04:14:19+08:00",
+  "build_A": "2026-12-11T04:14:19+08:00",
   "build_B": "2026-11-15T08:06:10+08:00",
   "build_C": "2026-11-10T13:10:18+08:00",
-  "linkcheck": "2026-12-11T04:13:38+08:00",
-  "news_run": "2026-12-10T18:46:31+08:00"
+  "linkcheck": "2026-12-11T08:03:11+08:00",
+  "news_run": "2026-12-11T07:57:11+08:00"
  },
- "updated_at": "2026-12-11T04:13+08:00"
+ "updated_at": "2026-12-11T08:03+08:00"
 }
