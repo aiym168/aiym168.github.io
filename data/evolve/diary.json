@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-11T04:13+08:00",
+ "updated_at": "2026-12-12T08:04+08:00",
  "days": [
+  {
+   "date": "2026-12-12",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 482 条新内容，最靠谱。",
+    "我在试用新来源 science.nasa.gov，合格了才会上架。",
+    "今天各个来源都挺稳，我没有改动设置。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "retest",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Civitai 热门模型",
+     "key": "civitai-models",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "DEV 社区",
+     "key": "DEV.to",
+     "why": ""
+    },
+    {
+     "op": "probation",
+     "name": "science.nasa.gov"
+    },
+    {
+     "op": "reject",
+     "name": "PyTorch Blog",
+     "why": "试用不合格"
+    },
+    {
+     "op": "reject",
+     "name": "landian.news",
+     "why": "试用不合格"
+    }
+   ],
+   "at": "2026-12-12T08:04+08:00"
+  },
   {
    "date": "2026-12-11",
    "lines": [
@@ -611,48 +667,6 @@
     }
    ],
    "at": "2026-11-29T02:13+08:00"
-  },
-  {
-   "date": "2026-11-28",
-   "lines": [
-    "今天我学会了 Hugging Face 热门模型 是本周第一名",
-    "我注意到 新闻聚合 · 昇腾 稳定输出，紧追榜首",
-    "我学会了 极客公园 和 开源中国 高频也保持稳定"
-   ],
-   "by": "model",
-   "events": [
-    {
-     "op": "restore",
-     "name": "Chromium Blog",
-     "key": "blog-chromium-org-feeds-posts-default",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "DEV 社区",
-     "key": "DEV.to",
-     "why": ""
-    },
-    {
-     "op": "slower",
-     "name": "伯克利 BAIR",
-     "key": "bair-berkeley-edu-blog-feed-xml",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": "总是重复，没有新东西"
-    }
-   ],
-   "at": "2026-11-28T02:09+08:00"
   }
  ]
 }

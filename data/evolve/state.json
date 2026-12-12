@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "changes": [
    {
-    "op": "restore",
-    "name": "Netflix 技术博客",
-    "key": "netflixtechblog-com-feed",
+    "op": "retest",
+    "name": "Synced",
+    "key": "syncedreview-com-feed",
     "why": ""
    },
    {
-    "op": "pause",
-    "name": "Go 博客",
-    "key": "go-dev-blog-feed-atom",
-    "why": "一周都没有新东西"
+    "op": "retest",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
+    "why": ""
    },
    {
-    "op": "slower",
-    "name": "React 博客",
-    "key": "react-dev-rss-xml",
-    "why": "总是重复，没有新东西"
+    "op": "retest",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
+    "why": ""
    },
    {
-    "op": "slower",
-    "name": "Python 博客",
-    "key": "blog-python-org-feeds-posts-default",
-    "why": "总是重复，没有新东西"
+    "op": "retest",
+    "name": "Civitai 热门模型",
+    "key": "civitai-models",
+    "why": ""
    },
    {
-    "op": "slower",
-    "name": "ComfyUI 发布",
-    "key": "comfyui-releases",
-    "why": "总是重复，没有新东西"
+    "op": "retest",
+    "name": "DEV 社区",
+    "key": "DEV.to",
+    "why": ""
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-11.json",
+  "snapshot": "data/evolve/snapshots/2026-12-12.json",
   "baseline": {
-   "kept": 2821,
+   "kept": 2886,
    "runs": 16,
-   "dead": 30,
-   "checked": 1096,
+   "dead": 21,
+   "checked": 1036,
    "build_ok": 13,
    "build_bad": 0,
-   "kept_per_run": 176.31,
-   "dead_rate": 0.0274,
+   "kept_per_run": 180.38,
+   "dead_rate": 0.0203,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-12",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-11",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "model"
-  },
-  {
-   "date": "2026-11-12",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-11"
+ "last_evolve_date": "2026-12-12"
 }
