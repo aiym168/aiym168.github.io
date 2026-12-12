@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "changes": [
    {
-    "op": "retest",
+    "op": "restore",
     "name": "Synced",
     "key": "syncedreview-com-feed",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "Lilian Weng",
     "key": "lilianweng-github-io-index-xml",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "The Gradient",
     "key": "thegradient-pub-rss",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "Civitai 热门模型",
     "key": "civitai-models",
     "why": ""
    },
    {
     "op": "retest",
-    "name": "DEV 社区",
-    "key": "DEV.to",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
     "why": ""
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-12.json",
+  "snapshot": "data/evolve/snapshots/2026-12-13.json",
   "baseline": {
-   "kept": 2886,
-   "runs": 16,
+   "kept": 2575,
+   "runs": 14,
    "dead": 21,
-   "checked": 1036,
-   "build_ok": 13,
+   "checked": 977,
+   "build_ok": 11,
    "build_bad": 0,
-   "kept_per_run": 180.38,
-   "dead_rate": 0.0203,
+   "kept_per_run": 183.93,
+   "dead_rate": 0.0215,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-13",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-12",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-13",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "model"
   }
  ],
- "last_evolve_date": "2026-12-12"
+ "last_evolve_date": "2026-12-13"
 }

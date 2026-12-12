@@ -1,6 +1,52 @@
 {
- "updated_at": "2026-12-12T08:04+08:00",
+ "updated_at": "2026-12-13T03:09+08:00",
  "days": [
+  {
+   "date": "2026-12-13",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 481 条新内容，最靠谱。",
+    "Synced、Lilian Weng 等 4 个来源重新能用了，我把它请了回来。",
+    "我在试用新来源 landian.news，合格了才会上架。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": ""
+    },
+    {
+     "op": "restore",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": ""
+    },
+    {
+     "op": "restore",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": ""
+    },
+    {
+     "op": "restore",
+     "name": "Civitai 热门模型",
+     "key": "civitai-models",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Chromium Blog",
+     "key": "blog-chromium-org-feeds-posts-default",
+     "why": ""
+    },
+    {
+     "op": "probation",
+     "name": "landian.news"
+    }
+   ],
+   "at": "2026-12-13T03:09+08:00"
+  },
   {
    "date": "2026-12-12",
    "lines": [
@@ -616,58 +662,6 @@
     }
    ],
    "at": "2026-11-30T01:41+08:00"
-  },
-  {
-   "date": "2026-11-29",
-   "lines": [
-    "我把 Hugging Face 热门模型 的权重上调了",
-    "我调整了 新闻聚合 · 昇腾 的权重，它稳稳在前面",
-    "我学到了 GitHub Trending 一直重复，不值得提速"
-   ],
-   "by": "model",
-   "events": [
-    {
-     "op": "restore",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Lobsters",
-     "key": "Lobsters",
-     "why": ""
-    },
-    {
-     "op": "pause",
-     "name": "伯克利 BAIR",
-     "key": "bair-berkeley-edu-blog-feed-xml",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "pause",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "reject",
-     "name": "science.nasa.gov",
-     "why": "试用不合格"
-    },
-    {
-     "op": "reject",
-     "name": "landian.news",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-11-29T02:13+08:00"
   }
  ]
 }
