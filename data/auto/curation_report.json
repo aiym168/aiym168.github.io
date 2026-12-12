@@ -1,19 +1,18 @@
 {
  "counts": {
-  "archived": 135,
+  "archived": 137,
   "deadline_extracted": 7,
-  "drop:duplicate": 1160,
+  "drop:duplicate": 1158,
   "drop:empty_summary": 135,
   "drop:negative_signal": 359,
-  "drop:no_clear_offer": 1481,
-  "drop:not_ai": 1380,
+  "drop:no_clear_offer": 1482,
+  "drop:not_ai": 1381,
   "drop:too_old_pre2025": 63,
   "google_news_resolved": 1443,
   "google_news_total": 1443,
   "kept_total": 371,
-  "net:gnews_cache_hit": 1422,
-  "net:gnews_resolved_net": 21,
-  "net:tco_expanded": 6,
+  "net:gnews_cache_hit": 1443,
+  "net:tco_failed": 19,
   "new_this_run": 1,
   "raw_total": 4949
  },
@@ -104,26 +103,28 @@
    "公告"
   ]
  },
- "generated_at": "2026-12-12T11:58:04+08:00",
+ "generated_at": "2026-12-12T15:42:25+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-12T11:58:03+08:00",
+  "checked_at": "2026-12-12T15:42:24+08:00",
   "counts": {
-   "gone": 2,
-   "ok": 232,
-   "recheck": 6
+   "gone": 6,
+   "ok": 227,
+   "recheck": 1,
+   "unsure": 1
   },
-  "hidden": 2
+  "hidden": 6
  },
- "seconds": 10.7,
+ "seconds": 3.4,
  "side": {
   "github_hot": {
    "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 5,
-   "drop:not_ai": 9,
-   "drop:not_ai_strict": 5,
+   "drop:duplicate": 1,
+   "drop:negative_signal": 2,
+   "drop:not_ai": 13,
+   "drop:not_ai_strict": 3,
    "kept": 21,
    "raw": 40
   }
