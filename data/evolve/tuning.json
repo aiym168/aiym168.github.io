@@ -1,9 +1,9 @@
 {
  "news": {
   "nature-com-nature-rss": {
-   "state": "retest",
-   "since": "2026-12-10",
-   "why": ""
+   "state": "paused",
+   "since": "2026-12-14",
+   "why": "复测还是打不开"
   },
   "civitai-models": {
    "state": "active",
@@ -46,11 +46,11 @@
    "state": "active"
   },
   "blog-chromium-org-feeds-posts-default": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-12-13",
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-14",
    "why": "",
-   "state": "retest"
+   "state": "active"
   },
   "kubernetes-io-feed-xml": {
    "weight": 0.5,
@@ -61,9 +61,9 @@
   "react-dev-rss-xml": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-11",
-   "why": "总是重复，没有新东西",
-   "state": "active"
+   "since": "2026-12-14",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "gn-aigc-tut": {
    "weight": 0.75,
@@ -127,9 +127,9 @@
   "go-dev-blog-feed-atom": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-11",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-14",
+   "why": "",
+   "state": "retest"
   },
   "blog-python-org-feeds-posts-default": {
    "weight": 0.75,
@@ -151,11 +151,11 @@
    "why": ""
   },
   "Lobsters": {
-   "state": "retest",
-   "since": "2026-12-10",
-   "why": ""
+   "state": "paused",
+   "since": "2026-12-14",
+   "why": "复测还是没有内容"
   }
  },
- "updated_at": "2026-12-13T03:09+08:00",
+ "updated_at": "2026-12-14T06:26+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }
