@@ -1,22 +1,23 @@
 {
  "counts": {
-  "archived": 148,
-  "deadline_extracted": 7,
-  "drop:duplicate": 1188,
+  "archived": 150,
+  "deadline_extracted": 8,
+  "drop:duplicate": 1189,
   "drop:empty_summary": 138,
+  "drop:google_news_unresolved": 2,
   "drop:negative_signal": 375,
-  "drop:no_clear_offer": 1517,
-  "drop:not_ai": 1414,
-  "drop:too_old_pre2025": 63,
-  "google_news_resolved": 1471,
-  "google_news_total": 1471,
-  "kept_total": 384,
-  "net:gnews_cache_hit": 1461,
-  "net:gnews_resolved_net": 10,
-  "net:tco_expanded": 7,
+  "drop:no_clear_offer": 1518,
+  "drop:not_ai": 1415,
+  "drop:too_old_pre2025": 64,
+  "google_news_resolved": 1474,
+  "google_news_total": 1476,
+  "kept_total": 383,
+  "net:gnews_cache_hit": 1471,
+  "net:gnews_failed_net": 2,
+  "net:gnews_resolved_net": 3,
   "net:tco_failed": 19,
-  "new_this_run": 7,
-  "raw_total": 5079
+  "new_this_run": 5,
+  "raw_total": 5084
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -48,6 +49,10 @@
    "ScaleDown 将在 12 月之前免费提供所有 AI 模型，无需信用卡，其中包括用于 AI 代理的新工具调用模型",
    "@yangzhouy 分享：我们推出免费在线课程分布式机器学习系统 (DistML)，该课程讨论所有隐藏但性能关键的低级"
   ],
+  "google_news_unresolved": [
+   "免费公开我每天在用的全套 Claude Skills 库",
+   "这款免费工具让您直接在浏览器中生成多达 10 万棵树的整片森林。它由 GPT 构建而成"
+  ],
   "negative_signal": [
    "我刚刚将10年的 SEO 审计经验整合为一项免费的开源 AI 技能",
    "Wolfram 的礼物：一个月免费使用 AI Access Pro",
@@ -63,6 +68,7 @@
    "Anthropic 向400名社会科学家免费提供了 Claude Code"
   ],
   "no_clear_offer": [
+   "GPT-6.3 Astra 竟然通过了任何一项测试，这让我们感到惊讶，因为我们预计 SET 会是一个特别难的机器人基准测",
    "@rubenhassid 分享：我找到一个网站，您需要通过它才能成为官方的 Claude 认证架构师（收藏起来，千万别错",
    "免费的 Claude 交易技能：67项最佳交易技能和提示，尽在1个 GitHub 仓库中",
    "我获得了“使用 Microsoft Education 的免费 AI 工具开启您的 AI 之旅”徽章",
@@ -73,10 +79,10 @@
    "我们的 Microsoft Elevate 计划现为教育工作者和大学生提供免费的 AI 培训",
    "附注：我每周都会发送一封电子邮件，介绍如何利用 AI 赚钱",
    "@simonecanciello 分享：去他的，这里教你如何以0.64美元的成本打造100%超逼真的 AI 网红",
-   "You might disagree with me, but I'm going to tell you anyway",
-   "Richard Windsor, Founder of Radio Free Mobile (AI &"
+   "You might disagree with me, but I'm going to tell you anyway"
   ],
   "not_ai": [
+   "@NVIDIAAI 分享：开源为人们提供了更多选择",
    "我取消了每年359美元的 WHOOP 订阅，现在免费使用 NOOP 非常好，因为它让你能够访问其所有指标",
    "@Variety 分享：有报道称，以色列国防部在加沙冲突中使用了 Xbox 所有者微软的技术，因此视频游戏开发者 Jak",
    "@aisolopreneur 分享：把外太空当成免费的空调，真是个大胆的妙招，哈哈",
@@ -87,10 +93,10 @@
    "bbno$在 VRCHAT 直播 跨年夜：12月31日免费",
    "使用 Neon 和免费的 Google GPU 积分来数陀螺的数量",
    "Three-year-old GPUs are getting more expensive to rent, not",
-   "HappyWan 已上线 Pika 每天最多可免费生成10次 —> 一次性生成45秒视频 —> 最多可使用70个参考 —",
-   "@UnderdogNBA 分享：斯科蒂·巴恩斯在得知自己只差 1 分就追平猛龙队单场得分最高纪录后表示：“我本该投进最后"
+   "HappyWan 已上线 Pika 每天最多可免费生成10次 —> 一次性生成45秒视频 —> 最多可使用70个参考 —"
   ],
   "too_old_pre2025": [
+   "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
    "🎨 5款免费 AI 工具，助您激发创意 🎵 本周的#周二教程#略有不同——我们来看看#AI#。",
    "谷歌NotebookLM上线免费「音频概览」：文本变双人播客",
    "DistroKid推出免费AI图像生成器，可用于专辑封面等",
@@ -101,22 +107,20 @@
    "📢推出 Stable studio，#DreamStudio 的开源版本，标志着我们的成像流程翻开了新的篇章。",
    "Stable Diffusion 3.5 Medium 就在这里——这个开放模型可免费用于商业和非商业用途。2.5 比利",
    "宣布推出 StableVicuna，AI 世界首个开源 RLHF LLM 聊天机器人！",
-   "生成艺术遇见 3D - 使用我们新的 Blender 插件 #stablediffusion 生成纹理、视频等，对吧",
-   "公告"
+   "生成艺术遇见 3D - 使用我们新的 Blender 插件 #stablediffusion 生成纹理、视频等，对吧"
   ]
  },
- "generated_at": "2026-12-13T14:43:28+08:00",
+ "generated_at": "2026-12-13T21:06:21+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-13T14:43:27+08:00",
+  "checked_at": "2026-12-13T21:06:21+08:00",
   "counts": {
-   "gone": 1,
-   "ok": 219,
-   "recheck": 2,
-   "unsure": 3
+   "gone": 2,
+   "ok": 228,
+   "recheck": 6
   },
-  "hidden": 1
+  "hidden": 2
  },
- "seconds": 8.8,
+ "seconds": 5.5,
  "side": {
   "github_hot": {
    "kept": 30,
@@ -124,9 +128,10 @@
   },
   "hot_topics": {
    "drop:negative_signal": 3,
-   "drop:not_ai": 13,
-   "drop:not_ai_strict": 3,
-   "kept": 21,
+   "drop:not_ai": 11,
+   "drop:not_ai_strict": 7,
+   "drop:unresolved_redirect": 1,
+   "kept": 18,
    "raw": 40
   }
  }
