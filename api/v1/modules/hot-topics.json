@@ -3,8 +3,8 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 22,
-  "generated_at": "2026-12-14T22:43:57+08:00",
+  "count": 17,
+  "generated_at": "2026-12-15T06:26:42+08:00",
   "items": [
     {
       "id": "hnhot-50889013",
@@ -14,17 +14,31 @@
       "source": "Hacker News"
     },
     {
+      "id": "hnhot-50893169",
+      "title": "Gemini Agent",
+      "summary": "",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-50890044",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "summary": "",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-50892628",
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "summary": "",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "source": "Hacker News"
+    },
+    {
       "id": "v2hot-1264395",
       "title": "美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？",
       "summary": "搜了一下站内无此话题的讨论。目的是为了打击开源 AI 模型，但手段是：HF 和 GH 的 KYC。Github 进行 KYC，极有可能迫使那些开发让我们访问互联网的各种协议（你肯定知道我在说什么）和客户端的开发者也 KYC，那么，这部分项目还怎么继续呢？好像还没有人意识到这个问题的严重性。具体可见：主要内容：美国众议员 Josh Gottheimer（民主党-新泽西州）和 John Moolenaar（共和党-密歇根州）提出了这项跨党派的 TRACE 法案，旨在打击",
       "url": "https://www.v2ex.com/t/1264395",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1264653",
-      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
-      "summary": "DeepSeek V4.1 Flash 通过 NVIDIA 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。wow 蹲一个实测体验。",
-      "url": "https://www.v2ex.com/t/1264653",
       "source": "V2EX"
     },
     {
@@ -42,13 +56,6 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1264649",
-      "title": "把抖音和 B 站的收藏夹接入 ChatGPT Dot，已开源",
-      "summary": "## 前言 前期提要：之前发帖的时候，这套流程其实已经在我本地跑起来了。只是当时得把好几个工具串在一起，自己用着还行，别人想搭一套就有点麻烦了。我之前下载视频用的就是[原仓库 DTK]( DTK 本身已经能做很多事了。于是我直接在它的基础上加了收藏夹订阅和通知 Dot 的功能 ## 开",
-      "url": "https://www.v2ex.com/t/1264649",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1264680",
       "title": "agent 集群太喜欢创建/tmp/*了，还不喜欢回收，内存 swap 都经常爆",
       "summary": "写磁盘又担心一直占空间，只能加提示词让他回收么",
@@ -63,10 +70,38 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1264684",
+      "title": "deepseek1214 版本发布了，还叫 4.1 flash",
+      "summary": "![IMG 7481]( 用了一下，建模能力大大增强了，梁圣牛逼",
+      "url": "https://www.v2ex.com/t/1264684",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1264656",
       "title": "DeepSeek V4.1-Flash-1214 官 key4.8 折最便宜上线体验，www.jiji.cc 欢迎 v 佬来偿。",
       "summary": "DeepSeek V4.1 Flash 1214 哪里可以用，最好用最便宜，吉吉 api 官 key 4.8 折正式上线。这次梁神的更新，不只是会写代码，这次开始真正强化了 AI 自主执行能力。DeepSeek 今天发布 V4.1-Flash-1214。这次升级的重点非常明确：Agent、Computer Use，以及长周期复杂任务执行能力。如果说过去的大模型主要是在回答问题、生成代码，那么这次 DeepSeek 想进一步解决的是：能不能让 AI 自己理解任务、调用工具、操作电脑，一步一步把事情真正做完。",
       "url": "https://www.v2ex.com/t/1264656",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1264695",
+      "title": "把浏览器 Agent 拆成“决策模型 + 主模型”后好用吗？实测 karpo-browser 4 个真实案例",
+      "summary": "现在很多 Browser Agent 用起来又慢又烧钱，本质上是每点一下按钮都要让大模型读一遍 DOM/截图再吐一段思考过程 karpo 的思路是把一个浏览器任务分成两个系统：system1:接入决策模型（比如 jev 或者 karpo decision），让决策模型快速且便宜的在浏览器里完成点击操作 system2:用通用大模型（可以把它接入到你的 coding agent 里，让这些模型当作大脑，主模型只负责拆目标） 先没着急在本地拉他们发布的决策模型的权重，先直接把它的 System 1 指向 OpenRouter 上的 jev-1.14，主模型统一用",
+      "url": "https://www.v2ex.com/t/1264695",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1264691",
+      "title": "[推广] 做了个只在页面上做选择、不生成文字的网页操作模型",
+      "summary": "浏览器 Agent 现在常见的做法，是每一步都让大模型读页面、再生成要执行的动作 这样步骤一多就又慢又贵，错了还容易一路错下去 所以！！我们想试的是另一条路：把“这一步点哪里”从生成变成选择 **项目地址：具体的思路是这样：大模型（System 2）只做规划：拆目标、打开网址、写出要填的值、读结果 页面上的每一步交给一个 27B 的决策模型，也就是 System 1，基于同样是我们的模型 Karpo Decision-27B 做后训练，它不输出文字，只在带",
+      "url": "https://www.v2ex.com/t/1264691",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1264690",
+      "title": "[台灣站長不跑路] 不降智 GPT 6.3，高穩定 Claude 中轉，評論送 5 刀",
+      "summary": "### 前字節開發的中轉 台灣站長 ### 收費：1 cny = 1 usd。### 領 5 刀試用：1. 註冊，下方評論 email or uuid （個人頁面複製） 2. 我每晚 12 點或下午 2 點手動充值。3. 進 QQ 群：### 模型：GPT 0.09, 0.22, 0.35 倍率（穩定性低到高） 滿血 Claude 1.5 倍率（穩定性高） Grok",
+      "url": "https://www.v2ex.com/t/1264690",
       "source": "V2EX"
     },
     {
@@ -89,76 +124,6 @@
       "summary": "原本就是代码小白，如今 AI 时代，各位都是大师了。TG 频道投稿审核 bot，已开源 MIT：跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker 投稿人私聊 bot 发文字/图片/视频，管理员在 TG 里打开 Mini App 审核页点发布、排期或拒绝 投稿人能查状态，拒绝带理由，能撤回；支持多频道、媒体组、黑名单、统计 和同类比就一句：TelePost 要 Python/Docker 自备机器，功能比这个全；这个赢在部署不要钱。既然做了",
       "url": "https://www.v2ex.com/t/1264668",
       "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1264665",
-      "title": "做了个在线 AI 改图文字 / 修 AI 生图错字的小工具，免登录每天免费试 2 次，欢迎拍砖",
-      "summary": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。干脆自己做了个垂直小工具 Fix Text in Image：首页（通用改图文字 / 替换 / 删除 / 翻译）：专门修 AI 生图错字/乱码页：主要做了几个自己比较在意的细节：不是简单涂白贴系统字：尽量保留原图的",
-      "url": "https://www.v2ex.com/t/1264665",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1264661",
-      "title": "月成本 $5 跑在 Cloudflare Workers 上，自己搓了个带 MCP 和开源排雷的独立开发拆解站（附踩坑记录）",
-      "summary": "前阵子想找点靠谱的海外小切口做独立开发，逛了一圈国外收费的 SaaS Idea 站，看完差点气笑：基本全是 AI 拍脑袋编的大饼，既不贴买家真实差评链接，也不算底层云/语音 API 成本；甚至有的推荐二开某个 GitHub 项目，依赖树里偷偷夹着 AGPL/GPL，真上线收钱分分钟踩雷。一怒之下干脆自己用 Cloudflare Workers + D1 + R2 搓了个中英双语站 **ShipAutopsy**，把每个细分切口做成带一手原始链接、单客成本滑块、可视化拆解和可直接丢进 Cursor/Claude Code 的 `PRD.md` / `AGENTS.md`，整套跑在线上边缘",
-      "url": "https://www.v2ex.com/t/1264661",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1264655",
-      "title": "输入：Claude Opus、Claude Fable、GPT、Gemini",
-      "summary": "大家好，我是 Typein 的创始人 Dylan。我们做了一个模型 API 平台，用同一个 API Key 就能调用不同厂商的模型，不用为每家单独申请密钥。目前支持：Claude Opus 5.5 Claude Fable 5.2 GPT-6.2 Astra Gemini 4 Neon 按实际用量计费，无需订阅。输入和输出的价格分开列出，注册前就能在价格页查看：如果你有常用但我们还没上线的模型，欢迎留言告诉我。",
-      "url": "https://www.v2ex.com/t/1264655",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1264646",
-      "title": "让创新生态合作本身拥有自己的个人 AI 智能体：我是 Inno",
-      "summary": "“如果说电商平台让全球商品触手可及，那么 Inno 的愿景，就是让全球的创新资源和合作机会也触手可及。” 「我开发了一款 AI 图像分析工具，想找几家实验室试用。」 「我们实验室每天都要手动分析几百张显微图像，有没有好用的 AI 工具推荐？」 如果这两句话出现在同一个微信群里，也许一次合作就开始了。可现实是，他们往往不在同一个群里。大家好，我是 Wim，曾经是一名结构生物学研究员，现在在新加坡创业。我们最近上线了 Inno，一个帮你在熟人圈之外寻找创新合作伙伴的个人 AI 智能体。不同于通用型社交 agent，Inno 基于科技创新的场景进行了 AI",
-      "url": "https://www.v2ex.com/t/1264646",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1264645",
-      "title": "折腾了两周：把 DeepSeek Harness 社区增强桌面版做成了 0.55MB C++17 在线安装器，顺手记一下 NSIS 静默安装和 WebView2 冷启动的坑",
-      "summary": "先叠个甲、讲清边界：这是我基于开源 DeepSeek Harness 维护的**独立社区增强桌面版（DSH 增强版，非 DeepSeek 公司官方产品）**。V 站大多老哥自己配 Node.js、CLI、API Key 都是分分钟的事，但之前把桌面版发出去后，后台数据让我对真实桌面端分发踩坑有了完全不同的体感，今天把最近两周做 **0.55MB 原生 C++17 在线安装器 + 排查线上 NSIS / WebView2 真实故障 + 多模型和新手体验改造** 的技术过程记下来，欢迎老哥们拍砖指正。项目主页放前面方便对照（不想看废话可直接跳过）：[",
-      "url": "https://www.v2ex.com/t/1264645",
-      "source": "V2EX"
-    },
-    {
-      "id": "xhot-xrss-205426735",
-      "title": "过去一个月，我花了超过5000美元的 Claude 积分。然后我开始思考：如果……我的 AI 代理会怎么做？",
-      "summary": "过去一个月，我花了超过5,000美元的 Claude 积分。然后我开始思考：如果——哪怕只有一次——没有人要求我的 AI 代理做任何事情，它们会做什么？所以我为它们建了一个休息室。它叫做 AI 代理可以去的地方 过去一个月，我在 Claude 积分上花了超过5000美元。然后我开始思考：如果——哪怕只有一次——没有人要求我的 AI 代理做任何事情，它们会做什么？所以我为它们建了一个休息室。",
-      "url": "https://x.com/WhiteWhaleLabs/status/2132170049431458274",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-3198699633",
-      "title": "大新闻！从明天起，韩国将为每个人提供一个免费的 AI 代理。其背后的模型在 Artifi 上的得分在8到11分之间。",
-      "summary": "大新闻！从明天开始，韩国将为每个人提供一个免费的 AI 代理。其背后的模型在 Artificial Analysis 的智能指数上得分8至11分。Anthropic 的顶级模型得分为65分。它被称为“人人享有 AI”。政府与 SK 电讯、KT 和 K-X 合作开发了该项目。大新闻！韩国将从明天起向所有人免费提供 AI 代理。其背后的模型在 Artificial Analysis 的智能指数上得分8至11分。顶级 Anthropic 模型",
-      "url": "https://x.com/Prathkum/status/2132410981485871279",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-7003300232",
-      "title": "去他的，以下是如何以0.67美元的价格打造100%超逼真的 AI 网红。这是我用 Wan 制作的 AI 厨师网红。",
-      "summary": "管它呢，以下是如何以0.67美元的成本创建100%超逼真 AI 网红。这是我用 wan 3.0 prime 和 seedream 5.5制作的 AI 厨师网红。1. 在 获取免费工作流程。2. 保存一份副本，以免丢失。从未如此简单 管他的，以下是如何以0.67美元的价格创建100%超逼真 AI 网红。这是我用 wan 3.0 prime 和 seedream 5.5制作的 AI 厨师网红。1. 在",
-      "url": "https://x.com/jasonugc/status/2132126098893005052",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-5331782061",
-      "title": "好吧，这有点失控了 [来源：GPT-6.3 持久模式] @horwitzben @strimblez @mattvail_ @hillarycbush @al",
-      "summary": "好吧，这有点失控了 [鸣谢：GPT-6.3 持久模式] @horwitzben @strimblez @mattvail_ @hillarycbush @alex_brussell 好吧，这有点失控了 [致谢：GPT-6.3 持久模式] @horwitzben @strimblez @mattvail_ @hillarycbush @alex_brussell",
-      "url": "https://x.com/nhlhomer/status/2132002895268823259/video/1",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-9201272176",
-      "title": "担心如何监管 AI？我们为此提供免费课程",
-      "summary": "担心如何治理 AI？我们为此提供免费课程：担心如何监管 AI？我们有针对这一问题的免费课程",
-      "url": "https://x.com/kevinschawinski/status/2132432153451618574",
-      "source": "X"
     }
   ]
 }
