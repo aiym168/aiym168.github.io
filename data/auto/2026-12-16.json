@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T11:59+08:00",
-  "updated_at_label": "2026-12-16 11:59 Asia/Shanghai",
+  "updated_at": "2026-12-16T15:57+08:00",
+  "updated_at_label": "2026-12-16 15:57 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -17,7 +17,7 @@
       "posted_at": "2026-12-16 11:44 Asia/Shanghai",
       "engagement": {
         "points": 1,
-        "comments": 0
+        "comments": 1
       },
       "original_title": "Show HN: I vibesweighted an AI with GPT-6.3 Astra",
       "original_summary": "Show HN: I vibesweighted an AI with GPT-6.3 Astra Rather than train an AI in the conventional way, I had Astra manually modify the model&#x27;s weights, run the model, and then use the score of the model to readjust the weights. Basically, training via mechanistic interpretability instead of gradient descent. At the high reasoning level, Astra actually outperformed a model with the exact same architecture that was trained with Deep-Q Learning, despite only running the model a few times. Has anybody else tried vibesweighting before?",
@@ -187,7 +187,7 @@
       "url": "https://news.ycombinator.com/item?id=50905886",
       "posted_at": "2026-12-15 23:10 Asia/Shanghai",
       "engagement": {
-        "points": 104,
+        "points": 120,
         "comments": 54
       },
       "original_title": "Show HN: Dedalus Machines – Putting the E back in EC2",
@@ -206,7 +206,7 @@
       "url": "https://github.com/bloknayrb/tandem",
       "posted_at": "2026-12-15 22:30 Asia/Shanghai",
       "engagement": {
-        "points": 2,
+        "points": 3,
         "comments": 0
       },
       "original_title": "Show HN: Tandem, an editor where Claude Code edits your local files with you",
@@ -499,256 +499,256 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1265115",
+      "id": "v2ex-1265201",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "写了个多机 AI 共享项目记忆的 MCP 服务，改完代码终于不用到处手动补课了",
-      "summary": "写了个多机 AI 共享项目记忆的 MCP 服务，改完代码终于不用到处手动补课了\n最近自己在折腾多台机器配 AI 干活：主力机平时用 Antigravity 和 Cursor 写代码，家里另一台常开的小主机挂着个 24 小时 AI 客服（Hermes Agent）帮着答疑。\r\n\r\n用了一阵最烦的不是写代码本身，是两边信息对不上。比如白天刚把免费版限额改了、顺手加了个新接口，合上电脑睡觉，半夜群里有人问规则，小主机上的客服还在照着上周旧口径一本正经地胡说；第二天换台电脑开 Cursor 写前端，又得翻聊天记录猜接口字段有没有变。\r\n\r\n之前也试过直接同步 Markdown、本机 SQLite 记忆或者套普通 RAG，用下来都别扭。普通 RAG 把旧记录全塞一块，上个月废弃的方案和今天刚改的决定语义一样近，模型经常翻旧账；开发资料和客服知识也不敢放同一个库里，总不能让外部群里的机器人直接碰源码和内部接口；纯本地文件主力机一关机别台机器就读不到，像定稿图、规格书这种附件版本也没法跟着同步。\r\n\r\n后面懒得凑合了，自己撸了个自托管服务叫 Nodicarta（脉络），MIT 开源，目前迭代到 3.2.2，自己日常一直在跑。单个 Docker 容器加 PostgreSQL，1C2G 小主机或家里 NAS 就能挂着，各台机器的 AI 客户端走标准 MCP 接进去，也可以用配套的 ndct 启动器按目录绑定，切项目不会串记忆。\r\n\r\n主要按我自己的习惯做了几块：\r\n\r\n- 记忆按主题记版本，新决定写进去旧的自动标成已取代，查的时候优先给现行版，想追溯也能看历史。\r\n- 权限按「API Key x 项目」分了四档（内部读写、内部只读、仅公开资料、仅公开资料+收反馈），客服机器只发公开资料的 Key，服务端卡死边界，碰不到内部决定、附件和接口清单。\r\n- 默认用 PG 词法检索加相似问法匹配，不",
+      "category": "科技软件/App 限免",
+      "title": "家里给了 20 万创业，我抽点福利给 v 友",
+      "summary": "家里给了 20 万创业，我抽点福利给 v 友\n楼主今年大学毕业，毕业以后就一直在玩。家里条件还不错，没什么经济压力，本来想着先玩两个月，一不留神都快过年了。\r\n\r\n想想总这样也不是个事，就跟家里商量了下，想自己搞点项目。给家里要了 20 万，让我先试试水。\r\n\r\n经常在站里看到托管和一些代开 AI 的业务，自己也在高强度用 AI，所以想做一下这方面的尝试，家里在日本有些物业，平时也在收租，刚好有地方闲着，放机器倒是挺方便的。我就琢磨，能不能在那边拉一些家宽，买一批 Mac mini 放过去，我负责托管，租给有需要的人远程用。\r\n\r\n家里收房租，我收电脑租金，四舍五入也算子承父业了。\r\n\r\n先说抽啥，怕有人以为抽 20 万。\r\n\r\n这次拿两台 托管 mac mini 出来，回帖抽 2 个 V 友，一人一台，免费远程用一个月（30 天）。\r\n\r\n机器是 M4，16G + 256G，接的日本家宽，一整台就你一个人用，免押金。\r\n\r\n比如出门前让 Codex 在 mini 上改代码、跑测试，笔记本一合就能走。晚上回家再连上去，看看它都改了些啥。\r\n\r\n当然，单纯缺台 Mac 用的话，租几个月都够自己买一台了。我想找的是刚好需要把机器放在日本，又不方便找人帮忙照看的朋友。宽带用的就是日本的正经家宽，日本人办事很轴的，我搞这些网络花了一番功夫，宽带质量都是非常高的，也都是正儿八经证件办的家宽。\r\n\r\n网站是 https://openwill.ai/\r\n\r\nV 友专属 8 折码 `V2EX80`，租 90 天也能在套餐价上再打折。\r\n\r\n每个账号限用一次，提交订单就算用掉了。站里也能办 Codex Pro 5X，有 KYC 需求的话，有美国的朋友也可以帮着 KYC。\r\n\r\n有两个限制提前说下，机器有 MDM，不能登个人 Apple ID，但是对研发，下载软件，正常使用都没有什么影响。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "wildqueen",
-      "url": "https://www.v2ex.com/t/1265115",
-      "posted_at": "2026-12-16 11:50 Asia/Shanghai",
+      "author": "leohubble",
+      "url": "https://www.v2ex.com/t/1265201",
+      "posted_at": "2026-12-16 15:45 Asia/Shanghai",
+      "engagement": {
+        "replies": 8
+      },
+      "original_title": "家里给了 20 万创业，我抽点福利给 v 友",
+      "original_summary": "家里给了 20 万创业，我抽点福利给 v 友\n楼主今年大学毕业，毕业以后就一直在玩。家里条件还不错，没什么经济压力，本来想着先玩两个月，一不留神都快过年了。\r\n\r\n想想总这样也不是个事，就跟家里商量了下，想自己搞点项目。给家里要了 20 万，让我先试试水。\r\n\r\n经常在站里看到托管和一些代开 AI 的业务，自己也在高强度用 AI，所以想做一下这方面的尝试，家里在日本有些物业，平时也在收租，刚好有地方闲着，放机器倒是挺方便的。我就琢磨，能不能在那边拉一些家宽，买一批 Mac mini 放过去，我负责托管，租给有需要的人远程用。\r\n\r\n家里收房租，我收电脑租金，四舍五入也算子承父业了。\r\n\r\n先说抽啥，怕有人以为抽 20 万。\r\n\r\n这次拿两台 托管 mac mini 出来，回帖抽 2 个 V 友，一人一台，免费远程用一个月（30 天）。\r\n\r\n机器是 M4，16G + 256G，接的日本家宽，一整台就你一个人用，免押金。\r\n\r\n比如出门前让 Codex 在 mini 上改代码、跑测试，笔记本一合就能走。晚上回家再连上去，看看它都改了些啥。\r\n\r\n当然，单纯缺台 Mac 用的话，租几个月都够自己买一台了。我想找的是刚好需要把机器放在日本，又不方便找人帮忙照看的朋友。宽带用的就是日本的正经家宽，日本人办事很轴的，我搞这些网络花了一番功夫，宽带质量都是非常高的，也都是正儿八经证件办的家宽。\r\n\r\n网站是 https://openwill.ai/\r\n\r\nV 友专属 8 折码 `V2EX80`，租 90 天也能在套餐价上再打折。\r\n\r\n每个账号限用一次，提交订单就算用掉了。站里也能办 Codex Pro 5X，有 KYC 需求的话，有美国的朋友也可以帮着 KYC。\r\n\r\n有两个限制提前说下，机器有 MDM，不能登个人 Apple ID，但是对研发，下载软件，正常使用都没有什么影响。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1265198",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "🎄 B2Proxy 圣诞狂欢优惠 | 静态住宅最高 85 折 | 免费试用 + 全站 9 折券！",
+      "summary": "🎄 B2Proxy 圣诞狂欢优惠 | 静态住宅最高 85 折 | 免费试用 + 全站 9 折券！\n年末旺季，正在寻找稳定、可靠的全球住宅代理 IP？\r\n无论你是做 跨境电商、SEO 监控、全球市场调研、数据采集，还是自动化 QA 测试，一个稳定的代理网络都能让工作事半功倍。\r\n🎁 B2Proxy 圣诞福利活动正式开启！\r\n全球 8000 万+ 真实住宅 IP，覆盖 195+ 国家和地区，为你的全球业务提供稳定、灵活的网络连接。\r\n🎅 一、圣诞专属福利：免费试用！\r\n还没用过 B2Proxy？不用急着下单！\r\n🎁 新用户可申请免费试用额度！\r\n👉 参与方式：在本帖评论区回复 「申请试用」，我这边将为您手动分配免费试用流量。\r\n名额有限，先到先得！\r\n🔥 二、四大圣诞特惠，最高省 85 折！\r\n1. 动态住宅代理：$2.99 / 3GB\r\n·新用户轻量体验。\r\n·支持 GEO 和 ASN 定位。\r\n·适合全球市场调研、SEO 监控及数据采集。\r\n2. 原生静态住宅代理：最高 85 折\r\n·独享固定住宅 IP。\r\n·IP 长期稳定，适合持续性业务。\r\n·适合长期 SEO 监控、账号环境管理及 QA 测试。\r\n3. 不限量代理：$10 / 小时起\r\n·不限并发。\r\n·适合大规模自动化测试及高流量业务。\r\n·满足高并发网络访问需求。\r\n4. 阶梯满赠：买得越多，送得越多！\r\n·购买 100GB：立省 $20。\r\n·购买 400GB：额外赠送 30GB。\r\n🚀 三、简单接入，兼容主流工具\r\n·协议支持：HTTP / HTTPS / SOCKS5\r\n·认证方式：账号密码 / IP 白名单\r\n·自动化兼容：Playwright、Selenium 等\r\n·全球多地区 IP 资源，灵活满足不同业务需求。\r\n🎁 四、隐藏福利：全站通用 9 折券！\r\n活动期间下单，还可额外获得一张 全站通用 9",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "B2Proxy",
+      "url": "https://www.v2ex.com/t/1265198",
+      "posted_at": "2026-12-16 15:36 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "写了个多机 AI 共享项目记忆的 MCP 服务，改完代码终于不用到处手动补课了",
-      "original_summary": "写了个多机 AI 共享项目记忆的 MCP 服务，改完代码终于不用到处手动补课了\n最近自己在折腾多台机器配 AI 干活：主力机平时用 Antigravity 和 Cursor 写代码，家里另一台常开的小主机挂着个 24 小时 AI 客服（Hermes Agent）帮着答疑。\r\n\r\n用了一阵最烦的不是写代码本身，是两边信息对不上。比如白天刚把免费版限额改了、顺手加了个新接口，合上电脑睡觉，半夜群里有人问规则，小主机上的客服还在照着上周旧口径一本正经地胡说；第二天换台电脑开 Cursor 写前端，又得翻聊天记录猜接口字段有没有变。\r\n\r\n之前也试过直接同步 Markdown、本机 SQLite 记忆或者套普通 RAG，用下来都别扭。普通 RAG 把旧记录全塞一块，上个月废弃的方案和今天刚改的决定语义一样近，模型经常翻旧账；开发资料和客服知识也不敢放同一个库里，总不能让外部群里的机器人直接碰源码和内部接口；纯本地文件主力机一关机别台机器就读不到，像定稿图、规格书这种附件版本也没法跟着同步。\r\n\r\n后面懒得凑合了，自己撸了个自托管服务叫 Nodicarta（脉络），MIT 开源，目前迭代到 3.2.2，自己日常一直在跑。单个 Docker 容器加 PostgreSQL，1C2G 小主机或家里 NAS 就能挂着，各台机器的 AI 客户端走标准 MCP 接进去，也可以用配套的 ndct 启动器按目录绑定，切项目不会串记忆。\r\n\r\n主要按我自己的习惯做了几块：\r\n\r\n- 记忆按主题记版本，新决定写进去旧的自动标成已取代，查的时候优先给现行版，想追溯也能看历史。\r\n- 权限按「API Key x 项目」分了四档（内部读写、内部只读、仅公开资料、仅公开资料+收反馈），客服机器只发公开资料的 Key，服务端卡死边界，碰不到内部决定、附件和接口清单。\r\n- 默认用 PG 词法检索加相似问法匹配，不",
+      "original_title": "🎄 B2Proxy 圣诞狂欢优惠 | 静态住宅最高 85 折 | 免费试用 + 全站 9 折券！",
+      "original_summary": "🎄 B2Proxy 圣诞狂欢优惠 | 静态住宅最高 85 折 | 免费试用 + 全站 9 折券！\n年末旺季，正在寻找稳定、可靠的全球住宅代理 IP？\r\n无论你是做 跨境电商、SEO 监控、全球市场调研、数据采集，还是自动化 QA 测试，一个稳定的代理网络都能让工作事半功倍。\r\n🎁 B2Proxy 圣诞福利活动正式开启！\r\n全球 8000 万+ 真实住宅 IP，覆盖 195+ 国家和地区，为你的全球业务提供稳定、灵活的网络连接。\r\n🎅 一、圣诞专属福利：免费试用！\r\n还没用过 B2Proxy？不用急着下单！\r\n🎁 新用户可申请免费试用额度！\r\n👉 参与方式：在本帖评论区回复 「申请试用」，我这边将为您手动分配免费试用流量。\r\n名额有限，先到先得！\r\n🔥 二、四大圣诞特惠，最高省 85 折！\r\n1. 动态住宅代理：$2.99 / 3GB\r\n·新用户轻量体验。\r\n·支持 GEO 和 ASN 定位。\r\n·适合全球市场调研、SEO 监控及数据采集。\r\n2. 原生静态住宅代理：最高 85 折\r\n·独享固定住宅 IP。\r\n·IP 长期稳定，适合持续性业务。\r\n·适合长期 SEO 监控、账号环境管理及 QA 测试。\r\n3. 不限量代理：$10 / 小时起\r\n·不限并发。\r\n·适合大规模自动化测试及高流量业务。\r\n·满足高并发网络访问需求。\r\n4. 阶梯满赠：买得越多，送得越多！\r\n·购买 100GB：立省 $20。\r\n·购买 400GB：额外赠送 30GB。\r\n🚀 三、简单接入，兼容主流工具\r\n·协议支持：HTTP / HTTPS / SOCKS5\r\n·认证方式：账号密码 / IP 白名单\r\n·自动化兼容：Playwright、Selenium 等\r\n·全球多地区 IP 资源，灵活满足不同业务需求。\r\n🎁 四、隐藏福利：全站通用 9 折券！\r\n活动期间下单，还可额外获得一张 全站通用 9",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1265107",
+      "id": "v2ex-1265192",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "做了个 Mac 输入法：人名就在上一句，为什么打拼音还得翻页找？",
-      "summary": "做了个 Mac 输入法：人名就在上一句，为什么打拼音还得翻页找？\n我每天花不少时间跟 AI 来回改东西。上一句刚提到一个人名，我打完拼音，第一屏没找到。往上一看，那几个字就在输入框上面。\r\n\r\n有时候，复制粘贴都比自己打快。\r\n\r\n我就想，既然我能往上看一眼，输入法能不能也看一眼？于是自己做了个 Mac 输入法，叫 VerbaTap。\r\n\r\n举个我拿来测试的例子。假设对方说：\r\n\r\n「设计由韩笑负责，开发由韩啸负责。」\r\n\r\n我打「设计这边请 hanxiao」，首选是「韩笑」。\r\n\r\n只把上面两个人的分工对调，我打的字一个都不改，首选就变成了「韩啸」。\r\n\r\n不给输入法看上面那句话，只看输入框里的「设计这边请」，两次首选都是「含笑」。\r\n\r\n这题有意思的地方在于，两个名字都出现过，拼音也一样。光知道哪个词出现过还不够，还得看我在说谁。\r\n\r\n另一个功能是灰字补全。比如朋友说在我学校附近出差，我打到「那要不要找个时间」，停一下，它用灰字接了一句：「一起吃个饭？」\r\n\r\n猜对了按 Tab 收下，不对就继续打，灰字会消失。聊天框还空着时，也可以让它先拟一句回复，不会自动发送。\r\n\r\n下面是 0.3.212 的测试回放。对话是编的，候选顺序和灰字是实际跑出来的。\r\n\r\n![VerbaTap 0.3.212 测试回放](https://raw.githubusercontent.com/zhongfeiLiu/verbatap/main/03-demo.gif)\r\n\r\n能读到什么？会不会上传？\r\n\r\n- 在支持的 ChatGPT、Claude 等聊天窗口，默认读取输入框上方最多 2,000 字的可见对话。可按应用关，也能全关。跳过系统安全输入和已识别的密码框。\r\n- 上面的人名选字在本机完成，不用配 AI，不上传对话。选云端补全时，输入上下文和相关习惯短语会发给你选的服务。要让它也参",
+      "category": "科技软件/App 限免",
+      "title": "5 个月的野生开发，把 Tutti 磨到 v2.3.0：免驱动补上 AirPlay 2/HomePod 同播，来交个作业",
+      "summary": "5 个月的野生开发，把 Tutti 磨到 v2.3.0：免驱动补上 AirPlay 2/HomePod 同播，来交个作业\n7 月在站里发过 Tutti 第一版（ https://www.v2ex.com/t/1228355 ），当时并不是太满意，因为不支持 AirPlay 多输出。\r\n\r\n这 5 个月一路听大家的反馈磨到了昨天的 **v2.3.0**，GitHub 上也有 14K 的下载量了，最重要的是终于支持 AirPlay 的设备了，可以把 HomePod 加进来了。\r\n\r\n![](https://raw.githubusercontent.com/BarryBarrywu/tutti/main/docs/screenshots/mac-sound-displays.png)\r\n\r\n### 这半年和用户一起开发的东西\r\n\r\n首先还是坚持原生 Swift + Core Audio（macOS 14.4+ 走系统原生 Process Tap），**不装虚拟声卡也不装系统扩展**。这几个月的更新基本都是大家真用出来的需求：\r\n\r\n- **免驱动 AirPlay 2 & HomePod 同播（v2.3.0 刚上）**：这几个月来被问得最多的就是 HomePod。现在可以直接在菜单栏把 HomePod、立体声对或 Apple TV 和 Mac 本地音箱一起同步放歌，Tutti 会自动对齐延迟，也可以单把某个 App 甩给 HomePod。（还是有一点限制：只支持 AirPlay 2；推流有大概 250-400ms 缓冲，听歌、听播客很舒服，但别拿来剪辑卡点或打音游。）\r\n- **外接屏控制 + 一键断副屏**：很多人写代码或看片时不想弯腰拔副屏线，顺手把外接屏亮度、HiDPI 分辨率/刷新率切换（带 15 秒防黑屏回滚）和 Apple Silicon 一键临时断副屏收进来了。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "liuzhf27",
-      "url": "https://www.v2ex.com/t/1265107",
-      "posted_at": "2026-12-16 11:27 Asia/Shanghai",
-      "engagement": {
-        "replies": 1
-      },
-      "original_title": "做了个 Mac 输入法：人名就在上一句，为什么打拼音还得翻页找？",
-      "original_summary": "做了个 Mac 输入法：人名就在上一句，为什么打拼音还得翻页找？\n我每天花不少时间跟 AI 来回改东西。上一句刚提到一个人名，我打完拼音，第一屏没找到。往上一看，那几个字就在输入框上面。\r\n\r\n有时候，复制粘贴都比自己打快。\r\n\r\n我就想，既然我能往上看一眼，输入法能不能也看一眼？于是自己做了个 Mac 输入法，叫 VerbaTap。\r\n\r\n举个我拿来测试的例子。假设对方说：\r\n\r\n「设计由韩笑负责，开发由韩啸负责。」\r\n\r\n我打「设计这边请 hanxiao」，首选是「韩笑」。\r\n\r\n只把上面两个人的分工对调，我打的字一个都不改，首选就变成了「韩啸」。\r\n\r\n不给输入法看上面那句话，只看输入框里的「设计这边请」，两次首选都是「含笑」。\r\n\r\n这题有意思的地方在于，两个名字都出现过，拼音也一样。光知道哪个词出现过还不够，还得看我在说谁。\r\n\r\n另一个功能是灰字补全。比如朋友说在我学校附近出差，我打到「那要不要找个时间」，停一下，它用灰字接了一句：「一起吃个饭？」\r\n\r\n猜对了按 Tab 收下，不对就继续打，灰字会消失。聊天框还空着时，也可以让它先拟一句回复，不会自动发送。\r\n\r\n下面是 0.3.212 的测试回放。对话是编的，候选顺序和灰字是实际跑出来的。\r\n\r\n![VerbaTap 0.3.212 测试回放](https://raw.githubusercontent.com/zhongfeiLiu/verbatap/main/03-demo.gif)\r\n\r\n能读到什么？会不会上传？\r\n\r\n- 在支持的 ChatGPT、Claude 等聊天窗口，默认读取输入框上方最多 2,000 字的可见对话。可按应用关，也能全关。跳过系统安全输入和已识别的密码框。\r\n- 上面的人名选字在本机完成，不用配 AI，不上传对话。选云端补全时，输入上下文和相关习惯短语会发给你选的服务。要让它也参",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1265094",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "[藕片 API] 欢迎想快速低成本体验 claude 的用户试用！目前还有新用户专属活动，欢迎体验！",
-      "summary": "[藕片 API] 欢迎想快速低成本体验 claude 的用户试用！目前还有新用户专属活动，欢迎体验！\n给大家分享下藕片 API 的数据表现：\r\n\r\n|指标 | 会话 1 | 会话 2 |\r\n|---|---|---|\r\n|CHR | 99% | 98% |\r\n|TTFT（后续抽样均值）| 2.5 s（14 次） | 3.1 s（36 次） |\r\n|TPS| 82 tok/s | 73 tok/s |\r\n\r\nhttps://imgur.com/MiXDFLw\r\n\r\n目前新用户首充有活动，相当于免费赠送¥20 的额度，欢迎试用！\r\n\r\n官网：https://eopt.ai/\r\n快速接入文档：https://eopt.ai/docs",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "yxy19980304",
-      "url": "https://www.v2ex.com/t/1265094",
-      "posted_at": "2026-12-16 10:58 Asia/Shanghai",
+      "author": "answer24",
+      "url": "https://www.v2ex.com/t/1265192",
+      "posted_at": "2026-12-16 15:26 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "[藕片 API] 欢迎想快速低成本体验 claude 的用户试用！目前还有新用户专属活动，欢迎体验！",
-      "original_summary": "[藕片 API] 欢迎想快速低成本体验 claude 的用户试用！目前还有新用户专属活动，欢迎体验！\n给大家分享下藕片 API 的数据表现：\r\n\r\n|指标 | 会话 1 | 会话 2 |\r\n|---|---|---|\r\n|CHR | 99% | 98% |\r\n|TTFT（后续抽样均值）| 2.5 s（14 次） | 3.1 s（36 次） |\r\n|TPS| 82 tok/s | 73 tok/s |\r\n\r\nhttps://imgur.com/MiXDFLw\r\n\r\n目前新用户首充有活动，相当于免费赠送¥20 的额度，欢迎试用！\r\n\r\n官网：https://eopt.ai/\r\n快速接入文档：https://eopt.ai/docs",
+      "original_title": "5 个月的野生开发，把 Tutti 磨到 v2.3.0：免驱动补上 AirPlay 2/HomePod 同播，来交个作业",
+      "original_summary": "5 个月的野生开发，把 Tutti 磨到 v2.3.0：免驱动补上 AirPlay 2/HomePod 同播，来交个作业\n7 月在站里发过 Tutti 第一版（ https://www.v2ex.com/t/1228355 ），当时并不是太满意，因为不支持 AirPlay 多输出。\r\n\r\n这 5 个月一路听大家的反馈磨到了昨天的 **v2.3.0**，GitHub 上也有 14K 的下载量了，最重要的是终于支持 AirPlay 的设备了，可以把 HomePod 加进来了。\r\n\r\n![](https://raw.githubusercontent.com/BarryBarrywu/tutti/main/docs/screenshots/mac-sound-displays.png)\r\n\r\n### 这半年和用户一起开发的东西\r\n\r\n首先还是坚持原生 Swift + Core Audio（macOS 14.4+ 走系统原生 Process Tap），**不装虚拟声卡也不装系统扩展**。这几个月的更新基本都是大家真用出来的需求：\r\n\r\n- **免驱动 AirPlay 2 & HomePod 同播（v2.3.0 刚上）**：这几个月来被问得最多的就是 HomePod。现在可以直接在菜单栏把 HomePod、立体声对或 Apple TV 和 Mac 本地音箱一起同步放歌，Tutti 会自动对齐延迟，也可以单把某个 App 甩给 HomePod。（还是有一点限制：只支持 AirPlay 2；推流有大概 250-400ms 缓冲，听歌、听播客很舒服，但别拿来剪辑卡点或打音游。）\r\n- **外接屏控制 + 一键断副屏**：很多人写代码或看片时不想弯腰拔副屏线，顺手把外接屏亮度、HiDPI 分辨率/刷新率切换（带 15 秒防黑屏回滚）和 Apple Silicon 一键临时断副屏收进来了。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1265088",
+      "id": "v2ex-1265185",
       "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "升级到 DeepSeek-V4.1-Flash-1214，免费送 1000 万 token",
-      "summary": "升级到 DeepSeek-V4.1-Flash-1214，免费送 1000 万 token\n下载了一天时间，用了 8 张 H200 跑起来的，长任务效果有明显提升\r\n\r\nagent 下载 https://bosagent.cn/\r\n\r\n领 token 进群  MTEzMjU3NTA4OA==",
+      "category": "AI 产品会员/试用",
+      "title": "🎁 新用户 5 折 + 免费试用！动态住宅 / 静态 ISP / 不限流量，三大方案任选",
+      "summary": "🎁 新用户 5 折 + 免费试用！动态住宅 / 静态 ISP / 不限流量，三大方案任选\n数据采集老被封？多账号总被关联？高并发跑不动？一站解决 👇\r\n\r\n**ZooProxy｜专注大规模网页数据采集的住宅代理服务商**\r\n🔥 **三大核心方案**\r\n\r\n🔄 **动态住宅 IP｜$0.46/GB 起**\r\n✅ IP 自动轮换，真实住宅资源，支持城市级精准定位\r\n✅ 适用：网页爬虫 / 价格监控 / 市场调研\r\n✅ 另有**高纯净动态住宅**方案｜$0.98/GB 起，原生 IP 经过严格筛选，适合 AI 数据抓取、SEO 排名追踪、SERP 监测\r\n\r\n📌 **静态 ISP｜$0.9/IP 起**\r\n✅ 独享 IP，有效期内地址固定不变，不限会话时长\r\n✅ 适用：多账号运营 / 跨境电商 / 长期稳定连接\r\n✅ 避免多人共用造成的 IP 污染，降低账号关联风险\r\n\r\n♾️ **不限流量方案｜$0.38/端口/天 起**\r\n✅ 按端口计费 / 按带宽计费，两种模式任选\r\n✅ 适合高并发、大批量数据传输\r\n\r\n\r\n---\r\n\r\n🎁 福利动态住宅、静态 ISP 新用户 5 折,充值最高 7 折\r\n\r\n|免费试用 200M 兑换码|\r\n|--|\r\n|6L2-XQHJ-GQKQ\r\nQDQW-992K-UFWU\r\nYQ26-25S6-JYTK\r\n8E4R-57PH-WEYK\r\nRK22-6J35-M75T\r\n👉 [复制兑换码 前往控制台 CDK 栏兑换](https://zooproxy.com/?kwd=zsy-v2ex)\r\n\r\n\r\n✅另有工具栏，免费工具一站式配齐\r\nhttps://a1.boltp.com/2026/12/16/6b223a0c5dacb.png",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "victorc",
-      "url": "https://www.v2ex.com/t/1265088",
-      "posted_at": "2026-12-16 10:50 Asia/Shanghai",
+      "author": "yoriiii",
+      "url": "https://www.v2ex.com/t/1265185",
+      "posted_at": "2026-12-16 15:18 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "升级到 DeepSeek-V4.1-Flash-1214，免费送 1000 万 token",
-      "original_summary": "升级到 DeepSeek-V4.1-Flash-1214，免费送 1000 万 token\n下载了一天时间，用了 8 张 H200 跑起来的，长任务效果有明显提升\r\n\r\nagent 下载 https://bosagent.cn/\r\n\r\n领 token 进群  MTEzMjU3NTA4OA==",
+      "original_title": "🎁 新用户 5 折 + 免费试用！动态住宅 / 静态 ISP / 不限流量，三大方案任选",
+      "original_summary": "🎁 新用户 5 折 + 免费试用！动态住宅 / 静态 ISP / 不限流量，三大方案任选\n数据采集老被封？多账号总被关联？高并发跑不动？一站解决 👇\r\n\r\n**ZooProxy｜专注大规模网页数据采集的住宅代理服务商**\r\n🔥 **三大核心方案**\r\n\r\n🔄 **动态住宅 IP｜$0.46/GB 起**\r\n✅ IP 自动轮换，真实住宅资源，支持城市级精准定位\r\n✅ 适用：网页爬虫 / 价格监控 / 市场调研\r\n✅ 另有**高纯净动态住宅**方案｜$0.98/GB 起，原生 IP 经过严格筛选，适合 AI 数据抓取、SEO 排名追踪、SERP 监测\r\n\r\n📌 **静态 ISP｜$0.9/IP 起**\r\n✅ 独享 IP，有效期内地址固定不变，不限会话时长\r\n✅ 适用：多账号运营 / 跨境电商 / 长期稳定连接\r\n✅ 避免多人共用造成的 IP 污染，降低账号关联风险\r\n\r\n♾️ **不限流量方案｜$0.38/端口/天 起**\r\n✅ 按端口计费 / 按带宽计费，两种模式任选\r\n✅ 适合高并发、大批量数据传输\r\n\r\n\r\n---\r\n\r\n🎁 福利动态住宅、静态 ISP 新用户 5 折,充值最高 7 折\r\n\r\n|免费试用 200M 兑换码|\r\n|--|\r\n|6L2-XQHJ-GQKQ\r\nQDQW-992K-UFWU\r\nYQ26-25S6-JYTK\r\n8E4R-57PH-WEYK\r\nRK22-6J35-M75T\r\n👉 [复制兑换码 前往控制台 CDK 栏兑换](https://zooproxy.com/?kwd=zsy-v2ex)\r\n\r\n\r\n✅另有工具栏，免费工具一站式配齐\r\nhttps://a1.boltp.com/2026/12/16/6b223a0c5dacb.png",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1264847",
+      "id": "v2ex-1265180",
       "source": "V2EX",
-      "category": "其他科技",
-      "title": "调查：你们在用的截图工具&翻译工具&剪切板工具是什么？",
-      "summary": "调查：你们在用的截图工具&翻译工具&剪切板工具是什么？\n我的截图工具是 Snipaste\r\n我的剪切板工具是 TieTie\r\nOCR 翻译主要依赖 STranslate\r\n目前用着都还行，免费版够用。",
+      "category": "AI 产品会员/试用",
+      "title": "🎄圣诞福利来袭｜海外住宅 IP 圣诞专场，免费试用开放",
+      "summary": "🎄圣诞福利来袭｜海外住宅 IP 圣诞专场，免费试用开放\n圣诞活动上新，**原生 ISP 静态住宅 IP、动态住宅 IP** 放出试用资格，平时做跨境业务、自动化脚本采集、海外社媒矩阵运营的朋友，可以来申请测试看看效果。\r\n\r\n---\r\n\r\n## 🌐官方直达：https://novproxy.com/?kwd=zyq-v2\r\n\r\n---\r\n## ✅核心优势\r\nIP 池体量超 1.5 亿，**覆盖全球 195 + 国家地区**，各地节点资源充足，地区选择自由度很高；\r\n**平均请求延迟＜0.6s，连通可用率 99.9%**，有效降低超时、断线问题，保障任务持续运行；\r\n支持**IP 轮换、粘性会话**，可以按国家、城市、ASN、邮编精准筛选目标节点；\r\n**HTTP/HTTPS/SOCKS5 多协议**，提供账号密码、IP 白名单两种验证方式，高并发批量任务场景也能稳定承载。\r\n\r\n![iJDMpdqewMN2FB0LO2AhYx3BTt8Z99Aj.webp](https://cdn.nodeimage.com/i/iJDMpdqewMN2FB0LO2AhYx3BTt8Z99Aj.webp)\r\n\r\n## 📌适用场景\r\n**跨境电商多店铺隔离、TikTok/IG/X 社媒账号矩阵、访问海外 AI 工具、价格监控、SEO 调研、数据采集**等。\r\n电脑、服务器均可接入，主流代理软件、脚本工具适配友好。\r\n\r\n## 💬TG 群组（不定时发放福利）：https://t.me/Novproxy8888\r\n\r\n🎁 免费试用 CDK 直接送，数量有限！\r\nDYPJ-GLYY-DCT3\r\nWFYJ-UZEW-JUDS\r\nHGG7-SCN5-AEV6\r\n36YS-NVB3-ZTNH\r\nJECH-XDC9-VS2U\r\n9Q3Y-HNBN-H8EV\r\nE4WM-6UN4-4GCF\r\nJ6P3-KV",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Debug1998",
-      "url": "https://www.v2ex.com/t/1264847",
-      "posted_at": "2026-12-15 14:30 Asia/Shanghai",
+      "author": "laicoino",
+      "url": "https://www.v2ex.com/t/1265180",
+      "posted_at": "2026-12-16 15:13 Asia/Shanghai",
       "engagement": {
-        "replies": 59
+        "replies": 0
       },
-      "original_title": "调查：你们在用的截图工具&翻译工具&剪切板工具是什么？",
-      "original_summary": "调查：你们在用的截图工具&翻译工具&剪切板工具是什么？\n我的截图工具是 Snipaste\r\n我的剪切板工具是 TieTie\r\nOCR 翻译主要依赖 STranslate\r\n目前用着都还行，免费版够用。",
+      "original_title": "🎄圣诞福利来袭｜海外住宅 IP 圣诞专场，免费试用开放",
+      "original_summary": "🎄圣诞福利来袭｜海外住宅 IP 圣诞专场，免费试用开放\n圣诞活动上新，**原生 ISP 静态住宅 IP、动态住宅 IP** 放出试用资格，平时做跨境业务、自动化脚本采集、海外社媒矩阵运营的朋友，可以来申请测试看看效果。\r\n\r\n---\r\n\r\n## 🌐官方直达：https://novproxy.com/?kwd=zyq-v2\r\n\r\n---\r\n## ✅核心优势\r\nIP 池体量超 1.5 亿，**覆盖全球 195 + 国家地区**，各地节点资源充足，地区选择自由度很高；\r\n**平均请求延迟＜0.6s，连通可用率 99.9%**，有效降低超时、断线问题，保障任务持续运行；\r\n支持**IP 轮换、粘性会话**，可以按国家、城市、ASN、邮编精准筛选目标节点；\r\n**HTTP/HTTPS/SOCKS5 多协议**，提供账号密码、IP 白名单两种验证方式，高并发批量任务场景也能稳定承载。\r\n\r\n![iJDMpdqewMN2FB0LO2AhYx3BTt8Z99Aj.webp](https://cdn.nodeimage.com/i/iJDMpdqewMN2FB0LO2AhYx3BTt8Z99Aj.webp)\r\n\r\n## 📌适用场景\r\n**跨境电商多店铺隔离、TikTok/IG/X 社媒账号矩阵、访问海外 AI 工具、价格监控、SEO 调研、数据采集**等。\r\n电脑、服务器均可接入，主流代理软件、脚本工具适配友好。\r\n\r\n## 💬TG 群组（不定时发放福利）：https://t.me/Novproxy8888\r\n\r\n🎁 免费试用 CDK 直接送，数量有限！\r\nDYPJ-GLYY-DCT3\r\nWFYJ-UZEW-JUDS\r\nHGG7-SCN5-AEV6\r\n36YS-NVB3-ZTNH\r\nJECH-XDC9-VS2U\r\n9Q3Y-HNBN-H8EV\r\nE4WM-6UN4-4GCF\r\nJ6P3-KV",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-surendra2304-meterline-llm-cost-optimizer",
-      "source": "GitHub",
+      "id": "v2ex-1265177",
+      "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "surendra2304/meterline-llm-cost-optimizer",
-      "summary": "surendra2304/meterline-llm-cost-optimizer Meterline LLM Cost Optimizer — 这是一款免费工具，可向团队展示他们在 LLM API 上的超支情况，以及哪些更便宜的模型和定价杠杆可以降低开支。Credex 第 1 轮线上笔试。",
+      "title": "Astra 6.3 做视频有点猛啊，Plus 的 5 小时额度都没用到一半",
+      "summary": "Astra 6.3 做视频有点猛啊，Plus 的 5 小时额度都没用到一半\n顺便给自己写的原生剪贴板管理器 vPaste 打个广告 😂\r\n视频传到了 Github 和 B 站：\r\nGitHub ：https://github.com/Loxonl/vPaste-desktop\r\nB 站：https://www.bilibili.com/video/BV1K2m2z5EVh\r\n\r\n\r\n\r\n\r\n\r\n我把 Windows 和 Mac 两边的界面素材丢给 Codex，让 Astra 6.3 贴合功能发视频，感觉现在 GPT 的审美真的越来越好了，生成这样一个视频，连 Plus 账号 5h 额度的 50% 都用不到……\r\n\r\n\r\n感觉各位手里有自己项目的都可以试试，甚至可以直接丢一句：\r\n> 看看我这个项目，给我生成一个酷炫的宣传视频，30～60 秒，突出项目的核心功能，其他的你自由发挥。\r\n\r\n然后，GitHub 免费账号的仓库支持上传 10 MB 以内的视频，如果觉得可以，你直接再加一句：\r\n> 生成的视频帮我控制在 10MB 大小内，然后上传到 README 合适的位置\r\n\r\n\r\n大家来贴一下自己的 GitHub 链接？看看大家都能生成什么效果。就当自荐项目团建了🙂🙂🙂",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "surendra2304",
-      "url": "https://github.com/surendra2304/meterline-llm-cost-optimizer",
-      "posted_at": "2026-12-15 20:52 Asia/Shanghai",
+      "author": "Loxon",
+      "url": "https://www.v2ex.com/t/1265177",
+      "posted_at": "2026-12-16 15:01 Asia/Shanghai",
+      "engagement": {
+        "replies": 4
+      },
+      "original_title": "Astra 6.3 做视频有点猛啊，Plus 的 5 小时额度都没用到一半",
+      "original_summary": "Astra 6.3 做视频有点猛啊，Plus 的 5 小时额度都没用到一半\n顺便给自己写的原生剪贴板管理器 vPaste 打个广告 😂\r\n视频传到了 Github 和 B 站：\r\nGitHub ：https://github.com/Loxonl/vPaste-desktop\r\nB 站：https://www.bilibili.com/video/BV1K2m2z5EVh\r\n\r\n\r\n\r\n\r\n\r\n我把 Windows 和 Mac 两边的界面素材丢给 Codex，让 Astra 6.3 贴合功能发视频，感觉现在 GPT 的审美真的越来越好了，生成这样一个视频，连 Plus 账号 5h 额度的 50% 都用不到……\r\n\r\n\r\n感觉各位手里有自己项目的都可以试试，甚至可以直接丢一句：\r\n> 看看我这个项目，给我生成一个酷炫的宣传视频，30～60 秒，突出项目的核心功能，其他的你自由发挥。\r\n\r\n然后，GitHub 免费账号的仓库支持上传 10 MB 以内的视频，如果觉得可以，你直接再加一句：\r\n> 生成的视频帮我控制在 10MB 大小内，然后上传到 README 合适的位置\r\n\r\n\r\n大家来贴一下自己的 GitHub 链接？看看大家都能生成什么效果。就当自荐项目团建了🙂🙂🙂",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1265166",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "[抽奖送 2 个 $20 套餐] 之前开源的 Grok Bot 平替 Acestes 上线云端版了：$20/月含 $50 AI 用量 + 2 核 4G 云电脑",
+      "summary": "[抽奖送 2 个 $20 套餐] 之前开源的 Grok Bot 平替 Acestes 上线云端版了：$20/月含 $50 AI 用量 + 2 核 4G 云电脑\n大家好，前段时间在这里发过我开源的桌面端 Grok Bot 替代品 **Acestes Agent**（原帖：https://www.v2ex.com/t/1263152 ），当时在 3 楼问过大家：如果出一个托管版，$20 美金包含 $50 左右的 AI 用量怎么样。\r\n\r\n这阵子把云端版打磨完了，今天正式上线 **Acestes Cloud**，发出来请各位 V 友体验拍砖，顺便在帖子最后抽 **2 个 $20 Pro 套餐** 送给大家！\r\n\r\n一句话总结：它基本是目前性价比最高、也最便宜的 **Grok Bot 替代方案**。Grok Bot 需要绑定 X 订阅（$30/月起）且不能自己选模型；**Acestes Cloud 的 Pro 套餐只要 $20/月**，直接包含 **价值 $50 的旗舰模型用量** 和一台 **2 核 4G 的持久化云电脑**（Cloud Computer），打开浏览器就能直接用，不用装客户端也不用自己配 API Key。\r\n\r\n先放一张我自己正在云端跑的真实界面截图（左边是 Bot 列表，中间是对话，右边直接实时看云电脑画面、文件、HTTPS 预览和定时任务）：\r\n\r\n![Acestes Cloud 实机运行截图](https://raw.githubusercontent.com/BradPerbs/acestes-agent/main/website/public/screenshots/cloud-live.png)\r\n\r\n### V2EX 专属抽奖（送 2 个 $20 Pro 套餐）\r\n\r\n为了感谢各位 V 友的支持，抽 **2 位 V 友** 各送 **1 个月 Ace",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "bradperbs",
+      "url": "https://www.v2ex.com/t/1265166",
+      "posted_at": "2026-12-16 14:42 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "[抽奖送 2 个 $20 套餐] 之前开源的 Grok Bot 平替 Acestes 上线云端版了：$20/月含 $50 AI 用量 + 2 核 4G 云电脑",
+      "original_summary": "[抽奖送 2 个 $20 套餐] 之前开源的 Grok Bot 平替 Acestes 上线云端版了：$20/月含 $50 AI 用量 + 2 核 4G 云电脑\n大家好，前段时间在这里发过我开源的桌面端 Grok Bot 替代品 **Acestes Agent**（原帖：https://www.v2ex.com/t/1263152 ），当时在 3 楼问过大家：如果出一个托管版，$20 美金包含 $50 左右的 AI 用量怎么样。\r\n\r\n这阵子把云端版打磨完了，今天正式上线 **Acestes Cloud**，发出来请各位 V 友体验拍砖，顺便在帖子最后抽 **2 个 $20 Pro 套餐** 送给大家！\r\n\r\n一句话总结：它基本是目前性价比最高、也最便宜的 **Grok Bot 替代方案**。Grok Bot 需要绑定 X 订阅（$30/月起）且不能自己选模型；**Acestes Cloud 的 Pro 套餐只要 $20/月**，直接包含 **价值 $50 的旗舰模型用量** 和一台 **2 核 4G 的持久化云电脑**（Cloud Computer），打开浏览器就能直接用，不用装客户端也不用自己配 API Key。\r\n\r\n先放一张我自己正在云端跑的真实界面截图（左边是 Bot 列表，中间是对话，右边直接实时看云电脑画面、文件、HTTPS 预览和定时任务）：\r\n\r\n![Acestes Cloud 实机运行截图](https://raw.githubusercontent.com/BradPerbs/acestes-agent/main/website/public/screenshots/cloud-live.png)\r\n\r\n### V2EX 专属抽奖（送 2 个 $20 Pro 套餐）\r\n\r\n为了感谢各位 V 友的支持，抽 **2 位 V 友** 各送 **1 个月 Ace",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1265164",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "国内想付费 ChatGPT 怎么如此困难",
+      "summary": "国内想付费 ChatGPT 怎么如此困难\n最近被 Astra 震撼了，正好 ChatGPT 官网有活动，第一个月免费。\r\n\r\n尝试了招行万事达、公司的运通商务卡都被拒绝交易，无论在线支付、绑定美区 AppleStore 还是 Google Pay 都不行。\r\n\r\n爱我中华啊",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "BelovedOne",
+      "url": "https://www.v2ex.com/t/1265164",
+      "posted_at": "2026-12-16 14:38 Asia/Shanghai",
+      "engagement": {
+        "replies": 2
+      },
+      "original_title": "国内想付费 ChatGPT 怎么如此困难",
+      "original_summary": "国内想付费 ChatGPT 怎么如此困难\n最近被 Astra 震撼了，正好 ChatGPT 官网有活动，第一个月免费。\r\n\r\n尝试了招行万事达、公司的运通商务卡都被拒绝交易，无论在线支付、绑定美区 AppleStore 还是 Google Pay 都不行。\r\n\r\n爱我中华啊",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1265162",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "受够了 Mac 自带看图，自己写了个看图 + 文件管理工具「快整理」",
+      "summary": "受够了 Mac 自带看图，自己写了个看图 + 文件管理工具「快整理」\n我们平时工作要管理的文件特别多，游戏素材、设计素材，还有各种参考图，反正就是很多。系统自带的用不惯，其他工具很多，比如 eagle 啊，都用过，但是 ui 又不喜欢，所以我们就自己做了\r\n\r\n给其他人就各种意见，要加功能，本来想着能看图就行了，然后就是越做越多。可能做这种工具都会这样吧。\r\n\r\nmac 端的现在已经上架了 [Mac App Store](https://apps.apple.com/cn/app/id6835800661) 了，目前可以免费下载，平时整理工作素材，或者就拿来看照片都行，window 的也快了，这两天会先上官网 [快整理官网](https://easysort.eatdesk.net/)\r\n\r\n使用很简单，就是直接导入本地文件夹，不需要新建什么库，然后目前手机，相机，硬盘，u 盘这些都可以接入，后续会考虑可以直接将 git 或者其他网盘的的支持直接连接管理，这样应该会更方便。\r\n\r\nAI 也加了一些，像抠图、高清放大 ocr 识别，然后网页的素材采集(这个很好用),有很多功能就不说了\r\n\r\n![快整理的本地文件夹、图库和图片信息](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/0f/8b/c90f8b73-c50e-5c98-8965-e3c0364b26ac/01-_U672c_U5730_U7d20_U6750_U5e93.png/1286x804bb.webp)\r\n\r\n![快整理网页采集，批量勾选图片保存到本地目录](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/4e/93/164e932f-dcc1-3342-",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "lxhcool",
+      "url": "https://www.v2ex.com/t/1265162",
+      "posted_at": "2026-12-16 14:37 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "受够了 Mac 自带看图，自己写了个看图 + 文件管理工具「快整理」",
+      "original_summary": "受够了 Mac 自带看图，自己写了个看图 + 文件管理工具「快整理」\n我们平时工作要管理的文件特别多，游戏素材、设计素材，还有各种参考图，反正就是很多。系统自带的用不惯，其他工具很多，比如 eagle 啊，都用过，但是 ui 又不喜欢，所以我们就自己做了\r\n\r\n给其他人就各种意见，要加功能，本来想着能看图就行了，然后就是越做越多。可能做这种工具都会这样吧。\r\n\r\nmac 端的现在已经上架了 [Mac App Store](https://apps.apple.com/cn/app/id6835800661) 了，目前可以免费下载，平时整理工作素材，或者就拿来看照片都行，window 的也快了，这两天会先上官网 [快整理官网](https://easysort.eatdesk.net/)\r\n\r\n使用很简单，就是直接导入本地文件夹，不需要新建什么库，然后目前手机，相机，硬盘，u 盘这些都可以接入，后续会考虑可以直接将 git 或者其他网盘的的支持直接连接管理，这样应该会更方便。\r\n\r\nAI 也加了一些，像抠图、高清放大 ocr 识别，然后网页的素材采集(这个很好用),有很多功能就不说了\r\n\r\n![快整理的本地文件夹、图库和图片信息](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/0f/8b/c90f8b73-c50e-5c98-8965-e3c0364b26ac/01-_U672c_U5730_U7d20_U6750_U5e93.png/1286x804bb.webp)\r\n\r\n![快整理网页采集，批量勾选图片保存到本地目录](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/4e/93/164e932f-dcc1-3342-",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1265053",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "[Matrix AI] 自己做了个 AI 中转站，注册回帖送 20 元，邀请好友再送 10 元，最高免费领 70 元",
+      "summary": "[Matrix AI] 自己做了个 AI 中转站，注册回帖送 20 元，邀请好友再送 10 元，最高免费领 70 元\n各位 V 友大家好，我是 Matrix AI 的开发者。\r\n\r\n最近一直在折腾一个 AI API 中转平台，从官网、模型广场到用户控制台、计费系统、调用日志，前前后后也写了不少代码。\r\n\r\n现在终于可以拿出来和大家见见面了，顺便找一批真实用户帮忙体验一下。\r\n\r\n知道大家喜欢什么，先把鸡蛋放前面。\r\n### 🎁 V 友专属福利，最高可领 70 元\r\n#### 活动一：注册回帖送 20 元\r\n1. 打开官网 https://matrix-ai.cc 注册账号。\r\n2. 进入控制台，点击个人头像，复制用户 ID。\r\n3. 在本帖回复你的用户 ID。\r\n我会分批给大家发放 20 ￥ API 体验额度，无需充值。\r\n\r\n#### 活动二：邀请好友，每人再送 10 元\r\n\r\n注册后可以在邀请奖励页面获取自己的专属邀请链接。\r\n- 成功邀请 1 位好友，送 10 ￥\r\n- 成功邀请 3 位好友，累计送 30 ￥\r\n- 成功邀请 5 位好友，累计送 50 ￥\r\n好友首次注册并完成账号验证后，邀请奖励自动到账。\r\n\r\n加上回帖赠送的 20 ￥，合计最高可以获得 70 ￥免费额度。\r\n\r\n邀请奖励可用于抵扣模型调用费用，具体到账记录可以在控制台查看。\r\n\r\n不需要为了领取回帖福利额外加群，直接在楼下留 ID 就行。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "EL743",
+      "url": "https://www.v2ex.com/t/1265053",
+      "posted_at": "2026-12-16 09:43 Asia/Shanghai",
+      "engagement": {
+        "replies": 79
+      },
+      "original_title": "[Matrix AI] 自己做了个 AI 中转站，注册回帖送 20 元，邀请好友再送 10 元，最高免费领 70 元",
+      "original_summary": "[Matrix AI] 自己做了个 AI 中转站，注册回帖送 20 元，邀请好友再送 10 元，最高免费领 70 元\n各位 V 友大家好，我是 Matrix AI 的开发者。\r\n\r\n最近一直在折腾一个 AI API 中转平台，从官网、模型广场到用户控制台、计费系统、调用日志，前前后后也写了不少代码。\r\n\r\n现在终于可以拿出来和大家见见面了，顺便找一批真实用户帮忙体验一下。\r\n\r\n知道大家喜欢什么，先把鸡蛋放前面。\r\n### 🎁 V 友专属福利，最高可领 70 元\r\n#### 活动一：注册回帖送 20 元\r\n1. 打开官网 https://matrix-ai.cc 注册账号。\r\n2. 进入控制台，点击个人头像，复制用户 ID。\r\n3. 在本帖回复你的用户 ID。\r\n我会分批给大家发放 20 ￥ API 体验额度，无需充值。\r\n\r\n#### 活动二：邀请好友，每人再送 10 元\r\n\r\n注册后可以在邀请奖励页面获取自己的专属邀请链接。\r\n- 成功邀请 1 位好友，送 10 ￥\r\n- 成功邀请 3 位好友，累计送 30 ￥\r\n- 成功邀请 5 位好友，累计送 50 ￥\r\n好友首次注册并完成账号验证后，邀请奖励自动到账。\r\n\r\n加上回帖赠送的 20 ￥，合计最高可以获得 70 ￥免费额度。\r\n\r\n邀请奖励可用于抵扣模型调用费用，具体到账记录可以在控制台查看。\r\n\r\n不需要为了领取回帖福利额外加群，直接在楼下留 ID 就行。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-taalsa-bisheng-open-registration-free-llm-quota",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "taalsa/Bisheng-open-registration-free-llm-quota",
+      "summary": "taalsa/Bisheng-open-registration-free-llm-quota Bisheng 3.0.2 ships enable_registration: true with use_captcha: false, so POST /api/v1/user/regist needs no captcha, invite code or credential. Anyone can self-register an ordinary account and chat on the enterprise glm-5.3 gateway for free, burning LLM token quota and feeding the DoS/IDOR chains (CWE-306).",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "taalsa",
+      "url": "https://github.com/taalsa/Bisheng-open-registration-free-llm-quota",
+      "posted_at": "2026-12-16 15:54 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "surendra2304/meterline-llm-cost-optimizer",
-      "original_summary": "surendra2304/meterline-llm-cost-optimizer Meterline LLM Cost Optimizer — free tool that shows teams what they overspend on LLM APIs and which cheaper models and pricing levers would cut the bill. Credex Round 1 take-home.",
+      "original_title": "taalsa/Bisheng-open-registration-free-llm-quota",
+      "original_summary": "taalsa/Bisheng-open-registration-free-llm-quota Bisheng 3.0.2 ships enable_registration: true with use_captcha: false, so POST /api/v1/user/regist needs no captcha, invite code or credential. Anyone can self-register an ordinary account and chat on the enterprise glm-5.3 gateway for free, burning LLM token quota and feeding the DoS/IDOR chains (CWE-306).",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-ztsx08-sys-quotaflow",
+      "id": "ghdeal-sundar-07-git-tokentrim",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "ztsx08-sys/配额流",
-      "summary": "ztsx08-sys/quotaflow 适用于免费套餐 LLM API 的每日配额感知路由器：预算、故障转移、使用情况账本。零依赖。",
+      "title": "sundar-07-git/tokentrim",
+      "summary": "sundar-07-git/tokentrim Tokentrim: free LLM cost optimizer. See which cheaper model, caching, batch and routing levers would cut your API bill.",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "ztsx08-sys",
-      "url": "https://github.com/ztsx08-sys/quotaflow",
-      "posted_at": "2026-12-16 11:44 Asia/Shanghai",
+      "author": "sundar-07-git",
+      "url": "https://github.com/sundar-07-git/tokentrim",
+      "posted_at": "2026-12-16 15:18 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "ztsx08-sys/quotaflow",
-      "original_summary": "ztsx08-sys/quotaflow Daily-quota-aware router for free-tier LLM APIs: budgets, failover, usage ledger. Zero dependencies.",
+      "original_title": "sundar-07-git/tokentrim",
+      "original_summary": "sundar-07-git/tokentrim Tokentrim: free LLM cost optimizer. See which cheaper model, caching, batch and routing levers would cut your API bill.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-lifejx-free-llm-api-list",
+      "id": "ghdeal-keshanjal-tokentrim",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "lifejx/free-llm-api-list：自动巡检各平台免费大模型接口",
-      "summary": "用 GitHub Actions 每 4 小时检查各平台免费大模型接口是否可用，无需服务器。",
+      "title": "keshanjal/tokentrim",
+      "summary": "keshanjal/tokentrim TokenTrim — Free LLM API cost optimizer & workload auditor for Meterline. Describe your workload in plain English or via structured inputs to get a deterministic savings breakdown across model downgrades, prompt caching, batch pricing, smart routing, and committed capacity, with shareable reports.",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "lifejx",
-      "url": "https://github.com/lifejx/free-llm-api-list",
-      "posted_at": "2026-11-13 01:30 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "lifejx/free-llm-api-list",
-      "original_summary": "lifejx/free-llm-api-list \\u81ea\\u52a8\\u5de1\\u68c0\\u5404\\u5927\\u5e73\\u53f0\\u514d\\u8d39\\u5927\\u6a21\\u578b\\u63a5\\u53e3\\u53ef\\u7528\\u6027\\uff0c\\u6bcf 4 \\u5c0f\\u65f6\\u66f4\\u65b0\\uff08GitHub Actions\\uff0c\\u65e0\\u9700\\u670d\\u52a1\\u5668\\uff09",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-corymink-tokenswatch-mcp",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "CoryMink/tokenswatch-mcp",
-      "summary": "CoryMink/tokenswatch-mcp 免费的远程 MCP 服务器，用于查询 LLM API 价格：缓存、批量和长上下文费率、成本估算、变更历史记录",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "CoryMink",
-      "url": "https://github.com/CoryMink/tokenswatch-mcp",
-      "posted_at": "2026-11-30 17:30 Asia/Shanghai",
+      "author": "keshanjal",
+      "url": "https://github.com/keshanjal/tokentrim",
+      "posted_at": "2026-12-16 15:41 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "CoryMink/tokenswatch-mcp",
-      "original_summary": "CoryMink/tokenswatch-mcp Free remote MCP server for LLM API prices: cache, batch and long-context rates, cost estimates, change history",
+      "original_title": "keshanjal/tokentrim",
+      "original_summary": "keshanjal/tokentrim TokenTrim — Free LLM API cost optimizer & workload auditor for Meterline. Describe your workload in plain English or via structured inputs to get a deterministic savings breakdown across model downgrades, prompt caching, batch pricing, smart routing, and committed capacity, with shareable reports.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-nejib1-free-llm",
+      "id": "ghdeal-singhhimanshu2901-free-llm-router",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "nejib1/Free-LLM",
-      "summary": "nejib1/Free-LLM 83 家免费 LLM API 提供商和 480 多个免费模型 — 免费 AI API 密钥，提供速率限制和免信用卡选项，每日验证。Gemini、Groq、NVIDIA NIM、OpenRouter、DeepSeek、Qwen…… + Free-LLM 路由器：一个 OpenAI/Anthropic 端点，为 Claude Code、Codex、Cursor 提供故障转移功能。JSON 订阅 + 代理技能。",
+      "title": "singhhimanshu2901/free-llm-router",
+      "summary": "singhhimanshu2901/free-llm-router 轻量级 Python 备用路由器，适用于免费套餐 LLM API（Gemini、Groq、OpenRouter），具备速率限制冷却、Token 压缩和混沌测试功能。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "nejib1",
-      "url": "https://github.com/nejib1/Free-LLM",
-      "posted_at": "2026-12-16 06:16 Asia/Shanghai",
-      "engagement": {
-        "stars": 1347
-      },
-      "original_title": "nejib1/Free-LLM",
-      "original_summary": "nejib1/Free-LLM 83 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-luocuiyu-privateserve",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "luocuiyu/PrivateServe",
-      "summary": "luocuiyu/PrivateServe 本机多 CLI 模型 API 网关，支持 WorkBuddy、Kilo、OpenCode 和 Free-LLM Router",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "luocuiyu",
-      "url": "https://github.com/luocuiyu/PrivateServe",
-      "posted_at": "2026-12-10 14:18 Asia/Shanghai",
+      "author": "singhhimanshu2901",
+      "url": "https://github.com/singhhimanshu2901/free-llm-router",
+      "posted_at": "2026-12-15 19:15 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "luocuiyu/PrivateServe",
-      "original_summary": "luocuiyu/PrivateServe 本机多 CLI 模型 API 网关，支持 WorkBuddy、Kilo、OpenCode 和 Free-LLM Router",
+      "original_title": "singhhimanshu2901/free-llm-router",
+      "original_summary": "singhhimanshu2901/free-llm-router Lightweight Python fallback router for free-tier LLM APIs (Gemini, Groq, OpenRouter) with rate-limit cooldowns, token compression, and chaos testing.",
       "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-maosansanbc-oss-sysv-site",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "maosansanbc-oss/sysv-site：LLM 免费额度与价格目录",
-      "summary": "SysV Radar 项目自动汇总各家 LLM API 定价、免费额度目录和开源基础设施信息，站点为 sysv.cn。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "maosansanbc-oss",
-      "url": "https://github.com/maosansanbc-oss/sysv-site",
-      "posted_at": "2026-11-24 23:38 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "maosansanbc-oss/sysv-site",
-      "original_summary": "maosansanbc-oss/sysv-site SysV Radar — Automated LLM API Pricing, Free-Tier Directory & Open-Source Infra (sysv.cn)",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-tawfik-metwally-local-llm-ci-diagnosis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Tawfik-Metwally/local-llm-ci-diagnosis",
-      "summary": "Tawfik-Metwally/local-llm-ci-diagnosis 免费的本地大语言模型（在 8 GB GPU 上运行的 Qwen3.5）能否像付费 API 一样诊断 CI 故障？MBA 研究，正在进行中。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Tawfik-Metwally",
-      "url": "https://github.com/Tawfik-Metwally/local-llm-ci-diagnosis",
-      "posted_at": "2026-12-16 10:36 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Tawfik-Metwally/local-llm-ci-diagnosis",
-      "original_summary": "Tawfik-Metwally/local-llm-ci-diagnosis Can a free local LLM (Qwen3.5 on an 8 GB GPU) diagnose CI failures as well as paid APIs? MBA research, in progress.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-open-free-llm-api-awesome-freellm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-freellm-apis：134+ 免费 LLM API 合集",
-      "summary": "汇总 40 多家提供方的 134+ 免费 LLM API 密钥，可一键配置 Claude Code、Cursor 和 Codex。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "open-free-llm-api",
-      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "posted_at": "2026-12-16 11:39 Asia/Shanghai",
-      "engagement": {
-        "stars": 6779
-      },
-      "original_title": "open-free-llm-api/awesome-freellm-apis",
-      "original_summary": "open-free-llm-api/awesome-freellm-apis 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
-      "translated_by": "model"
     },
     {
       "id": "disc-popostai-popost",
