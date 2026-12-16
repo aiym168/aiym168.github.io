@@ -1,9 +1,47 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T02:49+08:00",
-  "updated_at_label": "2026-12-17 02:49 Asia/Shanghai",
+  "updated_at": "2026-12-17T07:10+08:00",
+  "updated_at_label": "2026-12-17 07:10 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
+    {
+      "id": "hn-50927103",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Tracy – 在您的 Mac 上绘制和与 AI 代理交谈以进行简要说明",
+      "summary": "Show HN：Tracy – 在 Mac 上通过绘画和说话向 AI 代理提供简要说明大家好，我开发了 Tracy，这是一款 Mac 应用程序，用于向 AI 代理展示您希望在屏幕上更改的内容，而无需在文本提示中描述每个细节或依赖屏幕截图。这是我自己非常需要的东西，我想其他人也会有同样的需求。<p>录制窗口、区域或屏幕，说出您想要的内容，并在录制过程中在上面绘制。完成后，Tracy 会",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "AHorihuela",
+      "url": "https://heytracy.dev/",
+      "posted_at": "2026-12-17 06:17 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+      "original_summary": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac Hi HN, I made Tracy, a Mac app for showing an AI agent what you want changed on your screen without trying to describe every detail in a text prompt or relying on screenshots. This is something I really needed myself and figured others would have the same need.<p>Record a window, area or screen, talk through what you want, and draw over it as you go. When you&#x27;re done, Tracy puts together a brief, transcript, screenshots and the original video. Copy it and paste it into your agent&#x27;s chat.<p>Tracy runs locally. I&#x27;d love to hear your feedback on it. I&#x27;m giving it out for free to testers. The future price is $10 one-time.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50926250",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "向 HN 提问：在 AI 时代，技术面试应该是什么样的？",
+      "summary": "Hacker News 问答：在 AI 时代，技术面试应该是什么样的？我离开工作岗位几年，去帮助一家初创公司，现在我知道这家公司不会带来收入，所以我正在考虑重新投入求职大军，再次找工作。我讨厌面试，这几乎是整个过程中最糟糕的部分，所以我很害怕这一步。<p>但后来我开始思考：在像 Claude 这样的 AI 编程助手时代，",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "UncleOxidant",
+      "url": "https://news.ycombinator.com/item?id=50926250",
+      "posted_at": "2026-12-17 05:12 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "original_title": "Ask HN: What should tech interviews even be like in the age of AI?",
+      "original_summary": "Ask HN: What should tech interviews even be like in the age of AI? I kind of stepped away for a few years to help out with a startup which I now know isn&#x27;t going to lead to income so I&#x27;m contemplating jumping back into the pool and looking for work again. I hate interviewing, it&#x27;s pretty much the worst part of the whole process, so I dread that part.<p>But then I got to thinking: In the age of AI coding assistants like Claude what is the technical interview even like anymore? And what <i>should</i> it be like? I don&#x27;t think asking people to code a balanced red-black tree makes any kind of sense anymore. Definitely doesn&#x27;t seem to make sense to ask people to code at a whiteboard in language X because you&#x27;re mostly going to do that with AIs now.<p>So what&#x27;s",
+      "translated_by": "free-translate"
+    },
     {
       "id": "hn-50920818",
       "source": "Hacker News",
@@ -111,8 +149,8 @@
       "url": "https://news.ycombinator.com/item?id=50905886",
       "posted_at": "2026-12-15 23:10 Asia/Shanghai",
       "engagement": {
-        "points": 126,
-        "comments": 59
+        "points": 127,
+        "comments": 62
       },
       "original_title": "Show HN: Dedalus Machines – Putting the E back in EC2",
       "original_summary": "Show HN: Dedalus Machines – Putting the E back in EC2 When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.<p>No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can&#x27;t even write a file outside &#x2F;tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There&#x27;s gotta be an easier way...<p>So I went back to EC2. A real computer, finally. But it&#x27;s a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one",
@@ -154,6 +192,44 @@
       },
       "original_title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
       "original_summary": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard Hello HN! I’ve been building Helio for the past months and just put out a public beta (version 0.11.0, license GPL-3.0). It&#x27;s a remote desktop and game streaming app written in Rust, with GPUI for the interface.<p>I started this project right after my bachelor’s thesis, where I made a fork of Cloudflare’s BoringTun and modified the handshake to be post-quantum resistant (mixing an ML-KEM-768 key in it and handling fragmentation at the application layer). All was good, got some pretty neat results I was proud of to show to my professors. Link to the fork: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;mihaicristianfarcas&#x2F;pq-boringtun&#x2F;tree&#x2F;pq-mtu-and-static-mlkem-auth\" rel=\"nofollow\">https:&#x2F;&",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50927116",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：Arden，适用于 Mac 的开源、本地优先个人代理",
+      "summary": "Show HN：Arden，面向 Mac 的开源、本地优先个人代理大家好，HN！<p>我想要一个个人代理，但我不想花一整天的时间来设置。我也认为，仅仅为了一个代理框架就去订阅，并不值得。<p>因此，我自行构建并开源了整个技术栈：桌面应用程序、代理框架、iOS 应用程序、设备间中继、记忆系统等。&#10;您可以将其视为免费（无需订阅该应用）",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "pos1mortem",
+      "url": "https://github.com/arden-hq/arden",
+      "posted_at": "2026-12-17 06:18 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "original_summary": "Show HN: Arden, open-source, local-first personal agent for Mac hey hn,<p>i wanted a personal agent, but i didn&#x27;t want to spend a whole day setting one up. i also don&#x27;t think an agent harness alone is something i should be paying a subscription for.<p>so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc\nyou can think of it as free (no subscription for the app itself), opensource alternative to grok bot &#x2F; dots &#x2F; claude duet &#x2F; muse\napple silicon only for now, unfortunately<p>architecture is pretty simple: it&#x27;s an electron app, with bundled agent loop. i also decided to write a couple of libs to work with job queue, pubsub, git-like storage for memory\nall the data stored locally, in sq",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50926444",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：CaratRank - 寻找最便宜的钻石",
+      "summary": "Show HN：CaratRank - 找到最便宜的钻石我去选购订婚戒指，对比较钻石和找到最低价格的难度之大感到震惊。我甚至去了旧金山当地的珠宝店（有史以来最大的骗局），发现标价1万美元的钻石在某些零售商的网店上只卖500美元。这些钻石完全一样。珠宝商完全指望您不会去查钻石的价格，他们就是在趁人之危。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jaikannan1",
+      "url": "https://caratrank.com/",
+      "posted_at": "2026-12-17 05:26 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: CaratRank - Find the Cheapest Diamond",
+      "original_summary": "Show HN: CaratRank - Find the Cheapest Diamond I went engagement ring shopping and was shocked at how difficult it was to compare diamonds and find the lowest price. I even went to local SF jewelers (biggest scam ever) and found diamonds that were priced at $10k that were selling online at certain retailers for $500. These were the exact same diamond. The jewelers are literally relying on you not looking up the diamond and they are preying on unknowing tech bros.<p>Every diamond has a unique identifier called a certificate number. Retailers hide and prevent users from searching up these IDs in order to prevent price comparisons. If you ask your LLM to compare diamonds across xyz sites, it&#x27;ll have to open up a browser and manually search for the diamond using filters across each site,",
       "translated_by": "free-translate"
     },
     {
@@ -271,82 +347,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50890206",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：TabRetake – 使用 Playwright 和 FFmpeg 从 JSON 重新录制应用程序演示",
-      "summary": "Show HN：TabRetake – 使用 Playwright 和 FFmpeg 从 JSON 重新录制应用演示 TabRetake：编辑几行 JSON，或者用一句话告诉 Codex 或 Claude Code，它就会按照您的要求自动重新录制 Web 应用演示。每当我维护的 Web 应用更新时，我都必须重新录制演示材料，这通常需要一个下午的时间才能完成，因此我使用 Playwright + ffmpeg 开发了这款工具。与常见的屏幕录制工具不同，",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "gnawbit",
-      "url": "https://github.com/gnawbit/tabretake",
-      "posted_at": "2026-12-14 22:10 Asia/Shanghai",
-      "engagement": {
-        "points": 56,
-        "comments": 2
-      },
-      "original_title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-      "original_summary": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50889402",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Show HN：FilingBell – 与 EDGAR 关联的 SEC 8-K、13D 和 Form 4事件",
-      "summary": "Show HN：FilingBell – 与 EDGAR 关联的 SEC 8-K、13D 和 Form 4事件 FilingBell 通过阅读前一天的备案文件，并列出报告特定事件（如合并协议、战略审查或内部人士买入）的备案文件，在每个工作日整理 SEC 备案文件（8-K、Form 4、13D/G 和13F）。每份备案文件都按事件的确定性进行排名，每份文件都有指向 EDGAR 上备案文件的链接。<p>在我创建 FilingBell 之前，它……",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "queryque",
-      "url": "https://getfilingbell.com/feed/",
-      "posted_at": "2026-12-14 21:11 Asia/Shanghai",
-      "engagement": {
-        "points": 3,
-        "comments": 0
-      },
-      "original_title": "Show HN: FilingBell – SEC 8-K, 13D and Form 4 events linked to EDGAR",
-      "original_summary": "Show HN: FilingBell – SEC 8-K, 13D and Form 4 events linked to EDGAR FilingBell organizes SEC filings (8-K, Form 4, 13D&#x2F;G and 13F) every business day by reading the previous day&#x27;s filings and listing the ones that report specific events, like a merger agreement, strategic review, or insiders buying. Every filing is ranked by how definite the event is, and each one has the links to the filing on EDGAR.<p>Before I built FilingBell it could take me hours to go through filings and see what each one said and what mattered. Now I can just use FilingBell and see in a few minutes which ones are important enough to dig deeper into.<p>Here is an example of what FilingBell shows: on Dec 2, Zeta Global Holdings filed an 8-K reporting a signed merger agreement. It also shows the follow-up fil",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50889348",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Show HN：Waddle – 用于从源代码构建基于 Docker 的 Web 堆栈的桌面应用程序",
-      "summary": "Show HN：Waddle – 用于从源代码构建基于 Docker 的 Web 堆栈的桌面应用程序。我和我哥哥在过去的十年里一直在利用业余时间致力于此项目。我们的目标是创建一个应用程序，让人们能够快速获得一个平台（如 Magento 或 WordPress）的实例，该实例在后台运行一个可配置的 Web 堆栈，并可在彼此之间共享。<p>通过图形用户界面，您可以指定技术栈中每个组件所需的版本，例如",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "bubblebeard",
-      "url": "https://waddlehub.com/",
-      "posted_at": "2026-12-14 21:07 Asia/Shanghai",
-      "engagement": {
-        "points": 4,
-        "comments": 0
-      },
-      "original_title": "Show HN: Waddle – Desktop app to build Docker based web stacks from source",
-      "original_summary": "Show HN: Waddle – Desktop app to build Docker based web stacks from source Me and my brother have been working on this for the past decade on our spare time. The goal was to create an application that allows people to quickly get an instance of a platform, like Magento or WordPress, running with a configurable web stack behind it and share it between themselves.<p>The GUI lets you specify what version you want for each component in your stack, as well as their options &#x2F; extensions, and will warn you about incompatible configurations. Software versions are expressed using regex (or simplified patterns like 8.5.* if you prefer), which allows Waddle to notify you when, for example, a new version of PHP matching your regex is made available. As soon as the tag is made available in their g",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50905403",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Show HN：Mango – 用于端到端机器人设计的开源智能体框架",
-      "summary": "Show HN：Mango – 用于端到端机器人设计的开源智能体框架我的梦想是为所有人打造机器人（也许这就是投资者讨厌我的原因——市场太广了，对吧？）<p>但是，当每个人都想要不同的东西时，您如何为每个人打造机器人呢？<p>让他们自己造！<p>我打造了 Mango（<a href=\"https:&#x2F;&#x2F;github.com&#x2F;keivalya&#x2F;mango\" rel=\"nofollow\"> https://github.com/keivalya/mango</a>），一个",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "keivalya",
-      "url": "https://mango.keivalya.com/",
-      "posted_at": "2026-12-15 22:33 Asia/Shanghai",
-      "engagement": {
-        "points": 3,
-        "comments": 1
-      },
-      "original_title": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
-      "original_summary": "Show HN: Mango – open-source agentic harness for end-to-end robot design my dream is to make robots for everyone (ig that&#x27;s why investors hate me -- too broad market, right?)<p>but, how do you build robots for everyone when everyone wants something different?<p>let them build their own!<p>I built Mango (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;keivalya&#x2F;mango\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;keivalya&#x2F;mango</a>), an open-source agentic harness that generates full robot design pipeline (CAD, electronics, firmware, sim, etc) end-to-end.<p>As of now it gives you:\n- parametric CAD and 3D printable exports\n- electronics &#x2F; wiring layout\n- firmware\n- simulation setup (that soon will support direct import to <a href=\"https:&#x2F;&#x2F;robospace.app\" rel=\"nofoll",
-      "translated_by": "free-translate"
-    },
-    {
       "id": "hn-50905066",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -363,6 +363,44 @@
       },
       "original_title": "Show HN: ExifMate Mac app to put geolocation data in images",
       "original_summary": "Show HN: ExifMate Mac app to put geolocation data in images My favorite camera is still my Sony RX100 III. The only thing I really missed from the photos it gave was that they were not geotagged.<p>So I built a small app that allows me to drag image files on a list of locations to put the geolocation in the exif data.<p>There are other tools to do this, but they all looked over the top for my needs.<p>Most of the API is available on Mac OS anyway: Image I&#x2F;O is capable of changing exif data losslessly.<p>ExifMate changes the files in place. Where it is not able to add the geolocation losslessly it asks or refuses.<p>I developed the software using claude. I also made sure that there is an extensive list of tests. Unit tests compare the data of the files before and after changing the geo",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50884859",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：基于 Strudel 和 GPT 6.3 Astra 的开源音乐工作室",
+      "summary": "Show HN：基于 Strudel 和 GPT 6.3 Astra 构建的开源音乐工作室大家好，在过去的几天里，我花了大量时间用 GPT-6.3 Astra 创作音乐。<p>事实证明，如果您要求它用代码来写音乐，它在作曲方面表现得出奇地好。<p>有一个名为 Strudel [1]的令人惊叹的开源项目，让您可以用 JavaScript 编写音乐。我开始将两者结合起来进行实验，最终……",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jameswlepage",
+      "url": "https://128.computer",
+      "posted_at": "2026-12-14 11:43 Asia/Shanghai",
+      "engagement": {
+        "points": 3,
+        "comments": 0
+      },
+      "original_title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "original_summary": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra Hey HN, I&#x27;ve spent an unreasonable amount of time over the past few days making music with GPT-6.3 Astra.<p>Turns out it&#x27;s surprisingly good at composing music if you ask it to write it in code.<p>There&#x27;s an incredible open source project called Strudel [1] that lets you write music in JavaScript. I started experimenting with the two together and eventually decided I wanted an entire DAW built around this workflow.<p>So I built 128.<p>The fundamental idea is that everything in a song is code. The instruments, individual tracks, arrangement, effects, automation, even the plugins themselves.<p>You can give an agent a video, reference tracks and samples, have it compose an original soundtrack, then open th",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50865741",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：Kado——面向消费类应用开发者的免费、支持广告的 LLM API",
+      "summary": "Show HN：Kado——面向消费类应用开发者的免费、支持广告的 LLM API 大家好，HN！Vaishnav 又来了。<p>几个月前，在我们开发免费搜索时，曾在这里发布过 Kado。我们了解到，想要免费搜索的人也想要免费的 LLM。<p>所以我们打造了这个产品。Kado 为您提供一个免费的、与 OpenAI 兼容的 API，为您提供 DeepSeek V4.1 Flash。我们还提供免费的网页搜索，并希望尽可能地扩展服务范围。<p>我们稍后将通过广告实现货币化。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "vaishnavsm",
+      "url": "https://kado.so",
+      "posted_at": "2026-12-12 22:17 Asia/Shanghai",
+      "engagement": {
+        "points": 4,
+        "comments": 0
+      },
+      "original_title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+      "original_summary": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers Hey HN! Vaishnav here again.<p>We posted Kado here a few months ago when we were building free search. We learned that people who want free search also want free LLMs.<p>So we built just that. Kado gives you a free, OpenAI compatible API that gives you DeepSeek V4.1 Flash. We also provide free web search, and hope to add to the roster as we can.<p>We will monetize with ads later. We have this new concept of &quot;value advertising&quot;, which is how we think ads will work in the future. Say you&#x27;re building a travel assistant. Someone asks for hotels in SF under $200 a night. We&#x27;ll make a deal with (say) Marriott to give the user a discounted rate (say, 180$) and show it to the agent. If the agent thinks it&#x",
       "translated_by": "free-translate"
     },
     {
@@ -456,112 +494,148 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-naipi11-free-llm-api-navigation",
+      "id": "ghdeal-lucascinigalia-llm-service-core",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "naipi11/Free-LLM-API-导航",
-      "summary": "naipi11/Free-LLM-API-Navigation 免费 LLM API 目录。比较兼容 OpenAI 的端点、免费配额、模型 ID、速率限制和 API 访问要求。每日更新。",
+      "title": "LucasCinigalia/llm-service-core",
+      "summary": "LucasCinigalia/llm-service-core 用于 LLM 服务的生产就绪型 FastAPI 样板代码。六边形架构，具有与提供商无关的端口（Anthropic、OpenAI 和与 OpenAI 兼容的 API）、域错误转换、带有请求 ID 的结构化日志记录、类型化配置、契约测试以及可编写脚本的虚假提供商，用于免费测试。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "naipi11",
-      "url": "https://github.com/naipi11/Free-LLM-API-Navigation",
-      "posted_at": "2026-12-15 07:43 Asia/Shanghai",
+      "author": "LucasCinigalia",
+      "url": "https://github.com/LucasCinigalia/llm-service-core",
+      "posted_at": "2026-11-21 13:02 Asia/Shanghai",
       "engagement": {
-        "stars": 3
+        "stars": 0
       },
-      "original_title": "naipi11/Free-LLM-API-Navigation",
-      "original_summary": "naipi11/Free-LLM-API-Navigation Free LLM API directory. Compare OpenAI-compatible endpoints, free quotas, model IDs, rate limits, and API access requirements. Updated daily.",
+      "original_title": "LucasCinigalia/llm-service-core",
+      "original_summary": "LucasCinigalia/llm-service-core Production-ready FastAPI boilerplate for LLM services. Hexagonal architecture with a provider-agnostic port (Anthropic, OpenAI and OpenAI-compatible APIs), domain error translation, structured logging with request IDs, typed config, contract tests and a scriptable fake provider for cost-free testing.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-lifejx-free-llm-api-list",
+      "id": "ghdeal-affromero-pricetoken",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "lifejx/free-llm-api-list：自动巡检各平台免费大模型接口",
-      "summary": "用 GitHub Actions 每 4 小时检查各平台免费大模型接口是否可用，无需服务器。",
+      "title": "affromero/价格代币",
+      "summary": "affromero/pricetoken 实时 LLM 定价 API。免费的 REST API + npm 包 + 历史数据。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "lifejx",
-      "url": "https://github.com/lifejx/free-llm-api-list",
-      "posted_at": "2026-12-16 12:09 Asia/Shanghai",
+      "author": "affromero",
+      "url": "https://github.com/affromero/pricetoken",
+      "posted_at": "2026-09-18 08:33 Asia/Shanghai",
       "engagement": {
-        "stars": 2
+        "stars": 5
       },
-      "original_title": "lifejx/free-llm-api-list",
-      "original_summary": "lifejx/free-llm-api-list \\u81ea\\u52a8\\u5de1\\u68c0\\u5404\\u5927\\u5e73\\u53f0\\u514d\\u8d39\\u5927\\u6a21\\u578b\\u63a5\\u53e3\\u53ef\\u7528\\u6027\\uff0c\\u6bcf 4 \\u5c0f\\u65f6\\u66f4\\u65b0\\uff08GitHub Actions\\uff0c\\u65e0\\u9700\\u670d\\u52a1\\u5668\\uff09",
-      "translated_by": "model"
+      "original_title": "affromero/pricetoken",
+      "original_summary": "affromero/pricetoken Real-time LLM pricing API. Free REST API + npm package + historical data.",
+      "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-irishmehta-daily-job-board",
+      "id": "ghdeal-radarbg-radar-openai-gateway",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "IrishMehta/daily-job-board：每日抓取4万条美国技术岗，提供免费API",
-      "summary": "从数千家公司网页抓取职位并用轻量LLM补全信息，覆盖初级到管理岗，附免费API。",
+      "title": "Radarbg/radar-openai-网关",
+      "summary": "Radarbg/radar-openai-gateway 与 OpenAI 兼容的 AI 网关（LLM 聊天、结构化 JSON 提取、实时 SERP），由 Radar x402 API 提供支持，提供 100 次调用的免费试用密钥 — 可与官方 OpenAI SDK 配合使用",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "IrishMehta",
-      "url": "https://github.com/IrishMehta/daily-job-board",
-      "posted_at": "2026-11-12 21:36 Asia/Shanghai",
+      "author": "Radarbg",
+      "url": "https://github.com/Radarbg/radar-openai-gateway",
+      "posted_at": "2026-12-17 00:12 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "Radarbg/radar-openai-gateway",
+      "original_summary": "Radarbg/radar-openai-gateway OpenAI-compatible AI Gateway (LLM chat, structured JSON extraction, live SERP) backed by Radar x402 APIs with a free 100-call trial key — works with the official OpenAI SDKs",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-mnfst-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "mnfst/awesome-free-llm-apis",
+      "summary": "mnfst/awesome-free-llm-apis 永久免费 LLM API 列表（API 密钥）",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mnfst",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "posted_at": "2026-12-17 06:36 Asia/Shanghai",
+      "engagement": {
+        "stars": 15366
+      },
+      "original_title": "mnfst/awesome-free-llm-apis",
+      "original_summary": "mnfst/awesome-free-llm-apis List of Permanent Free LLM APIs  (API Keys)",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-dorkagent-free-llm-models",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "free-llm-models：每日自动验证可用的免费 LLM API 模型清单",
+      "summary": "该仓库由自动化程序每天更新，收录实测确实可用的免费 LLM API 模型。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "dorkagent",
+      "url": "https://github.com/dorkagent/free-llm-models",
+      "posted_at": "2026-11-16 21:12 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "IrishMehta/daily-job-board",
-      "original_summary": "IrishMehta/daily-job-board A ready-to-use job board that fetches listings from thousands of company web pages and enriches the metadata using lightweight LLMs. Scans over 40000 tech listings daily specific to USA. Also supports a free API. Jobs fetched across early career/new grad, mid-level, managerial roles",
+      "original_title": "dorkagent/free-llm-models",
+      "original_summary": "dorkagent/free-llm-models Daily-verified registry of free LLM API models that actually work. Updated by automation.",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-yash1927-llm-cost-optimizer",
+      "id": "ghdeal-piotr-malek-atlas-of-why",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Yash1927/llm-cost-optimizer",
-      "summary": "Yash1927/llm-cost-optimizer 这是一款免费工具，可显示您在 LLM API 账单上可以节省的费用：更便宜的模型、缓存、批量处理和路由，以及每个价格的来源。",
+      "title": "piotr-malek/为什么的图谱",
+      "summary": "piotr-malek/atlas-of-why 您所到之处背后的地理信息：基于免费 API、dbt 和本地 LLM 的来源故事和实时数据面板。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Yash1927",
-      "url": "https://github.com/Yash1927/llm-cost-optimizer",
-      "posted_at": "2026-12-17 02:20 Asia/Shanghai",
+      "author": "piotr-malek",
+      "url": "https://github.com/piotr-malek/atlas-of-why",
+      "posted_at": "2026-12-13 02:21 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "Yash1927/llm-cost-optimizer",
-      "original_summary": "Yash1927/llm-cost-optimizer Free tool that shows how much you could save on your LLM API bill: cheaper models, caching, batch and routing, with every price sourced.",
+      "original_title": "piotr-malek/atlas-of-why",
+      "original_summary": "piotr-malek/atlas-of-why The geography behind the places you visit: sourced stories, live data panels, built on free APIs, dbt and local LLMs.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-rubbulu-tokenledger",
+      "id": "ghdeal-forresttrepte-llmemo",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "rubbulu/TokenLedger",
-      "summary": "rubbulu/TokenLedger TokenLedger：一款免费工具，可显示您在 LLM API 账单上可以节省的金额：模型降级、提示缓存、批量定价和路由，并提供可共享的报告。",
+      "title": "福雷斯特·特雷普特/llmemo",
+      "summary": "ForrestTrepte/llmemo 在我使用 LLM 的项目中，缓存 LLM 调用以节省时间和金钱非常有用。将缓存提交到存储库可以免费重复单元测试和笔记本运行，并获得一致的结果。仅当某些内容发生更改时才会进行新的 API 调用。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "rubbulu",
-      "url": "https://github.com/rubbulu/TokenLedger",
-      "posted_at": "2026-12-14 00:02 Asia/Shanghai",
+      "author": "ForrestTrepte",
+      "url": "https://github.com/ForrestTrepte/llmemo",
+      "posted_at": "2026-11-21 06:46 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "rubbulu/TokenLedger",
-      "original_summary": "rubbulu/TokenLedger TokenLedger: Free tool that shows how much you can save on LLM API bills: model downgrades, prompt caching, batch pricing and routing, with shareable reports.",
+      "original_title": "ForrestTrepte/llmemo",
+      "original_summary": "ForrestTrepte/llmemo In my projects using LLMs, it was useful to cache LLM calls to save time and money. Committing the cache to a repository enables repeating unit tests and notebook runs with consistent results, for free. New API calls are only made if something has changed.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-s4hibsaifi-ai-freellmrouter",
+      "id": "ghdeal-enapt-swarmllm",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "s4hibsaifi-ai/FreeLLMRouter",
-      "summary": "s4hibsaifi-ai/FreeLLMRouter 原生 Android AI API 网关（OpenAI/Anthropic/Gemini）和多提供商路由器",
+      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
+      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "s4hibsaifi-ai",
-      "url": "https://github.com/s4hibsaifi-ai/FreeLLMRouter",
-      "posted_at": "2026-12-17 02:16 Asia/Shanghai",
+      "author": "enapt",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "posted_at": "2026-12-16 20:49 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 104
       },
-      "original_title": "s4hibsaifi-ai/FreeLLMRouter",
-      "original_summary": "s4hibsaifi-ai/FreeLLMRouter Native Android AI API Gateway (OpenAI / Anthropic / Gemini) & Multi-Provider Router",
-      "translated_by": "free-translate"
+      "original_title": "enapt/SwarmLLM",
+      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "translated_by": "model"
     },
     {
       "id": "ghdeal-yanstd888-awesome-free-ai",
@@ -573,30 +647,12 @@
       "deadline": null,
       "author": "yanstd888",
       "url": "https://github.com/yanstd888/awesome-free-ai",
-      "posted_at": "2026-12-17 02:20 Asia/Shanghai",
+      "posted_at": "2026-12-17 06:25 Asia/Shanghai",
       "engagement": {
-        "stars": 22
+        "stars": 25
       },
       "original_title": "yanstd888/awesome-free-ai",
       "original_summary": "yanstd888/awesome-free-ai Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-omdasmeena-tokenwise",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "omdasmeena/tokenwise",
-      "summary": "omdasmeena/tokenwise 一个免费的 LLM 成本优化平台，通过模型推荐、提示缓存、批量处理和智能路由，帮助开发人员和工程团队降低 AI API 的开支。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "omdasmeena",
-      "url": "https://github.com/omdasmeena/tokenwise",
-      "posted_at": "2026-12-15 22:58 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "omdasmeena/tokenwise",
-      "original_summary": "omdasmeena/tokenwise A free LLM cost optimization platform that helps developers and engineering teams reduce AI API expenses through model recommendations, prompt caching, batch processing, and smart routing.",
       "translated_by": "free-translate"
     },
     {
@@ -627,9 +683,9 @@
       "deadline": null,
       "author": "open-free-llm-api",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "posted_at": "2026-12-17 02:30 Asia/Shanghai",
+      "posted_at": "2026-12-17 07:00 Asia/Shanghai",
       "engagement": {
-        "stars": 6801
+        "stars": 6804
       },
       "original_title": "open-free-llm-api/awesome-freellm-apis",
       "original_summary": "open-free-llm-api/awesome-freellm-apis 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
@@ -663,9 +719,9 @@
       "deadline": null,
       "author": "KhairallahA",
       "url": "https://github.com/KhairallahA/awesome-free-ai",
-      "posted_at": "2026-12-17 02:14 Asia/Shanghai",
+      "posted_at": "2026-12-17 06:57 Asia/Shanghai",
       "engagement": {
-        "stars": 4
+        "stars": 17
       },
       "original_title": "KhairallahA/awesome-free-ai",
       "original_summary": "KhairallahA/awesome-free-ai Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
@@ -688,60 +744,6 @@
       "original_title": "dhaulagani/awesome-free-ai-apis",
       "original_summary": "dhaulagani/awesome-free-ai-apis ⚡ Live-monitored directory of verified free AI APIs, LLM inference endpoints (DeepSeek R1, Llama 3.3, Gemini), embeddings, and audio models (Updated Daily).",
       "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-mnfst-awesome-free-llm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "mnfst/awesome-free-llm-apis",
-      "summary": "mnfst/awesome-free-llm-apis 永久免费 LLM API 列表（API 密钥）",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "mnfst",
-      "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "posted_at": "2026-12-17 02:44 Asia/Shanghai",
-      "engagement": {
-        "stars": 15358
-      },
-      "original_title": "mnfst/awesome-free-llm-apis",
-      "original_summary": "mnfst/awesome-free-llm-apis List of Permanent Free LLM APIs  (API Keys)",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
-      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "mvalentsev",
-      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "posted_at": "2026-12-16 18:50 Asia/Shanghai",
-      "engagement": {
-        "stars": 344
-      },
-      "original_title": "mvalentsev/awesome-free-ai-coding",
-      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-josiah-turnquist-myrling-sprite-editor",
-      "source": "GitHub",
-      "category": "科技软件/App 限免",
-      "title": "Josiah-Turnquist/myrling-sprite-编辑器",
-      "summary": "Josiah-Turnquist/myrling-sprite-editor 一个用于编辑游戏生物的像素编辑器，包含在一个 HTML 文件中。无需编译，无依赖项，直接保存回您的 PNG 文件。提供原生 Mac 应用。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Josiah-Turnquist",
-      "url": "https://github.com/Josiah-Turnquist/myrling-sprite-editor",
-      "posted_at": "2026-12-08 14:21 Asia/Shanghai",
-      "engagement": {
-        "stars": 3
-      },
-      "original_title": "Josiah-Turnquist/myrling-sprite-editor",
-      "original_summary": "Josiah-Turnquist/myrling-sprite-editor A pixel editor for game creatures in one HTML file. No build, no dependencies, saves straight back over your PNGs. With a native Mac app.",
-      "translated_by": "free-translate"
     },
     {
       "id": "disc-popostai-popost",

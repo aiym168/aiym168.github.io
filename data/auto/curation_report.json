@@ -2,21 +2,21 @@
  "counts": {
   "archived": 172,
   "deadline_extracted": 8,
-  "drop:duplicate": 1305,
+  "drop:duplicate": 1306,
   "drop:empty_summary": 145,
-  "drop:google_news_unresolved": 2,
-  "drop:negative_signal": 426,
-  "drop:no_clear_offer": 1621,
+  "drop:negative_signal": 429,
+  "drop:no_clear_offer": 1630,
   "drop:not_ai": 1593,
   "drop:too_old_pre2025": 64,
-  "google_news_resolved": 1570,
-  "google_news_total": 1572,
-  "kept_total": 430,
-  "net:gnews_cache_hit": 1564,
+  "google_news_resolved": 1578,
+  "google_news_total": 1578,
+  "kept_total": 427,
+  "net:gnews_cache_hit": 1570,
   "net:gnews_resolved_net": 8,
-  "net:tco_expanded": 2,
-  "new_this_run": 6,
-  "raw_total": 5586
+  "net:tco_expanded": 5,
+  "net:tco_failed": 22,
+  "new_this_run": 2,
+  "raw_total": 5594
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -48,14 +48,11 @@
    "Google 刚刚向每个癌症实验室免费提供了一款可在单台计算机上运行的 AI 工具",
    "▲ AI Gateway 上的免费 Token 并非 ZDR，但它是 美国推理，由一家大型实验室提供"
   ],
-  "google_news_unresolved": [
-   "政府推出了“人人享有 AI”计划，提供由 SK 电讯、KT 和 Kakao 开发的免费 AI Agent，用于处理日常事",
-   "创始人意识到，这次免费的 60 分钟审核可以解决他们的所有 AI SEO 问题：- X"
-  ],
   "negative_signal": [
    "温馨提醒：面向数据科学家的免费 AI 网络研讨会，今天美国东部时间下午 2:00 举行",
    "@TheCoolestCool 分享：创始人意识到，这次免费的 60 分钟审核可以解决他们所有的 AI SEO 问题：创",
    "@mdancho84 分享：面向数据科学家的免费 AI 网络研讨会，今天美国东部时间下午 2:00 举行",
+   "@TheCoolestCool 分享：创始人意识到，这次免费的 60 分钟审核可以解决他们所有的 AI SEO 问题：创",
    "@aakashgupta 分享：韩国刚刚为其所有5200万公民提供了一个免费的 AI 助手，根据开发商自己的数据，其性能",
    "@mikefutia 分享：我将我们的广告拆解代理重构为一项免费的 Claude Code 技能 不，这不是一个“总结这",
    "@mdancho84 分享：面向数据科学家的免费 AI 网络研讨会 我正在使用 Python 实时构建一个真正的 AI ",
@@ -63,24 +60,25 @@
    "@aidangomez 分享：很高兴看到加拿大宣布推出一项 AI 素养计划，该计划面向所有加拿大人免费提供，并以两种官方",
    "我们刚刚在@FreebuffHQ 完成了1300万美元的 A 轮融资，旨在让 AI 免费",
    "@nvidia 分享：AI 驱动的分子设计，开放科学",
-   "@mystockedge 分享：将其作为您的 3 次免费 AI 查询之一",
-   "第10条指出：“可信 AI 将使公共服务更具个性化，效率更高"
+   "@mystockedge 分享：将其作为您的 3 次免费 AI 查询之一"
   ],
   "no_clear_offer": [
+   "DevFest 开罗本周末即将开幕",
+   "您现在可以在 @claudeai 中添加 Wix 插件，然后使用您的 Claude 账号注册或登录 Wix",
+   "@tkookficrecs 分享：你可以关注一些作者，不用反复检查他们的同人作品，因为我知道他们没有使用 AI：@Lov",
+   "@megaeth 分享：在 AI 领域，零保留政策还不够",
+   "我们使用完全异步的强化学习（RL）设置，将采样器和学习器分离，从 GLM-5.3-Flash 基模型训练了 Hydra",
+   "Guardian 1 Decider 现已在 Decisions API、Batch API 和 OpenRouter ",
    "由@OpenAI 与@ycombinator 联合举办的 GPT-6.3 Astra 挑战赛还剩2天",
    "Go 核心团队刚刚发布了一项出色的 AI 政策",
    "韩国推出免费的“AI for All”服务，以与全球竞争对手 ChatGPT 和 Claude 竞争 韩国推出免费的“全",
    "@Alra3ees 分享：用于漏洞赏金的免费 AI",
    "$GOOGL 刚刚为其超过 10 亿的 Gemini 用户推出了免费的 AI 代理",
-   "@WIONews 分享：韩国的 AI 实力角逐 免费 AI 助手用户数达数百万 @ArjunSTyagi 有更多报道 韩",
-   "免费 AI 工具包：链接见评论 AIinAction Performixbiz FreeAITools",
-   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
-   "@alex_verem 分享：在您自己的笔记本电脑上运行一个免费的 AI 研究团队，无需将任何文件发送到云端",
-   "@ayeshakhanna1 分享：韩国刚刚在“人人享有 AI”计划下为公民推出了免费、不限次数的 AI 代理……这些代",
-   "@Sabrina_Ramonov 分享：3所免费的 AI 学校，可学习 Claude、Grok 和 ChatGPT",
-   "不到24小时，SkyDive 的免费开源替代品就已经面世了"
+   "@WIONews 分享：韩国的 AI 实力角逐 免费 AI 助手用户数达数百万 @ArjunSTyagi 有更多报道 韩"
   ],
   "not_ai": [
+   "@RaymanGame，如果你们有空，我们也有空",
+   "《复仇者联盟：末日》的片尾彩蛋仅在 Infinity Vision 放映中独家呈现",
    "致面包师：请随意在面包里加锯末",
    "@realcolegordon 分享：在撰写了超过1亿销售额的广告之后……我将我的整个广告撰写流程浓缩成了一次免费培训+",
    "@nvidia 分享：美国工业的复苏始于我们从未丧失的技能",
@@ -90,9 +88,7 @@
    "多年前，@swyx 写了一本书，讲述如何在科技领域发展职业生涯，重点不是编程部分",
    "@NVIDIAAI 分享：开源为人们提供了更多选择",
    "我取消了每年359美元的 WHOOP 订阅，现在免费使用 NOOP 非常好，因为它让你能够访问其所有指标",
-   "@Variety 分享：有报道称，以色列国防部在加沙冲突中使用了 Xbox 所有者微软的技术，因此视频游戏开发者 Jak",
-   "@aisolopreneur 分享：把外太空当成免费的空调，真是个大胆的妙招，哈哈",
-   "365 天无限使用 Seedance 2.5 草稿模式"
+   "@Variety 分享：有报道称，以色列国防部在加沙冲突中使用了 Xbox 所有者微软的技术，因此视频游戏开发者 Jak"
   ],
   "too_old_pre2025": [
    "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
@@ -109,28 +105,27 @@
    "生成艺术遇见 3D - 使用我们新的 Blender 插件 #stablediffusion 生成纹理、视频等，对吧"
   ]
  },
- "generated_at": "2026-12-17T02:58:17+08:00",
+ "generated_at": "2026-12-17T07:21:06+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-17T02:58:09+08:00",
+  "checked_at": "2026-12-17T07:21:05+08:00",
   "counts": {
-   "gone": 2,
-   "ok": 238,
-   "recheck": 7,
-   "unsure": 3
+   "gone": 7,
+   "ok": 249,
+   "recheck": 1
   },
-  "hidden": 2
+  "hidden": 7
  },
- "seconds": 6.8,
+ "seconds": 11.6,
  "side": {
   "github_hot": {
    "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 5,
-   "drop:not_ai": 5,
-   "drop:not_ai_strict": 6,
-   "kept": 24,
+   "drop:negative_signal": 4,
+   "drop:not_ai": 8,
+   "drop:not_ai_strict": 7,
+   "kept": 21,
    "raw": 40
   }
  }
