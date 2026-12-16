@@ -1,30 +1,30 @@
 {
  "last_step": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "changes": [
    {
-    "op": "pause",
-    "name": "Synced",
-    "key": "syncedreview-com-feed",
-    "why": "一周都没有新东西"
+    "op": "retest",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "React 博客",
+    "key": "react-dev-rss-xml",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "Lobsters",
+    "key": "Lobsters",
+    "why": ""
    },
    {
     "op": "pause",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "The Gradient",
-    "key": "thegradient-pub-rss",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "slower",
     "name": "Chromium Blog",
     "key": "blog-chromium-org-feeds-posts-default",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    },
    {
     "op": "slower",
@@ -33,20 +33,26 @@
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-16.json",
+  "snapshot": "data/evolve/snapshots/2026-12-17.json",
   "baseline": {
-   "kept": 2326,
-   "runs": 12,
-   "dead": 25,
-   "checked": 957,
+   "kept": 2172,
+   "runs": 11,
+   "dead": 30,
+   "checked": 977,
    "build_ok": 8,
    "build_bad": 0,
-   "kept_per_run": 193.83,
-   "dead_rate": 0.0261,
+   "kept_per_run": 197.45,
+   "dead_rate": 0.0307,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-16",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "model"
-  },
-  {
-   "date": "2026-11-17",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-16"
+ "last_evolve_date": "2026-12-17"
 }

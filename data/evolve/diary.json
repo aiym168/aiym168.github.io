@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-16T00:48+08:00",
+ "updated_at": "2026-12-17T02:58+08:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 299 条新内容，最靠谱。",
+    "我调整了：IEEE Spectrum 总是重复，我放慢了去看它的频率。",
+    "我淘汰了：Chromium Blog 最近不太行，先歇几天，之后我再去试。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "retest",
+     "name": "Nature",
+     "key": "nature-com-nature-rss",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "React 博客",
+     "key": "react-dev-rss-xml",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Lobsters",
+     "key": "Lobsters",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "Chromium Blog",
+     "key": "blog-chromium-org-feeds-posts-default",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "IEEE Spectrum",
+     "key": "spectrum-ieee-org-feeds-feed-rss",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "reject",
+     "name": "science.nasa.gov",
+     "why": "试用不合格"
+    }
+   ],
+   "at": "2026-12-17T02:58+08:00"
+  },
   {
    "date": "2026-12-16",
    "lines": [
@@ -603,49 +650,6 @@
     }
    ],
    "at": "2026-12-04T15:22+08:00"
-  },
-  {
-   "date": "2026-12-03",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 425 条新内容，最靠谱。",
-    "我淘汰了：ComfyUI-Manager 发布最近不太行，先歇几天，之后我再去试。",
-    "伯克利 BAIR、Synced 重新能用了，我把它请了回来。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "restore",
-     "name": "伯克利 BAIR",
-     "key": "bair-berkeley-edu-blog-feed-xml",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Nature",
-     "key": "nature-com-nature-rss",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "新闻聚合 · AIGC 教程",
-     "key": "gn-aigc-tut",
-     "why": ""
-    },
-    {
-     "op": "pause",
-     "name": "ComfyUI-Manager 发布",
-     "key": "comfyui-manager",
-     "why": "一周都没有新东西"
-    }
-   ],
-   "at": "2026-12-03T16:25+08:00",
-   "model_tried": true
   }
  ]
 }

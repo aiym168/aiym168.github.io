@@ -11,16 +11,6 @@
    "added": "2026-11-26",
    "trials": [
     {
-     "date": "2026-12-10",
-     "ok": true,
-     "rows": 30,
-     "recent": 3,
-     "blocked": 0,
-     "on_topic": 15,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
      "date": "2026-12-11",
      "ok": true,
      "rows": 30,
@@ -79,6 +69,16 @@
      "on_topic": 16,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-12-17",
+     "ok": true,
+     "rows": 30,
+     "recent": 2,
+     "blocked": 0,
+     "on_topic": 15,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
@@ -86,7 +86,7 @@
     "ok": 7,
     "blocked": 0,
     "on_topic": 0.52,
-    "recent": 2.1,
+    "recent": 2.0,
     "block_rate": 0.0
    }
   },
@@ -101,16 +101,6 @@
    "added": "2026-11-26",
    "trials": [
     {
-     "date": "2026-12-10",
-     "ok": true,
-     "rows": 20,
-     "recent": 3,
-     "blocked": 1,
-     "on_topic": 17,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
      "date": "2026-12-11",
      "ok": true,
      "rows": 20,
@@ -162,6 +152,16 @@
     },
     {
      "date": "2026-12-16",
+     "ok": true,
+     "rows": 20,
+     "recent": 3,
+     "blocked": 1,
+     "on_topic": 17,
+     "offtopic": 0,
+     "zh": false
+    },
+    {
+     "date": "2026-12-17",
      "ok": true,
      "rows": 20,
      "recent": 3,
@@ -178,76 +178,6 @@
     "on_topic": 0.85,
     "recent": 3.0,
     "block_rate": 0.05
-   }
-  },
-  {
-   "key": "cand-science-nasa-gov",
-   "name": "science.nasa.gov",
-   "home": "https://science.nasa.gov/",
-   "feed": "https://science.nasa.gov/feed/",
-   "channel": "space",
-   "lang": "en",
-   "origin": "mined",
-   "added": "2026-12-12",
-   "trials": [
-    {
-     "date": "2026-12-12",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 1,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-13",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-14",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-15",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 1,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-16",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    }
-   ],
-   "score": {
-    "trials": 5,
-    "ok": 5,
-    "blocked": 0,
-    "on_topic": 0.04,
-    "recent": 10.0,
-    "block_rate": 0.0
    }
   },
   {
@@ -299,12 +229,22 @@
      "on_topic": 8,
      "offtopic": 0,
      "zh": true
+    },
+    {
+     "date": "2026-12-17",
+     "ok": true,
+     "rows": 20,
+     "recent": 20,
+     "blocked": 1,
+     "on_topic": 7,
+     "offtopic": 0,
+     "zh": true
     }
    ],
    "score": {
-    "trials": 4,
-    "ok": 4,
-    "blocked": 6,
+    "trials": 5,
+    "ok": 5,
+    "blocked": 7,
     "on_topic": 0.36,
     "recent": 20.0,
     "block_rate": 0.07
@@ -332,7 +272,8 @@
   "cand-ntcompatible-com",
   "cand-science-nasa-gov",
   "pytorch-blog",
-  "cand-landian-news"
+  "cand-landian-news",
+  "cand-science-nasa-gov"
  ],
  "rejected_domains": [
   "arstechnica.com"
