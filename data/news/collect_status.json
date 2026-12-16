@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T07:11:39+08:00",
+ "run_at": "2026-12-17T07:24:20+08:00",
  "sources": {
   "techcrunch-ai": {
    "ok": true,
@@ -23,17 +23,17 @@
    "blocked": 1
   },
   "deepmind": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
-   "new": 1,
+   "ok": false,
+   "error": "empty feed",
+   "rows": 0,
+   "new": 0,
    "blocked": 0
   },
   "google-ai": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 2,
+   "new": 1,
    "blocked": 0
   },
   "huggingface": {
@@ -177,17 +177,17 @@
    "blocked": 2
   },
   "androidpolice-com-feed": {
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response",
-   "rows": 0,
-   "new": 0,
+   "ok": true,
+   "error": "",
+   "rows": 10,
+   "new": 1,
    "blocked": 0
   },
   "xda-developers-com-feed": {
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response",
-   "rows": 0,
-   "new": 0,
+   "ok": true,
+   "error": "",
+   "rows": 10,
+   "new": 1,
    "blocked": 0
   },
   "ifanr": {
@@ -272,7 +272,7 @@
    "error": "",
    "rows": 30,
    "new": 1,
-   "blocked": 3
+   "blocked": 2
   },
   "semiconductor-today-com-rss-news-xml": {
    "ok": true,
@@ -296,10 +296,10 @@
    "blocked": 0
   },
   "tmtpost-com-rss-xml": {
-   "ok": true,
-   "error": "",
-   "rows": 19,
-   "new": 8,
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "rows": 0,
+   "new": 0,
    "blocked": 0
   },
   "cnbeta-com-tw-backend-php": {
@@ -317,18 +317,18 @@
    "blocked": 0
   },
   "199it-com-feed": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>",
-   "rows": 0,
-   "new": 0,
-   "blocked": 0
+   "ok": true,
+   "error": "",
+   "rows": 30,
+   "new": 7,
+   "blocked": 3
   },
   "36kr-com-feed-newsflash": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 3,
-   "blocked": 11
+   "new": 8,
+   "blocked": 9
   },
   "woshipm-com-feed": {
    "ok": true,
@@ -341,21 +341,21 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
+   "new": 1,
    "blocked": 6
   },
   "verge": {
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 0,
+   "new": 1,
    "blocked": 1
   },
   "techcrunch-com-feed": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
+   "new": 1,
    "blocked": 2
   },
   "wired-com-feed-category-business-latest": {
@@ -369,35 +369,35 @@
    "ok": true,
    "error": "",
    "rows": 25,
-   "new": 0,
+   "new": 1,
    "blocked": 3
   },
   "cnet-com-rss-news": {
    "ok": true,
    "error": "",
    "rows": 25,
-   "new": 0,
+   "new": 1,
    "blocked": 2
   },
   "fastcompany-com-technology-rss": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
+   "new": 1,
    "blocked": 2
   },
   "theregister-com-headlines-atom": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
+   "new": 1,
    "blocked": 2
   },
   "mashable-com-feeds-rss-tech": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
+   "new": 1,
    "blocked": 1
   },
   "oschina": {
@@ -411,21 +411,21 @@
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "linuxcompatible-org-news-rss": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "lwn-net-headlines-rss": {
    "ok": true,
    "error": "",
    "rows": 15,
-   "new": 0,
+   "new": 1,
    "blocked": 1
   },
   "phoronix-com-rss-php": {
@@ -478,9 +478,9 @@
    "blocked": 2
   },
   "howtogeek-com-feed": {
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response",
-   "rows": 0,
+   "ok": true,
+   "error": "",
+   "rows": 10,
    "new": 0,
    "blocked": 0
   },
@@ -636,7 +636,7 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 2
+   "blocked": 3
   },
   "newscientist-com-feed-home": {
    "ok": true,
@@ -915,7 +915,7 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 3,
+   "new": 1,
    "blocked": 2
   },
   "gn-aiduanju": {
@@ -930,20 +930,20 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 2
+   "blocked": 3
   },
   "gn-aimanhua": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
+   "new": 1,
    "blocked": 6
   },
   "gn-aivideo": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
+   "new": 2,
    "blocked": 0
   },
   "gn-kling": {
@@ -956,8 +956,8 @@
   "gn-sora": {
    "ok": true,
    "error": "",
-   "rows": 24,
-   "new": 2,
+   "rows": 25,
+   "new": 1,
    "blocked": 2
   },
   "gn-aivideo-en": {
@@ -1007,7 +1007,7 @@
    "error": "",
    "rows": 30,
    "new": 12,
-   "blocked": 2
+   "blocked": 1
   },
   "gn-huawei-phone": {
    "ok": true,
@@ -1057,16 +1057,17 @@
   "president": 1,
   "Taiwan": 1,
   "审查": 2,
-  "监管": 4,
+  "监管": 3,
   "主权": 1,
   "抗议": 1,
   "朝鲜": 1,
   "政治": 1,
-  "政府": 3,
+  "政府": 4,
   "议会": 2,
+  "选举": 1,
+  "香港": 2,
   "主席": 1,
   "国防": 1,
-  "香港": 1,
   "Russia": 2,
   "military": 2,
   "weapons": 3,
@@ -1108,12 +1109,11 @@
   "央视": 2,
   "割韭菜": 1,
   "不雅": 4,
-  "擦边": 1,
   "部长": 1
  },
- "new": 152,
+ "new": 166,
  "sources_total": 148,
- "sources_ok": 141,
+ "sources_ok": 143,
  "translated": 124,
  "counts": {
   "mobile": 150,
