@@ -1,19 +1,20 @@
 {
  "counts": {
-  "archived": 173,
+  "archived": 175,
   "deadline_extracted": 8,
-  "drop:duplicate": 1302,
+  "drop:duplicate": 1304,
   "drop:empty_summary": 147,
-  "drop:negative_signal": 430,
-  "drop:no_clear_offer": 1635,
-  "drop:not_ai": 1598,
+  "drop:negative_signal": 428,
+  "drop:no_clear_offer": 1640,
+  "drop:not_ai": 1596,
   "drop:too_old_pre2025": 64,
-  "google_news_resolved": 1593,
-  "google_news_total": 1593,
-  "kept_total": 430,
+  "google_news_resolved": 1597,
+  "google_news_total": 1597,
+  "kept_total": 432,
   "net:gnews_cache_hit": 1593,
-  "net:tco_failed": 1,
-  "raw_total": 5606
+  "net:gnews_resolved_net": 4,
+  "net:tco_expanded": 4,
+  "raw_total": 5611
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -29,7 +30,7 @@
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
    "Voxima——离线近距离语音聊天，配备 AI 代理（iOS）",
    "awesome-free-ai：所有免费 AI 一网打尽",
-   "popost：使用 AI 代理重制爆款视频和图片帖子"
+   "awesome-freellm-apis：汇总 40 多家提供方的 134+ 免费 LLM API 密钥"
   ],
   "empty_summary": [
    "Ampere just made deploying AI agents stupidly simple: $500 i",
@@ -60,6 +61,9 @@
    "我们刚刚在@FreebuffHQ 完成了1300万美元的 A 轮融资，旨在让 AI 免费"
   ],
   "no_clear_offer": [
+   "@josesilesdata 分享：您无需花5万美元读硕士学位就能学习 AI",
+   "Slack、Teams、Discord、Telegram 等平台上的开源 AI 队友 - 169+ 款免费动画 Reac",
+   "@eliebakouch 分享：这是审判的一部分，在审判中，前 OpenAI、Anthropic、Meta 和 GDM ",
    "Midjourney 要求您为每张图片付费",
    "@clcoding 分享：探索这本实用指南，了解如何创建可靠的 AI 系统，包括：自主 AI 代理工具调用系统多代理架构",
    "@S1r1u5_ 分享：如果你是一名安全领域的初级从业者，并且因为 AI 而担心自己的未来，大可不必",
@@ -68,12 +72,10 @@
    "GOOGLE : Apps are coming to Antigravity soon, and users will",
    "All three updates are free of charge and are rolling out",
    "@tkookficrecs 分享：你可以关注一些作者，不用反复检查他们的同人文，因为我知道他们没有使用 AI：@Love",
-   "@megaeth 分享：在 AI 领域，零保留政策还不够",
-   "“Angie，你最近不怎么谈论 Java 了”——另一位 Java Champion 最近对@techgirl1908这",
-   "由@OpenAI 与@ycombinator 联合举办的 GPT-6.3 Astra 挑战赛还剩2天",
-   "Go 核心团队刚刚发布了一项出色的 AI 政策"
+   "@megaeth 分享：在 AI 领域，零保留政策还不够"
   ],
   "not_ai": [
+   "@higgsfield 分享：我们花费了超过 20 万点积分来测试 Muse Video 2 的动画功能",
    "@RaymanGame，如果你们有空，我们也有空",
    "@benjedwards 分享：这是我第一次尝试制作一款自由漫游的 NES 3D 平台游戏，游戏场景是一张更大的地图，上",
    "《复仇者联盟：末日之战》的片尾彩蛋仅在 Infinity Vision 放映中独家呈现",
@@ -84,8 +86,7 @@
    "@nvidia 分享：格蕾丝·霍珀为现代编程奠定了基础",
    "@aGim_asf 我的回复",
    "@Fiscal_ai 分享：甲骨文刚刚公布本季度自由现金流为-240亿美元",
-   "多年前，@swyx 写了一本书，讲述如何在科技领域发展职业生涯，重点不是编程部分",
-   "@NVIDIAAI 分享：开源为人们提供了更多选择"
+   "多年前，@swyx 写了一本书，讲述如何在科技领域发展职业生涯，重点不是编程部分"
   ],
   "too_old_pre2025": [
    "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
@@ -102,17 +103,17 @@
    "生成艺术遇见 3D - 使用我们新的 Blender 插件 #stablediffusion 生成纹理、视频等，对吧"
   ]
  },
- "generated_at": "2026-12-17T15:09:13+08:00",
+ "generated_at": "2026-12-17T18:19:06+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-17T15:09:13+08:00",
+  "checked_at": "2026-12-17T18:19:06+08:00",
   "counts": {
    "gone": 2,
-   "ok": 251,
-   "recheck": 2
+   "ok": 248,
+   "recheck": 6
   },
   "hidden": 2
  },
- "seconds": 2.5,
+ "seconds": 5.4,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -120,11 +121,11 @@
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 4,
+   "drop:negative_signal": 3,
    "drop:not_ai": 8,
-   "drop:not_ai_strict": 10,
-   "kept": 18,
-   "raw": 40
+   "drop:not_ai_strict": 8,
+   "kept": 20,
+   "raw": 39
   }
  }
 }
