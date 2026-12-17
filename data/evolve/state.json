@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "changes": [
    {
-    "op": "retest",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
-    "why": ""
-   },
-   {
-    "op": "retest",
+    "op": "restore",
     "name": "React 博客",
     "key": "react-dev-rss-xml",
     "why": ""
    },
    {
     "op": "retest",
-    "name": "Lobsters",
-    "key": "Lobsters",
+    "name": "DEV 社区",
+    "key": "DEV.to",
     "why": ""
    },
    {
     "op": "pause",
-    "name": "Chromium Blog",
-    "key": "blog-chromium-org-feeds-posts-default",
+    "name": "IEEE Spectrum",
+    "key": "spectrum-ieee-org-feeds-feed-rss",
+    "why": "一周都没有新东西"
+   },
+   {
+    "op": "pause",
+    "name": "Kubernetes 博客",
+    "key": "kubernetes-io-feed-xml",
     "why": "一周都没有新东西"
    },
    {
     "op": "slower",
-    "name": "IEEE Spectrum",
-    "key": "spectrum-ieee-org-feeds-feed-rss",
+    "name": "InfoQ",
+    "key": "infoq-com-feed",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-17.json",
+  "snapshot": "data/evolve/snapshots/2026-12-18.json",
   "baseline": {
-   "kept": 2172,
-   "runs": 11,
-   "dead": 30,
-   "checked": 977,
-   "build_ok": 8,
+   "kept": 2720,
+   "runs": 16,
+   "dead": 23,
+   "checked": 995,
+   "build_ok": 13,
    "build_bad": 0,
-   "kept_per_run": 197.45,
-   "dead_rate": 0.0307,
+   "kept_per_run": 170.0,
+   "dead_rate": 0.0231,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-18",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-17",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-18",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "model"
   }
  ],
- "last_evolve_date": "2026-12-17"
+ "last_evolve_date": "2026-12-18"
 }

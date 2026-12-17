@@ -55,15 +55,16 @@
   "kubernetes-io-feed-xml": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-17",
-   "why": "总是重复，没有新东西"
+   "since": "2026-12-18",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "react-dev-rss-xml": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-12-17",
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-18",
    "why": "",
-   "state": "retest"
+   "state": "active"
   },
   "gn-aigc-tut": {
    "weight": 0.75,
@@ -146,15 +147,22 @@
   "spectrum-ieee-org-feeds-feed-rss": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-17",
+   "since": "2026-12-18",
+   "why": "一周都没有新东西",
+   "state": "paused"
+  },
+  "infoq-com-feed": {
+   "weight": 0.75,
+   "every": 2,
+   "since": "2026-12-18",
    "why": "总是重复，没有新东西"
   }
  },
  "deals": {
   "DEV.to": {
-   "state": "paused",
-   "since": "2026-12-15",
-   "why": "复测还是没有内容"
+   "state": "retest",
+   "since": "2026-12-18",
+   "why": ""
   },
   "Lobsters": {
    "state": "retest",
@@ -162,6 +170,6 @@
    "why": ""
   }
  },
- "updated_at": "2026-12-17T02:58+08:00",
+ "updated_at": "2026-12-18T00:52+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }
