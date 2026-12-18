@@ -1,25 +1,25 @@
 {
- "run_at": "2026-12-19T05:17:51+08:00",
+ "run_at": "2026-12-19T07:31:18+08:00",
  "sources": {
   "techcrunch-ai": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 1,
-   "blocked": 10
+   "new": 0,
+   "blocked": 9
   },
   "verge-ai": {
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 2,
+   "new": 1,
    "blocked": 4
   },
   "openai": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
+   "new": 0,
    "blocked": 1
   },
   "deepmind": {
@@ -44,11 +44,11 @@
    "blocked": 1
   },
   "decoder": {
-   "ok": true,
-   "error": "",
-   "rows": 10,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "rows": 0,
    "new": 0,
-   "blocked": 3
+   "blocked": 0
   },
   "mittr-ai": {
    "ok": true,
@@ -68,7 +68,7 @@
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 0,
+   "new": 1,
    "blocked": 1
   },
   "marktechpost-com-feed": {
@@ -132,7 +132,7 @@
    "error": "",
    "rows": 30,
    "new": 1,
-   "blocked": 0
+   "blocked": 1
   },
   "lilianweng-github-io-index-xml": {
    "ok": true,
@@ -167,14 +167,14 @@
    "error": "",
    "rows": 20,
    "new": 0,
-   "blocked": 4
+   "blocked": 3
   },
   "androidauthority-com-feed": {
    "ok": true,
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 0
+   "blocked": 1
   },
   "9to5mac-com-feed": {
    "ok": true,
@@ -258,7 +258,7 @@
    "error": "",
    "rows": 10,
    "new": 0,
-   "blocked": 2
+   "blocked": 1
   },
   "eetimes-com-feed": {
    "ok": true,
@@ -293,20 +293,20 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 3
+   "blocked": 2
   },
   "semiconductor-today-com-rss-news-xml": {
    "ok": true,
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 3
+   "blocked": 4
   },
   "ithome": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
+   "new": 4,
    "blocked": 6
   },
   "sspai": {
@@ -315,6 +315,13 @@
    "rows": 10,
    "new": 6,
    "blocked": 1
+  },
+  "geekpark": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "rows": 0,
+   "new": 0,
+   "blocked": 0
   },
   "tmtpost-com-rss-xml": {
    "ok": true,
@@ -327,8 +334,8 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
-   "blocked": 10
+   "new": 2,
+   "blocked": 12
   },
   "leiphone-com-feed": {
    "ok": true,
@@ -338,11 +345,11 @@
    "blocked": 7
   },
   "199it-com-feed": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
-   "new": 8,
-   "blocked": 4
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "rows": 0,
+   "new": 0,
+   "blocked": 0
   },
   "36kr-com-feed-newsflash": {
    "ok": true,
@@ -363,21 +370,21 @@
    "error": "",
    "rows": 20,
    "new": 0,
-   "blocked": 2
+   "blocked": 1
   },
   "verge": {
    "ok": true,
    "error": "",
    "rows": 10,
    "new": 0,
-   "blocked": 0
+   "blocked": 1
   },
   "techcrunch-com-feed": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 1,
-   "blocked": 7
+   "new": 0,
+   "blocked": 6
   },
   "wired-com-feed-category-business-latest": {
    "ok": true,
@@ -409,7 +416,7 @@
   },
   "theregister-com-headlines-atom": {
    "ok": false,
-   "error": "empty feed",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "rows": 0,
    "new": 0,
    "blocked": 0
@@ -481,7 +488,7 @@
    "ok": true,
    "error": "",
    "rows": 21,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "ghacks-net-feed": {
@@ -492,9 +499,9 @@
    "blocked": 6
   },
   "neowin-net-news-rss": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "rows": 0,
+   "ok": true,
+   "error": "",
+   "rows": 30,
    "new": 0,
    "blocked": 0
   },
@@ -516,7 +523,7 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 2,
+   "new": 0,
    "blocked": 1
   },
   "gamespot-com-feeds-news": {
@@ -552,7 +559,7 @@
    "error": "",
    "rows": 20,
    "new": 0,
-   "blocked": 2
+   "blocked": 3
   },
   "gcores-com-rss": {
    "ok": true,
@@ -599,7 +606,7 @@
   "thedrive-com-feed": {
    "ok": true,
    "error": "",
-   "rows": 19,
+   "rows": 18,
    "new": 0,
    "blocked": 1
   },
@@ -657,7 +664,7 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 0
+   "blocked": 2
   },
   "newscientist-com-feed-home": {
    "ok": true,
@@ -711,9 +718,9 @@
   "hn": {
    "ok": true,
    "error": "",
-   "rows": 21,
+   "rows": 22,
    "new": 0,
-   "blocked": 0
+   "blocked": 1
   },
   "v2ex-com-api-topics-hot-json": {
    "ok": true,
@@ -828,17 +835,17 @@
    "blocked": 0
   },
   "hnrss-org-show": {
-   "ok": true,
-   "error": "",
-   "rows": 20,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "rows": 0,
    "new": 0,
    "blocked": 0
   },
   "hnrss-org-launches": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
-   "new": 1,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "rows": 0,
+   "new": 0,
    "blocked": 0
   },
   "rsshub-rssforever-com-github-trending-daily-any": {
@@ -872,7 +879,7 @@
   "civitai-workflows": {
    "ok": true,
    "error": "",
-   "rows": 11,
+   "rows": 12,
    "new": 0,
    "blocked": 0
   },
@@ -929,8 +936,8 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
-   "blocked": 5
+   "new": 1,
+   "blocked": 6
   },
   "gn-aivideo": {
    "ok": true,
@@ -951,7 +958,7 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 2
+   "blocked": 1
   },
   "gn-aivideo-en": {
    "ok": true,
@@ -961,9 +968,9 @@
    "blocked": 2
   },
   "gn-comfyui": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "rows": 0,
    "new": 0,
    "blocked": 0
   },
@@ -978,7 +985,7 @@
    "ok": true,
    "error": "",
    "rows": 1,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "gn-aipaint-tut": {
@@ -993,7 +1000,7 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 13
+   "blocked": 11
   },
   "gn-harmony": {
    "ok": true,
@@ -1013,71 +1020,68 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 13,
+   "new": 15,
    "blocked": 0
   }
  },
  "skipped": [
-  "geekpark",
   "nature-com-nature-rss",
   "civitai-models"
  ],
  "dropped": {
   "betting": 4,
   "suicide": 2,
-  "China": 33,
+  "China": 32,
   "senator": 2,
   "Senate": 4,
-  "police": 2,
+  "Federal": 7,
   "Congress": 7,
   "president": 2,
-  "Federal": 6,
   "election": 1,
-  "Parliament": 1,
-  "wars": 1,
   "Drug": 1,
   "Fraud": 1,
-  "government": 5,
+  "government": 6,
   "Sex": 2,
   "人大": 2,
   "drug": 6,
-  "federal": 3,
+  "federal": 2,
   "pandemic": 1,
   "Dead": 2,
   "killed": 5,
   "dead": 2,
   "武器": 1,
-  "(非科技)": 30,
+  "(非科技)": 29,
   "china": 1,
   "gambling": 1,
   "fraud": 1,
+  "dies": 1,
   "Trump": 5,
   "Chinese": 5,
   "Wars": 8,
   "Taiwan": 1,
-  "政府": 8,
+  "间谍": 1,
+  "政府": 7,
   "监管": 8,
   "疫苗": 1,
   "国会": 1,
+  "国家安全": 2,
+  "枪击": 1,
+  "管制": 1,
   "俄罗斯": 2,
   "禁令": 3,
-  "央视": 2,
   "政治": 2,
   "币圈": 1,
   "审查": 2,
-  "疫情": 1,
-  "香港": 2,
-  "选举": 2,
   "主权": 1,
   "国务院": 1,
-  "习": 21,
+  "习": 18,
   "military": 2,
-  "arrest": 1,
-  "War": 2,
+  "War": 3,
   "Republican": 1,
-  "prison": 1,
+  "prison": 2,
   "Israel": 1,
   "gamble": 1,
+  "police": 1,
   "weapons": 1,
   "裸": 1,
   "卖淫": 1,
@@ -1096,30 +1100,32 @@
   "tariff": 1,
   "political": 1,
   "Pentagon": 1,
-  "Hong Kong": 1,
+  "Hong Kong": 2,
   "shooting": 1,
   "religious": 1,
+  "vaccine": 1,
   "Drugs": 1,
   "Vaccine": 1,
   "Cannabis": 1,
   "church": 1,
   "war": 1,
   "离婚": 1,
+  "央视": 1,
   "澳门": 1,
   "不雅": 4,
-  "doge": 1,
+  "台湾": 1,
   "NSFW": 1,
-  "冲突": 2,
+  "香港": 1,
   "议会": 1,
-  "出口管制": 1,
   "主席": 1,
   "抗议": 1,
+  "选举": 1,
   "斩首": 1,
-  "国家安全": 1
+  "冲突": 2
  },
- "new": 104,
+ "new": 100,
  "sources_total": 148,
- "sources_ok": 142,
+ "sources_ok": 138,
  "translated": 121,
  "counts": {
   "ai": 220,
@@ -1128,16 +1134,16 @@
   "software": 150,
   "mobile": 150,
   "game": 150,
-  "space": 63,
+  "space": 62,
   "science": 101,
   "dev": 150,
-  "auto": 96,
+  "auto": 95,
   "chip": 150,
   "launch": 12,
   "gossip": 40,
   "aivideo": 150,
   "aidrama": 150,
   "aigc": 90,
-  "comfyui": 117
+  "comfyui": 116
  }
 }
