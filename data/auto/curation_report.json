@@ -1,18 +1,21 @@
 {
  "counts": {
-  "archived": 176,
+  "archived": 177,
   "deadline_extracted": 8,
-  "drop:duplicate": 1335,
-  "drop:empty_summary": 150,
-  "drop:negative_signal": 438,
-  "drop:no_clear_offer": 1676,
-  "drop:not_ai": 1636,
+  "drop:duplicate": 1331,
+  "drop:empty_summary": 149,
+  "drop:negative_signal": 440,
+  "drop:no_clear_offer": 1683,
+  "drop:not_ai": 1635,
   "drop:too_old_pre2025": 64,
-  "google_news_resolved": 1622,
-  "google_news_total": 1622,
-  "kept_total": 442,
+  "google_news_resolved": 1629,
+  "google_news_total": 1629,
+  "kept_total": 446,
   "net:gnews_cache_hit": 1622,
-  "raw_total": 5741
+  "net:gnews_resolved_net": 7,
+  "net:tco_failed": 22,
+  "new_this_run": 5,
+  "raw_total": 5748
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -26,9 +29,9 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
+   "cosmox-multi-llm：免费的 OpenAI 兼容 LLM API 网关",
    "freelane：无密钥免费 AI 网关和免费 LLM 路由器",
-   "popost：使用 AI 代理重制爆款视频和图片帖子",
-   "awesome-free-fable：运行一款免费的本地编码 AI"
+   "popost：使用 AI 代理重制爆款视频和图片帖子"
   ],
   "empty_summary": [
    "Ampere just made deploying AI agents stupidly simple: $500 i",
@@ -59,6 +62,10 @@
    "@aakashgupta 分享：韩国刚刚为其所有5200万公民提供了一个免费的 AI 助手，根据开发商自己的数据，其性能"
   ],
   "no_clear_offer": [
+   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
+   "@ClaudeDevs 分享：使用这些积分的最快方式是使用 Claude 托管代理",
+   "@jonathan_wilke 我有一个 Claude 20美元的订阅",
+   "@itsolelehmann 分享：想想看，在一年之内，我们很可能就能在本地运行 Fable 5.2或 Astra 6.",
    "@TheoTabah 分享：AI 应该让您有更多时间深入研究真正重要的事情，而不是让您做10倍于此的无关紧要的事情……",
    "@symphco 分享：预约您的免费 AI 就绪度评估 预约免费的 AI 准备情况评估",
    "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
@@ -66,13 +73,10 @@
    "@MWCOG 分享：您的团队已经在应用 AI",
    "ANTHROPIC：Claude 在其桌面应用程序中添加了“快速写作”功能，让用户能够向电脑上的几乎所有应用程序口述内容",
    "3年来，整个行业都以 GPU 为衡量标准",
-   "OpenAI 正在 ChatGPT 中打造一个新的初创企业中心",
-   "@AnthropicAI 分享：不仅如此，符合条件的学术和非营利研究人员还可以申请12万美元的资助和10万美元的 Cla",
-   "Guardian 1 Decider 现已在 Decisions API、Batch API 和 OpenRouter ",
-   "@perplexity_ai 分享：“已连接设备”可将您的笔记本电脑、工作站以及远程 Linux 或 GPU 服务器连接",
-   "@AnthropicAI 分享：不仅如此，符合条件的学术和非营利研究人员还可以申请12万美元的资助和10万美元的 Cla"
+   "OpenAI 正在 ChatGPT 中打造一个新的初创企业中心"
   ],
   "not_ai": [
+   "@EpicGames 分享：由于我们这边出了点问题，无法按承诺向玩家提供 Depresso 套装",
    "@ellipsus_writes 分享：正值新主题上线之际，作为节日惊喜，我们将免费主题总数增加到 50 个",
    "免费的 Vibe Coded 项目为 PC 上的电影和视频带来 GPU 增强和10倍帧生成——MPC-HC",
    "Meta 的 Muse Video 2 已在 Higgsfield 上线，现享 64% 折扣",
@@ -83,8 +87,7 @@
    "隆重推出 openpilot 1.0在首次发布十年后，openpilot 已不再是测试版",
    "致面包师：请随意在面包里加锯末",
    "@realcolegordon 分享：在撰写了超过1亿销售额的广告之后……我将我的整个广告撰写流程浓缩成了一次免费培训+",
-   "@nvidia 分享：美国工业的复苏始于我们从未丧失的技能",
-   "@nvidia 分享：格蕾丝·霍珀为现代编程奠定了基础"
+   "@nvidia 分享：美国工业的复苏始于我们从未丧失的技能"
   ],
   "too_old_pre2025": [
    "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
@@ -101,17 +104,17 @@
    "生成艺术遇见 3D - 使用我们新的 Blender 插件 #stablediffusion 生成纹理、视频等，对吧"
   ]
  },
- "generated_at": "2026-12-18T16:04:35+08:00",
+ "generated_at": "2026-12-18T19:48:35+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-18T16:04:34+08:00",
+  "checked_at": "2026-12-18T19:48:35+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 257,
-   "recheck": 2
+   "gone": 2,
+   "ok": 255,
+   "recheck": 6
   },
-  "hidden": 4
+  "hidden": 2
  },
- "seconds": 1.9,
+ "seconds": 7.6,
  "side": {
   "github_hot": {
    "kept": 30,
@@ -119,9 +122,9 @@
   },
   "hot_topics": {
    "drop:negative_signal": 2,
-   "drop:not_ai": 14,
+   "drop:not_ai": 16,
    "drop:not_ai_strict": 7,
-   "kept": 17,
+   "kept": 15,
    "raw": 40
   }
  }
