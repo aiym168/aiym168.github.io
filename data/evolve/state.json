@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "changes": [
    {
-    "op": "restore",
-    "name": "React 博客",
-    "key": "react-dev-rss-xml",
+    "op": "retest",
+    "name": "Synced",
+    "key": "syncedreview-com-feed",
     "why": ""
    },
    {
     "op": "retest",
-    "name": "DEV 社区",
-    "key": "DEV.to",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
     "why": ""
    },
    {
-    "op": "pause",
-    "name": "IEEE Spectrum",
-    "key": "spectrum-ieee-org-feeds-feed-rss",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "Kubernetes 博客",
-    "key": "kubernetes-io-feed-xml",
-    "why": "一周都没有新东西"
+    "op": "retest",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
+    "why": ""
    },
    {
     "op": "slower",
-    "name": "InfoQ",
-    "key": "infoq-com-feed",
+    "name": "微软开发者博客",
+    "key": "devblogs-microsoft-com-feed",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "React 博客",
+    "key": "react-dev-rss-xml",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-18.json",
+  "snapshot": "data/evolve/snapshots/2026-12-19.json",
   "baseline": {
-   "kept": 2720,
-   "runs": 16,
-   "dead": 23,
-   "checked": 995,
-   "build_ok": 13,
+   "kept": 4162,
+   "runs": 25,
+   "dead": 21,
+   "checked": 1021,
+   "build_ok": 22,
    "build_bad": 0,
-   "kept_per_run": 170.0,
-   "dead_rate": 0.0231,
+   "kept_per_run": 166.48,
+   "dead_rate": 0.0206,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-19",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-18",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-19",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-18"
+ "last_evolve_date": "2026-12-19"
 }

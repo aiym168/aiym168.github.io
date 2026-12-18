@@ -1,18 +1,21 @@
 {
  "counts": {
-  "archived": 177,
+  "archived": 179,
   "deadline_extracted": 8,
-  "drop:duplicate": 1331,
-  "drop:empty_summary": 149,
-  "drop:negative_signal": 441,
-  "drop:no_clear_offer": 1681,
-  "drop:not_ai": 1640,
+  "drop:duplicate": 1363,
+  "drop:empty_summary": 150,
+  "drop:negative_signal": 450,
+  "drop:no_clear_offer": 1699,
+  "drop:not_ai": 1684,
   "drop:too_old_pre2025": 64,
-  "google_news_resolved": 1629,
-  "google_news_total": 1629,
-  "kept_total": 442,
+  "google_news_resolved": 1635,
+  "google_news_total": 1635,
+  "kept_total": 444,
   "net:gnews_cache_hit": 1629,
-  "raw_total": 5748
+  "net:gnews_resolved_net": 6,
+  "net:tco_expanded": 6,
+  "new_this_run": 2,
+  "raw_total": 5854
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -27,8 +30,8 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
    "Voxima——离线近距离语音聊天，配备 AI 代理（iOS）",
-   "freelane：无密钥免费 AI 网关和免费 LLM 路由器",
-   "popost：使用 AI 代理重制爆款视频和图片帖子"
+   "Clackinator：适用于 Mac 的机械键盘声音",
+   "awesome-free-ai：精心策划的各种免费 AI 服务平台"
   ],
   "empty_summary": [
    "Ampere just made deploying AI agents stupidly simple: $500 i",
@@ -59,6 +62,9 @@
    "@aakashgupta 分享：韩国刚刚为其所有5200万公民提供了一个免费的 AI 助手，根据开发商自己的数据，其性能"
   ],
   "no_clear_offer": [
+   "Web 开发人员必知的网站 - 带有内置 MCP 服务器的 Kubernetes 控制面板 - 108 个免费 AI U",
+   "@chrisategeka 分享：AI 和自由意志再次成为新闻热点",
+   "@symphco 分享：预约您的免费 AI 就绪度评估 预约免费的 AI 准备情况评估",
    "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
    "@ClaudeDevs 分享：使用这些积分的最快方式是使用 Claude 托管代理",
    "@jonathan_wilke 我有一个 Claude 20美元的订阅",
@@ -67,12 +73,10 @@
    "@symphco 分享：预约您的免费 AI 就绪度评估 预约免费的 AI 准备情况评估",
    "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
    "@PicoIyer 分享：如果 AI 让我们所有人都有更多空闲时间，我们会不会只是把这些宝贵的时间花在担心 AI 的力量",
-   "@MWCOG 分享：您的团队已经在应用 AI",
-   "ANTHROPIC：Claude 在其桌面应用程序中添加了“快速写作”功能，让用户能够向电脑上的几乎所有应用程序口述内容",
-   "3年来，整个行业都以 GPU 为衡量标准",
-   "OpenAI 正在 ChatGPT 中打造一个新的初创企业中心"
+   "@MWCOG 分享：您的团队已经在应用 AI"
   ],
   "not_ai": [
+   "Agentforce 刚刚凭借 Koa Decisions（预览版）在 Artificial Analysis",
    "@EpicGames 分享：由于我们这边出了点问题，无法按承诺向玩家提供 Depresso 套装",
    "@ellipsus_writes 分享：正值新主题上线之际，作为节日惊喜，我们将免费主题总数增加到 50 个",
    "免费的 Vibe Coded 项目为 PC 上的电影和视频带来 GPU 增强和10倍帧生成——MPC-HC",
@@ -83,8 +87,7 @@
    "《复仇者联盟：末日之战》的片尾彩蛋仅在 Infinity Vision 放映中独家呈现",
    "隆重推出 openpilot 1.0在首次发布十年后，openpilot 已不再是测试版",
    "致面包师：请随意在面包里加锯末",
-   "@realcolegordon 分享：在撰写了超过1亿销售额的广告之后……我将我的整个广告撰写流程浓缩成了一次免费培训+",
-   "@nvidia 分享：美国工业的复苏始于我们从未丧失的技能"
+   "@realcolegordon 分享：在撰写了超过1亿销售额的广告之后……我将我的整个广告撰写流程浓缩成了一次免费培训+"
   ],
   "too_old_pre2025": [
    "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
@@ -101,17 +104,17 @@
    "生成艺术遇见 3D - 使用我们新的 Blender 插件 #stablediffusion 生成纹理、视频等，对吧"
   ]
  },
- "generated_at": "2026-12-18T22:56:04+08:00",
+ "generated_at": "2026-12-19T01:04:44+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-18T22:56:04+08:00",
+  "checked_at": "2026-12-19T01:04:35+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 257,
-   "recheck": 2
+   "gone": 2,
+   "ok": 254,
+   "recheck": 6
   },
-  "hidden": 4
+  "hidden": 2
  },
- "seconds": 1.9,
+ "seconds": 6.5,
  "side": {
   "github_hot": {
    "kept": 30,
@@ -119,10 +122,10 @@
   },
   "hot_topics": {
    "drop:negative_signal": 3,
-   "drop:not_ai": 12,
-   "drop:not_ai_strict": 9,
+   "drop:not_ai": 9,
+   "drop:not_ai_strict": 8,
    "kept": 16,
-   "raw": 40
+   "raw": 36
   }
  }
 }
