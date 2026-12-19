@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-19T01:04+08:00",
+ "updated_at": "2026-12-20T02:54+08:00",
  "days": [
+  {
+   "date": "2026-12-20",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 476 条新内容，最靠谱。",
+    "我淘汰了：Nature 最近不太行，先歇几天，之后我再去试。",
+    "Synced、Lilian Weng 等 3 个来源重新能用了，我把它请了回来。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": ""
+    },
+    {
+     "op": "restore",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": ""
+    },
+    {
+     "op": "restore",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Chromium Blog",
+     "key": "blog-chromium-org-feeds-posts-default",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "Nature",
+     "key": "nature-com-nature-rss",
+     "why": "复测还是打不开"
+    }
+   ],
+   "at": "2026-12-20T02:54+08:00"
+  },
   {
    "date": "2026-12-19",
    "lines": [
@@ -609,63 +651,6 @@
     }
    ],
    "at": "2026-12-07T05:40+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-06",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 303 条新内容，最靠谱。",
-    "Lilian Weng、The Gradient 等 4 个来源重新能用了，我把它请了回来。",
-    "我在试用新来源 science.nasa.gov，合格了才会上架。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "restore",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "The Gradient",
-     "key": "thegradient-pub-rss",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "Chromium Blog",
-     "key": "blog-chromium-org-feeds-posts-default",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "Martin Fowler",
-     "key": "martinfowler-com-feed-atom",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "ComfyUI-Manager 发布",
-     "key": "comfyui-manager",
-     "why": ""
-    },
-    {
-     "op": "probation",
-     "name": "science.nasa.gov"
-    },
-    {
-     "op": "reject",
-     "name": "landian.news",
-     "why": "试用不合格"
-    },
-    {
-     "op": "reject",
-     "name": "ntcompatible.com",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-12-06T01:29+08:00",
    "model_tried": true
   }
  ]

@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "changes": [
    {
-    "op": "retest",
+    "op": "restore",
     "name": "Synced",
     "key": "syncedreview-com-feed",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "Lilian Weng",
     "key": "lilianweng-github-io-index-xml",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "The Gradient",
     "key": "thegradient-pub-rss",
     "why": ""
    },
    {
-    "op": "slower",
-    "name": "微软开发者博客",
-    "key": "devblogs-microsoft-com-feed",
-    "why": "总是重复，没有新东西"
+    "op": "retest",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
+    "why": ""
    },
    {
-    "op": "slower",
-    "name": "React 博客",
-    "key": "react-dev-rss-xml",
-    "why": "总是重复，没有新东西"
+    "op": "pause",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": "复测还是打不开"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-19.json",
+  "snapshot": "data/evolve/snapshots/2026-12-20.json",
   "baseline": {
-   "kept": 4162,
-   "runs": 25,
-   "dead": 21,
-   "checked": 1021,
-   "build_ok": 22,
+   "kept": 5350,
+   "runs": 33,
+   "dead": 27,
+   "checked": 1047,
+   "build_ok": 29,
    "build_bad": 0,
-   "kept_per_run": 166.48,
-   "dead_rate": 0.0206,
+   "kept_per_run": 162.12,
+   "dead_rate": 0.0258,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-20",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-19",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "model"
-  },
-  {
-   "date": "2026-11-20",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-19"
+ "last_evolve_date": "2026-12-20"
 }

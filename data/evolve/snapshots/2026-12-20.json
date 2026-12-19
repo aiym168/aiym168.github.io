@@ -1,14 +1,14 @@
 {
  "news": {
   "nature-com-nature-rss": {
-   "state": "paused",
-   "since": "2026-12-07",
-   "why": "复测还是打不开"
+   "state": "retest",
+   "since": "2026-12-17",
+   "why": ""
   },
   "civitai-models": {
-   "state": "paused",
-   "since": "2026-12-09",
-   "why": "最近总是打不开",
+   "state": "active",
+   "since": "2026-12-13",
+   "why": "",
    "weight": 0.75,
    "every": 1
   },
@@ -27,42 +27,43 @@
   "syncedreview-com-feed": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-09",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-19",
+   "why": "",
+   "state": "retest"
   },
   "lilianweng-github-io-index-xml": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-09",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-19",
+   "why": "",
+   "state": "retest"
   },
   "thegradient-pub-rss": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-09",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-19",
+   "why": "",
+   "state": "retest"
   },
   "blog-chromium-org-feeds-posts-default": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-08",
-   "why": "总是重复，没有新东西",
-   "state": "active"
+   "since": "2026-12-17",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "kubernetes-io-feed-xml": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-11-17",
-   "why": "总是重复，没有新东西"
+   "since": "2026-12-18",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "react-dev-rss-xml": {
-   "weight": 0.75,
-   "every": 1,
-   "since": "2026-11-29",
-   "why": "",
+   "weight": 0.5,
+   "every": 2,
+   "since": "2026-12-19",
+   "why": "总是重复，没有新东西",
    "state": "active"
   },
   "gn-aigc-tut": {
@@ -112,11 +113,11 @@
    "why": "总是重复，没有新东西"
   },
   "netflixtechblog-com-feed": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-12-07",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-11",
+   "why": "",
+   "state": "active"
   },
   "planetary-org-rss-articles": {
    "weight": 0.75,
@@ -126,23 +127,55 @@
   },
   "go-dev-blog-feed-atom": {
    "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-15",
+   "why": "",
+   "state": "active"
+  },
+  "blog-python-org-feeds-posts-default": {
+   "weight": 0.75,
    "every": 2,
-   "since": "2026-12-08",
+   "since": "2026-12-11",
+   "why": "总是重复，没有新东西"
+  },
+  "comfyui-releases": {
+   "weight": 0.75,
+   "every": 2,
+   "since": "2026-12-11",
+   "why": "总是重复，没有新东西"
+  },
+  "spectrum-ieee-org-feeds-feed-rss": {
+   "weight": 0.5,
+   "every": 2,
+   "since": "2026-12-18",
+   "why": "一周都没有新东西",
+   "state": "paused"
+  },
+  "infoq-com-feed": {
+   "weight": 0.75,
+   "every": 2,
+   "since": "2026-12-18",
+   "why": "总是重复，没有新东西"
+  },
+  "devblogs-microsoft-com-feed": {
+   "weight": 0.75,
+   "every": 2,
+   "since": "2026-12-19",
    "why": "总是重复，没有新东西"
   }
  },
  "deals": {
   "DEV.to": {
-   "state": "paused",
-   "since": "2026-12-09",
-   "why": "复测还是没有内容"
+   "state": "retest",
+   "since": "2026-12-18",
+   "why": ""
   },
   "Lobsters": {
-   "state": "paused",
-   "since": "2026-12-07",
-   "why": "复测还是没有内容"
+   "state": "retest",
+   "since": "2026-12-17",
+   "why": ""
   }
  },
- "updated_at": "2026-12-09T00:35+08:00",
+ "updated_at": "2026-12-19T01:04+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }
