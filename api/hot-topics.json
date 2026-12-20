@@ -3,7 +3,7 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "id": "hnhot-50966598",
@@ -20,25 +20,11 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-50967788",
-      "title": "Manifold 开源 Chicane，助力防御 AI 驱动的攻击",
+      "id": "hnhot-50972876",
+      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 个 token/秒",
       "summary": "",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-50966500",
-      "title": "LLM 之地的 Linux [视频]",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "source": "Hacker News"
-    },
-    {
-      "id": "v2hot-1265863",
-      "title": "你们的 Claude 日常够用嘛",
-      "summary": "自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复 ``` Accounts: 1 xxx@xxx.com ACTIVE · Max 5x ├ 5h: ───────────────────────────┃── 0% ├ 7d: ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100% resets Dec 22 21:00 in 3d 9h └ Fable: ───────────────────────────┃── 0% resets Dec 22 21:00 in",
-      "url": "https://www.v2ex.com/t/1265863",
-      "source": "V2EX"
     },
     {
       "id": "v2hot-1265904",
@@ -48,31 +34,17 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1265971",
-      "title": "在无人关注的角落，Grok 套餐开始有免费的第三方模型额度了",
+      "id": "v2hot-1265931",
+      "title": "各位明早 GPT 重置了，你蹬完了吗？",
       "summary": "",
-      "url": "https://www.v2ex.com/t/1265971",
+      "url": "https://www.v2ex.com/t/1265931",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1265960",
-      "title": "最新 deepseek 1214 免费薅",
-      "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。这积分到底值多少？小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 DeepSeek V4.1 Flash。按社区实测的扣费口径：DeepSeek V4.1 Flash 倍率 x0.25，约 0.125 分 /",
-      "url": "https://www.v2ex.com/t/1265960",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1265991",
-      "title": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
-      "summary": "我经常在 Mac 和远程机器上同时开着同一个项目。一个 Pi 在改代码，一个在跑测试，另一个已经回了我一句“查完了”，展开一看，它派出去的子任务还在跑。这时候我最想知道两件事。**刚才改的那份代码在哪台机器上？现在有谁在等我回答？** ![8 台模拟机器和 32 个 Agent 的侧栏演示]( 上图是用模拟数据搭的例子，8 台机器、32",
-      "url": "https://www.v2ex.com/t/1265991",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1265959",
-      "title": "做了一个叫「墨河」的 AI 图文创作工具，想让做小红书图文这件事简单一点",
-      "summary": "大家好，最近一直在折腾一个自己的产品，叫墨河（InkRiver），今天想拿出来给大家看看。地址：起初有一个很简单的想法。现在 AI 写文章已经挺厉害了，AI 生成图片也越来越好了，但真要用它们做出一篇自己愿意发出去的小红书图文，还是挺折腾的。有时候脑子里明明有一个不错的想法，等到真正开始做的时候，却要考虑一堆事情。标题怎么起？内容怎么组织？哪些内容放在封面上？一篇笔记拆成几张图比较合适？每张图分别讲什么？怎么让这几张图看起来像是同一个人做的？好不容易生成了几张图，发现其中一张不太满意，又得回去改提示词。",
-      "url": "https://www.v2ex.com/t/1265959",
+      "id": "v2hot-1265933",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "summary": "最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude code，通过 magpie 转接到三家模型的 API，商业 API 应该是基本不降智的，三个模型都没有拉取 repo，而是仅阅读了 README **以下是三个 AI 的回复** # 一号模型：> **人类输入",
+      "url": "https://www.v2ex.com/t/1265933",
       "source": "V2EX"
     },
     {
@@ -83,6 +55,69 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1266022",
+      "title": "Claude 封号已经丧心病狂了",
+      "summary": "我开通 Claude Pro 才半天就被封了，封号邮件里只说是「unusual activity」。晚上提交的申诉，第二天就解封了。我用的是 Mac，Surge 做分流，Little Snitch 看流量，Claude 相关的请求全走美国家宽。被封后，我用 Codex 把 Little Snitch 的所有流量日志都过了一遍，没发现 IP、DNS 或 WebRTC 泄露的迹象。所以我猜，Claude 的风控还会综合考虑你的使用习惯和付款行为。只要觉得有点异常，就先把号封了，等你申诉后再去查 IP、操作日志之类的，决定要不要解封。我感觉现在完全没有必要订阅 A/了。!",
+      "url": "https://www.v2ex.com/t/1266022",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266032",
+      "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
+      "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。仓库地址：协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。### 背景 手上持有的 Gemini Ultra 20x 订阅附带了 30TB 的 Google Drive 空间，平日里基本上用不完。而 MacBook 的硬盘比金子还贵，而且现在即便是单独买 NVME SSD 价格也机器夸张。以前遇到需要网盘挂载的这类需求一般是用 rclone，但是这玩意对",
+      "url": "https://www.v2ex.com/t/1266032",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266027",
+      "title": "折腾了几个月，自己做了个在线 AI 生图工具：优米生图。",
+      "summary": "独立开发做的一个 AI 生图工具，支持网页、Windows 客户端，也带 OpenAI 兼容的生图 API。因为自己平时用生图工具挺反感强制包月和积分清零的，所以做成纯按次透明扣费，几分钱起，失败自动退费；也可以直接在网页里填自己的 API Key，只拿它当个带无限画布的壳子用。模型接了 GPT Image 2/2.5/2.6 和 Nano Banana 2/3，单次最多传 8~10 张参考图。最近刚上了 AI 设计助手，可以把需求丢给它先出方案再画。网址",
+      "url": "https://www.v2ex.com/t/1266027",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266015",
+      "title": "Gemini 圣诞节新年有没有给老用户年付订阅优惠？",
+      "summary": "25 年买过 99 刀一年的，要过期了",
+      "url": "https://www.v2ex.com/t/1266015",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1265991",
+      "title": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
+      "summary": "我经常在 Mac 和远程机器上同时开着同一个项目。一个 Pi 在改代码，一个在跑测试，另一个已经回了我一句“查完了”，展开一看，它派出去的子任务还在跑。这时候我最想知道两件事。**刚才改的那份代码在哪台机器上？现在有谁在等我回答？** ![8 台模拟机器和 32 个 Agent 的侧栏演示]( 上图是用模拟数据搭的例子，8 台机器、32",
+      "url": "https://www.v2ex.com/t/1265991",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266030",
+      "title": "转载：LLM 架构中的技术脉络，中美模型的相互借鉴",
+      "summary": "原文，Sebastian Raschka 也是 《Build a Large Language Model (From Scratch)》 的作者。很长，不求甚解的粗览也是有收益的，",
+      "url": "https://www.v2ex.com/t/1266030",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266009",
+      "title": "AI Slop 了一个 Apple TV 风格的 IOS 上控制安卓 TV 的遥控器 App",
+      "summary": "因为没有证书，所以只能自签玩了，做完的许愿，最后发现效果还是挺好的，甚至连文本输入这些都能做。给几张 UI 截图 ￼ ￼ 没有证书，所以没有上架商店，具体用法仓库丢给 AI 读一读应该能搞明白。",
+      "url": "https://www.v2ex.com/t/1266009",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266039",
+      "title": "Gemini Helium 上线吉吉 api www.jiji.cc",
+      "summary": "Gemini Helium 正式上线吉吉 www.jiji.cc，后台 gemini 稳定组和 gemini 组都可用！这次 Helium 最值得关注的，不是单纯追求速度，而是在降低 Token 消耗的同时，把模型的实际能力又往上推了一档。先看几个硬数据：一、相比上一代 Hydrogen，提升有多大？Artificial Analysis Intelligence Index：55 分，上一代 Hydrogen 为 50 分，提升 10%。输出 Token 消耗减少超过 40%，同等智能水平下，完成任务更省。编程任务最高提速 2 倍，官方",
+      "url": "https://www.v2ex.com/t/1266039",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266029",
+      "title": "AI 总是拒绝执行?我用这个工具解决了问题",
+      "summary": "我需要给我的网站发外链,但是发现很多情况下 ai 都会拒绝我.还有很多时候我喊 ai 删除兜底代码,ai 说代码可能会有危险,不给我删. 比如我之前做的浏览器远程控制插件,因为 codex 认为这个像病毒一样,加了很多限制,我喊他删掉它又不给删. 所以也就有了我的网站 它通过修改开源模型权重来处理 ai 拒答的情况",
+      "url": "https://www.v2ex.com/t/1266029",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1265994",
       "title": "分享一个多模型 API 聚合平台 CometAPI，附优缺点（含 AFF，介意勿点）",
       "summary": "最近项目里同时要用好几家的模型，GPT、Claude、Gemini 加上 DeepSeek、Qwen 这些开源的，每家单独注册、充值、管 Key，账单也分散，挺折腾。后来试了 CometAPI，简单说下情况。一、它是什么 和 OpenRouter 类似的 API 聚合平台，一个 Key 调 500+ 模型，文本、图像、语音、视频都有。切换模型只需要改 model 参数。二、接入方式 兼容 OpenAI 格式，原来用 OpenAI SDK 的代码改两处就行：api_key 换成 CometAPI 的 Key base_url 换成",
@@ -90,52 +125,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1265989",
-      "title": "封了 N 个 claude 账号总结的经验给大家",
-      "summary": "不太调用太猛，触发内部风控，查你账号一个一个准 可能有人会质疑我，我之前回过很多贴还被举报了，什么我是做中转的做住宅 ip 的。我如果真指着这个平台带来的用户那我早死翘翘了。我真的有苦说不出啊，本来是想帮助大家的，我觉得这个平台的程序员都是高质量的，身边很多人跟他们说这个平台都不知道。不说太多了 又该说我是营销了，还是经验太少了。高台贵手别举报我。我最高时候 claude 20 个账户，chatGpt30 个。其它平台账户就不说了。总结经验就是别集中时间调用太猛。其它一切手段都是辅助",
-      "url": "https://www.v2ex.com/t/1265989",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1265983",
-      "title": "阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 Ai 模型最低至 4 折 CDN3900U/P",
-      "summary": "阿里云 7 折 腾讯云 7 折 华为云 7 折 阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P 谷歌云 GCP65 折 亚马逊云 AWS 新号 65 折/老号无需迁移 85 折 腾讯云国际 55 折 阿里云国际 65 折 华为云国际 65 折 AWS 全球节点 CDN 加速 1 折 Ai 模型低至 4 折 火山国际 7 折 TG 详聊：@Tiangua7",
-      "url": "https://www.v2ex.com/t/1265983",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1265972",
-      "title": "开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单",
-      "summary": "用 AI 做了十几个项目后，我发现自己越来越擅长一件事——切后台。前端在 EdgeOne，API 走多吉云 CDN，后端部署在几台不同的服务器上，还有 Docker、MySQL、Redis 和各种第三方服务。项目越来越多，写代码越来越快，运维却越来越麻烦。市面上的监控面板大多以服务器为中心，而我更希望拥有一个**以项目为中心、能够直接让 AI 参与运维的面板**。于是我做了 Pilothouse，顺便花了不少时间打磨 UI，先上图。**[在线体验，无需登录]( · [GitHu",
-      "url": "https://www.v2ex.com/t/1265972",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1265966",
-      "title": "[推广]ChatGPT plus 会员官方正版订阅代充值 欢迎友友来这里为自己账号订阅",
-      "summary": "定价(每月): Plus 150 Pro $100 700 Pro $200 1220 可联系绿色软件:bG9ja2VyLTA=",
-      "url": "https://www.v2ex.com/t/1265966",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1265953",
-      "title": "你们的 Claude API 成本最近涨了吗？",
-      "summary": "**元启 AI** | 2026-12-19 这两天有个用户问我：他们 Claude 账单从 $300 跳到 $450，业务量根本没增加，问是怎么回事。我看了下日志数据，发现问题不在 Claude，而在 **超时重试**。## 什么意思 当 API 超时时，应用会自动重试。重试次数增加 额外的 token 消耗。这个用户的情况大概是：超时率约 15% 每次超时重试几次 结果账单多了 $150 **关键是：账单上看不出哪些是\"业务\"哪些是\"重试\"。** 看起来就像\"这个月业务增长了\"。",
-      "url": "https://www.v2ex.com/t/1265953",
-      "source": "V2EX"
-    },
-    {
       "id": "xhot-xrss-558043599",
       "title": "面向 REALTORS®的免费 AI 工具 - 萨克拉门托房地产经纪人协会 房地产科技 房地产技术 智能",
       "summary": "面向 REALTORS®的免费 AI 工具 - 萨克拉门托房地产经纪人协会 房地产科技 房地产技术 智能建筑 租赁科技 房地产创新",
       "url": "https://x.com/PropTech_Awards/status/2122376927495307543/photo/1",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-301343767",
-      "title": "GitHub 上 30 款免费应用，可替代您正在付费的各种 AI 订阅服务：聊天和研究 1. Jan ChatGPT Plus 2.",
-      "summary": "GitHub 上 30 款免费应用程序，可替代您正在付费的每一项 AI 订阅：聊天和研究 1. Jan ChatGPT Plus 2. Open WebUI ChatGPT Team 3. PocketPal AI 手机上的 ChatGPT 4. AnythingLLM Claude Projects 5. Vane Perplexity Pro GitHub 上的 30 款免费应用程序，可替代您正在付费的每项 AI 订阅：聊天和研究 1. Jan ChatGPT Plus 2. Open WebUI ChatGPT Team 3. PocketPal AI 手机上的 ChatGPT 4. AnythingLLM",
-      "url": "https://x.com/alex_verem/status/2133833653432307877",
       "source": "X"
     }
   ]
