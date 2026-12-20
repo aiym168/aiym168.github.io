@@ -46,18 +46,18 @@
    "state": "active"
   },
   "blog-chromium-org-feeds-posts-default": {
-   "weight": 0.5,
-   "every": 2,
-   "since": "2026-12-20",
+   "weight": 0.75,
+   "every": 1,
+   "since": "2026-12-21",
    "why": "",
-   "state": "retest"
+   "state": "active"
   },
   "kubernetes-io-feed-xml": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-18",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-21",
+   "why": "",
+   "state": "retest"
   },
   "react-dev-rss-xml": {
    "weight": 0.5,
@@ -147,9 +147,9 @@
   "spectrum-ieee-org-feeds-feed-rss": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-18",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-21",
+   "why": "",
+   "state": "retest"
   },
   "infoq-com-feed": {
    "weight": 0.75,
@@ -162,13 +162,18 @@
    "every": 2,
    "since": "2026-12-19",
    "why": "总是重复，没有新东西"
+  },
+  "geekpark": {
+   "state": "paused",
+   "since": "2026-12-21",
+   "why": "最近总是打不开"
   }
  },
  "deals": {
   "DEV.to": {
-   "state": "retest",
-   "since": "2026-12-18",
-   "why": ""
+   "state": "paused",
+   "since": "2026-12-21",
+   "why": "复测还是没有内容"
   },
   "Lobsters": {
    "state": "retest",
@@ -176,6 +181,6 @@
    "why": ""
   }
  },
- "updated_at": "2026-12-20T02:54+08:00",
+ "updated_at": "2026-12-21T02:53+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }
