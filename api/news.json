@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-20T20:52:35+08:00",
+ "updated_at": "2026-12-20T22:16:14+08:00",
  "counts": {
   "ai": 220,
   "aivideo": 150,
-  "comfyui": 130,
-  "aidrama": 139,
+  "comfyui": 134,
+  "aidrama": 140,
   "aigc": 96,
-  "gossip": 39,
+  "gossip": 40,
   "huawei": 150,
   "mobile": 150,
   "chip": 150,
@@ -14,37 +14,37 @@
   "software": 150,
   "dev": 150,
   "game": 150,
-  "auto": 109,
-  "space": 67,
-  "science": 107,
-  "launch": 15,
-  "tech": 1348
+  "auto": 113,
+  "space": 68,
+  "science": 110,
+  "launch": 17,
+  "tech": 1358
  },
  "hot": [
   "OpenAI",
   "AMD",
-  "RAM",
   "ComfyUI",
-  "RTX",
-  "GTA 6",
+  "RAM",
   "微软",
-  "英伟达",
+  "RTX",
   "Mint 27",
-  "存储",
+  "GTA 6",
+  "英伟达",
   "Linux",
   "SpaceX",
   "大模型",
   "即梦",
   "魔兽世界",
+  "存储",
   "MIT",
-  "GitHub",
   "PlayStation",
   "S27",
   "NASA",
+  "生化奇兵",
+  "GitHub",
   "Flex 27",
   "AirPods",
-  "BioShock",
-  "吸血鬼幸存者"
+  "BioShock"
  ],
  "channels": [
   {
@@ -151,6 +151,487 @@
   }
  ],
  "items": [
+  {
+   "id": "8b5da70f1e7e",
+   "channel": "ai",
+   "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+   "summary": "主会场六场演讲从趋势、记忆、研发、工业数据、组织、资本六维切入，直指“能执行”到“能交付”的断点。",
+   "source": "InfoQ 中文",
+   "tags": [
+    "AI Agent"
+   ],
+   "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+   "page": "https://aiym168.github.io/news/a/8b5da70f1e7e.html",
+   "published_at": "2026-12-20T23:33:42+08:00"
+  },
+  {
+   "id": "fc105bbed308",
+   "channel": "software",
+   "title": "Leonxlnx/电影",
+   "summary": "由您的编码代理执导，根据代码制作电影级发布影片和动态设计。带声音观看 · 60 秒 · 1080p60 · 字幕 · 致谢 Cinetic v3 是一种面向编码代理的动态设计技能。为您的代理提供发布会、功能演示、产品更新或说明视频的简要说明。",
+   "source": "GitHub Trending",
+   "tags": [],
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "page": "https://aiym168.github.io/news/a/fc105bbed308.html",
+   "published_at": "2026-12-20T22:16:14+08:00"
+  },
+  {
+   "id": "f78606104efc",
+   "channel": "ai",
+   "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
+   "summary": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
+   "source": "美团技术团队",
+   "tags": [
+    "美团"
+   ],
+   "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
+   "page": "https://aiym168.github.io/news/a/f78606104efc.html",
+   "published_at": "2026-12-20T22:16:14+08:00"
+  },
+  {
+   "id": "f1ea6968e144",
+   "channel": "ai",
+   "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+   "summary": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+   "source": "美团技术团队",
+   "tags": [
+    "大模型"
+   ],
+   "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+   "page": "https://aiym168.github.io/news/a/f1ea6968e144.html",
+   "published_at": "2026-12-20T22:16:14+08:00"
+  },
+  {
+   "id": "e899730d6ec9",
+   "channel": "ai",
+   "title": "Hugging Face 热门模型：SteelmanLabs/Dexter-1-0.8B",
+   "summary": "Hugging Face 趋势榜上的robotics模型，674 个点赞、5021 次下载。",
+   "source": "Hugging Face 热门模型",
+   "tags": [
+    "Hugging Face",
+    "机器人"
+   ],
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "page": "https://aiym168.github.io/news/a/e899730d6ec9.html",
+   "published_at": "2026-12-20T22:16:14+08:00"
+  },
+  {
+   "id": "17c2d6c5182f",
+   "channel": "dev",
+   "title": "从未应用的配置交换：脚本重新启动了错误的单元",
+   "summary": "我们的服务器有一个看门狗，每十分钟检查一次代理链，并在代理链关闭时选择新的配置。它运行了几周。链条本身一天都无法工作。",
+   "source": "DEV",
+   "tags": [],
+   "url": "https://dev.to/mamalubitlal/a-config-swap-that-never-applied-the-script-restarted-the-wrong-unit-3kbk",
+   "page": "https://aiym168.github.io/news/a/17c2d6c5182f.html",
+   "published_at": "2026-12-20T22:15:26+08:00"
+  },
+  {
+   "id": "2f9eec2979a2",
+   "channel": "launch",
+   "title": "Show HN：城市建设游戏",
+   "summary": "文章网址：https://tiberava.online/ 评论网址：https://news.ycombinator.com/item?id=50977137 积分：3 # 评论：0",
+   "source": "Show HN",
+   "tags": [],
+   "url": "https://tiberava.online/",
+   "page": "https://aiym168.github.io/news/a/2f9eec2979a2.html",
+   "published_at": "2026-12-20T22:13:01+08:00"
+  },
+  {
+   "id": "8ee70087e9c8",
+   "channel": "auto",
+   "title": "传言：标致计划将其 805 马力重生拉力赛车变成现实",
+   "summary": "有传言称标致正计划将其狂野的 805 马力全轮驱动 e-T16 超级掀背车投入生产，因为这个法国汽车品牌开始为重生的拉力赛车开发可行的商业案例。更多的…",
+   "source": "Electrek",
+   "tags": [],
+   "url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
+   "page": "https://aiym168.github.io/news/a/8ee70087e9c8.html",
+   "published_at": "2026-12-20T22:04:23+08:00"
+  },
+  {
+   "id": "346edb1f629b",
+   "channel": "mobile",
+   "title": "您的 Flatpak 应用程序并不像您想象的那样沙盒化，一款免费工具会告诉您原因",
+   "summary": "Flatseal 揭示了您从未知道自己授予的 Flatpak 权限",
+   "source": "XDA",
+   "tags": [],
+   "url": "https://www.xda-developers.com/your-flatpak-apps-arent-as-sandboxed-as-you-think-and-one-free-tool-shows-you-why/",
+   "page": "https://aiym168.github.io/news/a/346edb1f629b.html",
+   "published_at": "2026-12-20T22:00:19+08:00"
+  },
+  {
+   "id": "ea8950fbef06",
+   "channel": "software",
+   "title": "我使用日本翻盖手机一周，它向我展示了智能手机会出现哪些问题",
+   "summary": "手机不必太复杂",
+   "source": "How-To Geek",
+   "tags": [],
+   "url": "https://www.howtogeek.com/i-used-a-japanese-flip-phone-for-a-week-and-it-showed-me-what-smartphones-get-wrong/",
+   "page": "https://aiym168.github.io/news/a/ea8950fbef06.html",
+   "published_at": "2026-12-20T22:00:14+08:00"
+  },
+  {
+   "id": "648d6f9f55d9",
+   "channel": "science",
+   "title": "城市人对自然的了解少于农村人",
+   "summary": "哥本哈根大学研究人员的一项新研究表明，生活在城市的人们对自然的了解少于生活在农村地区的人们，该研究首次全面描述了丹麦人口与自然的关系。",
+   "source": "Phys.org",
+   "tags": [],
+   "url": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+   "page": "https://aiym168.github.io/news/a/648d6f9f55d9.html",
+   "published_at": "2026-12-20T22:00:02+08:00"
+  },
+  {
+   "id": "1db48a15c567",
+   "channel": "mobile",
+   "title": "您可能从未听说过的 5 个有用的 MacBook Pro 功能",
+   "summary": "当您发现在 Finder 中突出显示文件并按空格键可以让您无需实际打开它即可看到它时，您多大了？",
+   "source": "Engadget",
+   "tags": [],
+   "url": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/",
+   "page": "https://aiym168.github.io/news/a/1db48a15c567.html",
+   "published_at": "2026-12-20T22:00:00+08:00"
+  },
+  {
+   "id": "2e082e72b9a3",
+   "channel": "internet",
+   "title": "Sonos 原装 Ace 耳机超值优惠，立减 120 美元",
+   "summary": "您可以买到的最好的 Sonos 耳机是 449 美元的 Ace Ultra。它们具有出色的音质和改进的降噪功能，但其最突出的功能是 Wi-Fi 音频流。与原版 Ace 相比，它们通过 Wi-Fi 从大多数 Sonos 扬声器中提取音频的能力是其最大的吸引力，而原版 Ace 的功能有限。",
+   "source": "The Verge",
+   "tags": [],
+   "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+   "page": "https://aiym168.github.io/news/a/2e082e72b9a3.html",
+   "published_at": "2026-12-20T22:00:00+08:00"
+  },
+  {
+   "id": "ae49519a1f69",
+   "channel": "ai",
+   "title": "OpenAI 展示了 Anthropic 警告的 AI 自我优化潜力",
+   "summary": "在 28 小时内，OpenAI 的模型为 Etched 芯片编写了推理代码，而这些芯片的架构不在训练数据中。对于单个操作，代码达到了估计性能上限的 97%。借助 Deepseek-V3.1，输出生成速度加快了 116%。结果说明",
+   "source": "The Decoder",
+   "tags": [
+    "OpenAI",
+    "Claude",
+    "DeepSeek"
+   ],
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "page": "https://aiym168.github.io/news/a/ae49519a1f69.html",
+   "published_at": "2026-12-20T21:58:05+08:00"
+  },
+  {
+   "id": "994c83d0b62b",
+   "channel": "game",
+   "title": "蒂姆·斯威尼 (Tim Sweeney) 表示，在前 Epic 高管称批评者为“低智商人群”后，Kotaku 的 AI 建议将导致开发者“毁灭”",
+   "summary": "Epic Games 首席执行官蒂姆·斯威尼 (Tim Sweeney) 表示，Kotaku 正在向游戏开发者提供有关 AI 的建议，这将“导致他们的毁灭”，此前 Epic 的一位前高管将对该公司首席创意官的批评斥为“低智商群体”。",
+   "source": "Eurogamer",
+   "tags": [],
+   "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+   "page": "https://aiym168.github.io/news/a/994c83d0b62b.html",
+   "published_at": "2026-12-20T21:56:10+08:00"
+  },
+  {
+   "id": "57ada35922ba",
+   "channel": "huawei",
+   "title": "鸿蒙智行沉默背后：权责边界是否正在重划？",
+   "summary": "",
+   "source": "观察者网",
+   "tags": [
+    "鸿蒙",
+    "问界"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Oem42QTRyZlh5NG5qVWR1Uzh3RzZuRjE4cy1xdzItcEo0Vld1UUdraUNwYzdOMXVRRVVhVnROVHZLNFJiUXJfNjh6MUlldHJNZUx2M2VYLTFaMlo0YVRJWTh3?oc=5",
+   "page": "https://aiym168.github.io/news/a/57ada35922ba.html",
+   "published_at": "2026-12-20T21:54:00+08:00"
+  },
+  {
+   "id": "4cfc052bc98e",
+   "channel": "mobile",
+   "title": "清晰的短信将我凌乱的银行短信变成了私人预算追踪器",
+   "summary": "帮助我规划财务的消息",
+   "source": "Android Police",
+   "tags": [],
+   "url": "https://www.androidpolice.com/clear-sms-open-source-expense-tracker/",
+   "page": "https://aiym168.github.io/news/a/4cfc052bc98e.html",
+   "published_at": "2026-12-20T21:45:10+08:00"
+  },
+  {
+   "id": "c78946aecca8",
+   "channel": "mobile",
+   "title": "您可以轻松地将 Apple TV 设置为自动更新",
+   "summary": "苹果的流媒体盒子每年都会发布新版本的 tvOS，其间还会有一些较小的补丁。以下是如何在它们出现时自动获取它们。",
+   "source": "Engadget",
+   "tags": [
+    "苹果"
+   ],
+   "url": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
+   "page": "https://aiym168.github.io/news/a/c78946aecca8.html",
+   "published_at": "2026-12-20T21:45:00+08:00"
+  },
+  {
+   "id": "55c0d563dd9e",
+   "channel": "software",
+   "title": "Windows 11 27H2 可能仍然可以让你解锁隐藏的 Windows 10 安装工件",
+   "summary": "下一个 Windows 11 版本 27H2 可能仍然可以让您解锁许多爱好者仍​​然怀念的过去时代隐藏的 Windows 10 安装工件。",
+   "source": "Neowin",
+   "tags": [
+    "微软"
+   ],
+   "url": "https://www.neowin.net/news/windows-11-27h2-might-still-let-you-unlock-a-hidden-windows-10-install-artefact/",
+   "page": "https://aiym168.github.io/news/a/55c0d563dd9e.html",
+   "published_at": "2026-12-20T21:42:01+08:00"
+  },
+  {
+   "id": "d631c8a5316b",
+   "channel": "software",
+   "title": "c6 0.9.0 发布：C99 后端补齐全语言面，59 个 C 文件自举出 c6c",
+   "summary": "12 月 20 日，带语言扩展的自举 C 编译器 c6 发布 0.9.0 版本（GitHub Release）。这一版把基于 std AST 的 public C99 后端从“覆盖常用扩展的子集”补齐到了完整的 c6 语言面，并首次用这个 public C99 后端多文件自举出了 c6c 自己；同时…",
+   "source": "开源中国",
+   "tags": [
+    "GitHub"
+   ],
+   "url": "https://www.oschina.net/news/504413",
+   "page": "https://aiym168.github.io/news/a/d631c8a5316b.html",
+   "published_at": "2026-12-20T21:41:43+08:00"
+  },
+  {
+   "id": "1c79f526f8ec",
+   "channel": "internet",
+   "title": "CDPR 称《巫师 4》将为未来的《巫师》系列三部曲埋下伏笔",
+   "summary": "据游戏媒体 Insider Gaming 昨天报道，CD Projekt RED 开发者 Philipp Weber 近期表示， 《巫师 4》将在剧情中为将来推出的新三部曲 ， 埋下一些不易察觉的伏笔 。 这名开发者表示，CDPR 希望进行长远规划，让后续作品能够以更快的速度推出，避免再次出现《巫师…",
+   "source": "IT之家",
+   "tags": [],
+   "url": "https://www.ithome.com/1/044/830.htm",
+   "page": "https://aiym168.github.io/news/a/1c79f526f8ec.html",
+   "published_at": "2026-12-20T21:38:21+08:00"
+  },
+  {
+   "id": "e82d20139a0d",
+   "channel": "ai",
+   "title": "Meta 将您的 Muse AI 聊天变成个性化的 Instagram 和 Facebook 广告",
+   "summary": "Meta 的新兴趣功能将其 Muse AI 代理连接到 Instagram 和 Facebook。Muse 会总结从您的对话中收集到的偏好，并将这些信息输入 Meta 的广告系统。对于新的 Muse 用户，数据共享默认处于打开状态，但您可以将其关闭。元不会开始显示",
+   "source": "The Decoder",
+   "tags": [
+    "Meta",
+    "RAM"
+   ],
+   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+   "page": "https://aiym168.github.io/news/a/e82d20139a0d.html",
+   "published_at": "2026-12-20T21:38:00+08:00"
+  },
+  {
+   "id": "d4e9dd32fd84",
+   "channel": "internet",
+   "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
+   "summary": "据第一财经报道，在 2026 NIO DAY 后的媒体沟通会上，蔚来创始人、董事长、CEO 李斌表示， 芯片（价格）涨了好几倍，我们还得感谢人家愿意供货 。 李斌表示，汽车供应链近几年实现了较大增长，但内部呈现明显分化。 他谈到，电池、芯片等与智能电动汽车发展趋势相关的“强势供应链”信息化程度较高，…",
+   "source": "IT之家",
+   "tags": [
+    "蔚来",
+    "新能源"
+   ],
+   "url": "https://www.ithome.com/1/044/829.htm",
+   "page": "https://aiym168.github.io/news/a/d4e9dd32fd84.html",
+   "published_at": "2026-12-20T21:34:28+08:00"
+  },
+  {
+   "id": "34bafbd7e3d1",
+   "channel": "internet",
+   "title": "2026年11月国内显卡渠道出货量同比降约56%",
+   "summary": "据国内渠道机构博板堂发布的显卡市场数据，2026年11月，中国大陆市场各品牌显卡整体渠道出货量环比下降约22%，同比下降约56%。报告认为，价格高企、供应紧张和消费者需求减弱共同拖累了出货。",
+   "source": "cnBeta",
+   "tags": [
+    "显卡"
+   ],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591690.htm",
+   "page": "https://aiym168.github.io/news/a/34bafbd7e3d1.html",
+   "published_at": "2026-12-20T21:33:58+08:00"
+  },
+  {
+   "id": "fc27df67abe6",
+   "channel": "huawei",
+   "title": "烧几万美元Token就能写出鸿蒙系统？魅族前高管李楠放话后“改口”",
+   "summary": "日前，魅族前高管李楠发表了自己对于鸿蒙操作系统及AI编程的一系列言论，引发网友热议。12月18日，李楠声称，鸿蒙系统估计今天烧几万美金的Token就能写出来，模型已经吞噬了软件。在他看来，鸿蒙过去的研发投入更多是前几年技术人员的福利，“鸿蒙的价值在于让华为的手机还能卖。”",
+   "source": "cnBeta",
+   "tags": [
+    "华为",
+    "鸿蒙",
+    "AI 编程"
+   ],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591688.htm",
+   "page": "https://aiym168.github.io/news/a/fc27df67abe6.html",
+   "published_at": "2026-12-20T21:33:35+08:00"
+  },
+  {
+   "id": "550324819e4f",
+   "channel": "mobile",
+   "title": "Plex 现在比我的迷你 PC 贵，所以我在相同的硬件上测试了 Jellyfin 30 天",
+   "summary": "就预算友好的硬件而言，显然有一个赢家。",
+   "source": "XDA",
+   "tags": [],
+   "url": "https://www.xda-developers.com/i-tested-plex-against-jellyfin-on-budget-hardware-for-a-month-and-the-winner-wasnt-even-close-heres-what-i-found/",
+   "page": "https://aiym168.github.io/news/a/550324819e4f.html",
+   "published_at": "2026-12-20T21:30:19+08:00"
+  },
+  {
+   "id": "2881b77988eb",
+   "channel": "internet",
+   "title": "Go vs. Rust：PlanetScale 程序员帮你挑选毒药",
+   "summary": "缓慢的构建或垃圾收集的混乱",
+   "source": "The Register",
+   "tags": [
+    "Rust",
+    "RAM"
+   ],
+   "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+   "page": "https://aiym168.github.io/news/a/2881b77988eb.html",
+   "published_at": "2026-12-20T21:30:00+08:00"
+  },
+  {
+   "id": "b249bee32b73",
+   "channel": "internet",
+   "title": "消息称 LG 电子正为 Meta 开发 Instagram 视频编码转码 ASIC 芯片",
+   "summary": "《韩国经济日报》当地时间今日报道称， LG 电子正为 Meta 开发一款用于社交媒体 Instagram 视频编码和转码的 ASIC 芯片 。 该芯片由 LG 电子的 SoC 中心负责设计。这一团队也负责企业内部家电和电视半导体和芯片组设计，在低功耗和视频处理上积累了丰富经验。 Meta 委托的这款…",
+   "source": "IT之家",
+   "tags": [
+    "Meta",
+    "RAM"
+   ],
+   "url": "https://www.ithome.com/1/044/828.htm",
+   "page": "https://aiym168.github.io/news/a/b249bee32b73.html",
+   "published_at": "2026-12-20T21:24:50+08:00"
+  },
+  {
+   "id": "20a592c5886a",
+   "channel": "internet",
+   "title": "《生化奇兵》重制版游戏愿望单突破 100 万，2028 年初发售",
+   "summary": "发行商 2K Games 前天宣布，《生化奇兵》重制版自 TGA 2026 亮相以来， 愿望单数量已突破 100 万 。 IT之家了解到，《生化奇兵》重制版由 Certain Affinity 工作室开发， 预计将于 2028 年初登陆 XBOX Series X|S、PS5 和 PC 平台 。 同…",
+   "source": "IT之家",
+   "tags": [
+    "PlayStation",
+    "Xbox",
+    "生化奇兵"
+   ],
+   "url": "https://www.ithome.com/1/044/826.htm",
+   "page": "https://aiym168.github.io/news/a/20a592c5886a.html",
+   "published_at": "2026-12-20T21:23:50+08:00"
+  },
+  {
+   "id": "f2ee4de2b309",
+   "channel": "auto",
+   "title": "尽管捷豹路虎提起诉讼，比亚迪仍继续推进 2027 年 2 月中旬在澳大利亚推出 Ti 7",
+   "summary": "捷豹路虎在澳大利亚提起诉讼，试图阻止该车型的推出，理由是该车型涉嫌与路虎卫士的设计相似。阅读 CnEVPost 上的完整文章。",
+   "source": "CnEVPost",
+   "tags": [
+    "比亚迪"
+   ],
+   "url": "https://cnevpost.com/2026/12/20/byd-presses-ahead-feb-2027-australia-launch-ti-7-jlr-lawsuit/",
+   "page": "https://aiym168.github.io/news/a/f2ee4de2b309.html",
+   "published_at": "2026-12-20T21:14:09+08:00"
+  },
+  {
+   "id": "8105a706fb58",
+   "channel": "ai",
+   "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+   "summary": "据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。 IT之家从原报道获悉，施崇棠称华硕将推出 AI 智能体 PC，并持续扩大 ROG 电竞品牌。在商用 PC 方面，公司近期推出…",
+   "source": "IT之家",
+   "tags": [
+    "AI Agent",
+    "机器人"
+   ],
+   "url": "https://www.ithome.com/1/044/824.htm",
+   "page": "https://aiym168.github.io/news/a/8105a706fb58.html",
+   "published_at": "2026-12-20T21:12:51+08:00"
+  },
+  {
+   "id": "0ff2ff648ae1",
+   "channel": "huawei",
+   "title": "尚界退出鸿蒙智行？尚界回应：是造谣",
+   "summary": "",
+   "source": "东方财富",
+   "tags": [
+    "鸿蒙",
+    "问界"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ua29TYnF3RWQwWWxtZnFTOWFzSDNIU1ktQjZ5bGxWQXY1ejRCWWRsUE4tSXJyUnBlVUxWY0hqTjVJVkh2OV9yVWlhUVJvb1FUSXZyNWNxYWdQMFBrcGpET25MTQ?oc=5",
+   "page": "https://aiym168.github.io/news/a/0ff2ff648ae1.html",
+   "published_at": "2026-12-20T21:10:24+08:00"
+  },
+  {
+   "id": "bb8a9b6d9a14",
+   "channel": "internet",
+   "title": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因",
+   "summary": "AMD 当地时间本月 8 日刊发两份安全公告，解释了此前针对 Radeon RX 7000 系列显卡推送固件更新背后的原因。 IT之家了解到，本轮更新实际上与跨越多条产品线的合计近 40 个漏洞相关（ 单一产品不涉及全部漏洞 ）。攻击者可利用这些漏洞绕过安全措施、泄露机密信息、篡改数据、实施暴力破解…",
+   "source": "IT之家",
+   "tags": [
+    "AMD",
+    "显卡"
+   ],
+   "url": "https://www.ithome.com/1/044/822.htm",
+   "page": "https://aiym168.github.io/news/a/bb8a9b6d9a14.html",
+   "published_at": "2026-12-20T21:03:17+08:00"
+  },
+  {
+   "id": "62a942c5d4db",
+   "channel": "mobile",
+   "title": "我的 Pixel 7 在 Android 18 之后停止更新；这就是为什么我在 2027 年仍然不需要升级",
+   "summary": "这款老化的手机仍然可以兼顾工作、导航和 AI 应用程序，操作系统支持还剩一年",
+   "source": "Android Police",
+   "tags": [
+    "谷歌",
+    "安卓"
+   ],
+   "url": "https://www.androidpolice.com/my-pixel-7-stops-updating-after-android-18-heres-why-i-still-wont-need-an-upgrade-in-2027/",
+   "page": "https://aiym168.github.io/news/a/62a942c5d4db.html",
+   "published_at": "2026-12-20T21:00:10+08:00"
+  },
+  {
+   "id": "4382142d2fd5",
+   "channel": "science",
+   "title": "科学家找到帕金森氏症抑郁、焦虑和记忆问题的新线索",
+   "summary": "帕金森病的影响远不止于运动，但其情绪和认知症状背后的生物学仍然知之甚少。与帕金森病相关的异常蛋白质沉积物似乎会在一些表现出分子应激迹象的脑细胞中积聚。",
+   "source": "SciTechDaily",
+   "tags": [],
+   "url": "https://scitechdaily.com/scientists-find-a-new-clue-to-parkinsons-depression-anxiety-and-memory-problems/",
+   "page": "https://aiym168.github.io/news/a/4382142d2fd5.html",
+   "published_at": "2026-12-20T20:57:33+08:00"
+  },
+  {
+   "id": "da8ac61eef44",
+   "channel": "internet",
+   "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
+   "summary": "12 月 18 日，在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。 双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。 L3 出台你上路，车辆要有公告。 我们预判是在 28 年，L3 能够…",
+   "source": "IT之家",
+   "tags": [
+    "比亚迪",
+    "智能驾驶"
+   ],
+   "url": "https://www.ithome.com/1/044/821.htm",
+   "page": "https://aiym168.github.io/news/a/da8ac61eef44.html",
+   "published_at": "2026-12-20T20:57:32+08:00"
+  },
+  {
+   "id": "18ca7fc97bf3",
+   "channel": "internet",
+   "title": "比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出",
+   "summary": "公众号“迪粉之家”今日分享了比亚迪方程豹钛 6 最新测试车谍照，新车预计明年上半年推出。 从照片来看，新车延续方盒子外观设计，继续走硬派路线，搭载方正车身、贯穿式 LED 灯带、粗壮前杠，车顶还能看到 激光雷达，预计支持高阶辅助驾驶 。 IT之家注意到，比亚迪方程豹总经理熊甜波在 2026 广州车展…",
+   "source": "IT之家",
+   "tags": [
+    "比亚迪"
+   ],
+   "url": "https://www.ithome.com/1/044/820.htm",
+   "page": "https://aiym168.github.io/news/a/18ca7fc97bf3.html",
+   "published_at": "2026-12-20T20:51:31+08:00"
+  },
+  {
+   "id": "2dfe71b0f44f",
+   "channel": "internet",
+   "title": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线",
+   "summary": "82岁创始人再寻新东家",
+   "source": "钛媒体",
+   "tags": [],
+   "url": "https://www.tmtpost.com/8247172.html",
+   "page": "https://aiym168.github.io/news/a/2dfe71b0f44f.html",
+   "published_at": "2026-12-20T20:50:56+08:00"
+  },
   {
    "id": "ceff982a3d99",
    "channel": "game",
@@ -325,6 +806,17 @@
    "published_at": "2026-12-20T20:00:19+08:00"
   },
   {
+   "id": "1d565817ec09",
+   "channel": "science",
+   "title": "为什么子宫内膜异位症会蔓延到生殖系统之外",
+   "summary": "子宫内膜异位症影响着美国数百万女性，但往往未被诊断出来",
+   "source": "Scientific American",
+   "tags": [],
+   "url": "https://www.scientificamerican.com/article/why-endometriosis-extends-beyond-the-reproductive-system/",
+   "page": "https://aiym168.github.io/news/a/1d565817ec09.html",
+   "published_at": "2026-12-20T20:00:00+08:00"
+  },
+  {
    "id": "c42d35410246",
    "channel": "ai",
    "title": "OpenAI 声称已解决了数学领域的另一项著名千禧年大奖难题",
@@ -489,6 +981,90 @@
    "published_at": "2026-12-20T19:42:48+08:00"
   },
   {
+   "id": "3490a0381671",
+   "channel": "ai",
+   "title": "Challenger：2026年迄今美国AI相关裁员14.24万个 同比激增160%",
+   "summary": "Challenger, Gray & Christmas数据显示，2026年迄今美国已有14.24万个裁员岗位与AI有关，同比激增160%，约占裁员总数的21%，仅11月就涉及近2.1万个岗位，职场人士的AI焦虑也随之从担心失业扩大至对职业价值和人类未来的忧虑。",
+   "source": "199IT",
+   "tags": [],
+   "url": "http://www.199it.com/archives/1870325.html",
+   "page": "https://aiym168.github.io/news/a/3490a0381671.html",
+   "published_at": "2026-12-20T19:42:41+08:00"
+  },
+  {
+   "id": "045b8bc64556",
+   "channel": "internet",
+   "title": "Counterpoint：2026年翻新存储芯片手机出货量约2000万部",
+   "summary": "Counterpoint Research数据显示，预计2026年全球搭载翻新存储芯片的智能手机出货量约2000万部，2027年超5000万部，占比从1.9%升至4.9%。TrendForce预计2026年采用回收内存的手机占比约3%至4%。",
+   "source": "199IT",
+   "tags": [
+    "存储"
+   ],
+   "url": "http://www.199it.com/archives/1870327.html",
+   "page": "https://aiym168.github.io/news/a/045b8bc64556.html",
+   "published_at": "2026-12-20T19:42:35+08:00"
+  },
+  {
+   "id": "ba9ee08cb7e4",
+   "channel": "internet",
+   "title": "TrendForce：2026年Q3智能手机产量2.63亿部，同比下降19.9%",
+   "summary": "TrendForce集邦咨询数据显示，2026年第3季度全球智能手机生产总量为2.63亿部，同比下降19.9%，环比下降约4.5%。苹果以约5900万部居第1，三星约5800万部居第2。",
+   "source": "199IT",
+   "tags": [
+    "苹果",
+    "三星"
+   ],
+   "url": "http://www.199it.com/archives/1870303.html",
+   "page": "https://aiym168.github.io/news/a/ba9ee08cb7e4.html",
+   "published_at": "2026-12-20T19:41:40+08:00"
+  },
+  {
+   "id": "3691f8d3ddf3",
+   "channel": "internet",
+   "title": "Esports Charts：2026年《反恐精英2》奖金3381万美元居首",
+   "summary": "Esports Charts数据显示，2026年《反恐精英2》赛事总奖金33,809,420美元居电竞项目首位，《DOTA2》以17,006,221美元居PC项目第二。观看时长方面，《英雄联盟》达4,021,557小时，高于《反恐精英2》的2,753,128小时。",
+   "source": "199IT",
+   "tags": [],
+   "url": "http://www.199it.com/archives/1870343.html",
+   "page": "https://aiym168.github.io/news/a/3691f8d3ddf3.html",
+   "published_at": "2026-12-20T19:41:32+08:00"
+  },
+  {
+   "id": "35f3103d12b5",
+   "channel": "internet",
+   "title": "TrendForce：2026年中国AR眼镜品牌出货102万台 同比增长85%",
+   "summary": "TrendForce集邦咨询数据显示，2026年全球AR眼镜出货量达131万台，其中中国品牌出货102万台，同比增长85%，占全球78%份额。Rokid预计出货20万台居国内品牌首位，RayNeo、XREAL分列第二、第三，前四大品牌合计占比68%。",
+   "source": "199IT",
+   "tags": [],
+   "url": "http://www.199it.com/archives/1870344.html",
+   "page": "https://aiym168.github.io/news/a/35f3103d12b5.html",
+   "published_at": "2026-12-20T19:41:24+08:00"
+  },
+  {
+   "id": "88d9065571c8",
+   "channel": "internet",
+   "title": "乘联分会：2026年11月新能源乘用车零售124.6万辆 渗透率72.6%",
+   "summary": "乘联分会数据显示，2026年11月国内新能源乘用车零售124.6万辆，渗透率达72.6%，单月首次突破70%。同期狭义乘用车零售171.7万辆，同比下降22.9%，环比增长4.2%，燃油车零售同比降幅扩大至约48%。",
+   "source": "199IT",
+   "tags": [
+    "新能源"
+   ],
+   "url": "http://www.199it.com/archives/1870349.html",
+   "page": "https://aiym168.github.io/news/a/88d9065571c8.html",
+   "published_at": "2026-12-20T19:41:04+08:00"
+  },
+  {
+   "id": "ac85f084f045",
+   "channel": "internet",
+   "title": "Counterpoint：涨价下中国46%消费者仍购心仪新机",
+   "summary": "Counterpoint Research数据显示，手机涨价时46%的中国受访者仍会购买心仪新机，仅19%考虑二手手机；中国受访者中60%仍选择全款支付，高于48%的整体水平。该调查覆盖五个市场，反映的是假设情境下的购机意向。",
+   "source": "199IT",
+   "tags": [],
+   "url": "http://www.199it.com/archives/1870350.html",
+   "page": "https://aiym168.github.io/news/a/ac85f084f045.html",
+   "published_at": "2026-12-20T19:40:58+08:00"
+  },
+  {
    "id": "7c869a701662",
    "channel": "internet",
    "title": "联想小新 14/15 元气版笔记本开售：AMD R5 216 处理器，5299/5699 元",
@@ -501,6 +1077,19 @@
    "url": "https://www.ithome.com/1/044/813.htm",
    "page": "https://aiym168.github.io/news/a/7c869a701662.html",
    "published_at": "2026-12-20T19:40:54+08:00"
+  },
+  {
+   "id": "cacbff3fe4e2",
+   "channel": "internet",
+   "title": "博板堂：2026年11月中国大陆显卡出货量同比下降约56%",
+   "summary": "博板堂数据显示，2026年11月中国大陆市场显卡整体SELL-IN出货量环比下降约22%，同比下降约56%，几乎所有品牌都受到需求下滑影响。七彩虹仍居首位，技嘉超越华硕升至第二，华硕第三。博板堂预计显卡供应紧张可能持续至2027年第一季度。",
+   "source": "199IT",
+   "tags": [
+    "显卡"
+   ],
+   "url": "http://www.199it.com/archives/1870351.html",
+   "page": "https://aiym168.github.io/news/a/cacbff3fe4e2.html",
+   "published_at": "2026-12-20T19:40:36+08:00"
   },
   {
    "id": "d12783a6c12f",
@@ -577,6 +1166,30 @@
    "published_at": "2026-12-20T19:19:40+08:00"
   },
   {
+   "id": "756b8473d0de",
+   "channel": "ai",
+   "title": "北京市首个人工智能安全产业园在朝阳开园",
+   "summary": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。 园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企…",
+   "source": "雷峰网",
+   "tags": [],
+   "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+   "page": "https://aiym168.github.io/news/a/756b8473d0de.html",
+   "published_at": "2026-12-20T19:12:00+08:00"
+  },
+  {
+   "id": "e952b1e7bbbb",
+   "channel": "software",
+   "title": "FUSE 为 Linux 7.5 带来 Atomic 开放",
+   "summary": "FUSE 更改已针对 Linux 7.5 提交，以进一步改进用户空间文件系统实现。下一个内核的主要功能亮点是原子开放支持......",
+   "source": "Phoronix",
+   "tags": [
+    "Linux"
+   ],
+   "url": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+   "page": "https://aiym168.github.io/news/a/e952b1e7bbbb.html",
+   "published_at": "2026-12-20T19:11:42+08:00"
+  },
+  {
    "id": "1837475c7204",
    "channel": "software",
    "title": "网络犯罪分子声称已从交易平台 eToro 窃取数据，并索要45万美元赎金",
@@ -614,6 +1227,20 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByZU52R3Jxcld3Q0Z6MmFsWFlfS3AwdGtFeUZGbWZYb1NLYWI3N2FnRU5nN3VFTlRtbVg4OXZOa2hyS251alg1RmZIQnNGYmQwRjZYZUVwX21LNlBsRnBHTGwyaw?oc=5",
    "page": "https://aiym168.github.io/news/a/a0001c726f70.html",
    "published_at": "2026-12-20T19:06:31+08:00"
+  },
+  {
+   "id": "bd0108488913",
+   "channel": "mobile",
+   "title": "Auracast 解释：如何从 Android 手机广播蓝牙音频",
+   "summary": "从使用案例和兼容设备到支持的位置，以下是您需要了解的有关 Auracast 的所有信息。",
+   "source": "Android Authority",
+   "tags": [
+    "AI 音乐",
+    "安卓"
+   ],
+   "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+   "page": "https://aiym168.github.io/news/a/bd0108488913.html",
+   "published_at": "2026-12-20T19:00:19+08:00"
   },
   {
    "id": "4e274e9c5bc6",
@@ -677,6 +1304,19 @@
    "published_at": "2026-12-20T18:40:00+08:00"
   },
   {
+   "id": "66e311047f99",
+   "channel": "aigc",
+   "title": "大模型就业技能树全解析：从Transformer原理到RAG/Agent实战",
+   "summary": "",
+   "source": "CSDN",
+   "tags": [
+    "大模型"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWFpqQ2w2alBaVjRwTHREUFZRQmZOUUtTaXRxVTgxenR4N0N5SmF5eF9XTGltZFZPTjFUNEt1VmdvV0xqLXRWMXFwMXFhRGhycE5MSGdNSkJMQ1p3aWF3?oc=5",
+   "page": "https://aiym168.github.io/news/a/66e311047f99.html",
+   "published_at": "2026-12-20T18:38:25+08:00"
+  },
+  {
    "id": "77f0aee425cb",
    "channel": "ai",
    "title": "我让 OpenAI 的 Skydive 在我的 iPhone 上自由运行——我几乎跟不上它的节奏",
@@ -692,6 +1332,21 @@
    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
    "page": "https://aiym168.github.io/news/a/77f0aee425cb.html",
    "published_at": "2026-12-20T18:30:00+08:00"
+  },
+  {
+   "id": "b85259da2275",
+   "channel": "ai",
+   "title": "苹果最终可以将 Siri 变成一个设备上的 AI Agent，可以私下处理家务",
+   "summary": "苹果库比蒂诺 Siri 团队的一份新职位清单指出，设备上的 AI Agent 可以通过 iPhone 本地的任务进行推理，而不是依赖云服务器",
+   "source": "Digital Trends",
+   "tags": [
+    "苹果",
+    "iPhone",
+    "AI Agent"
+   ],
+   "url": "https://www.digitaltrends.com/phones/apple-could-finally-turn-siri-into-an-on-device-ai-agent-that-handles-chores-privately/",
+   "page": "https://aiym168.github.io/news/a/b85259da2275.html",
+   "published_at": "2026-12-20T18:29:07+08:00"
   },
   {
    "id": "0a03e7d80299",
@@ -805,6 +1460,43 @@
    "published_at": "2026-12-20T18:00:00+08:00"
   },
   {
+   "id": "06df26d335e7",
+   "channel": "gossip",
+   "title": "为什么 eBay 首席执行官相信 AI 将为二手购物带来福音",
+   "summary": "每个人都在问 AI 是否会削弱人们对在线购物的信任。eBay 首席执行官杰米·伊安诺 (Jamie Iannone) 表示，它正在做相反的事情。",
+   "source": "Fast Company",
+   "tags": [],
+   "url": "https://www.fastcompany.com/91660994/why-ebays-ceo-thinks-ai-will-be-a-boon-for-secondhand-shopping?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+   "page": "https://aiym168.github.io/news/a/06df26d335e7.html",
+   "published_at": "2026-12-20T18:00:00+08:00"
+  },
+  {
+   "id": "aac32691321d",
+   "channel": "internet",
+   "title": "104.99 美元让您的纪录片观看列表终身在线播放",
+   "summary": "12 月 20 日之前，您可以以 104.99 美元（原价 399.99 美元）的价格获得 Curiosity Stream 标准计划终身订阅，仅适用于新用户。",
+   "source": "Mashable",
+   "tags": [],
+   "url": "https://mashable.com/tech/dec-20-curiosity-stream-standard-plan-lifetime-subscription",
+   "page": "https://aiym168.github.io/news/a/aac32691321d.html",
+   "published_at": "2026-12-20T18:00:00+08:00"
+  },
+  {
+   "id": "f7e401f3d22b",
+   "channel": "ai",
+   "title": "ChatGPT Skydive 正在实时监视您的整个屏幕，将打开的选项卡变成安全陷阱",
+   "summary": "一项新的 Axios 调查显示，OpenAI 的 Skydive 桌面代理可以在查看每个打开的窗口时以您的登录身份进行操作，从而绕过银行和零售机器人检查。",
+   "source": "Digital Trends",
+   "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "机器人"
+   ],
+   "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/",
+   "page": "https://aiym168.github.io/news/a/f7e401f3d22b.html",
+   "published_at": "2026-12-20T17:53:29+08:00"
+  },
+  {
    "id": "6ae684a6d51d",
    "channel": "internet",
    "title": "14天收入超223万美元、近90国登顶：这款混变“整理消除”游戏又让腾讯赚到了？",
@@ -816,6 +1508,17 @@
    "url": "https://www.woshipm.com/share/6513306.html",
    "page": "https://aiym168.github.io/news/a/6ae684a6d51d.html",
    "published_at": "2026-12-20T17:33:22+08:00"
+  },
+  {
+   "id": "96efbda3a3eb",
+   "channel": "dev",
+   "title": "做 FDE 精力消耗过大太疲劳怎么缓解？",
+   "summary": "做 FDE 已经 5 个月了，项目正式投产后突然感觉非常疲劳，做事提不起劲，什么事情都往坏的想，没有任何危险行为，总之就是非常疲劳，虽然感觉很累却睡不着觉。这怎么办？ 背景 过去 5 个月先后落地 2 个 AI 项目，由于没有团队和副手，一个人扮演 7 个角色：产品经理、技术总监、项目经理、开发、测…",
+   "source": "V2EX 热门",
+   "tags": [],
+   "url": "https://www.v2ex.com/t/1266075",
+   "page": "https://aiym168.github.io/news/a/96efbda3a3eb.html",
+   "published_at": "2026-12-20T17:25:58+08:00"
   },
   {
    "id": "a00d73b48387",
@@ -916,6 +1619,94 @@
    "published_at": "2026-12-20T16:26:29+08:00"
   },
   {
+   "id": "1ec7610db62a",
+   "channel": "internet",
+   "title": "魅族小方块入网：支持5G搭载Flyme AIOS量产在即",
+   "summary": "日前，魅族一款型号为M518Q的设备获得入网许可，支持5G网络。对此，原星纪魅族中国区CMO万志强表示， 该设备为魅族小方块，搭载Flyme AIOS，即将进入量产阶段。",
+   "source": "cnBeta",
+   "tags": [],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591660.htm",
+   "page": "https://aiym168.github.io/news/a/1ec7610db62a.html",
+   "published_at": "2026-12-20T16:25:02+08:00"
+  },
+  {
+   "id": "e55b372411e2",
+   "channel": "internet",
+   "title": "民间大神抢先保时捷官方造出纯电911：号称1900匹马力 报价467万元",
+   "summary": "保时捷官方还没有推出纯电版911，民间改装团队却号称已经抢先一步，而且动力性能相当夸张。据Carscoops报道，近日， 德国eBay平台上出现了一辆号称拥有1900匹马力的纯电保时捷911，卖家开价65万欧元，约合人民币466.4万元。",
+   "source": "cnBeta",
+   "tags": [],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591656.htm",
+   "page": "https://aiym168.github.io/news/a/e55b372411e2.html",
+   "published_at": "2026-12-20T16:24:06+08:00"
+  },
+  {
+   "id": "bfd7d3b71b21",
+   "channel": "ai",
+   "title": "美国家庭为AI付费占比年内翻倍 ChatGPT覆盖率超三分之二",
+   "summary": "美国为人工智能（AI）服务付费的家庭占比自年初以来已翻了一倍多，其中超过三分之二的付费家庭正在使用ChatGPT。美国风险投资机构Andreessen Horowitz（简称a16z）发布的一份最新报告中指出，付费消费级AI的使用正在快速增长，且仍有进一步扩张空间。",
+   "source": "cnBeta",
+   "tags": [
+    "OpenAI",
+    "ChatGPT"
+   ],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591654.htm",
+   "page": "https://aiym168.github.io/news/a/bfd7d3b71b21.html",
+   "published_at": "2026-12-20T16:22:20+08:00"
+  },
+  {
+   "id": "5059c160fd12",
+   "channel": "internet",
+   "title": "存储涨价压力下寻求降本 更多手机厂商评估有无充电器双版本",
+   "summary": "今日，数码博主“定焦数码”爆料， 越来越多的厂商正在评估推出带充电器和不带充电器双版本的可行性。 该博主还透露， 2027年第二季度以前，所有厂商的产品规划将围绕“降本”展开。",
+   "source": "cnBeta",
+   "tags": [
+    "新能源"
+   ],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591652.htm",
+   "page": "https://aiym168.github.io/news/a/5059c160fd12.html",
+   "published_at": "2026-12-20T16:21:46+08:00"
+  },
+  {
+   "id": "b7bc3459df83",
+   "channel": "internet",
+   "title": "iDroid迎重磅更新：支持原生灵动岛 小米17运行更流畅",
+   "summary": "日前， 能在Android设备上运行iOS系统的开源项目iDroid迎来0.11.0版本更新，带来多项新功能及性能优化。 此次更新的一大亮点是支持iOS原生灵动岛，而非此前通过程序模拟的灵动岛效果。",
+   "source": "cnBeta",
+   "tags": [
+    "小米",
+    "安卓"
+   ],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591650.htm",
+   "page": "https://aiym168.github.io/news/a/b7bc3459df83.html",
+   "published_at": "2026-12-20T16:19:34+08:00"
+  },
+  {
+   "id": "ba0dcbb4a1df",
+   "channel": "chip",
+   "title": "英特尔 Nova Lake 预计将为主计算模块提供专有的 eCLK 超频，同时将 SoC 结构和 iGPU 硬锁定在 100 MHz",
+   "summary": "泄密者声称英特尔将仅向计算块提供 eCLK 超频，而辅助块将无法享受相同的功能。泄密者暗示英特尔 Nova Lake 将具有严格的 eCLK 限制和锁定的 SoC 结构，为未来的 LGA 1954 升级留下空间",
+   "source": "Wccftech",
+   "tags": [
+    "英特尔",
+    "显卡"
+   ],
+   "url": "https://wccftech.com/intel-nova-lake-expected-to-have-eclk-exclusive-to-the-main-compute-tile/",
+   "page": "https://aiym168.github.io/news/a/ba0dcbb4a1df.html",
+   "published_at": "2026-12-20T16:19:18+08:00"
+  },
+  {
+   "id": "d25e8b3d8a9f",
+   "channel": "internet",
+   "title": "巴菲特1600亿美元遗产安排引争议 马斯克直言令人担忧",
+   "summary": "巴菲特遗嘱近日公开，约1600亿美元财富的去向引发争议。有人称赞他兑现慈善承诺，也有人觉得，他给家人留下的钱太少了。 巴菲特于12月1日去世，享年96岁。他留下的伯克希尔股票将进入新设立的巴菲特家族基金会，由3名子女负责分配给慈善事业。这些股票占其个人财富的99%以上。",
+   "source": "cnBeta",
+   "tags": [],
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591646.htm",
+   "page": "https://aiym168.github.io/news/a/d25e8b3d8a9f.html",
+   "published_at": "2026-12-20T16:17:30+08:00"
+  },
+  {
    "id": "03c022c3b245",
    "channel": "huawei",
    "title": "“尚界退出鸿蒙智行”？尚界再度辟谣",
@@ -928,6 +1719,17 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkxhZGsyMGhtejE1aWNqc1JmUWtGTUx4U3lJaWRIWmJlS2JtOTgyUk5IbTcwcDVqSENBTG9tamtmdlpCelgyYm4xc1V0X1k0YXRfd0dIcVdlSnA0bGtVeEEwZWtwT25FOGc2Ti1MMVp2S19SUEVQWG9nMFNNel83dGxkaXZWeUllVExRMjJuVXdlSkd2dmVsZWx0TEZvajBwVVN2NWphYTlRVXpaMkE?oc=5",
    "page": "https://aiym168.github.io/news/a/03c022c3b245.html",
    "published_at": "2026-12-20T16:06:19+08:00"
+  },
+  {
+   "id": "37067c9417ea",
+   "channel": "science",
+   "title": "2026 年 5 部最佳科幻电影——其中出乎意料地适合儿童观看",
+   "summary": "太空冒险、消失的飞船和可怕的变种人都出现在贝森·阿克利评选的年度最佳科幻电影中。但她最喜欢哪一个？",
+   "source": "New Scientist",
+   "tags": [],
+   "url": "https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/",
+   "page": "https://aiym168.github.io/news/a/37067c9417ea.html",
+   "published_at": "2026-12-20T16:00:00+08:00"
   },
   {
    "id": "9ca1e8c0ff72",
@@ -1113,6 +1915,19 @@
    "published_at": "2026-12-20T15:30:00+08:00"
   },
   {
+   "id": "0c1761790302",
+   "channel": "aivideo",
+   "title": "可灵4.5实测：动画能力领先，物理细节与抽卡难题仍在",
+   "summary": "",
+   "source": "凤凰网科技",
+   "tags": [
+    "可灵"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40SVJLZEhnenMzZUJCcjN4bm9uUWoyZXdRQkxUQVFYQ3NISUM5ZG51TW42MGsyeXpKYm56TDFDTmlFX2J2YlNaQ3lJUjI?oc=5",
+   "page": "https://aiym168.github.io/news/a/0c1761790302.html",
+   "published_at": "2026-12-20T15:23:12+08:00"
+  },
+  {
    "id": "45a6b20e9a5c",
    "channel": "internet",
    "title": "维信诺 ViP 中尺寸量产，全球首条搭载无 FMM 技术第 8.6 代 AMOLED 生产线点亮",
@@ -1159,6 +1974,33 @@
    "url": "https://www.ithome.com/1/044/725.htm",
    "page": "https://aiym168.github.io/news/a/f28b57a76876.html",
    "published_at": "2026-12-20T15:12:25+08:00"
+  },
+  {
+   "id": "9acae99d7ab6",
+   "channel": "aivideo",
+   "title": "零基础AI视频制作全流程：从工具选型到提示词实战指南",
+   "summary": "",
+   "source": "CSDN",
+   "tags": [
+    "AI 视频"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iN3JXRWRRbTlza1dBa3l0em14b1ptU2FSRGhwSFFaaDBScTNYZEtnTUtocHNjclVfaWpvbm5ZbGp2MlZocHBuT2g1RUR4bWZ4RUw0cHJ4NHo0S2JLTFhn?oc=5",
+   "page": "https://aiym168.github.io/news/a/9acae99d7ab6.html",
+   "published_at": "2026-12-20T15:11:39+08:00"
+  },
+  {
+   "id": "dd3fcf1c26b5",
+   "channel": "comfyui",
+   "title": "ComfyUI新手入门教程：从安装部署到跑通第一个文生图工作流",
+   "summary": "",
+   "source": "CSDN",
+   "tags": [
+    "ComfyUI",
+    "AI 绘画"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sTTNSQi04V3M3ZmtpVHpYNi10em01bnBKQ3c3TFY2OFl5MC1tekZBOHZMenFSNjRJTFAxZDJIU1pham4xWGU4SjRnWTNmTXFNdTBTajRoMVh5SVR2STBZ?oc=5",
+   "page": "https://aiym168.github.io/news/a/dd3fcf1c26b5.html",
+   "published_at": "2026-12-20T15:09:29+08:00"
   },
   {
    "id": "f32f5d83670b",
@@ -1435,6 +2277,19 @@
    "url": "https://www.v2ex.com/t/1266044",
    "page": "https://aiym168.github.io/news/a/57be93e9e555.html",
    "published_at": "2026-12-20T14:01:07+08:00"
+  },
+  {
+   "id": "d14de1e1f33c",
+   "channel": "dev",
+   "title": "Ruby 4.1 是内存效率最高的 Ruby 版本",
+   "summary": "评论",
+   "source": "Lobsters",
+   "tags": [
+    "存储"
+   ],
+   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "page": "https://aiym168.github.io/news/a/d14de1e1f33c.html",
+   "published_at": "2026-12-20T13:42:33+08:00"
   },
   {
    "id": "e779e74d59dc",
@@ -1836,897 +2691,6 @@
    "url": "https://www.landian.news/archives/156299.html",
    "page": "https://aiym168.github.io/news/a/cb531ab6eb6c.html",
    "published_at": "2026-12-20T12:30:00+08:00"
-  },
-  {
-   "id": "7f1608078682",
-   "channel": "huawei",
-   "title": "再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣”",
-   "summary": "近日， 各平台再传出尚界将退出鸿蒙智行的消息 ，也引来了微博 CEO 王高飞在线吃瓜。 有车主就网传消息向华为智选车产品总监（尚界系列）@尚界Jeff 求证，对方今日给出回应：“ 确实是造谣。 ” IT之家注：尚界是上海汽车集团股份有限公司与华为技术有限公司以华为智选车模式合作打造的智能新能源汽车品…",
-   "source": "IT之家",
-   "tags": [
-    "华为",
-    "鸿蒙",
-    "问界",
-    "新能源"
-   ],
-   "url": "https://www.ithome.com/1/044/700.htm",
-   "page": "https://aiym168.github.io/news/a/7f1608078682.html",
-   "published_at": "2026-12-20T12:29:55+08:00"
-  },
-  {
-   "id": "7128c217b1bb",
-   "channel": "auto",
-   "title": "特斯拉应用程序为 Cybercab 车主提供“驱逐”式下车体验",
-   "summary": "特斯拉 App 4.64.0 版本新增了对 Cybercab 的支持，并推出了“Banish”风格的下车流程。",
-   "source": "Teslarati",
-   "tags": [
-    "特斯拉"
-   ],
-   "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
-   "page": "https://aiym168.github.io/news/a/7128c217b1bb.html",
-   "published_at": "2026-12-20T12:29:07+08:00"
-  },
-  {
-   "id": "86883d1c7386",
-   "channel": "space",
-   "title": "星际飞船第16次飞行即将发射，并将在星际基地尝试双塔回收",
-   "summary": "在第15次飞行任务中成功捕获第42艘星舰后，SpaceX 正准备发射……",
-   "source": "NASASpaceflight",
-   "tags": [
-    "SpaceX",
-    "火箭"
-   ],
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "page": "https://aiym168.github.io/news/a/86883d1c7386.html",
-   "published_at": "2026-12-20T12:17:49+08:00"
-  },
-  {
-   "id": "49bf47df27e2",
-   "channel": "internet",
-   "title": "双重验证加通行密钥也没用：索尼 PSN 客服渠道疑似出内鬼，致博主账号被黑客狂买超百款游戏",
-   "summary": "据外媒 NoteBook Check 报道，近期英国知名 YouTube 博主 SpawnPoiint 遭遇 PlayStation Network（PSN）账号盗用事件，他结束旅行回家后发现自己无法登录 PSN 账号， 尽管账号此前已经启用双重身份验证（2FA）和通行密钥，攻击者竟还是成功接管了账…",
-   "source": "IT之家",
-   "tags": [
-    "PlayStation"
-   ],
-   "url": "https://www.ithome.com/1/044/698.htm",
-   "page": "https://aiym168.github.io/news/a/49bf47df27e2.html",
-   "published_at": "2026-12-20T12:15:55+08:00"
-  },
-  {
-   "id": "50cf4992409c",
-   "channel": "dev",
-   "title": "Adobe 必须死",
-   "summary": "评论",
-   "source": "Lobsters",
-   "tags": [],
-   "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-   "page": "https://aiym168.github.io/news/a/50cf4992409c.html",
-   "published_at": "2026-12-20T12:13:26+08:00"
-  },
-  {
-   "id": "938b594107e2",
-   "channel": "internet",
-   "title": "长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分工",
-   "summary": "陶吉： 各位同仁上午好。非常感谢地平线的邀请，来到这个生态大会。今天想和大家分享长安与地平线在自主研发“天枢领航”上的实践，共同探讨我们的产业分工与未来。 我也了解到今年是第 2 届大会。其实去年也邀请过我，当时没好意思过来，因为我们还在全力的研发过程中。今年，我们带着产品“天枢领航”来到了地平线的…",
-   "source": "雷峰网",
-   "tags": [
-    "智能驾驶"
-   ],
-   "url": "https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html",
-   "page": "https://aiym168.github.io/news/a/938b594107e2.html",
-   "published_at": "2026-12-20T12:11:00+08:00"
-  },
-  {
-   "id": "288ae12244ed",
-   "channel": "huawei",
-   "title": "华为 Mate X8 折叠屏手机 16GB+2TB 典藏版开售，20999 元",
-   "summary": "华为 Mate X8 折叠屏手机 16GB+2TB 典藏版今日正式开售。该机搭载麒麟 9050 Pro 逻辑折叠 τ 芯片，支持四卡三待通信， 售价 20999 元 。 京东 HUAWEI Mate X8 典藏版 16GB+2TB 20999 元 直达链接 据IT之家此前报道，华为 Mate X8 …",
-   "source": "IT之家",
-   "tags": [
-    "华为",
-    "麒麟芯片",
-    "京东",
-    "折叠屏"
-   ],
-   "url": "https://www.ithome.com/1/044/697.htm",
-   "page": "https://aiym168.github.io/news/a/288ae12244ed.html",
-   "published_at": "2026-12-20T12:10:13+08:00"
-  },
-  {
-   "id": "6ea27dc2ea95",
-   "channel": "software",
-   "title": "XanMod 发布基于 Linux 7.3.10 和 6.18.69 的内核",
-   "summary": "XanMod 发布了两个新的预先编译的 Linux 内核，它们基于 Greg Kroah-Hartman 提供的最新稳定上游代码。7.3.10-xanmod2 版本为 Debian 和 Ubuntu 提供了最新的主线版本，而 6.",
-   "source": "LinuxCompatible",
-   "tags": [
-    "Linux"
-   ],
-   "url": "https://www.linuxcompatible.org/story/xanmod-ships-kernels-built-on-linux-7310-and-61869/",
-   "page": "https://aiym168.github.io/news/a/6ea27dc2ea95.html",
-   "published_at": "2026-12-20T12:09:00+08:00"
-  },
-  {
-   "id": "762762981b9c",
-   "channel": "huawei",
-   "title": "华为鸿蒙积分今天最后一天领取！最高883元当钱花 买手机更便宜",
-   "summary": "",
-   "source": "驱动之家",
-   "tags": [
-    "华为",
-    "鸿蒙"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yQnJEYkZ2dVZwWWtjWmNnNGpUTk04Z0FwZklZdnliR2hiUVpxZlNUd2NrTzExWElmQlJOWDVydDloREthWmdGQjcyLU9MaWdyTXNQRzJsbVo?oc=5",
-   "page": "https://aiym168.github.io/news/a/762762981b9c.html",
-   "published_at": "2026-12-20T12:08:55+08:00"
-  },
-  {
-   "id": "514410628449",
-   "channel": "internet",
-   "title": "蔚来李斌：有信心实现 2026 年全年 Non-GAAP 盈利",
-   "summary": "据财联社报道，在今日举办的 NIO DAY 2026 媒体沟通会上，李斌表示，蔚来有信心实现全年 Non-GAAP 盈利。 李斌介绍，原材料价格上涨对公司运营有较大影响，蔚来会依靠经营提效实现盈利目标，长期来看则要靠市场对产品的认可，这样才能对冲外部不确定性的影响。 李斌还在会上表示，汽车供应链近些…",
-   "source": "IT之家",
-   "tags": [
-    "蔚来"
-   ],
-   "url": "https://www.ithome.com/1/044/696.htm",
-   "page": "https://aiym168.github.io/news/a/514410628449.html",
-   "published_at": "2026-12-20T12:08:55+08:00"
-  },
-  {
-   "id": "c3be34167ba3",
-   "channel": "internet",
-   "title": "还有新机：HTC 海外推出 Wildfire E9 手机，展锐 T7250 配 6GB RAM 售 160 美元",
-   "summary": "HTC 自 2024 年 6 月推出 U24 pro 机型后，在智能手机市场整整缺席了 2 年。然而如今该公司悄悄在中东市场推出了一款 HTC Wildfire E9 新机，该机主打入门级市场，定价为 160 美元 （IT之家注：现汇率约合 1,074 元人民币） 。 该机提供黑 / 银双色可选，厚…",
-   "source": "IT之家",
-   "tags": [
-    "RAM"
-   ],
-   "url": "https://www.ithome.com/1/044/695.htm",
-   "page": "https://aiym168.github.io/news/a/c3be34167ba3.html",
-   "published_at": "2026-12-20T12:03:50+08:00"
-  },
-  {
-   "id": "d0249d4a7f16",
-   "channel": "internet",
-   "title": "neueHCT厉飚：以通用智能移动底座，连接全球每一程美好出行",
-   "summary": "厉飚：各位来宾、各位行业伙伴们，大家好，我是来自智驾新程neueHCT的厉飚。很高兴今天能来到2026地平线技术生态大会，跟大家分享过去这段时间我们对于移动出行，以及智驾全球化的一些思考，还有我们所取得的一些阶段性成果。 今天我想围绕的主题是：以通用移动智能为底座，连接全球每一程美好出行。HCT定位…",
-   "source": "雷峰网",
-   "tags": [
-    "智能驾驶"
-   ],
-   "url": "https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html",
-   "page": "https://aiym168.github.io/news/a/d0249d4a7f16.html",
-   "published_at": "2026-12-20T11:54:00+08:00"
-  },
-  {
-   "id": "12b6d3a067a3",
-   "channel": "internet",
-   "title": "奇瑞汽车胡伟龙：技术向新，聚力致远",
-   "summary": "胡伟龙： 各位来宾、各位朋友，大家好。很荣幸受邀参加“新征程 共远征”——2026地平线技术生态大会，我是来自奇瑞的胡伟龙。接下来围绕“技术向新，聚力致远”这一主题，我将从奇瑞全球化的发展、Chery AWE大模型、猎鹰辅助驾驶以及我们与地平线的协同实践，和大家一起展开交流。奇瑞的智能化发展，首先是…",
-   "source": "雷峰网",
-   "tags": [
-    "大模型"
-   ],
-   "url": "https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html",
-   "page": "https://aiym168.github.io/news/a/12b6d3a067a3.html",
-   "published_at": "2026-12-20T11:50:00+08:00"
-  },
-  {
-   "id": "199e08c674a6",
-   "channel": "internet",
-   "title": "上汽大众傅强：站在科技与品质的交汇口",
-   "summary": "傅强： 尊敬的余总、各位媒体朋友们，大家好。首先感谢余总邀请我参加本次地平线技术生态大会。今天我想分享的主题是：站在科技与品质的交汇口。 拿到议程时，我内心其实非常忐忑。因为今天来做分享的基本上都是技术专家，而大家从我的头衔也能看出，我来自营销领域，算是个“门外汉”，所以非常紧张。 其实，这种面对新…",
-   "source": "雷峰网",
-   "tags": [],
-   "url": "https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html",
-   "page": "https://aiym168.github.io/news/a/199e08c674a6.html",
-   "published_at": "2026-12-20T11:48:00+08:00"
-  },
-  {
-   "id": "ac13573cdb4c",
-   "channel": "internet",
-   "title": "内置10大碑刻模板，WorkBuddy刻绘自动排版Skill来了",
-   "summary": "刻碑行业也要排版，功德碑、捐款芳名榜上密密麻麻的人名金额，靠手工排极费工夫。作者用Typst改造出WorkBuddy刻绘自动排版Skill，内置10大碑刻模板，一条命令装好后把Word名单变成可上机雕刻的刀路文件。 前几天有抖音的小伙伴看到了老马之前分享的报纸杂志排版Skill，他是从事刻绘行业的。…",
-   "source": "人人都是产品经理",
-   "tags": [
-    "抖音"
-   ],
-   "url": "https://www.woshipm.com/ai/6513285.html",
-   "page": "https://aiym168.github.io/news/a/ac13573cdb4c.html",
-   "published_at": "2026-12-20T11:43:26+08:00"
-  },
-  {
-   "id": "51062476a7f2",
-   "channel": "internet",
-   "title": "地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就",
-   "summary": "各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。 年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。 我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而…",
-   "source": "雷峰网",
-   "tags": [
-    "智能驾驶"
-   ],
-   "url": "https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html",
-   "page": "https://aiym168.github.io/news/a/51062476a7f2.html",
-   "published_at": "2026-12-20T11:42:00+08:00"
-  },
-  {
-   "id": "a39a98dc482a",
-   "channel": "ai",
-   "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
-   "summary": "一心三用，边听边看边说",
-   "source": "钛媒体",
-   "tags": [],
-   "url": "https://www.tmtpost.com/8246629.html",
-   "page": "https://aiym168.github.io/news/a/a39a98dc482a.html",
-   "published_at": "2026-12-20T11:39:18+08:00"
-  },
-  {
-   "id": "8bc9fa40dcfb",
-   "channel": "software",
-   "title": "《皇牌空战8》试玩版登陆 PS5、Xbox 和 Steam，进度可继承",
-   "summary": "《皇牌空战 8》试玩版现已在 PS5、Xbox Series X|S 和 Steam 上免费提供，试玩版的进度可继承到完整版游戏中。感谢您成为 Ghacks 的读者。",
-   "source": "gHacks",
-   "tags": [
-    "Steam",
-    "PlayStation",
-    "Xbox"
-   ],
-   "url": "https://www.ghacks.net/2026/12/20/ace-combat-8-demo-ps5-xbox-steam/",
-   "page": "https://aiym168.github.io/news/a/8bc9fa40dcfb.html",
-   "published_at": "2026-12-20T11:37:16+08:00"
-  },
-  {
-   "id": "1add64b3ada0",
-   "channel": "ai",
-   "title": "LG AIbyME 将屏幕图像发送到新版 UltraGear 显示器上的 ChatGPT 或 Gemini",
-   "summary": "LG AIbyME 是 LG 显示器的全新助手，通过将部分或全部屏幕图像发送至 ChatGPT 或……来回答有关屏幕上任何内容的问题。感谢您成为 Ghacks 的读者。",
-   "source": "gHacks",
-   "tags": [
-    "谷歌",
-    "OpenAI",
-    "ChatGPT",
-    "Gemini"
-   ],
-   "url": "https://www.ghacks.net/2026/12/20/lg-aibyme-ultragear-monitor-screen-chatgpt-gemini/",
-   "page": "https://aiym168.github.io/news/a/1add64b3ada0.html",
-   "published_at": "2026-12-20T11:33:47+08:00"
-  },
-  {
-   "id": "139a0424d658",
-   "channel": "mobile",
-   "title": "2026年 Steam 冬季特惠：值得您在假期畅玩五款大作",
-   "summary": "优惠 | Steam 冬季特惠将持续至2027年1月4日，五款热门大型游戏的总价不到100美元。我们的推荐从《博德之门3》开始，其官方最低价为38.99美元。",
-   "source": "Notebookcheck",
-   "tags": [
-    "Steam"
-   ],
-   "url": "https://www.notebookcheck.net/Steam-Winter-Sale-2026-five-big-games-worth-your-holiday-binge.1484017.0.html",
-   "page": "https://aiym168.github.io/news/a/139a0424d658.html",
-   "published_at": "2026-12-20T11:33:00+08:00"
-  },
-  {
-   "id": "7b79abbb9f78",
-   "channel": "ai",
-   "title": "AI 加速十倍！a16z 发布 2027 年 25 个预测",
-   "summary": "GPT-6.3 Astra能看懂视频、听懂声音、连续工作24小时，冯骥用惨绝人寰形容其进展，Jack Clark说2027年体感会是今年的10倍。a16z在年度报告里给出25条2027年前沿预测，核心只有一句：AI正在加速。 AI 正在加速，已经成了国内外科技圈很多一线大佬的共识。 12 月 11 …",
-   "source": "人人都是产品经理",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.woshipm.com/ai/6513282.html",
-   "page": "https://aiym168.github.io/news/a/7b79abbb9f78.html",
-   "published_at": "2026-12-20T11:31:25+08:00"
-  },
-  {
-   "id": "7ae45880fc0b",
-   "channel": "software",
-   "title": "1Password 浏览器扩展程序在默认设置下仍可能向网站泄露已保存的电子邮件",
-   "summary": "一位安全研究人员报告称，在您的保管库解锁时，1Password 浏览器扩展程序仍会将已保存的电子邮件地址显示给您访问的任何网站。感谢您成为 Ghacks 的读者。",
-   "source": "gHacks",
-   "tags": [],
-   "url": "https://www.ghacks.net/2026/12/20/1password-browser-extension-autofill-email-leak/",
-   "page": "https://aiym168.github.io/news/a/7ae45880fc0b.html",
-   "published_at": "2026-12-20T11:31:01+08:00"
-  },
-  {
-   "id": "c42f9082d49a",
-   "channel": "mobile",
-   "title": "摩托罗拉 Razr Flex 27刚刚泄露了其相较于 Galaxy Z Fold 8的最大优势",
-   "summary": "比 Fold 8更坚固，也更便宜",
-   "source": "Android Police",
-   "tags": [
-    "三星",
-    "Flex 27"
-   ],
-   "url": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
-   "page": "https://aiym168.github.io/news/a/c42f9082d49a.html",
-   "published_at": "2026-12-20T11:30:44+08:00"
-  },
-  {
-   "id": "ecf77b4bb3fe",
-   "channel": "gossip",
-   "title": "Gemini Helium等模型命名被网友吐槽 谷歌承诺将改进命名提高辨识度",
-   "summary": "#人工智能 Gemini Helium (氦) 等模型命名被网友吐槽，谷歌承诺将改进命名机制提高辨识度。谷歌最新推出的模型是 Gemini Helium，用于接替 Gemini 4 Hydrogen (氢)。谷歌还将名称中的 4 删除，称这样可以让名称更简洁。对于网友吐槽无法通过元素直观判断新旧和所…",
-   "source": "蓝点网",
-   "tags": [
-    "谷歌",
-    "Gemini"
-   ],
-   "url": "https://www.landian.news/archives/156162.html",
-   "page": "https://aiym168.github.io/news/a/ecf77b4bb3fe.html",
-   "published_at": "2026-12-20T11:30:00+08:00"
-  },
-  {
-   "id": "483f1728baff",
-   "channel": "software",
-   "title": "1Password 浏览器扩展程序漏洞可能将您的保管库数据泄露给网站",
-   "summary": "一位安全研究人员发现了1Password 浏览器扩展的一个漏洞，该漏洞可能使攻击者能够从用户那里窃取敏感信息。其运作方式如下。",
-   "source": "Neowin",
-   "tags": [],
-   "url": "https://www.neowin.net/news/1password-browser-extension-flaw-could-expose-your-vault-data-to-websites/",
-   "page": "https://aiym168.github.io/news/a/483f1728baff.html",
-   "published_at": "2026-12-20T11:28:01+08:00"
-  },
-  {
-   "id": "1518c5c02f61",
-   "channel": "internet",
-   "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
-   "summary": "余凯： 各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。 年末相聚，我们谈的不只是地平线，而是我们共同的事业。希望在这两天里，我们能够碰撞思想、展望未来、增进情谊，享受互相交流的美好时光。 今天，我想给大…",
-   "source": "雷峰网",
-   "tags": [
-    "智能驾驶"
-   ],
-   "url": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
-   "page": "https://aiym168.github.io/news/a/1518c5c02f61.html",
-   "published_at": "2026-12-20T11:26:00+08:00"
-  },
-  {
-   "id": "08137580f43e",
-   "channel": "huawei",
-   "title": "鸿蒙曲面屏手机推荐哪款？2026年12月从3699到8999元3个维度说清+FAQ",
-   "summary": "",
-   "source": "新浪网",
-   "tags": [
-    "鸿蒙"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeU11ZWQ0Uk5WZ0VUSG9kRlEtZkFlQmJDcXhuSTdKOFpoTG0zQlVjZ3Vkdms2WmpQSmwyejhGSGI1ZGR1MkRYXy1oQ1Rscll3cFpJNW1acFM1eDRPNXNvUFFxTmo5OFR2aVRHbVFocnU4UlVXV3BDVk9FWjdsSWV3Yg?oc=5",
-   "page": "https://aiym168.github.io/news/a/08137580f43e.html",
-   "published_at": "2026-12-20T11:24:53+08:00"
-  },
-  {
-   "id": "c641543b86bc",
-   "channel": "internet",
-   "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
-   "summary": "余凯： 今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并肩作战。 最近比亚迪的智驾保有量突破了441万辆，是名副其实的全民智驾践行者、推动者和普及者，地平线也非常荣幸能参与其中。回看这些年并肩同行，想问问冬生：你印象最深的是什么？比亚…",
-   "source": "雷峰网",
-   "tags": [
-    "比亚迪",
-    "智能驾驶"
-   ],
-   "url": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
-   "page": "https://aiym168.github.io/news/a/c641543b86bc.html",
-   "published_at": "2026-12-20T11:18:00+08:00"
-  },
-  {
-   "id": "5474e6383dd0",
-   "channel": "ai",
-   "title": "套利窗口关上之后，国产大模型落后了吗？",
-   "summary": "过去三个月国产大模型发版依旧密集，但一线研究者都清楚能力爬坡明显放缓。年初抢卡潮兑现的是蒸馏与套利周期的最后红利，数据闸门收紧后，算力、数据、RL与组织管理四道硬门槛谁也绕不开，套利窗口已经关上。 过去三个月，国产大模型行业出现了一种罕见的静音。 发版频率依然密集，但一线开发者和算法研究员心里都有一…",
-   "source": "人人都是产品经理",
-   "tags": [
-    "大模型"
-   ],
-   "url": "https://www.woshipm.com/ai/6513279.html",
-   "page": "https://aiym168.github.io/news/a/5474e6383dd0.html",
-   "published_at": "2026-12-20T11:17:24+08:00"
-  },
-  {
-   "id": "ed0c007d2762",
-   "channel": "mobile",
-   "title": "每日赛博领鸡蛋（2026 圣诞特别版）",
-   "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
-   "source": "小众软件",
-   "tags": [],
-   "url": "https://www.appinn.com/eggs-christmas-2026/",
-   "page": "https://aiym168.github.io/news/a/ed0c007d2762.html",
-   "published_at": "2026-12-20T11:15:44+08:00"
-  },
-  {
-   "id": "f6a5393d3677",
-   "channel": "ai",
-   "title": "卖算力的地平线，开始反思算力崇拜了",
-   "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
-   "source": "钛媒体",
-   "tags": [],
-   "url": "https://www.tmtpost.com/8246814.html",
-   "page": "https://aiym168.github.io/news/a/f6a5393d3677.html",
-   "published_at": "2026-12-20T11:15:42+08:00"
-  },
-  {
-   "id": "7cc2b12cd2ae",
-   "channel": "ai",
-   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
-   "summary": "数学进入了一个新纪元。",
-   "source": "爱范儿",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.ifanr.com/1702743&utm_campaign",
-   "page": "https://aiym168.github.io/news/a/7cc2b12cd2ae.html",
-   "published_at": "2026-12-20T11:11:08+08:00"
-  },
-  {
-   "id": "f5cb64094061",
-   "channel": "mobile",
-   "title": "这款价格实惠的安卓智能手机配备 6 GB RAM、120 Hz 显示屏和 6800 mAh 电池",
-   "summary": "根据一家热门中东在线购物网站上泄露的产品信息，HTC 正准备推出一款以 Wildfire 品牌命名的全新智能手机。这款智能手机配备了丰富的接口，价格实惠。",
-   "source": "Notebookcheck",
-   "tags": [
-    "新能源",
-    "安卓",
-    "RAM"
-   ],
-   "url": "https://www.notebookcheck.net/Affordable-Android-smartphone-surfaces-with-6-GB-RAM-120-Hz-display-and-6800-mAh-battery.1483760.0.html",
-   "page": "https://aiym168.github.io/news/a/f5cb64094061.html",
-   "published_at": "2026-12-20T11:11:00+08:00"
-  },
-  {
-   "id": "284e3c7f4b0a",
-   "channel": "aivideo",
-   "title": "AI 视频生成开源项目：ArcReel/ArcReel（★7675）",
-   "summary": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
-   "source": "GitHub AI 视频生成项目",
-   "tags": [
-    "AI 视频",
-    "AI Agent"
-   ],
-   "url": "https://github.com/ArcReel/ArcReel",
-   "page": "https://aiym168.github.io/news/a/284e3c7f4b0a.html",
-   "published_at": "2026-12-20T11:09:03+08:00"
-  },
-  {
-   "id": "ef423aed8538",
-   "channel": "aidrama",
-   "title": "28岁腼腆美术老师“手搓”爆款AI短剧",
-   "summary": "",
-   "source": "北京日报",
-   "tags": [
-    "AI 漫剧"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGJoNzFTb1FnUF9HcDJQelV2NVhmbmdzNkJoS0dEWU5tZDNmOEs1ZFUta1JEZlB1YWttbERzd1ZBOGNNYXA2MnFzV09NVEo5a2pUWHNONncxYVdmRVFWenNLVHlGZzBScFJCeGNWVk5nc0lnZXJKNkUtSF9GVVRhNi1RZmthRk9DZEloMmNvRGdJanktT3BWbGIzelMxSTAwMnJROTY4NExXNzdLRkE?oc=5",
-   "page": "https://aiym168.github.io/news/a/ef423aed8538.html",
-   "published_at": "2026-12-20T11:02:07+08:00"
-  },
-  {
-   "id": "fa57a6d9d12c",
-   "channel": "ai",
-   "title": "a16z 年终复盘消费级 AI：真正跑出加速的，还是模型本身",
-   "summary": "PNC银行截至11月底的美国家庭消费数据叠加a16z、DoorDash等追踪显示，线上真正跑出二次加速的还是聊天与写代码模型本身，渗透率仅6.1%；线下旧金山金融区午餐和实体玩具的涨价也超出宏观预期。 过去一年，行业里讨论最多的消费级 AI 机会，基本都围绕各种 Agent 展开：帮你比价下单的购物…",
-   "source": "人人都是产品经理",
-   "tags": [
-    "AI Agent"
-   ],
-   "url": "https://www.woshipm.com/ai/6513276.html",
-   "page": "https://aiym168.github.io/news/a/fa57a6d9d12c.html",
-   "published_at": "2026-12-20T11:01:23+08:00"
-  },
-  {
-   "id": "5a9032768dfe",
-   "channel": "auto",
-   "title": "现代汽车集团将捐赠电池研究设备，以支持印度理工学院孟买分校和印度理工学院马德拉斯分校的联合研究",
-   "summary": "签署了捐赠25件设备的协议，其中包括充放电测试仪、环境试验箱和冷却器。举办了现代汽车 CoE 移动出行创新创意大赛决赛，海得拉巴印度理工学院的 Eye-20团队荣获大奖。为现代汽车 CoE 成员高校举办了研究协同论坛，内容涵盖",
-   "source": "CleanTechnica",
-   "tags": [
-    "新能源"
-   ],
-   "url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/",
-   "page": "https://aiym168.github.io/news/a/5a9032768dfe.html",
-   "published_at": "2026-12-20T10:41:20+08:00"
-  },
-  {
-   "id": "a2a8b307a4a6",
-   "channel": "ai",
-   "title": "助力开发者：Grok Build云端智能体新增macOS虚拟机 Linux则支持安卓模拟器",
-   "summary": "#人工智能 Grok Build 新增云端 macOS 虚拟机，可以运行 Xcode 和 iOS 模拟器开发应用。该功能相当于为智能体分配独立的 macOS 虚拟机，智能体可以在虚拟机中完成开发和调试任务。Grok Build Linux 虚拟机则新增嵌套虚拟化支持，可以用来运行安卓模拟器，帮助开发…",
-   "source": "蓝点网",
-   "tags": [
-    "苹果",
-    "Grok",
-    "AI Agent",
-    "Linux",
-    "安卓"
-   ],
-   "url": "https://www.landian.news/archives/156161.html",
-   "page": "https://aiym168.github.io/news/a/a2a8b307a4a6.html",
-   "published_at": "2026-12-20T10:30:00+08:00"
-  },
-  {
-   "id": "58b5caf915c9",
-   "channel": "software",
-   "title": "👏工单管理系统 WGCAT v1.3.2 全新发布",
-   "summary": "WGCAT 是 WGCLOUD 团队精心开发的一款工单管理系统，设计一如既往的的简单实用，具有部署方便，上手容易，性能优秀，界面友好等特点。 WGCAT 工单系统中，每个人都可以新建工单，每个账号都具有新建工单的权限，而且还有对外提供的工单提交接口，当工单在流转过程中，你也可以评论工单，工单每次流转…",
-   "source": "开源中国",
-   "tags": [],
-   "url": "https://www.oschina.net/news/504407",
-   "page": "https://aiym168.github.io/news/a/58b5caf915c9.html",
-   "published_at": "2026-12-20T10:18:31+08:00"
-  },
-  {
-   "id": "322c1655695e",
-   "channel": "dev",
-   "title": "现在还有人使用 vim 吗？",
-   "summary": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。 不过现在用的插件基本都是 ai 写的，实现了插件自由😂",
-   "source": "V2EX 热门",
-   "tags": [],
-   "url": "https://www.v2ex.com/t/1266006",
-   "page": "https://aiym168.github.io/news/a/322c1655695e.html",
-   "published_at": "2026-12-20T10:14:30+08:00"
-  },
-  {
-   "id": "f0c9a0e73a38",
-   "channel": "huawei",
-   "title": "昇腾超节点竞争转向整柜 功率器件国产化慢半拍",
-   "summary": "",
-   "source": "同花顺",
-   "tags": [
-    "昇腾"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nRVlhVFlteWtjS2drNGJxYm9BNFZBdjRielZ3SmhhZ1dQa1QxSFZEdi1kSjVjTG9hTXp3UmVJRXRocldGNXNpQU1ITEVzV29NTnJhWVJZTEFGSWhYVHEzTQ?oc=5",
-   "page": "https://aiym168.github.io/news/a/f0c9a0e73a38.html",
-   "published_at": "2026-12-20T10:01:14+08:00"
-  },
-  {
-   "id": "6e165a8ec256",
-   "channel": "chip",
-   "title": "SK 海力士声称其合同价格不受现货价格下跌的影响",
-   "summary": "我们最近曾报道过，内存现货价格开始下跌，尽管 SK 海力士坚持认为降价幅度尚未达到其合同价格。我们还指出，服务器 DDR5 的价格也在下跌，但消费级 DDR5 的价格却保持不变。存储器市场充满活力，存在多个",
-   "source": "TechPowerUp",
-   "tags": [
-    "存储"
-   ],
-   "url": "https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices",
-   "page": "https://aiym168.github.io/news/a/6e165a8ec256.html",
-   "published_at": "2026-12-20T10:00:53+08:00"
-  },
-  {
-   "id": "8605ffdce1bd",
-   "channel": "software",
-   "title": "知语言（zhi）0.1.59 版本发布",
-   "summary": "知语言正式跨入 0.1 主线，版本： 0.1.59。 这是从 0.0 稳定基线向上迈出的重要一步： 语言规范 1.0 根基不变，继续坚守「小而显式、安全可自举」的设计原则，手写完整编译链路，不依赖 LLVM，保持无限级自举能力。 本次更新要点 编译器内核持续打磨，修复多后端边界、导入与符号解析相关问…",
-   "source": "开源中国",
-   "tags": [],
-   "url": "https://www.oschina.net/news/504406",
-   "page": "https://aiym168.github.io/news/a/8605ffdce1bd.html",
-   "published_at": "2026-12-20T09:51:15+08:00"
-  },
-  {
-   "id": "fbc8e2865907",
-   "channel": "ai",
-   "title": "机构：中国AI核心产业规模将达2.1万亿元",
-   "summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务，三者在核心产业结构中的占比合计接近一半，具身智能整机及服务从样机进入批量出货。其中大模型服务占24%、行业软件与解决方案占20%、…",
-   "source": "36氪快讯",
-   "tags": [
-    "AI Agent",
-    "大模型"
-   ],
-   "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
-   "page": "https://aiym168.github.io/news/a/fbc8e2865907.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "3203b1a7de55",
-   "channel": "software",
-   "title": "谷歌/GNM",
-   "summary": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。语言：Python 星数：2986 分叉：288",
-   "source": "GitHub Trending",
-   "tags": [
-    "谷歌",
-    "Python"
-   ],
-   "url": "https://github.com/google/GNM",
-   "page": "https://aiym168.github.io/news/a/3203b1a7de55.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "a21e74566347",
-   "channel": "internet",
-   "title": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市",
-   "summary": "12月20日，比亚迪集团品牌及公关处总经理李云飞发文称，比亚迪Ti7（方程豹钛7）将于明年2月中旬在澳洲上市，目前Ti7全球销量接近40万台。（界面新闻）",
-   "source": "36氪快讯",
-   "tags": [
-    "比亚迪"
-   ],
-   "url": "https://36kr.com/newsflashes/4119870523330562?f=rss",
-   "page": "https://aiym168.github.io/news/a/a21e74566347.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "fe3835f3aacb",
-   "channel": "internet",
-   "title": "三次中止审核后植物医生撤回主板IPO申请，启动上市至今已近10年",
-   "summary": "12月18日，深交所官网显示，北京植物医生化妆品股份有限公司（简称“植物医生”）主板IPO撤单。深交所发布的《关于终止对北京植物医生化妆品股份有限公司首次公开发行股票并在主板上市审核的决定》显示，植物医生提交了撤回首次公开发行股票并在主板上市的申请文件，保荐人也同步提交了撤销申请。根据《深圳证券交易…",
-   "source": "36氪快讯",
-   "tags": [],
-   "url": "https://36kr.com/newsflashes/4119863084339456?f=rss",
-   "page": "https://aiym168.github.io/news/a/fe3835f3aacb.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "4b3417dce049",
-   "channel": "ai",
-   "title": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
-   "summary": "近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多，有68家机构参与调研，包括23家证券公司、16家基金、5家保险机构等。海伦哲、欧克科技、亿道信息等机器人概念股近期均获得机构调研。值得一提的是，天孚通信、沪电股份、深南电路等3只…",
-   "source": "36氪快讯",
-   "tags": [
-    "机器人"
-   ],
-   "url": "https://36kr.com/newsflashes/4119851931963392?f=rss",
-   "page": "https://aiym168.github.io/news/a/4b3417dce049.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "93866be2e57b",
-   "channel": "ai",
-   "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
-   "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，G…",
-   "source": "36氪快讯",
-   "tags": [
-    "OpenAI",
-    "ChatGPT",
-    "Grok",
-    "AI Agent"
-   ],
-   "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
-   "page": "https://aiym168.github.io/news/a/93866be2e57b.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "a283ee9215e4",
-   "channel": "ai",
-   "title": "Claude iOS应用部分用户无法通过苹果账号登录",
-   "summary": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前Anthropic仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。（财联社）",
-   "source": "36氪快讯",
-   "tags": [
-    "苹果",
-    "Claude"
-   ],
-   "url": "https://36kr.com/newsflashes/4119827992924161?f=rss",
-   "page": "https://aiym168.github.io/news/a/a283ee9215e4.html",
-   "published_at": "2026-12-20T09:47:07+08:00"
-  },
-  {
-   "id": "a91d042a8d1c",
-   "channel": "dev",
-   "title": "Rancher Fleet 信任下游集群的状态命名空间",
-   "summary": "Rancher Fleet 信任下游集群的状态命名空间 CVE-2026-144838 是 SUSE Rancher Fleet 中的一个高严重性跨界授权缺陷。下游集群的代理可以更新该集群自身的状态。",
-   "source": "DEV",
-   "tags": [],
-   "url": "https://dev.to/nathanieldunderwood/rancher-fleet-trusted-a-downstream-clusters-status-namespace-232a",
-   "page": "https://aiym168.github.io/news/a/a91d042a8d1c.html",
-   "published_at": "2026-12-20T09:43:42+08:00"
-  },
-  {
-   "id": "b00fb2df5bf2",
-   "channel": "ai",
-   "title": "机器人智能很快变便宜，最后赚钱的是大模型还是做部署的公司？",
-   "summary": "OpenAI的GPT-6.3 Astra零样本机器人基准拿到96分，Physical Intelligence的π1把连续干活上限从39秒拉到近7分钟。Primary VC判断，机器人智能正快速商品化，真正卡住行业的是把机器人部署进工厂、仓库。 过去几年，机器人行业默认最难的事，是让机器长出一个够用…",
-   "source": "人人都是产品经理",
-   "tags": [
-    "OpenAI",
-    "大模型",
-    "机器人"
-   ],
-   "url": "https://www.woshipm.com/embodied/6513228.html",
-   "page": "https://aiym168.github.io/news/a/b00fb2df5bf2.html",
-   "published_at": "2026-12-20T09:42:31+08:00"
-  },
-  {
-   "id": "147b608671db",
-   "channel": "ai",
-   "title": "我的 claude 还有救吗",
-   "summary": "弹出完成验证以继续的框 打开网页弹出下面的提示 Continue on another device To verify your identity, we’ll need access to your camera. You can scan the QR code with your phone…",
-   "source": "V2EX 热门",
-   "tags": [
-    "Claude"
-   ],
-   "url": "https://www.v2ex.com/t/1266000",
-   "page": "https://aiym168.github.io/news/a/147b608671db.html",
-   "published_at": "2026-12-20T09:38:41+08:00"
-  },
-  {
-   "id": "3966f053f935",
-   "channel": "software",
-   "title": "Linux 7.5 放弃其 BIOS 内存损坏检查器 - 它已经被破坏了 5 年多",
-   "summary": "即将推出的 Linux 7.5 内核将删除其内置 BIOS 内存损坏检查器。自 2021 年中期以来，此功能已被破坏，直到现在才没有人注意到，并且它在现代世界中的用处非常有限，不切实际......",
-   "source": "Phoronix",
-   "tags": [
-    "存储",
-    "Linux"
-   ],
-   "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-   "page": "https://aiym168.github.io/news/a/3966f053f935.html",
-   "published_at": "2026-12-20T09:37:47+08:00"
-  },
-  {
-   "id": "3d0c976fdd9b",
-   "channel": "gossip",
-   "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
-   "summary": "当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。 马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据…",
-   "source": "IT之家",
-   "tags": [
-    "Grok",
-    "AI Agent"
-   ],
-   "url": "https://www.ithome.com/1/044/671.htm",
-   "page": "https://aiym168.github.io/news/a/3d0c976fdd9b.html",
-   "published_at": "2026-12-20T09:35:48+08:00"
-  },
-  {
-   "id": "b403a01822f7",
-   "channel": "internet",
-   "title": "比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市",
-   "summary": "比亚迪集团-品牌及公关处总经理李云飞今日发文宣布， 比亚迪 Ti7 （方程豹钛 7）将于明年 2 月中旬在澳洲上市 。 据李云飞披露， 方程豹钛 7 全球销量接近 40 万台 。 据IT之家此前报道， 方程豹钛 7 于 2025 年 9 月 9 日正式上市 ，共推出四款车型，售价 17.98 万元起…",
-   "source": "IT之家",
-   "tags": [
-    "比亚迪"
-   ],
-   "url": "https://www.ithome.com/1/044/670.htm",
-   "page": "https://aiym168.github.io/news/a/b403a01822f7.html",
-   "published_at": "2026-12-20T09:33:39+08:00"
-  },
-  {
-   "id": "c5619f82fad9",
-   "channel": "mobile",
-   "title": "特惠：Apple AirPods Max 2 立减 27%",
-   "summary": "Apple AirPods Max 2 是市场上最昂贵的耳机之一，对于许多人来说，它们物有所值。如果您犹豫不决，亚马逊提供的 150 美元折扣可能会有所帮助。建造质量非常出色，但它是有代价的——我们的意思是，无论是字面意思还是象征意义",
-   "source": "GSMArena",
-   "tags": [
-    "苹果",
-    "亚马逊",
-    "AirPods"
-   ],
-   "url": "https://www.gsmarena.com/deal_the_apple_airpods_max_2_are_27_off-news-75980.php",
-   "page": "https://aiym168.github.io/news/a/c5619f82fad9.html",
-   "published_at": "2026-12-20T09:31:02+08:00"
-  },
-  {
-   "id": "d2ab2856b277",
-   "channel": "internet",
-   "title": "外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价",
-   "summary": "外媒 Windows Latest 发文，认为微软 Microsoft 365 Personal 订阅计划近年来开始出现“涨价 + 缩水”趋势。 尽管微软近期通过 Windows 11 系统向用户推送所谓 Microsoft 365 Personal“独家优惠”（Exclusive offer）首月…",
-   "source": "IT之家",
-   "tags": [
-    "微软"
-   ],
-   "url": "https://www.ithome.com/1/044/669.htm",
-   "page": "https://aiym168.github.io/news/a/d2ab2856b277.html",
-   "published_at": "2026-12-20T09:30:24+08:00"
-  },
-  {
-   "id": "50b1528e5a93",
-   "channel": "science",
-   "title": "数字化转型与生态创新一起提高公司生产力",
-   "summary": "数字化转型和可持续发展在企业战略中发挥着越来越重要的作用。然而，大多数分析其对生产力影响的研究都分别研究了这两个因素。但当分析两者的潜力时会发生什么？",
-   "source": "Phys.org",
-   "tags": [],
-   "url": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
-   "page": "https://aiym168.github.io/news/a/50b1528e5a93.html",
-   "published_at": "2026-12-20T09:30:01+08:00"
-  },
-  {
-   "id": "f990739bd085",
-   "channel": "mobile",
-   "title": "Google 地图上的不同线条代表什么意思？",
-   "summary": "谷歌地图使用颜色来指示交通移动的速度，这足够直观。但较细的蓝线和绿线意味着什么？",
-   "source": "Engadget",
-   "tags": [
-    "谷歌"
-   ],
-   "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
-   "page": "https://aiym168.github.io/news/a/f990739bd085.html",
-   "published_at": "2026-12-20T09:30:00+08:00"
-  },
-  {
-   "id": "3c7cd1a758a0",
-   "channel": "software",
-   "title": "曾宣传终身享用的88.com完美邮箱将在1月停止运营 未明确给出退款或补偿说明",
-   "summary": "#行业资讯 曾以吉祥域名为卖点、宣传靓号一次购买终身享用的 88 完美邮箱宣布停服，用户需在 2027 年 1 月 18 日前导出数据并更换邮箱。后续用户注册的 @88 [.] com 邮箱将无法使用，对用户而言，需要依次去各个网站解绑换成新邮箱，这是个非常麻烦的事情。完美邮箱上线于 2020 年 …",
-   "source": "蓝点网",
-   "tags": [],
-   "url": "https://www.landian.news/archives/156160.html",
-   "page": "https://aiym168.github.io/news/a/3c7cd1a758a0.html",
-   "published_at": "2026-12-20T09:30:00+08:00"
-  },
-  {
-   "id": "e8356700a4c0",
-   "channel": "aivideo",
-   "title": "Seedance 2.6更强了，但HappyWan更香？",
-   "summary": "Seedance 2.6上线，HappyWan比它早十天。作者给两款视频模型安排四项任务：创意动画、动作大片、末世短剧等，从微表情、连续动作到镜头调度逐轮对比，结论是字节更会拍人、阿里性价比更高，还把时长打到45秒。 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布…",
-   "source": "人人都是产品经理",
-   "tags": [
-    "豆包",
-    "即梦",
-    "阿里巴巴"
-   ],
-   "url": "https://www.woshipm.com/ai/6513226.html",
-   "page": "https://aiym168.github.io/news/a/e8356700a4c0.html",
-   "published_at": "2026-12-20T09:28:30+08:00"
-  },
-  {
-   "id": "3cf79ed34aef",
-   "channel": "internet",
-   "title": "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
-   "summary": "岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区， 并建成 300 多个海外销售及服务网点 。 根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点，面向全球推出 10 余款新车型。 同时，面向 2030 年，岚…",
-   "source": "IT之家",
-   "tags": [],
-   "url": "https://www.ithome.com/1/044/668.htm",
-   "page": "https://aiym168.github.io/news/a/3cf79ed34aef.html",
-   "published_at": "2026-12-20T09:24:19+08:00"
-  },
-  {
-   "id": "9e6463bc4bbb",
-   "channel": "internet",
-   "title": "自发光进入华硕主流电竞显示器产品线：首批 4 款电竞特工 26.5\" QHD 240Hz 发布",
-   "summary": "华硕 (ASUS) 近日推出了 4 款采用三星显示 27\" (26.5\") QD-OLED QHD 240Hz 面板的 TUF Gaming“电竞特工”显示器。 ▲ VG27AQDML5F 这是 华硕首次在其主流电竞产品线中推出采用自发光技术的显示器产品 ，显示 OLED 正加速向中端市场渗透。 ▲…",
-   "source": "IT之家",
-   "tags": [
-    "三星"
-   ],
-   "url": "https://www.ithome.com/1/044/667.htm",
-   "page": "https://aiym168.github.io/news/a/9e6463bc4bbb.html",
-   "published_at": "2026-12-20T09:24:18+08:00"
-  },
-  {
-   "id": "9394cb8f8f52",
-   "channel": "auto",
-   "title": "AI 至上（征服一切）",
-   "summary": "这些天我们听到了很多关于 AI 的话题。是有重大突破还是只是炒作？我个人主要通过三种不同的方式与 AI 互动：1）自动驾驶，特别是特斯拉的“完全自动驾驶”，在我的车上；2）历史照片自动着色；3）说话",
-   "source": "CleanTechnica",
-   "tags": [
-    "特斯拉",
-    "智能驾驶"
-   ],
-   "url": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/",
-   "page": "https://aiym168.github.io/news/a/9394cb8f8f52.html",
-   "published_at": "2026-12-20T09:22:56+08:00"
-  },
-  {
-   "id": "10e8285ee21f",
-   "channel": "internet",
-   "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
-   "summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。 对于特努斯而言，要超越前任的成就…",
-   "source": "IT之家",
-   "tags": [
-    "苹果",
-    "iPhone"
-   ],
-   "url": "https://www.ithome.com/1/044/666.htm",
-   "page": "https://aiym168.github.io/news/a/10e8285ee21f.html",
-   "published_at": "2026-12-20T09:18:39+08:00"
-  },
-  {
-   "id": "43c5463a42a5",
-   "channel": "internet",
-   "title": "Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失",
-   "summary": "Cloudflare 首席执行官 Matthew Prince 于当地时间 12 月 14 日参加财经节目《Mad Money》。 在接受主持人 Jim Cramer 采访时，Matthew Prince 认为，随着 AI 技术不断提升漏洞发现能力，一些长期存在却被忽视或遗忘的软件安全缺陷可能被集中…",
-   "source": "IT之家",
-   "tags": [],
-   "url": "https://www.ithome.com/1/044/665.htm",
-   "page": "https://aiym168.github.io/news/a/43c5463a42a5.html",
-   "published_at": "2026-12-20T09:17:50+08:00"
-  },
-  {
-   "id": "a5ab24de44c3",
-   "channel": "aidrama",
-   "title": "AI短剧的个体机会：把内容经营成一个持续被看见的资产",
-   "summary": "",
-   "source": "ThePaper.cn",
-   "tags": [
-    "AI 漫剧"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02VzdtdDNlczY2cHBvQkU0WmZTTTZxY0c3R1MxemhxbVpBZzdJaVQ4VFgyd1lGQVhxdnhVRk8yejZfSjhfbXV6YVRqTWVQejdUOWZrZVMxamZyWEhKRW5lOQ?oc=5",
-   "page": "https://aiym168.github.io/news/a/a5ab24de44c3.html",
-   "published_at": "2026-12-20T09:17:27+08:00"
   }
  ]
 }
