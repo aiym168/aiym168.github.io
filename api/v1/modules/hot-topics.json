@@ -3,21 +3,14 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 16,
-  "generated_at": "2026-12-21T17:24:03+08:00",
+  "count": 13,
+  "generated_at": "2026-12-21T20:54:07+08:00",
   "items": [
     {
       "id": "hnhot-50980867",
       "title": "我收到了所有人的 Gemini 聊天标题的实时推送",
       "summary": "",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-50983734",
-      "title": "Anthropic 的开发者抵制浪潮已正式打破 GitHub 的纪录",
-      "summary": "",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "Hacker News"
     },
     {
@@ -28,52 +21,59 @@
       "source": "Hacker News"
     },
     {
-      "id": "v2hot-1266229",
-      "title": "为什么有人觉得 DeepSeek 行？",
-      "summary": "我用了一下，官方 API，蠢到起飞 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
-      "url": "https://www.v2ex.com/t/1266229",
+      "id": "hnhot-50984249",
+      "title": "Yubikey-Agent，现在具有后量子 SSH 密钥",
+      "summary": "",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "v2hot-1266392",
+      "title": "[GPTZZZ API 福利] 新人免费领 ￥5，充 ￥10 得 ￥20，正价池 004 倍率大量接下游",
+      "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 新人免费领 ￥5 活动期间注册 GPTZZZ，在本帖回复你的站内用户名，核对后发放 ￥5 API 体验额度 每人限领一次，不需要充值，也不用加 QQ 可以先用 GPT、Claude 或 Codex 跑一笔小任务，再到用量记录里查看实际消耗 新老用户充 ￥10 得 ￥20 新老用户均可参加 单笔实付 ￥10，固定加赠 ￥10，合计到账 ￥20 API 额度，每人限享一次 已经注册过的用户直接使用原账号，之前的额度没用完也不影响本次活动 充值成功后，把「GPTZZZ 用户名＋充值加赠」",
+      "url": "https://www.v2ex.com/t/1266392",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266353",
-      "title": "有稳定可以用 gemini 的梯子推荐不",
-      "summary": "gpt 换各种梯子都没啥问题，但是大豆包就不行，现在用的梯子虽然便宜，但是切换各种节点都登不上，尤其手机端。",
-      "url": "https://www.v2ex.com/t/1266353",
+      "id": "v2hot-1266405",
+      "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
+      "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑：1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。3. **测试“假绿”作弊**：为了过门禁，Agent 会写空函数、永真断言、无条件跳过，甚至没用属性测试库就声称写了 PBT。4. **规则补丁膨胀**：每次踩坑往 `AGENTS.md` 加一条散文叮嘱，最后堆成",
+      "url": "https://www.v2ex.com/t/1266405",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266371",
-      "title": "新注册了 Claude 账号",
-      "summary": "是我，我又回来了 在经历 ultra 账号被 hold，写小作文，确认无法恢复之后。又新开了账号，目前是 Pro，用几天再考虑是否要升为 max",
-      "url": "https://www.v2ex.com/t/1266371",
+      "id": "v2hot-1266432",
+      "title": "AI-Hulud 又升级了",
+      "summary": "12 月 10 日前后，AIR Security 披露了一个新蠕虫 AI-Hulud，属于之前在 npm 上闹过好几轮的 Shai-Hulud 家族。这次它不走 npm 包了，换了个更隐蔽的地方：**AI 编程工具的项目配置文件**。攻击者拿到某个开发者的 GitHub token 之后，会往这个人能写的所有仓库里提交一组文件：``` `.claude/settings.json`、`.gemini/settings.json`：一个 `SessionStart` hook，会话一开始就运行 `node .github/setup.js` `.cursor/rule",
+      "url": "https://www.v2ex.com/t/1266432",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266368",
-      "title": "怎么感觉 Antigravity 比 Codex 聪明多了？",
-      "summary": "最近遇到两个问题：机械革命星耀 14 更新系统后死机，反复重启，无法进入系统。Mac mini 上的滴答清单频繁卡死。两个问题都是先让 Codex 处理，折腾了半天也没解决，换成 Antigravity 后很快就搞定了。而且感觉 Codex 的回答就跟老太太的裹脚布一样，又臭又长，说一堆有的没的。每次回答完，输入框里还会冒出推荐的追问，没完没了。PS：ChatGPT 订阅的是 Pro 100 刀，日常用 Astra 高；Antigravity 是 99 刀/年的 AI Pro，日常用 Neon 高。",
-      "url": "https://www.v2ex.com/t/1266368",
+      "id": "v2hot-1266427",
+      "title": "不接大模型、不上传图片：我用 160 维视觉指纹 + IndexedDB 做了个 7ms 本地识别宝可梦卡牌的 Chrome 插件",
+      "summary": "如果你平时逛 Reddit、eBay、煤炉（Mercari）、X 或者各种卡册社区，大概率遇到过这个场景：别人发了一张 3×3 九宫格卡册照片，你想知道角落里某张异画卡是什么系列、编号多少，却只能截图 打开手机 App 甚至还要付费订阅或者忍受几秒钟的云端上传等待。为了解决这个痛点，我用 **WXT + React 19 + TypeScript + Manifest V3** 做了一款免费开源的 Chrome 插件 —— **[Pokémon Card Scanner](",
+      "url": "https://www.v2ex.com/t/1266427",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266374",
-      "title": "AI 高速发展，身边却没有任何变化的感觉很奇妙",
-      "summary": "首先我不是行业内的人员，单纯是个人爱好计算机和编程等。最近看到 AI 快速发展，每一个成果放到以前都是大新闻。还有最近 A/不断作恶，作为一个大反派与全世界为敌。有种灾难电影中，一个地方已经开始受灾了，另一个地方的人们还在吃喝玩乐毫不知情的感觉。",
-      "url": "https://www.v2ex.com/t/1266374",
+      "id": "v2hot-1266416",
+      "title": "[1221] GPT、Gemini 官方订阅代充 也出协议",
+      "summary": "> **正规卡充** ｜ **一卡一充** ｜ **支持同卡续费** ｜ **质保订阅不质保封号，可开票** | GPT 订阅等级 | 菲律宾区 | 智利区 | | :--- | :---: | :---: | | **ChatGPT Plus** | **¥115** | - | | **ChatGPT Pro 100** | - | **¥625** | | **ChatGPT Pro 200** | **¥1030** | - | | **ChatGPT Pro 500** | - | **¥3045** | | Gemini 订阅等级 |",
+      "url": "https://www.v2ex.com/t/1266416",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266355",
-      "title": "花了 2 个月做 AI 菜谱书排版工具，先看成品效果，留邮箱送 600 积分",
-      "summary": "老规矩，先放一本刚生成的成品截图给大家看看：![The Corner Oven 封面与目录]( ![The Corner Oven 第 3-4 页]( ![The Corner Oven 第 5-6 页]( 在线翻页看效果：https:/",
-      "url": "https://www.v2ex.com/t/1266355",
+      "id": "v2hot-1266410",
+      "title": "准备搞一个 V100 8 卡机器 这配置跑什么模型比较合适 刚好够用",
+      "summary": "6248*2 256G V100*8 2tnvme 公司内部用 推荐一个合适的模型 目前主播跑 qwen 的量化模型",
+      "url": "https://www.v2ex.com/t/1266410",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266348",
-      "title": "上午的 GPT 降智明确是 O 畜自己的问题。现在啥也没干。自己恢复了。",
-      "summary": "上午多种方式测的都蠢得不行。明确降智了。![Mx8dK2wy4fQ6svPuEtqXeHT4lfpZscNl]( 刚刚又恢复了。![kGtwgbLXjXjtdW4Wf9o13IdhoBzpi4QD.webp](",
-      "url": "https://www.v2ex.com/t/1266348",
+      "id": "v2hot-1266403",
+      "title": "开源了 36 个非编程场景的 AI Agent Skill：纯本地生成可编辑 PPT、1080p 产品发布片、App Store 截图和社媒图文",
+      "summary": "做了几个月的 AI Agent Skill，发现市面上开源的 Skill 90% 都在帮人写代码、查日志，非编程日常工作（做发布会预告片、可编辑 PPT、产品宣传海报、社媒轮播）大多只给一段模糊提示词，模型跑出来不是排版崩掉就是直接出死图没法改。今天把我们自研的 36 款代表作按 Apache-2.0 完整开源了，全部 **100% 本地离线运行、零 API Key、零注册登录、不上传你的任何截图或数据**。GitHub 仓库（带全部 36 款成品预览画廊）：![网页长图运镜巡览片",
+      "url": "https://www.v2ex.com/t/1266403",
       "source": "V2EX"
     },
     {
@@ -84,39 +84,18 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266377",
-      "title": "claude 最近怎么了？连注册一年多的免费账号都跳验证门户了？",
-      "summary": "有挽救回来的吗？只是个免费账号，gmail 的，没有绑过手机。",
-      "url": "https://www.v2ex.com/t/1266377",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266373",
-      "title": "你们现在敢让 AI 操作电脑，自己去洗澡吗？",
-      "summary": "最近越来越多东西开始支持 AI 直接操作电脑了。突然想到一个问题，你们敢把自己日常使用的电脑直接交给它吗？微信登着，浏览器里各种账号也都登着。还是说你们已经专门给 AI 准备了一台电脑？",
-      "url": "https://www.v2ex.com/t/1266373",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266364",
-      "title": "[开源] TinySnip macOS 轻量截图工具，支持抗 AI 逆推原文",
-      "summary": "![TinySnip 截图展示]( 我个人使用截图工具，只有最简单的需求：简单的框选 马赛克/毛玻璃，打码的时候只打码文字 选定一段文本 OCR 获取文字 OCR 一段英文，翻译成中文 > 其中马赛克先用不透明颜色覆盖敏感区域，再叠加合成的马赛克纹理，来避免被基于统计学还原 Github 上已经有不少开源的项目，但是我觉得部分交互用起来还是不顺手，于是乎又手搓了一个，**核心诉求是取代 macOS 系统截图，",
-      "url": "https://www.v2ex.com/t/1266364",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266358",
-      "title": "小白，想用 AI 搞个 18+的站搞点外快，现在还有没有搞头，会不会是 49 年入国军？",
+      "id": "xhot-xrss-4787450488",
+      "title": "如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
       "summary": "",
-      "url": "https://www.v2ex.com/t/1266358",
-      "source": "V2EX"
+      "url": "https://x.com/hasantoxr/status/2134543475081453910",
+      "source": "X"
     },
     {
-      "id": "v2hot-1266347",
-      "title": "发现 vscode 的 Claude agent 十分好用",
-      "summary": "实测 llm 接入 deepseek 也能很好的完成任务，跟国产的 agent 真的不一样！",
-      "url": "https://www.v2ex.com/t/1266347",
-      "source": "V2EX"
+      "id": "xhot-xrss-6886013833",
+      "title": "founder-skills - 一款免费的 Claude Cowork 插件，包含三个 AI 教练代理：市场规模测算 演示文稿审核 IC 模拟",
+      "summary": "founder-skills - 一款免费的 Claude Cowork 插件，包含三个 AI 指导代理：市场规模测算 演示文稿审核 投资者会议模拟 每个代理都遵循结构化的工作流程，因此当有人提出质疑时，输出结果确实经得起推敲。采用 Apache 2.0 许可证。https:/",
+      "url": "https://x.com/loolvc/status/2026913016441122898",
+      "source": "X"
     }
   ]
 }
