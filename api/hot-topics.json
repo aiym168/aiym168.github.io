@@ -3,13 +3,20 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 25,
+  "count": 14,
   "items": [
     {
       "id": "hnhot-50980867",
       "title": "我收到了所有人的 Gemini 聊天标题的实时推送",
       "summary": "",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-50983734",
+      "title": "Anthropic 的开发者抵制浪潮已正式打破 GitHub 的纪录",
+      "summary": "",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "Hacker News"
     },
     {
@@ -27,158 +34,74 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266032",
-      "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
-      "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。仓库地址：协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。### 背景 手上持有的 Gemini Ultra 20x 订阅附带了 30TB 的 Google Drive 空间，平日里基本上用不完。而 MacBook 的硬盘比金子还贵，而且现在即便是单独买 NVME SSD 价格也机器夸张。以前遇到需要网盘挂载的这类需求一般是用 rclone，但是这玩意对",
-      "url": "https://www.v2ex.com/t/1266032",
+      "id": "v2hot-1266174",
+      "title": "如果让 AI 建立一个新国家会怎样?",
+      "summary": "AI 会写出一本怎样的宪法? 既然 AI 可以重写一切, 你希望它重写什么呢？",
+      "url": "https://www.v2ex.com/t/1266174",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266097",
-      "title": "大家注意下，GPT 重置后，大面积出现降智",
-      "summary": "今天充值后，我看到社区出现很多人反馈 codex 出现了大面积降智。无论谁 sol 还是 astra 全部都会路由到 luna。注意几个点：1.超高的并发或很快的额度消耗会触发。2.如果发现有中转的嫌疑也会出现降智。我刚用 测试发现我的 codex 还没有降智，还是 gpt-6.3-astra.但是我翻看我服务器日志,我发现今天测出来 GPT-5.6 Luna 的占比人数居然占比 CPT sol 和 astra 版本的人数的 30%。这个情况还是相当夸张的。如果各位还是用 codex 高频工作的话我建议各位还是赶紧去看看，这",
-      "url": "https://www.v2ex.com/t/1266097",
+      "id": "v2hot-1266153",
+      "title": "吐槽下 grok，真的是罗嗦啊",
+      "summary": "今天让他加张用户表，写一个动态 TOTP 二维码动态获取的代码，给我执行了一个多小时，真的是恶心到我了，平时也没那么慢，不知道为啥这次真的墨迹。",
+      "url": "https://www.v2ex.com/t/1266153",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266105",
-      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
-      "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。差距太大了。",
-      "url": "https://www.v2ex.com/t/1266105",
+      "id": "v2hot-1266180",
+      "title": "AI 生成的内容在站内泛滥，站长能否通过技术手段治理",
+      "summary": "@Livid 站长好 类似的内容在站内开始泛滥之后，是否能通过技术手段进行治理，虽然发帖和回复提示不要贴 AI 内容回复，大部分 v 友都遵守，但似乎就和高速堵车时候的应急车道一样，总有聪明人觉得自己有路子。这是我的立场，不知道这种想法还能在 v 站坚持下去吗？",
+      "url": "https://www.v2ex.com/t/1266180",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266130",
-      "title": "cohere 是新的 sota ASR 模型",
-      "summary": "测试了下最近 Cohere 的两个新 ASR 模型，大部分场景都优于 qwen 并且速度是 qwen 的 3-4 倍基本可以无脑替换了。例外是流式的场景，cohere 没有优化资源占用基本持平 | | Qwen3-ASR 0.6B | Qwen3-ASR 1.7B | Cohere Nano | Cohere 2B | |---|---|---|---|---| | Japanese conversations (CER) | 14.3% | 11.1% | 8.5% | **7.2%** | | Japanese, FLEURS (CER) | 9.6% | 6.0% | 5",
-      "url": "https://www.v2ex.com/t/1266130",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266133",
-      "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
-      "summary": "背景：有一个 Java 25 的[项目]( Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖副作用的场景，就不灵了。之前试过 GPT-6.2 Astra（当时 6.3 Astra 还没发布）往 Rust 迁移的时候是拉了一坨大的，除了完全不能运行以外，还莫名",
-      "url": "https://www.v2ex.com/t/1266133",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266131",
-      "title": "智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1",
-      "summary": "各位 V 友好，感谢大家一直以来对我们智友社的支持和关注。我们智友社的初衷是帮大家寻找市面上稳定的主流 AI 特价渠道，鉴于目前国外主流 AI 的正价订购价格昂贵，我们发现市面上有不少的价格实惠的特殊渠道 AI 产品，可惜质量参差不齐，为了节省大家的时间跟金钱，我们花了不少精力对各个渠道商的特价 AI 进行了购买评测，再从中选取稳定的渠道上架出售，我们也欢迎各位佬友跟我们推荐稳定的特殊渠道 AI，我们会自费购买进行稳定性测试，测试通过后也能让更多的人能受益！由于目前国外 AI 并不能上架国内主流购物平台，所以我们只能把店铺开在了链动小铺，您有问题可以随时联系我们 QQ 客服，我",
-      "url": "https://www.v2ex.com/t/1266131",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266123",
-      "title": "Claude 7 天免费 pro",
+      "id": "v2hot-1266146",
+      "title": "claude 是否涨价了？我在 google play 支付的第 1 个$250 购买的是 20x，感觉够用。第 2，第 3 次突然就不够用了。今天才发现 claude 桌面版 Billing 显示的是 10x Pro,why?",
       "summary": "",
-      "url": "https://www.v2ex.com/t/1266123",
+      "url": "https://www.v2ex.com/t/1266146",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266122",
-      "title": "便宜稳定的生图站点 GPT-Image-2 2.5 2.6 和 nano banana 生图全系列,最低 $0.004/张，留邮箱送 500 张 image-2.6",
-      "summary": "gpt-image-2.6 $0.004/张(1k) 以及 2.5 2.0 都是同价 支持 gpt-image-2 2.5 2.6 sunburst flare 1-4k 全系列 支持网页生图+api，文档清晰，并发强。官网：API 文档：（OpenAI 兼容，支持网页端 & API） ### V 友福利 支持邮箱 / Google / LINUX.DO 一键登录，注册即可体验。### 核心特点 **低价不过期**",
-      "url": "https://www.v2ex.com/t/1266122",
+      "id": "v2hot-1266193",
+      "title": "通过 goolge play 订阅了 claude，秒弹 kyc，没成功，主动取消订阅，会退款吗",
+      "summary": "订阅的 pro,第一次订阅，秒弹 kyc，因为资料没在身边，再次就找不到入口，也不弹了，一直显示 free 套餐 然后 gmail 及订阅都有提醒：如果您不于 2026 年 12 月 22 日之前使用该订阅内容，系统会为您取消订阅，并退还您已支付的所有款项。因为一直使用不了 pro，点击后台还显示已订阅，所以期间主动取消订阅了（24 小时之内），原本想这款项会原路退回，今天早上收到了邮件：系统将于 2027 年 1 月 19 日取消您通过 Google Play 向 Anthropic, PBC 订阅的“Claude by Anthropic”。订阅款项将不会退还（退款政策）。",
+      "url": "https://www.v2ex.com/t/1266193",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266112",
-      "title": "聊点实在的，大家现在用 AI 实际变现（哪怕赚点零花钱）的野路子有哪些？",
-      "summary": "V 友们好，最近大模型和 Agent 越来越成熟，但身边的体感却很割裂：一方面天天看到各种“月入十万”的焦虑营销号，另一方面身边的开发者朋友好像除了拿 AI 提效写代码，真正靠它直接变现的其实并不多。我最近这几个月也陆陆续续尝试了一些东西，踩了不少坑，也确实摸到了一点小门路。今天不聊那些虚的“卖课”“做号”，单纯从普通人/开发者的角度，总结几个我觉得目前确实能跑通、能收到钱的方向，抛砖引玉：1. 垂直领域的“小工具”出海（Micro-SaaS） 不要试图去做大而全的平台，大厂分分钟碾压。但很多极度细分的需求大厂看不上，比如：针对特定行业的 PDF 数据提取、小众电商平台的商品",
-      "url": "https://www.v2ex.com/t/1266112",
+      "id": "v2hot-1266194",
+      "title": "AI 公益站+「自动检测是否可用的 AI 公益站」",
+      "summary": "聚合两套公益站导航，实时在线状态、注册额度、签到权益与更新动态，一处看全。",
+      "url": "https://www.v2ex.com/t/1266194",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266104",
-      "title": "[推广] 自建了一套直连虚拟卡池的 AI 订阅自助站，送 V 友 5 张 GPT 全系 10 元券 + 招 1 名 3 级代理",
-      "summary": "大家好，自己折腾并维护了一个 AI 订阅自助兑换站：**胖陈小铺**（），主要提供 ChatGPT（Go / Plus / Pro 100·200·500）和 Claude 等正价订阅服务。发帖前先坦诚说下我们和市面上常见渠道的区别，方便大家按需判断：### 一、核心特点 1. **直连源头渠道，不吃多层中间差价** 不是去别家手动搬运加价，后端直接对接源头直充接口，系统每天会自动比对全球各低价付款区汇率，自动匹配当日最优区，成本和定价都比较透明。2. **原号直充，全程不索要账号密码** 支持给自己",
-      "url": "https://www.v2ex.com/t/1266104",
+      "id": "v2hot-1266190",
+      "title": "独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
+      "summary": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切：让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错；想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐；改坏了想撤回，总怕把原本未提交的本地改动也一起冲掉；同时跑两三个项目时，经常漏掉某个窗口卡在审批或 Plan 确认。于是自己独立开发了一个纯本地桌面工作台 **班底 Bandy**，刚把首个公测版 `v0.1.0-beta.1` 传上 GitHub Releases，发来 `/go/create`",
+      "url": "https://www.v2ex.com/t/1266190",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266092",
-      "title": "开源了一个「律师的 IDE」：让 Claude Code 通过本机 MCP 给 Word 提可审阅的修订",
-      "summary": "我是执业律师，一直觉得程序员有 IDE，律师没有。于是做了 AI WorkDeck：按案件管材料，结论标出处，版本用 Git 管，AI 的每处修改都落成原生 Word 修订，接受还是拒绝由你决定。![AI WorkDeck 通过本机 MCP 给 Word 提可审阅修订]( 它自带本机 MCP 服务器（只监听 127.0.0.1）。Claude Code、Code",
-      "url": "https://www.v2ex.com/t/1266092",
+      "id": "v2hot-1266181",
+      "title": "大家开发 Agent 时是怎么做 Eval 的？凭感觉、自己写脚本，还是用现成框架？",
+      "summary": "最近团队做了一个 Eval 工具，主要解决\"AI 工作流里每一步该用哪个模型\"这个问题。想听听大家觉得这个思路有没有价值，还是其实让 Claude 现写个脚本就够了。我们之前在做一些多步骤的 AI 工作流，不同环节对模型的要求不一样，全部用最强的模型又有点贵。看网上的排行榜也没啥用，毕竟测的不是自己的业务场景。最开始我是直接让 Claude 写脚本测的，后来我们把这个过程做成了一个通用工具。大概就是拿自己的数据跑不同的模型或者 Agent，可以重复跑几次，看看准确率、稳定性和成本。能用代码判断对错的就用代码，不行再考虑 LLM 打分。每个环节选完模型后，再把整个流程跑一遍，生成",
+      "url": "https://www.v2ex.com/t/1266181",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266139",
-      "title": "被几张虚拟卡轮流坑过之后，和朋友做了 Pink Card，一张专门付 AI 订阅的卡",
-      "summary": "做产品的，Claude / ChatGPT / Cursor 每天都开着。这一年付款上踩的坑：Bitget 卡：能用，没几天就付不了了，说是不支持 ChatGPT 了。RedotPay：注册到 KYC 才发现现在不给大陆身份认证了。胡桃卡：用了一小段时间，遇到三次大面积全部卡不能用，每次卡里的钱基本浪费，找人工也很折腾。第三次之后不敢充了。其他一些：要么贵，要么微信、支付宝找人充值，200 刀起，等人工。最难受的其实是账号。Claude 号现在多珍贵大家都知道，卡一挂就得换绑，换绑本身又有风险。后来一个在 Pink Wallet（加拿大的一家",
-      "url": "https://www.v2ex.com/t/1266139",
-      "source": "V2EX"
+      "id": "xhot-xrss-6677033162",
+      "title": "独立游戏开发者 Rozz Games 在有人使用 ChatGPT 克隆了他的赛车游戏后将离开游戏行业，而这款游戏他花了",
+      "summary": "独立游戏开发者 Rozz Games 即将退出游戏行业，此前有人使用 ChatGPT 克隆了他的赛车游戏，而这款游戏他花了五年多时间才开发出来。SPGP：《超级多边形大奖赛》的克隆版仅用20分钟就制作完成，并免费上传到 GitHub 独立游戏开发者 Rozz Games 即将离开游戏行业，此前有人使用 ChatGPT 克隆了他的赛车游戏，而这款游戏他花了五年多时间才开发出来。SPGP：《超级多边形大奖赛》克隆版仅用",
+      "url": "https://x.com/Pirat_Nation/status/2134619832545116415",
+      "source": "X"
     },
     {
-      "id": "v2hot-1266137",
-      "title": "[产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
-      "summary": "## XClaude 独享 VPS｜圣诞月付价 **Pro 1X ¥238 / 月起**（原价 ¥249） **Max 5X ¥919 / 月起**（原价 ¥959） **Ultra 10X ¥1,899 / 月起**（原价 ¥2,065） **截至 2026 年 12 月 26 日 23:59（北京时间）**。以上为新客户选整台 1 核 1 GB VPS 的月付起价，升级配置另计，老客户按原约定执行。大家好，我们是 XClaude 团队。上面的三档价格都包含整台 VPS、独享 Claude 账号、XClaude 工作台和中文配置支持。",
-      "url": "https://www.v2ex.com/t/1266137",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266136",
-      "title": "打算从 Claude Code 主力换回 Antigravity CLI 了",
-      "summary": "3 月份 antigravity-ide 带我认识 agent 编程的世界，3 月底我被气到改投 Claude Code。现在又换回 antigravity-cli，真是天道好轮回。",
-      "url": "https://www.v2ex.com/t/1266136",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266135",
-      "title": "Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
-      "summary": "之前需要临时给短视频抠个透明背景，顺手就会打开 Unscreen。今年 6 月 Unscreen 正式关停并入 Canva 后，找了一圈替代品，发现要么强制 $15~$25/月的视频剪辑套件订阅，要么免费版带水印、或者只支持替换成普通 MP4 而不导出真正的 Alpha 透明通道。于是自己做了一个专注「视频去背景」的独立浏览器工作台，刚上线，欢迎各位 V 友体验拍砖：地址：主要做了这几个自己剪辑时觉得痛的点：1. 免费版真正无水印：游客每天 1 次、登录每天最多 2 次免费处理（10 秒内 / 720p）",
-      "url": "https://www.v2ex.com/t/1266135",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266134",
-      "title": "[产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止",
-      "summary": "## XClaude 独享 VPS｜圣诞月付价 **Pro 1X ¥238 / 月起**（原价 ¥249） **Max 5X ¥919 / 月起**（原价 ¥959） **Ultra 10X ¥1,899 / 月起**（原价 ¥2,065） **截至 2026 年 12 月 26 日 23:59（北京时间）**。以上为新客户选整台 1 核 1 GB VPS 的月付起价，升级配置另计，老客户按原约定执行。大家好，我们是 XClaude 团队。以 Pro 为例，每月 ¥238 包含整台 VPS、独享的 Claude 账号、XClaude 工作台和中文配置支持。项",
-      "url": "https://www.v2ex.com/t/1266134",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266128",
-      "title": "Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端",
-      "summary": "![hero-dark.webp]( 基于个人 vibe 的 [gui]( 框架和 [libghostty]( 底座。觉得官方的 herdr-app 不太好用，所以自己 vibe 了一个复合个人习惯的客户端。同底座实测对比 herdr-app：120 Hz 同步渲染 CPU",
-      "url": "https://www.v2ex.com/t/1266128",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266121",
-      "title": "打开微信，我有了一个随身 AI 工作台",
-      "summary": "上次分享了我做的开源 MCP 工具微信桥。这回出门前，我让电脑上的 DeepSeek 写调查报告，豆包做价格表。到了地方，两件事都在同一个微信聊天框里追问。有个细节想请大家看看。同一段对话，在工作台里排第六，在聊天框里却排第二。实际用的时候，我是这样切的。![微信桥工作台]( [▶ 微信桥，你的 AI 工作台！一分钟短片](",
-      "url": "https://www.v2ex.com/t/1266121",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266120",
-      "title": "2026 ChatGPT 充值成本核算与方案选型：Plus/Pro 区别、企业报销及免密 ChatGPT 代充 参考",
-      "summary": "# 2026 ChatGPT 充值成本核算与方案选型：Plus/Pro 区别、企业报销及免密 ChatGPT 代充 参考 2026 年，OpenAI 的个人订阅体系已形成 **ChatGPT Plus（$20/月）** 与 **ChatGPT Pro（$200/月）** 两个核心档位。对国内个人开发者、自由职业者及企业研发团队而言，决定采用哪种 ChatGPT 充值 路径，不能只看美元标价，而需综合核算**隐性汇损与开卡费、账号续费衔接稳定性、数据归属安全以及国内税务报销抵扣**四项实际成本。核心选型结论：**纯个人自费且持有境外实体银行卡时，官网直连的显性费用最低；若涉及国内支",
-      "url": "https://www.v2ex.com/t/1266120",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266118",
-      "title": "10 元 GPT | 全系 GPT/Claude/Gemini/Muse 成品&官充 memai.vip",
-      "summary": "**10 元 冲 GPT Plus** —— 随机时间，尝鲜爽歪歪 **67 元 拿 GPT 独享** —— 到手 plus，包封质保稳主力 **20 元 囤 Muse 310 亿** —— 满额成品，七天质保随便造 **165 元 官充 Claude Pro** —— 保订阅，有质保省心用 **108 元 享 Gemini Pro** —— 月卡官充，质保订阅 **50 元 享 Gemini Pro** —— 三月成品，网页版现货秒发 **30 元 过 Antigravity 验证** —— 二三验全自动，另 55r 已过验现货 ### 24H 自助秒发 [m",
-      "url": "https://www.v2ex.com/t/1266118",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266110",
-      "title": "重度 Claude Code 用户自用：代理挂了，自动切断 Claude 联网",
-      "summary": "各位好，分享一个自己做的 Mac 菜单栏工具：Furly。起因很简单。我平时终端里同时开着好几个 Claude Code，旁边还挂着 Claude Desktop。代理客户端崩了、节点自己切走了、换个 Wi-Fi 系统代理被重置了，这些事发生的时候都不会提醒你。等你发现，Claude 可能已经用本机网络直连了一阵，或者出口地区已经变了。我想要的就一句话：网络一变先告诉我，我确认之前别让 Claude 联网。没找到合适的工具，就自己写了一个。",
-      "url": "https://www.v2ex.com/t/1266110",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266101",
-      "title": "做了一个可以在浏览器里摇卦的 Chrome 插件，三枚铜钱，六次投掷，AI 解卦",
-      "summary": "最近做了一个有点玄学的 Side Project，叫「观爻 · Three Coins」。起因是之前给自己的一个网站做了六爻起卦的功能，后来觉得，既然都做了，为什么不做成一个浏览器插件呢？于是就有了这个小工具，刚刚通过了 Chrome 商店审核。目前支持：模拟三枚铜钱起卦，支持 3D 和经典两种动画 六次投掷，自动生成本卦、动爻和之卦 AI 解卦，支持结合卦象继续追问 六十四卦查询、卦辞及白话解读 中英文界面，日夜两种庙观背景 浏览器侧边栏使用，不用离开当前网页 还专门做了英文版，想看看外国朋友对中国传统文化有没有兴趣哈哈。",
-      "url": "https://www.v2ex.com/t/1266101",
-      "source": "V2EX"
+      "id": "xhot-xrss-9519435740",
+      "title": "我认为，在 AI 实验室工作的许多聪明人根本不知道，如果 AI 监管成功，他们的生活会变得多么悲惨。",
+      "summary": "我认为，很多在 AI 实验室工作的聪明人根本不知道，如果 AI 监管成功，他们的生活将变得多么悲惨。事实上，我预测许多最优秀的人才将逐渐离职，转而从事可以自由创新的工作。这就是……X 我认为，在 AI 实验室工作的许多聪明人根本不知道，如果 AI 监管成功，他们的生活将变得多么悲惨。事实上，我预测许多最优秀的人会……",
+      "url": "https://x.com/bscholl/status/2134774377829081472",
+      "source": "X"
     }
   ]
 }
