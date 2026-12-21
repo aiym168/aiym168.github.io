@@ -3,7 +3,7 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 17,
+  "count": 20,
   "items": [
     {
       "id": "hnhot-50990681",
@@ -27,11 +27,32 @@
       "source": "Hacker News"
     },
     {
+      "id": "hnhot-50996047",
+      "title": "上传您的代理日志以加速开源 LLM 研究",
+      "summary": "",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News"
+    },
+    {
       "id": "hnhot-50995231",
       "title": "Nvidia 和 SpaceXSI 加入前沿模型论坛",
       "summary": "",
       "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-50993159",
+      "title": "在开放式文化问题测试中，日本受到 AI 模型的青睐",
+      "summary": "",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "source": "Hacker News"
+    },
+    {
+      "id": "v2hot-1266447",
+      "title": "看大家都在讨论 GPT-6.3 降智了，正好订阅要到期了，是不是要转战 Gemini 了？",
+      "summary": "现在 Gemini 怎么订购最优惠呢？我的谷歌账号也没 9.9 优惠...",
+      "url": "https://www.v2ex.com/t/1266447",
+      "source": "V2EX"
     },
     {
       "id": "v2hot-1266444",
@@ -48,10 +69,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266447",
-      "title": "看大家都在讨论 GPT-6.3 降智了，正好订阅要到期了，是不是要转战 Gemini 了？",
-      "summary": "现在 Gemini 怎么订购最优惠呢？我的谷歌账号也没 9.9 优惠...",
-      "url": "https://www.v2ex.com/t/1266447",
+      "id": "v2hot-1266465",
+      "title": "Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
+      "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了：Stop：Claude 回答完时触发 Notification：它需要你时触发。matcher 写 `permission_prompt` 是要你授权，`idle_prom",
+      "url": "https://www.v2ex.com/t/1266465",
       "source": "V2EX"
     },
     {
@@ -62,17 +83,17 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1266475",
+      "title": "[开源] 顺手避个坑：为什么有的 Claude 体检把 Clash 198.18.0.1 误报成泄漏？我补了真实分流直测与 DNS 排查",
+      "summary": "这两天排查代理分流时踩到一个挺有意思的坑，顺手分享出来：很多朋友开着 Clash / Mihomo Tun 模式去第三方检测站跑 Claude 环境自检，经常看到一条红色告警：**`198.18.0.1 -> CN 真实 IP 暴露`**，吓得以为节点漏了。其实 **`198.18.0.0/15`** 是 RFC 2544 基准测试保留段，Clash / Mihomo 开 Fake-IP 时本地虚拟网卡返回的 DNS / WebRTC 候选地址就是 `198.18.0.1`，压根不是什么真实公网 IP，纯属检测站没做私网/Fake-IP 过滤导致的误报。另外顺便踩实了三",
+      "url": "https://www.v2ex.com/t/1266475",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1266468",
       "title": "终于找到了不封号的 claude！省心又增效！",
       "summary": "Mac Claude 小时租赁正式开启公测！佬们好，我是皮特！针对目前 Mac 租赁价格高、强制包月、虚拟机冒充等问题，我们推出了全新的 Mac 小时租赁服务！真实 Mac 硬件，原生使用环境 ⏱ 按小时计费，随借随还 公测体验低至 15 元/小时，甚至更低！首轮限量招募 公测资格需要人工审核，并非人人都能获得。审核通过后发放专属测试链接。不买设备、不用包月，按需使用，成本可控！企鹅交流群：1137709460 我是皮特，欢迎各位佬友参与体验！",
       "url": "https://www.v2ex.com/t/1266468",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266465",
-      "title": "Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
-      "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了：Stop：Claude 回答完时触发 Notification：它需要你时触发。matcher 写 `permission_prompt` 是要你授权，`idle_prom",
-      "url": "https://www.v2ex.com/t/1266465",
       "source": "V2EX"
     },
     {
@@ -83,10 +104,24 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1266443",
+      "title": "Claude 安全舱第三波公测：Claude 运行在海外服务器，与国内环境完全隔离，开发仍在本机｜兑换码 FREE 送一个月 Pro",
+      "summary": "在国内使用 Claude，最难的不是拿到账号，而是环境。代理节点、IP 归属地、时区、系统语言、设备信息，任何一项都可能暴露你的真实位置；切换节点、更换网络、代理断线，每一次都是一次风险。[Claude 安全舱]( 的做法不是逐项修补这些环境，而是让 Claude 完全接触不到它们。第三波公测今天开始，**兑换码 FREE，送 30 天 Pro**，领取方式在文末。## 核心：Claude 与国内环境完全隔离 安全舱是一个 Cla",
+      "url": "https://www.v2ex.com/t/1266443",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1266432",
       "title": "AI-Hulud 又升级了",
       "summary": "12 月 10 日前后，AIR Security 披露了一个新蠕虫 AI-Hulud，属于之前在 npm 上闹过好几轮的 Shai-Hulud 家族。这次它不走 npm 包了，换了个更隐蔽的地方：**AI 编程工具的项目配置文件**。攻击者拿到某个开发者的 GitHub token 之后，会往这个人能写的所有仓库里提交一组文件：``` `.claude/settings.json`、`.gemini/settings.json`：一个 `SessionStart` hook，会话一开始就运行 `node .github/setup.js` `.cursor/rule",
       "url": "https://www.v2ex.com/t/1266432",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266476",
+      "title": "背单词实在太枯燥了，于是我用 AI+Godot 做了个背单词打怪的游戏",
+      "summary": "之前一直想好好背背英语单词，百词斩、不背单词这些 App 也都用过。刚开始还挺有动力的，每天坚持打卡，过几天就不想打开了。可能也是我自己比较懒，总觉得每天翻来覆去地背单词，实在是有点枯燥。最近看 V 站上好多老哥都在自己开发游戏，突然想到，既然我打游戏能一打几个小时，背单词却坚持不了十分钟，那能不能把这两件事结合起来？于是就折腾出了这么一个游戏，叫《单词斩怪大作战》。用 Godot 开发的，3D 横版跑酷打怪。玩法很简单，角色会自动往前跑，路上的怪物遇到怪的时候，你需要从四个中文选项里选出正确的意思。* 答对了，你砍怪。* 答错了，怪砍你。",
+      "url": "https://www.v2ex.com/t/1266476",
       "source": "V2EX"
     },
     {
@@ -104,24 +139,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266443",
-      "title": "Claude 安全舱第三波公测：Claude 运行在海外服务器，与国内环境完全隔离，开发仍在本机｜兑换码 FREE 送一个月 Pro",
-      "summary": "在国内使用 Claude，最难的不是拿到账号，而是环境。代理节点、IP 归属地、时区、系统语言、设备信息，任何一项都可能暴露你的真实位置；切换节点、更换网络、代理断线，每一次都是一次风险。[Claude 安全舱]( 的做法不是逐项修补这些环境，而是让 Claude 完全接触不到它们。第三波公测今天开始，**兑换码 FREE，送 30 天 Pro**，领取方式在文末。## 核心：Claude 与国内环境完全隔离 安全舱是一个 Cla",
-      "url": "https://www.v2ex.com/t/1266443",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1266435",
       "title": "2026 国内 ChatGPT 充值与 ChatGPT 代充实测对比：礼品卡、虚拟卡、免密直充怎么选？",
       "summary": "2026 年底，国内给 **ChatGPT 充值** 依然是高频痛点：国内双币卡基本被拒、虚拟卡风控变严、美区 Apple ID 动不动锁余额。最近重新梳理了一遍目前跑得通的几种个人账号升级与 **ChatGPT 代充** 方案，把成本、风控和几个容易踩的实操坑整理成笔记，给最近要续费或升级 Plus / Pro / Codex / Gemini Pro 的朋友做个参考。### 一、2026 三种主流 ChatGPT 充值方案横向对比 | 维度 | 美区 Apple ID + 苹果礼品卡 | 海外虚拟卡 / U 卡 | 第三方免密自助代充 | | --- |",
       "url": "https://www.v2ex.com/t/1266435",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266427",
-      "title": "不接大模型、不上传图片：我用 160 维视觉指纹 + IndexedDB 做了个 7ms 本地识别宝可梦卡牌的 Chrome 插件",
-      "summary": "如果你平时逛 Reddit、eBay、煤炉（Mercari）、X 或者各种卡册社区，大概率遇到过这个场景：别人发了一张 3×3 九宫格卡册照片，你想知道角落里某张异画卡是什么系列、编号多少，却只能截图 打开手机 App 甚至还要付费订阅或者忍受几秒钟的云端上传等待。为了解决这个痛点，我用 **WXT + React 19 + TypeScript + Manifest V3** 做了一款免费开源的 Chrome 插件 —— **[Pokémon Card Scanner](",
-      "url": "https://www.v2ex.com/t/1266427",
       "source": "V2EX"
     }
   ]
