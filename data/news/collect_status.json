@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T13:02:30+08:00",
+ "run_at": "2026-12-21T14:15:08+08:00",
  "sources": {
   "techcrunch-ai": {
    "ok": true,
@@ -166,8 +166,8 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 1,
-   "blocked": 4
+   "new": 0,
+   "blocked": 5
   },
   "androidauthority-com-feed": {
    "ok": true,
@@ -201,22 +201,22 @@
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 1,
+   "new": 0,
    "blocked": 1
   },
   "xda-developers-com-feed": {
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 1,
-   "blocked": 1
+   "new": 0,
+   "blocked": 2
   },
   "ifanr": {
    "ok": true,
    "error": "",
    "rows": 20,
    "new": 8,
-   "blocked": 1
+   "blocked": 2
   },
   "appinn-com-feed": {
    "ok": true,
@@ -243,8 +243,8 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 2,
-   "blocked": 1
+   "new": 1,
+   "blocked": 2
   },
   "notebookcheck-net-news-152-100-html-type-rss": {
    "ok": true,
@@ -278,22 +278,22 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 1,
+   "new": 0,
    "blocked": 5
   },
   "servethehome-com-feed": {
    "ok": true,
    "error": "",
    "rows": 6,
-   "new": 1,
+   "new": 0,
    "blocked": 0
   },
   "techpowerup-com-rss-news": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 2,
-   "blocked": 4
+   "new": 1,
+   "blocked": 5
   },
   "semiconductor-today-com-rss-news-xml": {
    "ok": true,
@@ -307,42 +307,42 @@
    "error": "",
    "rows": 30,
    "new": 8,
-   "blocked": 6
+   "blocked": 8
   },
   "sspai": {
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 7,
+   "new": 6,
    "blocked": 1
   },
   "tmtpost-com-rss-xml": {
    "ok": true,
    "error": "",
    "rows": 19,
-   "new": 8,
+   "new": 1,
    "blocked": 2
   },
   "cnbeta-com-tw-backend-php": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
-   "blocked": 6
+   "new": 8,
+   "blocked": 5
   },
   "leiphone-com-feed": {
    "ok": true,
    "error": "",
-   "rows": 30,
+   "rows": 20,
    "new": 8,
-   "blocked": 5
+   "blocked": 3
   },
   "199it-com-feed": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "rows": 0,
    "new": 0,
-   "blocked": 4
+   "blocked": 0
   },
   "36kr-com-feed-newsflash": {
    "ok": true,
@@ -355,7 +355,7 @@
    "ok": true,
    "error": "",
    "rows": 15,
-   "new": 8,
+   "new": 5,
    "blocked": 2
   },
   "ars": {
@@ -397,7 +397,7 @@
    "ok": true,
    "error": "",
    "rows": 25,
-   "new": 1,
+   "new": 0,
    "blocked": 0
   },
   "fastcompany-com-technology-rss": {
@@ -426,7 +426,7 @@
    "error": "",
    "rows": 30,
    "new": 8,
-   "blocked": 2
+   "blocked": 1
   },
   "github-blog-feed": {
    "ok": true,
@@ -439,7 +439,7 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "lwn-net-headlines-rss": {
@@ -474,8 +474,8 @@
    "ok": true,
    "error": "",
    "rows": 15,
-   "new": 1,
-   "blocked": 1
+   "new": 0,
+   "blocked": 2
   },
   "blog-mozilla-org-en-feed": {
    "ok": true,
@@ -523,7 +523,7 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 6,
+   "new": 2,
    "blocked": 1
   },
   "gamespot-com-feeds-news": {
@@ -559,13 +559,13 @@
    "error": "",
    "rows": 20,
    "new": 1,
-   "blocked": 4
+   "blocked": 3
   },
   "gcores-com-rss": {
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 4,
+   "new": 0,
    "blocked": 3
   },
   "yystv-cn-rss-feed": {
@@ -600,8 +600,8 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
-   "blocked": 8
+   "new": 1,
+   "blocked": 6
   },
   "thedrive-com-feed": {
    "ok": true,
@@ -618,9 +618,9 @@
    "blocked": 0
   },
   "nasa-gov-news-release-feed": {
-   "ok": true,
-   "error": "",
-   "rows": 10,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "rows": 0,
    "new": 0,
    "blocked": 0
   },
@@ -645,12 +645,19 @@
    "new": 0,
    "blocked": 3
   },
+  "planetary-org-rss-articles": {
+   "ok": true,
+   "error": "",
+   "rows": 30,
+   "new": 0,
+   "blocked": 1
+  },
   "sciencedaily-com-rss-top-technology-xml": {
    "ok": true,
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 2
+   "blocked": 1
   },
   "sciencedaily-com-rss-top-science-xml": {
    "ok": true,
@@ -663,8 +670,8 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
-   "blocked": 1
+   "new": 1,
+   "blocked": 0
   },
   "newscientist-com-feed-home": {
    "ok": true,
@@ -719,29 +726,29 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 3,
+   "new": 1,
    "blocked": 0
   },
   "hn": {
    "ok": true,
    "error": "",
-   "rows": 21,
+   "rows": 20,
    "new": 1,
    "blocked": 1
   },
   "v2ex-com-api-topics-hot-json": {
    "ok": true,
    "error": "",
-   "rows": 8,
-   "new": 2,
+   "rows": 9,
+   "new": 0,
    "blocked": 1
   },
   "dev-to-feed": {
    "ok": true,
    "error": "",
    "rows": 12,
-   "new": 0,
-   "blocked": 1
+   "new": 1,
+   "blocked": 0
   },
   "stackoverflow-blog-feed": {
    "ok": true,
@@ -749,6 +756,13 @@
    "rows": 30,
    "new": 1,
    "blocked": 0
+  },
+  "infoq-com-feed": {
+   "ok": true,
+   "error": "",
+   "rows": 15,
+   "new": 0,
+   "blocked": 2
   },
   "martinfowler-com-feed-atom": {
    "ok": true,
@@ -771,11 +785,18 @@
    "new": 1,
    "blocked": 0
   },
+  "engineering-fb-com-feed": {
+   "ok": true,
+   "error": "",
+   "rows": 9,
+   "new": 1,
+   "blocked": 0
+  },
   "tech-meituan-com-feed": {
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 1,
+   "new": 0,
    "blocked": 0
   },
   "ruanyifeng-com-blog-atom-xml": {
@@ -798,6 +819,13 @@
    "rows": 10,
    "new": 0,
    "blocked": 1
+  },
+  "devblogs-microsoft-com-feed": {
+   "ok": true,
+   "error": "",
+   "rows": 10,
+   "new": 0,
+   "blocked": 0
   },
   "lobste-rs-rss": {
    "ok": true,
@@ -841,6 +869,20 @@
    "new": 0,
    "blocked": 0
   },
+  "react-dev-rss-xml": {
+   "ok": true,
+   "error": "",
+   "rows": 24,
+   "new": 0,
+   "blocked": 0
+  },
+  "blog-python-org-feeds-posts-default": {
+   "ok": true,
+   "error": "",
+   "rows": 30,
+   "new": 1,
+   "blocked": 0
+  },
   "producthunt-com-feed": {
    "ok": true,
    "error": "",
@@ -856,10 +898,10 @@
    "blocked": 0
   },
   "hnrss-org-launches": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
-   "new": 1,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>",
+   "rows": 0,
+   "new": 0,
    "blocked": 0
   },
   "rsshub-rssforever-com-github-trending-daily-any": {
@@ -873,6 +915,13 @@
    "ok": true,
    "error": "",
    "rows": 20,
+   "new": 0,
+   "blocked": 0
+  },
+  "comfyui-releases": {
+   "ok": true,
+   "error": "",
+   "rows": 10,
    "new": 0,
    "blocked": 0
   },
@@ -901,7 +950,7 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 12,
+   "new": 11,
    "blocked": 0
   },
   "gh-comfyui": {
@@ -922,15 +971,15 @@
    "ok": true,
    "error": "",
    "rows": 19,
-   "new": 0,
+   "new": 2,
    "blocked": 0
   },
   "gn-aidrama": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
-   "blocked": 3
+   "new": 0,
+   "blocked": 4
   },
   "gn-aiduanju": {
    "ok": true,
@@ -944,7 +993,7 @@
    "error": "",
    "rows": 29,
    "new": 1,
-   "blocked": 6
+   "blocked": 5
   },
   "gn-aimanhua": {
    "ok": true,
@@ -971,7 +1020,7 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "gn-aivideo-en": {
@@ -979,13 +1028,13 @@
    "error": "",
    "rows": 30,
    "new": 1,
-   "blocked": 3
+   "blocked": 2
   },
   "gn-comfyui": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
+   "new": 0,
    "blocked": 0
   },
   "gn-comfyui-en": {
@@ -1003,9 +1052,9 @@
    "blocked": 0
   },
   "gn-aipaint-tut": {
-   "ok": true,
-   "error": "",
-   "rows": 12,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "rows": 0,
    "new": 0,
    "blocked": 0
   },
@@ -1014,27 +1063,27 @@
    "error": "",
    "rows": 30,
    "new": 0,
-   "blocked": 11
+   "blocked": 10
   },
   "gn-harmony": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 4,
+   "new": 5,
    "blocked": 1
   },
   "gn-huawei-phone": {
-   "ok": true,
-   "error": "",
-   "rows": 30,
-   "new": 8,
-   "blocked": 1
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "rows": 0,
+   "new": 0,
+   "blocked": 0
   },
   "gn-ascend": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 10,
+   "new": 8,
    "blocked": 0
   }
  },
@@ -1047,7 +1096,7 @@
   "Federal": 5,
   "betting": 5,
   "suicide": 1,
-  "China": 27,
+  "China": 26,
   "senator": 1,
   "Congress": 3,
   "election": 1,
@@ -1056,14 +1105,14 @@
   "government": 6,
   "Sex": 2,
   "俄罗斯": 2,
-  "习": 19,
-  "Wars": 10,
+  "习": 17,
+  "Wars": 9,
   "federal": 4,
   "Dead": 4,
   "killed": 2,
   "dead": 3,
   "scam": 2,
-  "武器": 2,
+  "(非科技)": 17,
   "china": 1,
   "casino": 1,
   "gambling": 1,
@@ -1074,19 +1123,17 @@
   "gamble": 2,
   "Warfare": 2,
   "Taiwan": 1,
-  "(非科技)": 16,
-  "投票": 2,
-  "监管": 8,
-  "央视": 6,
-  "中央": 2,
+  "网信办": 1,
+  "投票": 3,
+  "监管": 6,
+  "央视": 4,
+  "中央": 1,
   "宗教": 1,
   "公投": 1,
   "出口管制": 3,
   "国会": 1,
-  "政治": 2,
-  "国防": 2,
-  "政府": 3,
-  "香港": 2,
+  "香港": 3,
+  "政府": 4,
   "审查": 4,
   "Trump": 6,
   "military": 1,
@@ -1096,8 +1143,8 @@
   "Israel": 1,
   "police": 2,
   "Sexual": 1,
-  "裸": 2,
-  "Explicit": 1,
+  "裸": 3,
+  "Explicit": 2,
   "Shooter": 1,
   "Army": 1,
   "shooter": 5,
@@ -1113,7 +1160,7 @@
   "Hong Kong": 2,
   "Pentagon": 1,
   "Death": 1,
-  "shooting": 1,
+  "politics": 1,
   "weapon": 1,
   "religious": 1,
   "drug": 2,
@@ -1126,10 +1173,13 @@
   "割韭菜": 1,
   "澳门": 1,
   "不雅": 1,
-  "NSFW": 2,
+  "NSFW": 1,
   "管制": 1,
+  "国防": 1,
+  "抗议": 1,
   "主席": 1,
   "禁令": 2,
+  "武器": 1,
   "赌场": 1,
   "两岸": 1,
   "爆炸": 1,
@@ -1137,29 +1187,29 @@
   "诈骗": 1,
   "国家安全": 1,
   "议会": 1,
-  "抗议": 1
+  "美方": 1
  },
- "new": 210,
- "sources_total": 149,
- "sources_ok": 147,
+ "new": 181,
+ "sources_total": 156,
+ "sources_ok": 149,
  "translated": 121,
  "counts": {
+  "internet": 150,
+  "mobile": 150,
   "ai": 220,
   "dev": 150,
-  "gossip": 45,
-  "internet": 150,
-  "aivideo": 150,
-  "software": 150,
-  "mobile": 150,
+  "auto": 116,
   "game": 150,
+  "launch": 21,
+  "software": 150,
+  "science": 115,
+  "gossip": 44,
+  "aivideo": 150,
+  "aigc": 109,
   "chip": 150,
   "huawei": 150,
-  "aidrama": 142,
-  "launch": 19,
-  "science": 114,
-  "auto": 114,
-  "aigc": 108,
+  "aidrama": 143,
   "space": 66,
-  "comfyui": 144
+  "comfyui": 142
  }
 }

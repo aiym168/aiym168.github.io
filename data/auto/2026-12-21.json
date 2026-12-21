@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T13:01+08:00",
-  "updated_at_label": "2026-12-21 13:01 Asia/Shanghai",
+  "updated_at": "2026-12-21T14:14+08:00",
+  "updated_at_label": "2026-12-21 14:14 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -442,6 +442,25 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "hn-50986078",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：Pristine SDK – 将任何 OpenAPI 规范转换为 Pristine SDK",
+      "summary": "Show HN：Pristine SDK – 将任何 OpenAPI 规范转换为 Pristine SDK 大家好，HN！<p>当 Anthropic 以3亿美元收购您的 SDK 生成器，随即将其弃用，然后禁止您和所有其他竞争对手 AI 公司使用迁移工具时，您会怎么做？<p>在 Anthropic 于5月份正是这样做了，并终止了 Stainless SDK 之后，我决定开发我们自己的内部工具，以便在不给客户带来任何破坏性变更的情况下，让我们的 SDK 继续存在。<p>这是一个……",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ubutler",
+      "url": "https://github.com/isaacus-dev/pristine-sdk",
+      "posted_at": "2026-12-21 13:18 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
+      "original_summary": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK Hey HN,<p>What do you do when Anthropic buys your SDK generator for US$300 million, immediately kills it, and then bans you and all other competing AI companies from using the migration tool?<p>After Anthropic did exactly that and killed Stainless SDK in May, I decided to build our own in-house tool for keeping our SDKs alive without any breaking changes for customers.<p>It was a bit of a journey, but I ended up building something that solved more edge cases than Stainless did while running much faster, at least when hosted locally.<p>We call it Pristine SDK. Chuck in any arbitrary OpenAPI spec and you end up with pristine Python and TypeScript SDKs.<p>Pristine SDK works as a drop-in replacement for Stainless. Generated SDKs",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "hn-50980895",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -472,8 +491,8 @@
       "url": "https://news.ycombinator.com/item?id=50975131",
       "posted_at": "2026-12-20 17:50 Asia/Shanghai",
       "engagement": {
-        "points": 451,
-        "comments": 195
+        "points": 453,
+        "comments": 196
       },
       "original_title": "Show HN: A web browser for going down rabbit holes",
       "original_summary": "Show HN: A web browser for going down rabbit holes Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canvasbrowser.io\" rel=\"nofollow\">https:&#x2F;&#x2F;canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter &quot;Focus mode&quot; and browse normally.<p>It&#x27;s free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-pla",
@@ -499,22 +518,57 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50963291",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：共享端到端加密文件，免费且开源",
-      "summary": "Show HN：在 Cloudflare 上共享端到端加密文件，免费且开放的浏览器加密文件和文本共享。它还基于 API，并支持代理。分享经端到端加密的凭据和密钥。",
+      "id": "v2ex-1266294",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "自己写了个免费无广告的双端排班/倒班 App：Trustshift，求 V 友体验和评价",
+      "summary": "自己写了个免费无广告的双端排班/倒班 App：Trustshift，求 V 友体验和评价\n大家好，我是 Trustshift 的开发者。\r\n\r\n之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。\r\n\r\n官网：https://shift.trustampcamera.com/\r\nApp Store：https://apps.apple.com/app/id6841418272 （非国区）\r\nGoogle Play：https://play.google.com/store/apps/details?id=com.trustshift.app\r\n\r\n主要做这几件事：\r\n- 排班省事：内置几种常见循环（做四休四、2-2-3、白夜休休等），也能自定义，一次可以批量填满后面几个月，临时调班单日改一下就行\r\n- 每班带个小清单：班前、班中、班后要做的事直接挂在班次里，交接班不容易忘\r\n- 一键出图给家人看：月历顶栏点一下就能生成当月班表图发微信；PDF、CSV 和 ICS 日历导出也都直接放开，没做付费墙\r\n- 离线记工时和工资：不用定位也不用拍照，按本机时间记上下班和休息，支持多份工作、夜班/加班倍率估算，也带桌面小组件\r\n\r\n关于收费和隐私：\r\n本地功能永久免费，没广告也没订阅，不用注册账号，班表和工时记录都存在自己手机上（只接了 Firebase 看崩溃和基础匿名计数，不上传具体班表、备注和工资内容）。\r\n\r\n刚上架不久没怎么做推广，商店里现在基本还是 0 评价。如果你平时有值班 / on-call，或者家里有医护、倒班的伴侣用得上，欢迎免费下个试试。用着顺手的话麻烦顺手去商店打个分、写一句评价；有什么不好用的地方直接在这回帖吐槽就行，我都在看",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "abusedmedia",
-      "url": "https://github.com/abusedmedia/fff-shar-e2e",
-      "posted_at": "2026-12-19 17:21 Asia/Shanghai",
+      "author": "NeverMore11",
+      "url": "https://www.v2ex.com/t/1266294",
+      "posted_at": "2026-12-21 14:12 Asia/Shanghai",
       "engagement": {
-        "points": 1,
-        "comments": 0
+        "replies": 0
       },
-      "original_title": "Show HN: Share E2E encrypted files, free and open",
-      "original_summary": "Show HN: Share E2E encrypted files, free and open Browser-encrypted file and text sharing on Cloudflare. It&#x27;s also API based and Agent ready. Share credentials and secrets e2e encrypted.",
+      "original_title": "自己写了个免费无广告的双端排班/倒班 App：Trustshift，求 V 友体验和评价",
+      "original_summary": "自己写了个免费无广告的双端排班/倒班 App：Trustshift，求 V 友体验和评价\n大家好，我是 Trustshift 的开发者。\r\n\r\n之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。\r\n\r\n官网：https://shift.trustampcamera.com/\r\nApp Store：https://apps.apple.com/app/id6841418272 （非国区）\r\nGoogle Play：https://play.google.com/store/apps/details?id=com.trustshift.app\r\n\r\n主要做这几件事：\r\n- 排班省事：内置几种常见循环（做四休四、2-2-3、白夜休休等），也能自定义，一次可以批量填满后面几个月，临时调班单日改一下就行\r\n- 每班带个小清单：班前、班中、班后要做的事直接挂在班次里，交接班不容易忘\r\n- 一键出图给家人看：月历顶栏点一下就能生成当月班表图发微信；PDF、CSV 和 ICS 日历导出也都直接放开，没做付费墙\r\n- 离线记工时和工资：不用定位也不用拍照，按本机时间记上下班和休息，支持多份工作、夜班/加班倍率估算，也带桌面小组件\r\n\r\n关于收费和隐私：\r\n本地功能永久免费，没广告也没订阅，不用注册账号，班表和工时记录都存在自己手机上（只接了 Firebase 看崩溃和基础匿名计数，不上传具体班表、备注和工资内容）。\r\n\r\n刚上架不久没怎么做推广，商店里现在基本还是 0 评价。如果你平时有值班 / on-call，或者家里有医护、倒班的伴侣用得上，欢迎免费下个试试。用着顺手的话麻烦顺手去商店打个分、写一句评价；有什么不好用的地方直接在这回帖吐槽就行，我都在看",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266288",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "小木屋导航 每日精选 · 2026-12-21",
+      "summary": "小木屋导航 每日精选 · 2026-12-21\n### [Happy Shrimp Music - AI 文字成歌工作室](https://wechalet.cn/appstore/detail/4vr9)\r\n\r\n不会编曲也能出歌：写一句情绪或贴段歌词，平台就给出带人声的整首作品。后续的延长、人声分离、MIDI 和歌词视频都在同一站内完成，偶尔用一次还有不过期的一次性积分包。\r\n\r\n标签：AI / AI 音乐生成 / 文字成歌 / 人声分离 / 歌词视频 / AI 歌手\r\n\r\n---\r\n\r\n### [Gemini Logo Remover - 去除 Gemini 图片与视频角标的工具](https://wechalet.cn/appstore/detail/www-geminilogoremover-app)\r\n\r\n导出素材角落那个角标挺碍眼，这站会自己找出位置擦掉，不用你拿画笔涂。图片在浏览器里处理、不上传，批量免费；视频每天也送 20 条额度，不过重新编码后画质不保证。\r\n\r\n标签：去水印 / 图片处理 / 视频处理 / Gemini / 在线工具 / 浏览器工具\r\n\r\n---\r\n\r\n### [IDCD - 多节点网络拨测与网站监控平台](https://wechalet.cn/appstore/detail/www-idcd-com)\r\n\r\n怀疑线路有问题时，从 57 个节点同时测一遍，看延迟和丢包是不是集中在某个地区。除了即时拨测，还有域名、SSL、WHOIS 体检和持续监控，个人项目用免费档就能起步。\r\n\r\n标签：网络诊断 / 拨测 / 网站监控 / Ping / DNS 查询 / SSL 证书\r\n\r\n---\r\n\r\n### [VizTutor - 交互式 AI 白板家教与 STEM 视觉课程](https://wechalet.cn/appstore/detail",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "nilhave",
+      "url": "https://www.v2ex.com/t/1266288",
+      "posted_at": "2026-12-21 13:59 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "小木屋导航 每日精选 · 2026-12-21",
+      "original_summary": "小木屋导航 每日精选 · 2026-12-21\n### [Happy Shrimp Music - AI 文字成歌工作室](https://wechalet.cn/appstore/detail/4vr9)\r\n\r\n不会编曲也能出歌：写一句情绪或贴段歌词，平台就给出带人声的整首作品。后续的延长、人声分离、MIDI 和歌词视频都在同一站内完成，偶尔用一次还有不过期的一次性积分包。\r\n\r\n标签：AI / AI 音乐生成 / 文字成歌 / 人声分离 / 歌词视频 / AI 歌手\r\n\r\n---\r\n\r\n### [Gemini Logo Remover - 去除 Gemini 图片与视频角标的工具](https://wechalet.cn/appstore/detail/www-geminilogoremover-app)\r\n\r\n导出素材角落那个角标挺碍眼，这站会自己找出位置擦掉，不用你拿画笔涂。图片在浏览器里处理、不上传，批量免费；视频每天也送 20 条额度，不过重新编码后画质不保证。\r\n\r\n标签：去水印 / 图片处理 / 视频处理 / Gemini / 在线工具 / 浏览器工具\r\n\r\n---\r\n\r\n### [IDCD - 多节点网络拨测与网站监控平台](https://wechalet.cn/appstore/detail/www-idcd-com)\r\n\r\n怀疑线路有问题时，从 57 个节点同时测一遍，看延迟和丢包是不是集中在某个地区。除了即时拨测，还有域名、SSL、WHOIS 体检和持续监控，个人项目用免费档就能起步。\r\n\r\n标签：网络诊断 / 拨测 / 网站监控 / Ping / DNS 查询 / SSL 证书\r\n\r\n---\r\n\r\n### [VizTutor - 交互式 AI 白板家教与 STEM 视觉课程](https://wechalet.cn/appstore/detail",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266284",
+      "source": "V2EX",
+      "category": "云服务/GPU/开发者资源",
+      "title": "[送季度订阅]独立开发快一年了，用户还不到 10 个，分享下我的 iOS 饮酒手账「微醺坊 - We Drink Fun」",
+      "summary": "[送季度订阅]独立开发快一年了，用户还不到 10 个，分享下我的 iOS 饮酒手账「微醺坊 - We Drink Fun」\n分享一下自己独立开发的 iOS App —— 微醺坊（We Drink Fun）。\r\n\r\n再过几天就上架一周年了，陆陆续续迭代了不少功能，目前用户还不到 10 个，第一次来 V 站认真介绍一下。\r\n\r\n我是个孤独的 i 人，平时喜欢跟着朋友一起聚会喝点儿，偶尔喝到喜欢的酒很不错。更喜欢记录和大家在一起的氛围，于是做了这个 App。（很感谢之前站内大佬拉的杭州酒友群，认识不少风趣幽默的 V 友，哈哈哈）\r\n\r\n> 事实上，在这个 1.0.0 版本前，我就已经开发了一年半代码，只不过那时候还是纯手搓，效果太差，没有上线。到现在算是正好练习时长两年半。现在想来，花了这么多时间，还是没有做到满意的样子，实在惭愧。\r\n\r\n## We Drink Fun 介绍\r\n言归正传，这个 APP 主打是记录，说一句话，就能记下一场酒局。\r\n\r\n比如说：“昨天周五下班，我和老宁在西溪北苑门口水浒烤肉聚了下，喝了一瓶绝对伏特加，最后一共也才花了 260 块，感觉很不错，”。\r\n\r\nAI 会自动整理出时间、地点、酒水、参与人员和花费等，确认后即可保存。\r\n\r\n目前还支持：\r\n- 饮酒日历、热力图、消费统计；\r\n- 酒水评分、酒搭子、照片回忆；\r\n- 微醺人格、风味雷达、年度报告；\r\n- 桌面小组件、iCloud 备份、Excel 导出。\r\n\r\n记录默认保存在本地，无需注册，基础功能免费，无广告。语音录入时，经你确认的文字才会发送给第三方 AI 解析。\r\n\r\n|  |  |\r\n|---|---|\r\n| https://i.imgur.com/ISnBkGi.png|https://i.imgur.com/VU1nrXg.png |\r\n\r\n## 欢迎品鉴\r\n送 V 友 一些 Pro",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "easylee",
+      "url": "https://www.v2ex.com/t/1266284",
+      "posted_at": "2026-12-21 13:47 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "[送季度订阅]独立开发快一年了，用户还不到 10 个，分享下我的 iOS 饮酒手账「微醺坊 - We Drink Fun」",
+      "original_summary": "[送季度订阅]独立开发快一年了，用户还不到 10 个，分享下我的 iOS 饮酒手账「微醺坊 - We Drink Fun」\n分享一下自己独立开发的 iOS App —— 微醺坊（We Drink Fun）。\r\n\r\n再过几天就上架一周年了，陆陆续续迭代了不少功能，目前用户还不到 10 个，第一次来 V 站认真介绍一下。\r\n\r\n我是个孤独的 i 人，平时喜欢跟着朋友一起聚会喝点儿，偶尔喝到喜欢的酒很不错。更喜欢记录和大家在一起的氛围，于是做了这个 App。（很感谢之前站内大佬拉的杭州酒友群，认识不少风趣幽默的 V 友，哈哈哈）\r\n\r\n> 事实上，在这个 1.0.0 版本前，我就已经开发了一年半代码，只不过那时候还是纯手搓，效果太差，没有上线。到现在算是正好练习时长两年半。现在想来，花了这么多时间，还是没有做到满意的样子，实在惭愧。\r\n\r\n## We Drink Fun 介绍\r\n言归正传，这个 APP 主打是记录，说一句话，就能记下一场酒局。\r\n\r\n比如说：“昨天周五下班，我和老宁在西溪北苑门口水浒烤肉聚了下，喝了一瓶绝对伏特加，最后一共也才花了 260 块，感觉很不错，”。\r\n\r\nAI 会自动整理出时间、地点、酒水、参与人员和花费等，确认后即可保存。\r\n\r\n目前还支持：\r\n- 饮酒日历、热力图、消费统计；\r\n- 酒水评分、酒搭子、照片回忆；\r\n- 微醺人格、风味雷达、年度报告；\r\n- 桌面小组件、iCloud 备份、Excel 导出。\r\n\r\n记录默认保存在本地，无需注册，基础功能免费，无广告。语音录入时，经你确认的文字才会发送给第三方 AI 解析。\r\n\r\n|  |  |\r\n|---|---|\r\n| https://i.imgur.com/ISnBkGi.png|https://i.imgur.com/VU1nrXg.png |\r\n\r\n## 欢迎品鉴\r\n送 V 友 一些 Pro",
       "translated_by": "free-translate"
     },
     {
@@ -547,7 +601,7 @@
       "url": "https://www.v2ex.com/t/1266275",
       "posted_at": "2026-12-21 13:00 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 2
       },
       "original_title": "做了一套纯浏览器本地跑的媒体工具：除了 WebCodecs 音视频处理，把 Whisper 字幕、10MB 语音降噪、全分辨率抠图和离线 TTS 也塞进前端了",
       "original_summary": "做了一套纯浏览器本地跑的媒体工具：除了 WebCodecs 音视频处理，把 Whisper 字幕、10MB 语音降噪、全分辨率抠图和离线 TTS 也塞进前端了\n纯粹订阅时间到了，还有好多没有用，直接做了一个网站\r\n直接说说我做 CorgiKit（https://corgikit.com ）时做得不太一样的地方，以及踩过的一些技术坑，欢迎各位拿奇葩素材来测崩它。\r\n\r\n1. 4 个原本大多要接云端 API 的 AI 能力，全改成了浏览器本地跑\r\n语音转文字 / 字幕（/speech-to-text）：Web Worker 里用 ONNX Runtime 跑 Whisper，开了 WebGPU 在普通笔记本上能到 ~10x 实时；词级时间戳直接取的交叉注意力 alignment_heads，导出 SRT/VTT 后还能直接进站内字幕编辑器对着波形微调。\r\n人声降噪（/remove-background-noise）：直接跑了一个 10 MB 的单帧 STFT ONNX 模型（DPDFNet 2），重采样、FFT、分段拼接全用纯 TS 写，音频和视频都能直接去底噪（视频画面原样拷贝不重编）。\r\n全分辨率抠图（/remove-background）：本地模型直接出原图分辨率 PNG，不缩水预览图。\r\n文字转语音（/text-to-speech）：54 个音色、9 种语言（含中英日），无字数限制，直接导出 MP3/WAV。\r\n\r\n(实话实说：第一次用 AI 工具会拉一次模型权重缓存到本地，没有 WebGPU 的机器会回落 WASM 跑 CPU，长文件会明显慢一些。)\r\n\r\n2. 音视频与图片里几个比较花心思的细节\r\n能拷贝绝不重编：视频转封装（/convert-video）和快剪（/trim-video）优先走包级流拷贝，编码兼容的话几个 GB 的 MOV 转 MP4 几秒就完，不损",
@@ -590,166 +644,112 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266242",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "我们开源了全本地 Skydive（MIT）：4-bit Qwen4 在 4K 屏上做到 48.9% vs 2.2%，比 Freefall 快 3 倍",
-      "summary": "我们开源了全本地 Skydive（MIT）：4-bit Qwen4 在 4K 屏上做到 48.9% vs 2.2%，比 Freefall 快 3 倍\nHi 大家好，我是 Linger 团队的成员。\r\n\r\n最近 Skydive 带火了 macOS 上的原生 GUI Agent，也出现了很多开源版本，不过这类全双工流式方案全走云端 API 的话，持续传画面和实时语音的费用很快就会失控，整个桌面实时上云也有隐私问题。\r\n\r\n所以我们开源了自己的原生 macOS 实现：**nger-Skydive（用 MIT 协议）**。它可以独立运行或嵌入其他 Agent Runtime，也可以直接作为插件接入我们做的本地 Personal Agent **Linger（即将集成）**。通过内置的本地 OpenAI 兼容流式适配器，可以把听、看、想、做、说全跑在本地模型上，0 云端 API 费用：\r\n\r\n- **语音输入（ASR）**：本地 Qwen4 ASR（24 kHz 麦克风采集，带扬声器回声门控，支持 local-live 随时语音打断）\r\n- **视觉理解与桌面规划（VLM）**：本地 Qwen4-35B-A3B（4-bit）\r\n- **语音回复（TTS）**：本地 Kokoro TTS（24 kHz PCM16 流式输出，边操作边汇报）\r\n\r\n遇到复杂的长链路任务需要更高精度时，同一套引擎也支持直接切到 OpenAI、Anthropic、Gemini 或 Codex CLI。\r\n\r\n仓库和文档：\r\n- **Linger-Skydive（MIT）**：https://github.com/simplexai-labs/linger-skydive\r\n- **Linger（本地个人 Agent）**：https://github.com/simplexai-labs/linger\r\n-",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "JungleJ",
-      "url": "https://www.v2ex.com/t/1266242",
-      "posted_at": "2026-12-21 11:16 Asia/Shanghai",
-      "engagement": {
-        "replies": 3
-      },
-      "original_title": "我们开源了全本地 Skydive（MIT）：4-bit Qwen4 在 4K 屏上做到 48.9% vs 2.2%，比 Freefall 快 3 倍",
-      "original_summary": "我们开源了全本地 Skydive（MIT）：4-bit Qwen4 在 4K 屏上做到 48.9% vs 2.2%，比 Freefall 快 3 倍\nHi 大家好，我是 Linger 团队的成员。\r\n\r\n最近 Skydive 带火了 macOS 上的原生 GUI Agent，也出现了很多开源版本，不过这类全双工流式方案全走云端 API 的话，持续传画面和实时语音的费用很快就会失控，整个桌面实时上云也有隐私问题。\r\n\r\n所以我们开源了自己的原生 macOS 实现：**nger-Skydive（用 MIT 协议）**。它可以独立运行或嵌入其他 Agent Runtime，也可以直接作为插件接入我们做的本地 Personal Agent **Linger（即将集成）**。通过内置的本地 OpenAI 兼容流式适配器，可以把听、看、想、做、说全跑在本地模型上，0 云端 API 费用：\r\n\r\n- **语音输入（ASR）**：本地 Qwen4 ASR（24 kHz 麦克风采集，带扬声器回声门控，支持 local-live 随时语音打断）\r\n- **视觉理解与桌面规划（VLM）**：本地 Qwen4-35B-A3B（4-bit）\r\n- **语音回复（TTS）**：本地 Kokoro TTS（24 kHz PCM16 流式输出，边操作边汇报）\r\n\r\n遇到复杂的长链路任务需要更高精度时，同一套引擎也支持直接切到 OpenAI、Anthropic、Gemini 或 Codex CLI。\r\n\r\n仓库和文档：\r\n- **Linger-Skydive（MIT）**：https://github.com/simplexai-labs/linger-skydive\r\n- **Linger（本地个人 Agent）**：https://github.com/simplexai-labs/linger\r\n-",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266237",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity",
-      "summary": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity\n平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。\r\n\r\n自己实在受不了，前前后后折腾了快 100 个 Build，做了个三端（macOS / iOS / Android）免费的伴侣 App —— **AIRove**，今天刚对外放出来，发到 V 站请大家帮我踩踩坑、提提建议。\r\n\r\n### 为什么没直接用官方远程 / Tailscale + VNC？\r\n- **官方远程**：各管各的，没法同屏管理本地多引擎会话和剩余配额；真遇到系统弹窗或浏览器扫码还是得回电脑前点。\r\n- **纯 VNC / 远程桌面**：手机小屏手搓桌面打字太折磨了，而且平时切后台也不知道任务跑完没。\r\n\r\n### AIRove 目前做了什么\r\n1. **端到端加密直连 Mac 原会话**：不改原客户端数据，手机和电脑双向同步，**不需要注册账号**，扫码配对即用。中转服务只转发密文，服务端无法解密任何代码或对话内容。\r\n2. **单手实时语音输入**：通勤或走路时点一下麦克风边说边出字，确认完再发，减少误触。\r\n3. **克制的灵动岛 / 通知栏提醒**：平时不刷屏打扰，只在任务跑完或真卡住等待授权时亮起（锁屏默认隐藏具体命令和路径）。\r\n4. **同屏看双引擎剩余配额**：一眼看到 Codex 和 Antigravity 各自还剩多少额度和重置倒计时。\r\n5. **按需加密远程桌面 + 一键锁屏**：真卡系统确认框时，手机直接输入密码解锁 Mac 点完，顺手点一下「锁定 Mac」",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "biubiu3000",
-      "url": "https://www.v2ex.com/t/1266237",
-      "posted_at": "2026-12-21 11:14 Asia/Shanghai",
-      "engagement": {
-        "replies": 1
-      },
-      "original_title": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity",
-      "original_summary": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity\n平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。\r\n\r\n自己实在受不了，前前后后折腾了快 100 个 Build，做了个三端（macOS / iOS / Android）免费的伴侣 App —— **AIRove**，今天刚对外放出来，发到 V 站请大家帮我踩踩坑、提提建议。\r\n\r\n### 为什么没直接用官方远程 / Tailscale + VNC？\r\n- **官方远程**：各管各的，没法同屏管理本地多引擎会话和剩余配额；真遇到系统弹窗或浏览器扫码还是得回电脑前点。\r\n- **纯 VNC / 远程桌面**：手机小屏手搓桌面打字太折磨了，而且平时切后台也不知道任务跑完没。\r\n\r\n### AIRove 目前做了什么\r\n1. **端到端加密直连 Mac 原会话**：不改原客户端数据，手机和电脑双向同步，**不需要注册账号**，扫码配对即用。中转服务只转发密文，服务端无法解密任何代码或对话内容。\r\n2. **单手实时语音输入**：通勤或走路时点一下麦克风边说边出字，确认完再发，减少误触。\r\n3. **克制的灵动岛 / 通知栏提醒**：平时不刷屏打扰，只在任务跑完或真卡住等待授权时亮起（锁屏默认隐藏具体命令和路径）。\r\n4. **同屏看双引擎剩余配额**：一眼看到 Codex 和 Antigravity 各自还剩多少额度和重置倒计时。\r\n5. **按需加密远程桌面 + 一键锁屏**：真卡系统确认框时，手机直接输入密码解锁 Mac 点完，顺手点一下「锁定 Mac」",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266234",
+      "id": "v2ex-1266141",
       "source": "V2EX",
       "category": "其他科技",
-      "title": "有免费可用的 docker 镜像加速吗？",
-      "summary": "有免费可用的 docker 镜像加速吗？\n要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G",
+      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+      "summary": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了\n**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)**\r\n\r\n刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。\r\n\r\n觉得合适再下载，网站会自动识别你的系统。\r\n\r\n---\r\n\r\n之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。\r\n\r\n最近把大家呼声比较高的 Mermaid 图表也补上了，连着迭代到了 v1.9.0，干脆单独开个帖子，正式介绍一下。\r\n\r\n![Blue Editor 编辑界面](https://raw.githubusercontent.com/betterblueblue/blue-editor/main/docs/screenshots/hero-editor.png)\r\n\r\n### 为什么又做了一个 Markdown 编辑器？\r\n\r\n我自己的需求一直挺简单的。\r\n\r\n电脑里散着一堆 `.md` 文件，有时候只是想双击打开看两眼 README，有时候想顺手改几段，有时候又要坐下来认真写篇长文。\r\n\r\n希望双击就能秒开，想看就看，想写就写，写完关掉，文件还在原来的地方。\r\n\r\n所以做了 Blue Editor，大家可以把它当成一个免费开源的 Typora 平替。云同步、双链",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mingtdlb",
-      "url": "https://www.v2ex.com/t/1266234",
-      "posted_at": "2026-12-21 11:12 Asia/Shanghai",
+      "author": "betterblue",
+      "url": "https://www.v2ex.com/t/1266141",
+      "posted_at": "2026-12-21 08:10 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 49
       },
-      "original_title": "有免费可用的 docker 镜像加速吗？",
-      "original_summary": "有免费可用的 docker 镜像加速吗？\n要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G",
+      "original_title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+      "original_summary": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了\n**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)**\r\n\r\n刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。\r\n\r\n觉得合适再下载，网站会自动识别你的系统。\r\n\r\n---\r\n\r\n之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。\r\n\r\n最近把大家呼声比较高的 Mermaid 图表也补上了，连着迭代到了 v1.9.0，干脆单独开个帖子，正式介绍一下。\r\n\r\n![Blue Editor 编辑界面](https://raw.githubusercontent.com/betterblueblue/blue-editor/main/docs/screenshots/hero-editor.png)\r\n\r\n### 为什么又做了一个 Markdown 编辑器？\r\n\r\n我自己的需求一直挺简单的。\r\n\r\n电脑里散着一堆 `.md` 文件，有时候只是想双击打开看两眼 README，有时候想顺手改几段，有时候又要坐下来认真写篇长文。\r\n\r\n希望双击就能秒开，想看就看，想写就写，写完关掉，文件还在原来的地方。\r\n\r\n所以做了 Blue Editor，大家可以把它当成一个免费开源的 Typora 平替。云同步、双链",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-yash1927-llm-cost-optimizer",
+      "id": "ghdeal-dexterresurrection-free-llm-list",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Yash1927/llm-cost-optimizer",
-      "summary": "Yash1927/llm-cost-optimizer 这是一款免费工具，可显示您在 LLM API 账单上可以节省的费用：更便宜的模型、缓存、批量处理和路由，以及每个价格的来源。",
+      "title": "dexterresurrection/免费-LLM-列表",
+      "summary": "dexterresurrection/free-llm-list 免费 LLM API 等级的每日清单（官方，带个人密钥）：来自开放式订阅源的候选者，经过检查和筛选",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Yash1927",
-      "url": "https://github.com/Yash1927/llm-cost-optimizer",
-      "posted_at": "2026-12-17 11:21 Asia/Shanghai",
+      "author": "dexterresurrection",
+      "url": "https://github.com/dexterresurrection/free-llm-list",
+      "posted_at": "2026-12-04 15:07 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "Yash1927/llm-cost-optimizer",
-      "original_summary": "Yash1927/llm-cost-optimizer Free tool that shows how much you could save on your LLM API bill: cheaper models, caching, batch and routing, with every price sourced.",
+      "original_title": "dexterresurrection/free-llm-list",
+      "original_summary": "dexterresurrection/free-llm-list Daily list of free LLM API tiers (official, with personal keys): candidates from open feeds, checked and filtered",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-kartikunde-netflix-insights-ai",
+      "id": "ghdeal-mrlupien-ai-free-llm-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Kartikunde/netflix-insights-ai",
-      "summary": "Kartikunde/netflix-insights-ai Netflix 仪表板 + 将日常英语问题转换为 SQL 的 AI。使用 Streamlit、PostgreSQL 和免费的 LLM API 构建。",
+      "title": "mrlupien-ai/free-llm-apis：每日核验的免费 LLM API 目录",
+      "summary": "收录无需信用卡的免费 LLM API、实时可用状态、本地开源权重模型与 AI 编程工具配置。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Kartikunde",
-      "url": "https://github.com/Kartikunde/netflix-insights-ai",
-      "posted_at": "2026-12-21 12:25 Asia/Shanghai",
+      "author": "mrlupien-ai",
+      "url": "https://github.com/mrlupien-ai/free-llm-apis",
+      "posted_at": "2026-12-12 00:53 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 1
       },
-      "original_title": "Kartikunde/netflix-insights-ai",
-      "original_summary": "Kartikunde/netflix-insights-ai Netflix dashboard + AI that turns plain-English questions into SQL. Built with Streamlit, PostgreSQL and free LLM APIs.",
+      "original_title": "mrlupien-ai/free-llm-apis",
+      "original_summary": "mrlupien-ai/free-llm-apis Daily-verified directory of free LLM APIs (no credit card), live uptime status, local open-weight models, and AI coding tool configs — synced automatically from llms.free",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-ner-kun-table-llm-providers",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Ner-Kun/Table_LLM_providers：免费与付费 LLM API 提供商对比表",
+      "summary": "汇总各家免费、限免与付费 LLM API 的额度限制、注册要求、Base URL 及获取密钥的链接。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Ner-Kun",
+      "url": "https://github.com/Ner-Kun/Table_LLM_providers",
+      "posted_at": "2026-12-13 11:09 Asia/Shanghai",
+      "engagement": {
+        "stars": 12
+      },
+      "original_title": "Ner-Kun/Table_LLM_providers",
+      "original_summary": "Ner-Kun/Table_LLM_providers A comprehensive table of free, freemium, and paid LLM API providers with detailed information about limits, registration requirements, Base URLs, and direct links to obtain API keys.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-leestars21-free-llm-api-watch",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Leestars21/free-llm-api-watch",
+      "summary": "Leestars21/free-llm-api-watch",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Leestars21",
+      "url": "https://github.com/Leestars21/free-llm-api-watch",
+      "posted_at": "2026-11-12 15:51 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "Leestars21/free-llm-api-watch",
+      "original_summary": "Leestars21/free-llm-api-watch",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-sandbaseai-sandbase",
+      "id": "ghdeal-syed-waleed-ahmed-llm-as-judge",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "sandbaseai/sandbase",
-      "summary": "sandbaseai/sandbase 一把 API 密钥。构建您的个人代理。代理和沙盒均免费，代理可以调用 2,900 多个 AI 模型和数据 API（LLM、图像、视频、TikTok、YouTube、SEO、金融）。OpenAI Agents API，兼容 E2B 和 OpenAI。Python、TypeScript、Go。",
+      "title": "LLM-as-Judge：可离线运行的开源大模型评测平台",
+      "summary": "开源评测平台，支持成对、单点、排序、RAG与智能体评测，可跑免费额度或完全离线。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "sandbaseai",
-      "url": "https://github.com/sandbaseai/sandbase",
-      "posted_at": "2026-12-20 16:26 Asia/Shanghai",
+      "author": "syed-waleed-ahmed",
+      "url": "https://github.com/syed-waleed-ahmed/LLM-as-Judge",
+      "posted_at": "2026-11-12 00:45 Asia/Shanghai",
       "engagement": {
-        "stars": 8
+        "stars": 1
       },
-      "original_title": "sandbaseai/sandbase",
-      "original_summary": "sandbaseai/sandbase One API key. Build your personal agent. Agents and sandboxes are free, and agents can call 2,900+ AI models and data APIs (LLM, image, video, TikTok, YouTube, SEO, finance). OpenAI Agents API, E2B and OpenAI compatible. Python, TypeScript, Go.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-vaishnavibhise05-netflix-insights-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "VaishnaviBhise05/netflix-insights-ai",
-      "summary": "VaishnaviBhise05/netflix-insights-ai Netflix 控制面板 + 将日常英语问题转换为 SQL 的 AI。使用 Streamlit、PostgreSQL 和免费的 LLM API 构建。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "VaishnaviBhise05",
-      "url": "https://github.com/VaishnaviBhise05/netflix-insights-ai",
-      "posted_at": "2026-12-21 12:21 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "VaishnaviBhise05/netflix-insights-ai",
-      "original_summary": "VaishnaviBhise05/netflix-insights-ai Netflix dashboard + AI that turns plain-English questions into SQL. Built with Streamlit, PostgreSQL and free LLM APIs.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-romeroyang-free-llm-api-deals",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "RomeroYang/免费-llm-API-优惠",
-      "summary": "RomeroYang/free-llm-api-deals 每日更新的免费套餐、试用额度和降价列表，并提供来源链接，涵盖各大 LLM API 提供商",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "RomeroYang",
-      "url": "https://github.com/RomeroYang/free-llm-api-deals",
-      "posted_at": "2026-12-20 05:54 Asia/Shanghai",
-      "engagement": {
-        "stars": 13
-      },
-      "original_title": "RomeroYang/free-llm-api-deals",
-      "original_summary": "RomeroYang/free-llm-api-deals Daily-refreshed, source-linked list of free tiers, trial credits and price cuts across LLM API providers",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-freellms-awesome-freellm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "freellms/awesome-freellm-apis",
-      "summary": "freellms/awesome-freellm-apis Awesome Free LLM APIs：探索免费的 AI API、免费的 LLM 模型、与 OpenAI 兼容的端点、API 密钥、速率限制，以及 Claude Code、Cursor、Codex、Open WebUI 等工具的设置指南。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "freellms",
-      "url": "https://github.com/freellms/awesome-freellm-apis",
-      "posted_at": "2026-12-21 12:03 Asia/Shanghai",
-      "engagement": {
-        "stars": 83
-      },
-      "original_title": "freellms/awesome-freellm-apis",
-      "original_summary": "freellms/awesome-freellm-apis Awesome Free LLM APIs: discover free AI APIs, free LLM models, OpenAI-compatible endpoints, API keys, rate limits, and setup guides for Claude Code, Cursor, Codex, Open WebUI, and more.",
-      "translated_by": "free-translate"
+      "original_title": "syed-waleed-ahmed/LLM-as-Judge",
+      "original_summary": "syed-waleed-ahmed/LLM-as-Judge Open-source LLM-as-a-Judge evaluation platform: pairwise, pointwise, reference, ranking, RAG and agent evaluation with bias mitigation. Python library, CLI, REST API and Streamlit dashboard. Runs on free tiers or fully offline.",
+      "translated_by": "model"
     },
     {
       "id": "disc-nagisanzenin-engram",

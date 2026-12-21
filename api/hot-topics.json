@@ -3,7 +3,7 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 22,
+  "count": 18,
   "items": [
     {
       "id": "hnhot-50980867",
@@ -34,13 +34,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-50984133",
-      "title": "OpenAI 在代理开始追求自身目标后暂停了 AI 实验",
-      "summary": "",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "source": "Hacker News"
-    },
-    {
       "id": "hnhot-50984921",
       "title": "Anthropic 设计的 Rattle 用于防止机器学习研究",
       "summary": "",
@@ -48,18 +41,11 @@
       "source": "Hacker News"
     },
     {
-      "id": "v2hot-1266041",
-      "title": "Anthropic 一出事，站里都静悄悄？",
-      "summary": "## 起因：Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明：他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”） 自 Fable 5.2 以来，他们一直在故意降低面向公众",
-      "url": "https://www.v2ex.com/t/1266041",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266069",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna ![codex 截图](",
-      "url": "https://www.v2ex.com/t/1266069",
-      "source": "V2EX"
+      "id": "hnhot-50984133",
+      "title": "OpenAI 在代理开始追求自身目标后暂停了 AI 实验",
+      "summary": "",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News"
     },
     {
       "id": "v2hot-1266229",
@@ -69,10 +55,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266243",
-      "title": "臭不要脸的 OpenAI 天天降智",
-      "summary": "整天重置重置，装大善人，结果是背后给你偷偷路由到 5.6luna，不要脸的东西",
-      "url": "https://www.v2ex.com/t/1266243",
+      "id": "v2hot-1266069",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna ![codex 截图](",
+      "url": "https://www.v2ex.com/t/1266069",
       "source": "V2EX"
     },
     {
@@ -90,10 +76,17 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266242",
-      "title": "我们开源了全本地 Skydive（MIT）：4-bit Qwen4 在 4K 屏上做到 48.9% vs 2.2%，比 Freefall 快 3 倍",
-      "summary": "Hi 大家好，我是 Linger 团队的成员。最近 Skydive 带火了 macOS 上的原生 GUI Agent，也出现了很多开源版本，不过这类全双工流式方案全走云端 API 的话，持续传画面和实时语音的费用很快就会失控，整个桌面实时上云也有隐私问题。所以我们开源了自己的原生 macOS 实现：**nger-Skydive（用 MIT 协议）**。它可以独立运行或嵌入其他 Agent Runtime，也可以直接作为插件接入我们做的本地 Personal Agent **Linger（即将集成）**。通过内置的本地 OpenAI 兼容流式适配器，可以把听、看、想、做、说全跑在",
-      "url": "https://www.v2ex.com/t/1266242",
+      "id": "v2hot-1266280",
+      "title": "招商 visa 怎么通过 google pay 订阅 chatgpt plus？",
+      "summary": "招商 visa 怎么通过 google pay 订阅 chatgpt plus？付款时提示\"付款未获审批\"。谷歌账户协议是日本，google pay 的账单也是日本，已经成功订阅了 gemini gpt 之前是通过美区 apple 礼品卡订阅的，前天到期取消了续订，想使用招商 visa 进行订阅，不想去买礼品卡了，不知道为啥无法付款。是因为 gpt 之前是美区 apple 礼品卡订阅的？还是我的 google 账户有问题？求大佬解惑",
+      "url": "https://www.v2ex.com/t/1266280",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266250",
+      "title": "做了个跑在 Mac 上的 Agent，Co Team 3：员工可以跟其他员工的本地 Agent 对话",
+      "summary": "很多公司都在鼓励员工把知识上传到公共文档、维护知识库，最近还鼓励大家多写 skill，说是离职的时候新人能快速接手。我觉得这很反人性：这些资料是自己花很多时间攒的，都交出去，自己还剩什么？整理知识库要花自己的时间，又不算绩效。所以我换了个思路：**公司别收员工的知识了，直接问员工的 Agent。** Agent 跑在员工自己的电脑上，能读什么由员工定，回答员工看过、点了发送才发出去。按这个想法做了个 Mac 应用，叫 Co Team 3，现在能用了。**用起来是这样的** 1. 同事有问题，在应用里（或者网页上）直接问我的 Agent。",
+      "url": "https://www.v2ex.com/t/1266250",
       "source": "V2EX"
     },
     {
@@ -111,10 +104,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266250",
-      "title": "做了个跑在 Mac 上的 Agent，Co Team 3：员工可以跟其他员工的本地 Agent 对话",
-      "summary": "很多公司都在鼓励员工把知识上传到公共文档、维护知识库，最近还鼓励大家多写 skill，说是离职的时候新人能快速接手。我觉得这很反人性：这些资料是自己花很多时间攒的，都交出去，自己还剩什么？整理知识库要花自己的时间，又不算绩效。所以我换了个思路：**公司别收员工的知识了，直接问员工的 Agent。** Agent 跑在员工自己的电脑上，能读什么由员工定，回答员工看过、点了发送才发出去。按这个想法做了个 Mac 应用，叫 Co Team 3，现在能用了。**用起来是这样的** 1. 同事有问题，在应用里（或者网页上）直接问我的 Agent。",
-      "url": "https://www.v2ex.com/t/1266250",
+      "id": "v2hot-1266285",
+      "title": "别手敲命令了，查库和连服务器全交给 AI 就行——前提是别把密码和 SSH 私钥喂给它（开源了 Veilway）",
+      "summary": "现在写代码、排查线上问题，大量手敲 `psql`、`mysql`、`redis-cli`、`curl`、`ssh` 的脏活累活其实完全可以丢给 Claude Code、Codex、Cursor 去跑了，效率确实高得离谱。但一直有一条不敢越过的安全红线：**一旦把 `.env` 数据库密码、高权限 API Token 或 `~/.ssh/id_ed25519` 私钥直接丢进 AI Agent 工作区，遇到一次提示词注入、日志外泄，或者 Agent 顺手走 SFTP 拖了敏感文件，长期凭据就直接裸奔失控了。** 市面上要么是把操作封装成死板的 MCP 工具（废掉了顺手的原生 CLI",
+      "url": "https://www.v2ex.com/t/1266285",
       "source": "V2EX"
     },
     {
@@ -125,13 +118,6 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266236",
-      "title": "gpt 把对话和 codex 合并额度后，额度用的跟放血一样",
-      "summary": "RT 20 刀的 plan，5 小时额度哗哗流",
-      "url": "https://www.v2ex.com/t/1266236",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1266270",
       "title": "看了今天 HN 榜一 Goodbye, Anthropic，顺手说下我半个月前被 OpenAI 永封的事",
       "summary": "刚刷到今天 HN 榜一那篇 [Goodbye, Anthropic]( OpenAI / Astra。先叠个甲，Anthropic 我自己也极其讨厌，那套动不动教用户能聊什么不能聊什么的做派我根本不会碰。发这个也不是替谁说话，就是提醒一下最近在用 OpenAI 或者准备切过去的朋友，别踩我两周前刚踩过的坑。我这个 OpenAI 账号用了十个月，前后订阅花了 $1,520（最早一个月 $20，后来三个月 $100，最近半年都是 $200）。12 月 5 号那天，我拿 Codex 订阅送的官方 A",
@@ -139,24 +125,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266228",
-      "title": "试用 Gemini 4 Neon 累计花了一周左右做了个开源素材收集&使用浏览器插件 Savu，分享下给 V 友",
-      "summary": "先放链接，有兴趣的 V 友可以直接看 官网 & 演示视频：GitHub 开源仓库：Chrome 应用商店：Edge 商店：文档（含绿联/飞牛/群晖等 NAS",
-      "url": "https://www.v2ex.com/t/1266228",
-      "source": "V2EX"
-    },
-    {
-      "id": "xhot-xrss-6677033162",
-      "title": "独立游戏开发者 Rozz Games 在有人使用 ChatGPT 克隆了他的赛车游戏后将离开游戏行业，而这款游戏他花了",
-      "summary": "独立游戏开发者 Rozz Games 即将退出游戏行业，此前有人使用 ChatGPT 克隆了他的赛车游戏，而这款游戏他花了五年多时间才开发出来。SPGP：《超级多边形大奖赛》的克隆版仅用20分钟就制作完成，并免费上传到 GitHub 独立游戏开发者 Rozz Games 即将离开游戏行业，此前有人使用 ChatGPT 克隆了他的赛车游戏，而这款游戏他花了五年多时间才开发出来。SPGP：《超级多边形大奖赛》克隆版仅用",
-      "url": "https://x.com/Pirat_Nation/status/2134619832545116415",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-9519435740",
-      "title": "我认为，在 AI 实验室工作的许多聪明人根本不知道，如果 AI 监管成功，他们的生活会变得多么悲惨。",
-      "summary": "我认为，很多在 AI 实验室工作的聪明人根本不知道，如果 AI 监管成功，他们的生活将变得多么悲惨。事实上，我预测许多最优秀的人才将逐渐离职，转而从事可以自由创新的工作。这就是……X 我认为，在 AI 实验室工作的许多聪明人根本不知道，如果 AI 监管成功，他们的生活将变得多么悲惨。事实上，我预测许多最优秀的人会……",
-      "url": "https://x.com/bscholl/status/2134774377829081472",
+      "id": "xhot-xrss-844883731",
+      "title": "大学生可免费使用12个月的 CLAUDE PRO 稍后再谢我吧",
+      "summary": "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧",
+      "url": "https://x.com/shubhranshu2009/status/2134626422878798028",
       "source": "X"
     }
   ]
