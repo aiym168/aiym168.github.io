@@ -1,23 +1,29 @@
 {
  "counts": {
-  "archived": 207,
+  "archived": 206,
   "deadline_extracted": 8,
-  "drop:duplicate": 1445,
+  "drop:duplicate": 1447,
   "drop:empty_summary": 158,
-  "drop:negative_signal": 477,
+  "drop:google_news_unresolved": 1,
+  "drop:negative_signal": 481,
   "drop:no_clear_offer": 1787,
-  "drop:not_ai": 1808,
-  "drop:too_old_pre2025": 65,
-  "google_news_resolved": 1701,
-  "google_news_total": 1701,
-  "kept_total": 481,
+  "drop:not_ai": 1809,
+  "drop:too_old_pre2025": 66,
+  "google_news_resolved": 1708,
+  "google_news_total": 1709,
+  "kept_total": 482,
   "net:gnews_cache_hit": 1701,
+  "net:gnews_failed_net": 1,
+  "net:gnews_resolved_net": 7,
+  "net:tco_expanded": 4,
+  "net:tco_failed": 24,
   "new_this_run": 3,
-  "raw_total": 6221
+  "raw_total": 6231
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
   "duplicate": [
+   "@ampeducator 分享：距离我们的免费 AI 报告网络研讨会还有2天",
    "对于 Plus、Pro、Business 和 Enterprise 用户",
    "@TheBestOfAdam 分享：正在打造最牛初创企业的创业者，可免费获得 Claude 帽子",
    "@gregisenberg 分享：1小时10分钟的免费速成课程，介绍由 AI 驱动的代理公司",
@@ -28,8 +34,7 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
-   "ghost-editor：ghost-editor 是一款免费的开源 Claude Code 视频编辑技能",
-   "osmodive：适用于 Mac 的 OpenAI Skydive 的免费开源替代品"
+   "vidio_google_play_store_reviews：印度尼西亚 Vidio 应用程序的 284K Googl"
   ],
   "empty_summary": [
    "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧",
@@ -45,7 +50,12 @@
    "@fabrice_mayrand 分享：您可以在 上免费获得 AI",
    "@josesilesdata 分享：8门免费课程 1. 2. 3. 4. 5. 6. 7. 8"
   ],
+  "google_news_unresolved": [
+   "如何使用斯坦福大学的免费 AI 像博士一样研究任何主题 - X"
+  ],
   "negative_signal": [
+   "Solo 创始人在六个月内构建了临床试验 AI，并以数百万美元的价格出售",
+   "AI 写作的另一个赠品：缺失的“那个”？",
    "@carlospedrotti 分享：一款免费的 AI 医生会通过短信发送评估和方案，目前尚无医生参与其中",
    "@mikefutia 分享：我将我们的广告迭代引擎重建成一个免费的 Claude Code 技能 不，不是 Meta 将",
    "Get my free hook creation skill: Watch it on YouTube: Subscr",
@@ -55,11 +65,12 @@
    "@AnthropicAI 分享：其他细菌在医学领域具有潜力",
    "Claude = 编程，（$20/月） - Supabase = 后端",
    "Claude Pro 1 Year Giveaway",
-   "@firesidealpha 分享：亚马逊首席执行官安迪·贾西谈到 AI 硬件的投资回收期以及对自由现金流的影响：*贾西",
-   "温馨提醒：面向数据科学家的免费 AI 网络研讨会，今天美国东部时间下午 2:00 举行",
-   "@TheCoolestCool 分享：创始人意识到，这次免费的 60 分钟审核可以解决他们所有的 AI SEO 问题：创"
+   "@firesidealpha 分享：亚马逊首席执行官安迪·贾西谈到 AI 硬件的投资回收期以及对自由现金流的影响：*贾西"
   ],
   "no_clear_offer": [
+   "85岁的老奶奶现在都在用 ChatGPT",
+   "我们的消息来源与我们分享了这些可定制的面板：wall，AI 抓取的中心",
+   "@GoogleDeepMind 分享：从癌症疫苗研究和跟踪海洋野生动物到加速 10 个最常引用的开源模拟工具中的 9 个",
    "founder-skills - 一款免费的 Claude Cowork 插件",
    "@hasantoxr 分享：如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
    "@hasantoxr 分享：如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
@@ -68,12 +79,10 @@
    "Free AI voice agents for non-profits and public institutions",
    "Both Claude and Codex now offer API credits as part of their",
    "If you don’t like what Anthropic is doing, the best thing yo",
-   "this is a golden age of engineering. i can feel it in my bon",
-   "OpenAI is working on a loyalty program for Plus and Pro user",
-   "本周 GitHub 上最令人担心的 3 大下载是免费的 AI 工具，它们会侵入应用程序，以证明这些应用程序可以被黑客攻击",
-   "1.) 将 Claude Code 更新到2.1.352或更高版本（免费更新）2.) 打开分支栈中的最新分支3.)"
+   "this is a golden age of engineering. i can feel it in my bon"
   ],
   "not_ai": [
+   "印度有一个参考问题，发送到 ICLR 2026 的 9 篇论文中，有 1 篇因参考文献不存在或存在严重错误而被拒绝",
    "timmy is begging for an ai pause in the SNL credits we have",
    "@nadhimzahawi 分享：世界即将发生翻天覆地的变化，而我们当中很少有人能够理解这种变化",
    "@neal_k_patel 分享：我有几个问题",
@@ -84,10 +93,10 @@
    "免费的 Vibe Coded 项目为 PC 上的电影和视频带来 GPU 增强和10倍帧生成——MPC-HC",
    "Meta 的 Muse Video 2 已在 Higgsfield 上线，现享 64% 折扣",
    "@higgsfield 分享：我们花费了超过 20 万点积分来测试 Muse Video 2 的动画功能",
-   "@RaymanGame，如果你们有空，我们也有空",
-   "@benjedwards 分享：这是我第一次尝试制作一款自由漫游的 NES 3D 平台游戏，游戏场景是一张更大的地图，上"
+   "@RaymanGame，如果你们有空，我们也有空"
   ],
   "too_old_pre2025": [
+   "谨防“免费”AI 课程和认证——通常这些课程和认证的重点是吸引构建者的注意力",
    "PowerGPU - X",
    "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
    "🎨 5款免费 AI 工具，助您激发创意 🎵 本周的#周二教程#略有不同——我们来看看#AI#。",
@@ -98,32 +107,32 @@
    "我们努力优化模型以在单个 GPU 上运行，让尽可能多的人可以使用它",
    "我们听说你想要控制权。🎮",
    "📢推出 Stable studio，#DreamStudio 的开源版本，标志着我们的成像流程翻开了新的篇章。",
-   "Stable Diffusion 3.5 Medium 就在这里——这个开放模型可免费用于商业和非商业用途。2.5 比利",
-   "宣布推出 StableVicuna，AI 世界首个开源 RLHF LLM 聊天机器人！"
+   "Stable Diffusion 3.5 Medium 就在这里——这个开放模型可免费用于商业和非商业用途。2.5 比利"
   ]
  },
- "generated_at": "2026-12-22T00:16:16+08:00",
+ "generated_at": "2026-12-22T03:20:12+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-22T00:16:08+08:00",
+  "checked_at": "2026-12-22T03:20:11+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 262,
-   "recheck": 2
+   "gone": 2,
+   "ok": 263,
+   "recheck": 6
   },
-  "hidden": 4
+  "hidden": 2
  },
- "seconds": 2.7,
+ "seconds": 11.2,
  "side": {
   "github_hot": {
-   "kept": 30,
+   "drop:not_ai": 1,
+   "kept": 29,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 2,
+   "drop:negative_signal": 1,
    "drop:not_ai": 15,
-   "drop:not_ai_strict": 5,
-   "kept": 15,
-   "raw": 37
+   "drop:not_ai_strict": 6,
+   "kept": 18,
+   "raw": 40
   }
  }
 }
