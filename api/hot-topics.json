@@ -3,20 +3,20 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 13,
+  "count": 15,
   "items": [
-    {
-      "id": "hnhot-50980867",
-      "title": "我收到了所有人的 Gemini 聊天标题的实时推送",
-      "summary": "",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News"
-    },
     {
       "id": "hnhot-50982847",
       "title": "使用内部模型期间出现意外的目标漂移",
       "summary": "",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-50990681",
+      "title": "OpenAI Voyager announced",
+      "summary": "",
+      "url": "https://openai.com/index/voyager/",
       "source": "Hacker News"
     },
     {
@@ -27,17 +27,31 @@
       "source": "Hacker News"
     },
     {
-      "id": "v2hot-1266392",
-      "title": "[GPTZZZ API 福利] 新人免费领 ￥5，充 ￥10 得 ￥20，正价池 004 倍率大量接下游",
-      "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 新人免费领 ￥5 活动期间注册 GPTZZZ，在本帖回复你的站内用户名，核对后发放 ￥5 API 体验额度 每人限领一次，不需要充值，也不用加 QQ 可以先用 GPT、Claude 或 Codex 跑一笔小任务，再到用量记录里查看实际消耗 新老用户充 ￥10 得 ￥20 新老用户均可参加 单笔实付 ￥10，固定加赠 ￥10，合计到账 ￥20 API 额度，每人限享一次 已经注册过的用户直接使用原账号，之前的额度没用完也不影响本次活动 充值成功后，把「GPTZZZ 用户名＋充值加赠」",
-      "url": "https://www.v2ex.com/t/1266392",
+      "id": "hnhot-50990663",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "summary": "",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "v2hot-1266446",
+      "title": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户",
+      "summary": "各位大佬好，分享一个自己做的图床系统：**栖图 Qitu —— 图片栖身之处**。起因很简单：博客、论坛、笔记里贴图，第三方图床怕跑路、怕删图、怕限速；现成的开源图床要么界面老旧，要么功能缺一块。干脆自己写了一个，图片和数据都放在自己服务器上，链接长久有效。官网：演示站：（演示账号 `demo@qitu.example` / `qitu-demo`，登录即可试上传，演示站已开启专业版体验） 开源仓库",
+      "url": "https://www.v2ex.com/t/1266446",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1266405",
-      "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
-      "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑：1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。3. **测试“假绿”作弊**：为了过门禁，Agent 会写空函数、永真断言、无条件跳过，甚至没用属性测试库就声称写了 PBT。4. **规则补丁膨胀**：每次踩坑往 `AGENTS.md` 加一条散文叮嘱，最后堆成",
-      "url": "https://www.v2ex.com/t/1266405",
+      "id": "v2hot-1266444",
+      "title": "突然发现 chatgpt 只要切换到临时聊天就能恢复成不消耗额度状态",
+      "summary": "不知道是不是个例，有需要的可以切换匿名模式试试。",
+      "url": "https://www.v2ex.com/t/1266444",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266447",
+      "title": "看大家都在讨论 GPT-6.3 降智了，正好订阅要到期了，是不是要转战 Gemini 了？",
+      "summary": "现在 Gemini 怎么订购最优惠呢？我的谷歌账号也没 9.9 优惠...",
+      "url": "https://www.v2ex.com/t/1266447",
       "source": "V2EX"
     },
     {
@@ -48,38 +62,38 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1266465",
+      "title": "Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
+      "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了：Stop：Claude 回答完时触发 Notification：它需要你时触发。matcher 写 `permission_prompt` 是要你授权，`idle_prom",
+      "url": "https://www.v2ex.com/t/1266465",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266456",
+      "title": "开发安卓 app，哪个模型对生成的效果图还原最好？",
+      "summary": "最近尝试做一些安卓应用，感觉 ai 对 kotlin 还原出效果图的理解不够好",
+      "url": "https://www.v2ex.com/t/1266456",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266443",
+      "title": "Claude 安全舱第三波公测：Claude 运行在海外服务器，与国内环境完全隔离，开发仍在本机｜兑换码 FREE 送一个月 Pro",
+      "summary": "在国内使用 Claude，最难的不是拿到账号，而是环境。代理节点、IP 归属地、时区、系统语言、设备信息，任何一项都可能暴露你的真实位置；切换节点、更换网络、代理断线，每一次都是一次风险。[Claude 安全舱]( 的做法不是逐项修补这些环境，而是让 Claude 完全接触不到它们。第三波公测今天开始，**兑换码 FREE，送 30 天 Pro**，领取方式在文末。## 核心：Claude 与国内环境完全隔离 安全舱是一个 Cla",
+      "url": "https://www.v2ex.com/t/1266443",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1266435",
+      "title": "2026 国内 ChatGPT 充值与 ChatGPT 代充实测对比：礼品卡、虚拟卡、免密直充怎么选？",
+      "summary": "2026 年底，国内给 **ChatGPT 充值** 依然是高频痛点：国内双币卡基本被拒、虚拟卡风控变严、美区 Apple ID 动不动锁余额。最近重新梳理了一遍目前跑得通的几种个人账号升级与 **ChatGPT 代充** 方案，把成本、风控和几个容易踩的实操坑整理成笔记，给最近要续费或升级 Plus / Pro / Codex / Gemini Pro 的朋友做个参考。### 一、2026 三种主流 ChatGPT 充值方案横向对比 | 维度 | 美区 Apple ID + 苹果礼品卡 | 海外虚拟卡 / U 卡 | 第三方免密自助代充 | | --- |",
+      "url": "https://www.v2ex.com/t/1266435",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1266427",
       "title": "不接大模型、不上传图片：我用 160 维视觉指纹 + IndexedDB 做了个 7ms 本地识别宝可梦卡牌的 Chrome 插件",
       "summary": "如果你平时逛 Reddit、eBay、煤炉（Mercari）、X 或者各种卡册社区，大概率遇到过这个场景：别人发了一张 3×3 九宫格卡册照片，你想知道角落里某张异画卡是什么系列、编号多少，却只能截图 打开手机 App 甚至还要付费订阅或者忍受几秒钟的云端上传等待。为了解决这个痛点，我用 **WXT + React 19 + TypeScript + Manifest V3** 做了一款免费开源的 Chrome 插件 —— **[Pokémon Card Scanner](",
       "url": "https://www.v2ex.com/t/1266427",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266416",
-      "title": "[1221] GPT、Gemini 官方订阅代充 也出协议",
-      "summary": "> **正规卡充** ｜ **一卡一充** ｜ **支持同卡续费** ｜ **质保订阅不质保封号，可开票** | GPT 订阅等级 | 菲律宾区 | 智利区 | | :--- | :---: | :---: | | **ChatGPT Plus** | **¥115** | - | | **ChatGPT Pro 100** | - | **¥625** | | **ChatGPT Pro 200** | **¥1030** | - | | **ChatGPT Pro 500** | - | **¥3045** | | Gemini 订阅等级 |",
-      "url": "https://www.v2ex.com/t/1266416",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266410",
-      "title": "准备搞一个 V100 8 卡机器 这配置跑什么模型比较合适 刚好够用",
-      "summary": "6248*2 256G V100*8 2tnvme 公司内部用 推荐一个合适的模型 目前主播跑 qwen 的量化模型",
-      "url": "https://www.v2ex.com/t/1266410",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266403",
-      "title": "开源了 36 个非编程场景的 AI Agent Skill：纯本地生成可编辑 PPT、1080p 产品发布片、App Store 截图和社媒图文",
-      "summary": "做了几个月的 AI Agent Skill，发现市面上开源的 Skill 90% 都在帮人写代码、查日志，非编程日常工作（做发布会预告片、可编辑 PPT、产品宣传海报、社媒轮播）大多只给一段模糊提示词，模型跑出来不是排版崩掉就是直接出死图没法改。今天把我们自研的 36 款代表作按 Apache-2.0 完整开源了，全部 **100% 本地离线运行、零 API Key、零注册登录、不上传你的任何截图或数据**。GitHub 仓库（带全部 36 款成品预览画廊）：![网页长图运镜巡览片",
-      "url": "https://www.v2ex.com/t/1266403",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1266388",
-      "title": "Grok Bot 额度用完了，发现有个选项，是否同意它用我的使用数据用于训练",
-      "summary": "我同意了，额度马上就重置了，而且当前周期截止时间也没有变。然后我就有几个疑问了：1、就给重置一次吗？还是说以后我的额度是增加？2、这个是否同意的选项还能再改回去吗？3、同意之后是不是使用 Grok Bot 时就要注意一些，不能太随意了？",
-      "url": "https://www.v2ex.com/t/1266388",
       "source": "V2EX"
     },
     {
