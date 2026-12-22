@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T11:13+08:00",
-  "updated_at_label": "2026-12-22 11:13 Asia/Shanghai",
+  "updated_at": "2026-12-22T15:03+08:00",
+  "updated_at_label": "2026-12-22 15:03 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -321,7 +321,7 @@
       "posted_at": "2026-12-22 05:33 Asia/Shanghai",
       "engagement": {
         "points": 2,
-        "comments": 2
+        "comments": 3
       },
       "original_title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
       "original_summary": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM I have been working on a custom inference engine for the past month called White Whale.<p>It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-...</a>), with the goal of outperforming it, and it is now ready for production use.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale</a><p>It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an a",
@@ -377,7 +377,7 @@
       "url": "https://webxtract.taekim.dev/",
       "posted_at": "2026-12-22 02:54 Asia/Shanghai",
       "engagement": {
-        "points": 5,
+        "points": 6,
         "comments": 1
       },
       "original_title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
@@ -423,6 +423,25 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "hn-51001764",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Ursa Agent – 适用于 Windows 的免费任务调度程序",
+      "summary": "Show HN：Ursa Agent – 适用于 Windows 的免费任务计划程序我开发了 Ursa Agent，一款适用于 Windows 的免费（非开源）任务计划程序。它具备基本的任务自动化功能，同时还提供额外功能，让这类自动化操作变得更加轻松。<p>几十年来，我一直在通过 Windows 任务计划程序管理 Windows 上的自动化任务。对于几项任务来说，它还不错，但当任务群组远远超出这个范围时，痛点就开始显现。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "dwak",
+      "url": "https://confound-it.com/ursa",
+      "posted_at": "2026-12-22 12:20 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+      "original_summary": "Show HN: Ursa Agent – a free task scheduler for Windows I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I&#x27;ve managed automated tasks on Windows via Windows Task Scheduler for decades.  It&#x27;s fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It&#x27;s now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout&#x2F;stderr + exit code + run status for every task run.<p>• Gives you options for defining task succ",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "hn-50995324",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -453,8 +472,8 @@
       "url": "https://sparcero.com/apis/eu-uk-exchanges/",
       "posted_at": "2026-12-21 16:55 Asia/Shanghai",
       "engagement": {
-        "points": 10,
-        "comments": 0
+        "points": 89,
+        "comments": 12
       },
       "original_title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
       "original_summary": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.\nUnder MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com&#x2F;dmd&#x2F;TurquoiseUKPost-TradeDocuments<p>The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files.<p>This API is intended to enable easier stock price and transaction recovery, including for dates back to September 2025.<p>ESMA, the European Securities and Markets Authority, confirmed to me",
@@ -480,274 +499,313 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266560",
+      "id": "v2ex-1266655",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "喜大普奔，Claude Opus5.6 发布，用量还送一倍，来 AI 网吧免费试用 aicafe.work",
-      "summary": "喜大普奔，Claude Opus5.6 发布，用量还送一倍，来 AI 网吧免费试用 aicafe.work\nV 友可以免费体验，访问 aicafe.work 即可联系网管开机",
+      "title": "在没装 Claude Code 的 Ubuntu 上，让 Mac 上的 Claude Code 改文件、跑 make",
+      "summary": "在没装 Claude Code 的 Ubuntu 上，让 Mac 上的 Claude Code 改文件、跑 make\n我是 Anycon 的作者。上次在这里分享的是用浏览器连回开发机。这次想聊个反过来的场景，项目就在手边这台 Linux 上，只有 Claude Code 在另一台 Mac 上。\r\n\r\n怎么证明编译到底发生在哪台机器？\r\n\r\n我们做过一次双机测试。Mac 是 Apple 芯片，登录了 Claude Code。Ubuntu 是 x86-64，装了 cc 和 make，没装任何编程 agent。让 Claude Code 写一个 C 程序和 Makefile，编译，再打印主机名和系统名。\r\n\r\n结果是 Linux 上多出了源文件和一个 x86-64 的 ELF，程序打印的是 Ubuntu 那台机器的主机名和 Linux。\r\n\r\n这个功能在 Anycon 里叫「镜像」。两台机器各跑一个 Anycon 后台服务。会话从 Linux 的项目里开，选 Mac 上的 Claude Code。进程和登录在 Mac，读写文件、跑命令由 Linux 这边执行。在「每次询问」模式下，读和搜索直接执行，改文件和跑命令要你确认。\r\n\r\n有两个容易误解的地方。\r\n\r\n第一，Mac 上不用再克隆整份仓库，但 Claude Code 读到的文件内容、命令输出和你的消息会传到 Mac，再交给模型服务。只建议在自己信任、允许这样处理代码的机器上用。\r\n\r\n第二，这个场景里两台都是节点。公共 hub 免费套餐每个账号只有一个节点，自己搭 hub 可以跑这个例子。新连上的机器默认一个 agent 都用不了，要在 Mac 的「设备」里给它开放范围。\r\n\r\n项目开源，Apache-2.0。https://github.com/anycon-ai/anycon\r\n\r\n如果你也在两台机器之间开发，哪样东西更",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "abelhli",
-      "url": "https://www.v2ex.com/t/1266560",
-      "posted_at": "2026-12-22 10:58 Asia/Shanghai",
+      "author": "Neal8086",
+      "url": "https://www.v2ex.com/t/1266655",
+      "posted_at": "2026-12-22 15:01 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "喜大普奔，Claude Opus5.6 发布，用量还送一倍，来 AI 网吧免费试用 aicafe.work",
-      "original_summary": "喜大普奔，Claude Opus5.6 发布，用量还送一倍，来 AI 网吧免费试用 aicafe.work\nV 友可以免费体验，访问 aicafe.work 即可联系网管开机",
+      "original_title": "在没装 Claude Code 的 Ubuntu 上，让 Mac 上的 Claude Code 改文件、跑 make",
+      "original_summary": "在没装 Claude Code 的 Ubuntu 上，让 Mac 上的 Claude Code 改文件、跑 make\n我是 Anycon 的作者。上次在这里分享的是用浏览器连回开发机。这次想聊个反过来的场景，项目就在手边这台 Linux 上，只有 Claude Code 在另一台 Mac 上。\r\n\r\n怎么证明编译到底发生在哪台机器？\r\n\r\n我们做过一次双机测试。Mac 是 Apple 芯片，登录了 Claude Code。Ubuntu 是 x86-64，装了 cc 和 make，没装任何编程 agent。让 Claude Code 写一个 C 程序和 Makefile，编译，再打印主机名和系统名。\r\n\r\n结果是 Linux 上多出了源文件和一个 x86-64 的 ELF，程序打印的是 Ubuntu 那台机器的主机名和 Linux。\r\n\r\n这个功能在 Anycon 里叫「镜像」。两台机器各跑一个 Anycon 后台服务。会话从 Linux 的项目里开，选 Mac 上的 Claude Code。进程和登录在 Mac，读写文件、跑命令由 Linux 这边执行。在「每次询问」模式下，读和搜索直接执行，改文件和跑命令要你确认。\r\n\r\n有两个容易误解的地方。\r\n\r\n第一，Mac 上不用再克隆整份仓库，但 Claude Code 读到的文件内容、命令输出和你的消息会传到 Mac，再交给模型服务。只建议在自己信任、允许这样处理代码的机器上用。\r\n\r\n第二，这个场景里两台都是节点。公共 hub 免费套餐每个账号只有一个节点，自己搭 hub 可以跑这个例子。新连上的机器默认一个 agent 都用不了，要在 Mac 的「设备」里给它开放范围。\r\n\r\n项目开源，Apache-2.0。https://github.com/anycon-ai/anycon\r\n\r\n如果你也在两台机器之间开发，哪样东西更",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266552",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "折腾联通云盘-成功白嫖每月 500G 定向流量 + 2T 空间，顺便彻底逃离垃圾官方 App",
-      "summary": "折腾联通云盘-成功白嫖每月 500G 定向流量 + 2T 空间，顺便彻底逃离垃圾官方 App\n开了联通的云 Plus 套餐，送了联通云盘会员（2T 空间）和每个月 500G 的定向流量。本着不浪费的原则，我的想法很简单：在服务端订阅一些视频，通过 `muse` 自动下载并上传到联通云盘，平时在手机上用这 500G 免费流量看视频或者当播客听。\r\n\r\n结果真正用起来，联通云盘的官方客户端实在让人血压拉满，简直是反人类设计合集：\r\n\r\n1. **单端互斥，疯狂顶号**：Web、PC、移动端每种类型只允许一台设备在线，后登录的直接把前面的挤掉线。比如服务端挂着上传任务，我只要手欠在网页端看一眼文件，上传端立马就被顶掉了。\r\n2. **不支持后台播放**：移动端音视频切后台或锁屏直接中断，想当播客听根本没戏。\r\n3. **没有像样的播放列表**：每次看完都要退出来手动选下一个；目录里视频一多，根本分不清刚才播的是哪一个、下一集该接着播哪一个。\r\n4. **强制转码 + 诡异的截断 Bug**：在线播视频强行转码，经常偶现一个 40 分钟的视频转完只剩十几秒，退出重进还是十几秒（但把原文件下载到手机本地播又是完全正常的，莫名其妙）。\r\n5. **开屏牛皮癣大杂烩**：每次打开 App 都是各种活动弹窗、广告、授权提示，必须先乱点一通关闭，才能勉强进入网盘。\r\n\r\n### 折腾思路与踩坑\r\n\r\n最开始想的是自建一套 **OpenList（原 AList 分支）+ 302 重定向 + 第三方 WebDAV 播放器（Fileball / Infuse）**，用统一会话防互踢，靠 302 直连联通 CDN 保住定向免流。\r\n\r\n不过因为我的上传链路已经跑在 `muse` 上不太好改，加上自己不想折腾公网穿透、也不想走海外节点中转导致卡顿，决定先试试能不能找个**免费、无广告、直接支持挂载联通",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "shiyuanGame",
-      "url": "https://www.v2ex.com/t/1266552",
-      "posted_at": "2026-12-22 10:49 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "折腾联通云盘-成功白嫖每月 500G 定向流量 + 2T 空间，顺便彻底逃离垃圾官方 App",
-      "original_summary": "折腾联通云盘-成功白嫖每月 500G 定向流量 + 2T 空间，顺便彻底逃离垃圾官方 App\n开了联通的云 Plus 套餐，送了联通云盘会员（2T 空间）和每个月 500G 的定向流量。本着不浪费的原则，我的想法很简单：在服务端订阅一些视频，通过 `muse` 自动下载并上传到联通云盘，平时在手机上用这 500G 免费流量看视频或者当播客听。\r\n\r\n结果真正用起来，联通云盘的官方客户端实在让人血压拉满，简直是反人类设计合集：\r\n\r\n1. **单端互斥，疯狂顶号**：Web、PC、移动端每种类型只允许一台设备在线，后登录的直接把前面的挤掉线。比如服务端挂着上传任务，我只要手欠在网页端看一眼文件，上传端立马就被顶掉了。\r\n2. **不支持后台播放**：移动端音视频切后台或锁屏直接中断，想当播客听根本没戏。\r\n3. **没有像样的播放列表**：每次看完都要退出来手动选下一个；目录里视频一多，根本分不清刚才播的是哪一个、下一集该接着播哪一个。\r\n4. **强制转码 + 诡异的截断 Bug**：在线播视频强行转码，经常偶现一个 40 分钟的视频转完只剩十几秒，退出重进还是十几秒（但把原文件下载到手机本地播又是完全正常的，莫名其妙）。\r\n5. **开屏牛皮癣大杂烩**：每次打开 App 都是各种活动弹窗、广告、授权提示，必须先乱点一通关闭，才能勉强进入网盘。\r\n\r\n### 折腾思路与踩坑\r\n\r\n最开始想的是自建一套 **OpenList（原 AList 分支）+ 302 重定向 + 第三方 WebDAV 播放器（Fileball / Infuse）**，用统一会话防互踢，靠 302 直连联通 CDN 保住定向免流。\r\n\r\n不过因为我的上传链路已经跑在 `muse` 上不太好改，加上自己不想折腾公网穿透、也不想走海外节点中转导致卡顿，决定先试试能不能找个**免费、无广告、直接支持挂载联通",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266549",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "机场代理，国内专线性价机场，目前优惠中",
-      "summary": "机场代理，国内专线性价机场，目前优惠中\n注册免费试用 5 天，用券低至 3 元/月.希望 V 友支持。\r\n\r\n## 节点类型\r\n- 直连节点\r\n- 专线节点\r\n- 家宽节点\r\n\r\n**不同类型节点倍率不一样。低倍率适合大流量，高倍率适合低延迟、家宽及 AI 场景。**\r\n\r\n跳板：https://m.vxcloud.cfd/coupon.html",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "duwoxyz",
-      "url": "https://www.v2ex.com/t/1266549",
-      "posted_at": "2026-12-22 10:48 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "机场代理，国内专线性价机场，目前优惠中",
-      "original_summary": "机场代理，国内专线性价机场，目前优惠中\n注册免费试用 5 天，用券低至 3 元/月.希望 V 友支持。\r\n\r\n## 节点类型\r\n- 直连节点\r\n- 专线节点\r\n- 家宽节点\r\n\r\n**不同类型节点倍率不一样。低倍率适合大流量，高倍率适合低延迟、家宽及 AI 场景。**\r\n\r\n跳板：https://m.vxcloud.cfd/coupon.html",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266540",
+      "id": "v2ex-1266652",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "Claude 圣诞优惠活动？",
-      "summary": "Claude 圣诞优惠活动？\nMAX 额度用完了，今早发现 CLAUDE 推了这个活动，还送 1 次重置机会。\r\n\r\n\r\n\r\n\r\n\r\n\r\n原文：\r\nhttps://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\r\n\r\n\r\nAI 总结：\r\n\r\n这是 Claude 的年末用量优惠：活动期间用量只按一半计，相当于额度翻倍。\r\n\r\n时间（新加坡时间）：12 月 22 日 03:00 到 1 月 4 日 08:00，已经开始了\r\n谁能用：Pro、Max、Ultra、Team 和按席位的 Enterprise，账号要在活动开始前就已创建；免费版不算\r\n怎么算：5 小时额度和每周额度都减半计，网页、桌面、手机和 Claude Code 都算；API 和额外购买的 usage credits 不算\r\nFable 模型：Max、Ultra 和高级席位也减半；Pro 和标准席位仍走 usage credits，不优惠\r\n\r\n要你动手的只有一件：活动前就已订阅的，送一次额度清零（5 小时和每周的一起清），要自己到 Claude 的 Settings > Usage 里点，12 月 25 日 15:59 前不用就作废。建议等额度快用完时再点。\r\n\r\n另外还有两个小福利：Max 送 1 张、Ultra 送 2 张 7 天 Pro 体验券给朋友（要订阅满 31 天，部分国家除外）；付费用户可以免费领一份 Claude Code 贴纸，1 月 3 日前下单。",
+      "title": "🎄Zooproxy 圣诞福利｜纯净住宅代理免费给大家放送",
+      "summary": "🎄Zooproxy 圣诞福利｜纯净住宅代理免费给大家放送\n🎄Zooproxy 圣诞福利｜纯净住宅代理限时放送\r\n\r\n年末出海、AI 业务、数据采集旺季，给大家准备了圣诞专属福利。\r\n\r\n✅ 产品简介\r\n\r\n动态住宅代理：支持粘性会话，可自由轮换 IP，适合爬虫、批量采集、广告验证\r\n\r\n静态住宅 IP：原生家宽出口，稳定固定，适配账号运维、Claude、社媒养号\r\n\r\nIP 纯净度高，支持 SOCKS5 / HTTP，可提前检测风控、WebRTC 泄露\r\n\r\n🎁 福利活动\r\n\r\n官网：https://zooproxy.com/?kwd=LQ-v2ex\r\n\r\n1. 新用户注册可领取免费动态住宅流量试用，先测稳定性\r\n2. 老用户充值享节日赠送，静态 IP 下单有优惠\r\n3. 转发本帖到社区，截图联系 @Zooproxy7 or qq：1151007098@qq.com，额外领取福利\r\n\r\n注册，填写邀请码，进入控制台找到 cdk 兑换即可\r\n\r\n邀请码：veexfwaif\r\n\r\nHEC3-7XA3-4ME8\r\n\r\n8853-XGX8-4K4Z\r\n\r\nTVG9-6DCN-VEGJ\r\n\r\nSAJG-XF6V-L84D\r\n\r\nQYAB-LBKL-NWQ7\r\n\r\n没领取到的也可以联系 @Zooproxy7 or qq：1151007098@qq.com\r\n\r\n官方频道会时不时掉落小惊喜哦：t.me/ZooproxySupport\r\n\r\n活动限时，名额先到先得。\r\n\r\n💡小提示：拿到 IP 建议先做 IP 风控检测，测试出口一致性，避开高污染 IP。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "lyq871011",
-      "url": "https://www.v2ex.com/t/1266540",
-      "posted_at": "2026-12-22 10:28 Asia/Shanghai",
+      "author": "Mayday9421",
+      "url": "https://www.v2ex.com/t/1266652",
+      "posted_at": "2026-12-22 14:55 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "Claude 圣诞优惠活动？",
-      "original_summary": "Claude 圣诞优惠活动？\nMAX 额度用完了，今早发现 CLAUDE 推了这个活动，还送 1 次重置机会。\r\n\r\n\r\n\r\n\r\n\r\n\r\n原文：\r\nhttps://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\r\n\r\n\r\nAI 总结：\r\n\r\n这是 Claude 的年末用量优惠：活动期间用量只按一半计，相当于额度翻倍。\r\n\r\n时间（新加坡时间）：12 月 22 日 03:00 到 1 月 4 日 08:00，已经开始了\r\n谁能用：Pro、Max、Ultra、Team 和按席位的 Enterprise，账号要在活动开始前就已创建；免费版不算\r\n怎么算：5 小时额度和每周额度都减半计，网页、桌面、手机和 Claude Code 都算；API 和额外购买的 usage credits 不算\r\nFable 模型：Max、Ultra 和高级席位也减半；Pro 和标准席位仍走 usage credits，不优惠\r\n\r\n要你动手的只有一件：活动前就已订阅的，送一次额度清零（5 小时和每周的一起清），要自己到 Claude 的 Settings > Usage 里点，12 月 25 日 15:59 前不用就作废。建议等额度快用完时再点。\r\n\r\n另外还有两个小福利：Max 送 1 张、Ultra 送 2 张 7 天 Pro 体验券给朋友（要订阅满 31 天，部分国家除外）；付费用户可以免费领一份 Claude Code 贴纸，1 月 3 日前下单。",
+      "original_title": "🎄Zooproxy 圣诞福利｜纯净住宅代理免费给大家放送",
+      "original_summary": "🎄Zooproxy 圣诞福利｜纯净住宅代理免费给大家放送\n🎄Zooproxy 圣诞福利｜纯净住宅代理限时放送\r\n\r\n年末出海、AI 业务、数据采集旺季，给大家准备了圣诞专属福利。\r\n\r\n✅ 产品简介\r\n\r\n动态住宅代理：支持粘性会话，可自由轮换 IP，适合爬虫、批量采集、广告验证\r\n\r\n静态住宅 IP：原生家宽出口，稳定固定，适配账号运维、Claude、社媒养号\r\n\r\nIP 纯净度高，支持 SOCKS5 / HTTP，可提前检测风控、WebRTC 泄露\r\n\r\n🎁 福利活动\r\n\r\n官网：https://zooproxy.com/?kwd=LQ-v2ex\r\n\r\n1. 新用户注册可领取免费动态住宅流量试用，先测稳定性\r\n2. 老用户充值享节日赠送，静态 IP 下单有优惠\r\n3. 转发本帖到社区，截图联系 @Zooproxy7 or qq：1151007098@qq.com，额外领取福利\r\n\r\n注册，填写邀请码，进入控制台找到 cdk 兑换即可\r\n\r\n邀请码：veexfwaif\r\n\r\nHEC3-7XA3-4ME8\r\n\r\n8853-XGX8-4K4Z\r\n\r\nTVG9-6DCN-VEGJ\r\n\r\nSAJG-XF6V-L84D\r\n\r\nQYAB-LBKL-NWQ7\r\n\r\n没领取到的也可以联系 @Zooproxy7 or qq：1151007098@qq.com\r\n\r\n官方频道会时不时掉落小惊喜哦：t.me/ZooproxySupport\r\n\r\n活动限时，名额先到先得。\r\n\r\n💡小提示：拿到 IP 建议先做 IP 风控检测，测试出口一致性，避开高污染 IP。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266524",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "[开源] 我做了个用 AI 写长篇小说的桌面软件，书稿存在自己电脑上，AI 可以自己换",
-      "summary": "[开源] 我做了个用 AI 写长篇小说的桌面软件，书稿存在自己电脑上，AI 可以自己换\n我叫 Ethan，做了书童 Pagekin。它把人物资料、每一章的大纲和正文放在一本书里。写到第十章想换个 AI 试试，已经写好的九章还在原来的地方。\r\n\r\n举个例子。你想让 AI 把一段争吵改得克制一点，却又喜欢原稿最后一句。书童会把改前和改后的文字并排放着。你可以采用前两段修改，最后一段保留原文。\r\n\r\n软件免费开源，支持 Windows 和 macOS。可以接 DeepSeek、OpenAI 等在线服务，也可以通过 Ollama 在自己的电脑上跑模型。选择在线服务时，AI 处理的内容会发给你选的服务商。\r\n\r\n这次 1.5.6 改了一个本地用户可能遇到的问题。模型想了几分钟还没输出，过去连接可能在五分钟左右断掉。现在可以继续等到它写完、你取消或达到这次生成的总时限。\r\n\r\n想看看同一段文字改前改后是什么样？这里有书童 1.3.0 的操作实录。打开第 3 步，对照左右两栏，看看你会保留哪一版。\r\nhttps://www.orz.md/ai-novel-writer/demo/\r\n\r\n源码和下载\r\nhttps://github.com/EthanYoQ/Pagekin\r\n\r\n如果你用本地模型写过长文，最希望写作软件替你省掉哪一步？",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "sdyongqi",
-      "url": "https://www.v2ex.com/t/1266524",
-      "posted_at": "2026-12-22 10:00 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "[开源] 我做了个用 AI 写长篇小说的桌面软件，书稿存在自己电脑上，AI 可以自己换",
-      "original_summary": "[开源] 我做了个用 AI 写长篇小说的桌面软件，书稿存在自己电脑上，AI 可以自己换\n我叫 Ethan，做了书童 Pagekin。它把人物资料、每一章的大纲和正文放在一本书里。写到第十章想换个 AI 试试，已经写好的九章还在原来的地方。\r\n\r\n举个例子。你想让 AI 把一段争吵改得克制一点，却又喜欢原稿最后一句。书童会把改前和改后的文字并排放着。你可以采用前两段修改，最后一段保留原文。\r\n\r\n软件免费开源，支持 Windows 和 macOS。可以接 DeepSeek、OpenAI 等在线服务，也可以通过 Ollama 在自己的电脑上跑模型。选择在线服务时，AI 处理的内容会发给你选的服务商。\r\n\r\n这次 1.5.6 改了一个本地用户可能遇到的问题。模型想了几分钟还没输出，过去连接可能在五分钟左右断掉。现在可以继续等到它写完、你取消或达到这次生成的总时限。\r\n\r\n想看看同一段文字改前改后是什么样？这里有书童 1.3.0 的操作实录。打开第 3 步，对照左右两栏，看看你会保留哪一版。\r\nhttps://www.orz.md/ai-novel-writer/demo/\r\n\r\n源码和下载\r\nhttps://github.com/EthanYoQ/Pagekin\r\n\r\n如果你用本地模型写过长文，最希望写作软件替你省掉哪一步？",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266523",
+      "id": "v2ex-1266649",
       "source": "V2EX",
       "category": "科技软件/App 限免",
-      "title": "iFloat 免费啦，对，就是那个 macOS 画中画应用",
-      "summary": "iFloat 免费啦，对，就是那个 macOS 画中画应用\n前情提要：\r\n发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码]\r\nhttps://v2ex.com/t/1261138\r\n\r\niFloat 官网：\r\nhttps://ifloat.app\r\n\r\niFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放给所有用户：\r\n1、从 1.0.4 版本开始，iFloat 将全功能免费提供；\r\n2、已付费用户将全额原路退回，感谢你们的支持；\r\n3、仅保留打赏链接，喜欢的朋友也欢迎买杯咖啡给我；\r\n4、新的交互模式将在部分毛刺修复以后推出，敬请期待；\r\n5、无遥测、不存储、无需授权，放心食用。\r\n\r\nhttps://i.imgur.com/7PxJxDJ.gif",
+      "title": "做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）",
+      "summary": "做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）\n大家好，我是 Shutterkey 的开发者。\r\n\r\n相机控制键在系统设置里只能指定打开一个 App。我想让它跑多个快捷指令，就做了这个启动器：\r\n\r\n- 轻按相机控制键、滑动选动作（最多 7 个），用力按下运行\r\n- 动作可以是快捷指令（按名称运行），也可以是网址或 App 链接（比如 weixin://、alipays://）\r\n- 锁屏也能用，运行前先 Face ID\r\n- 「Instant Run」模式：不出选择器，直接运行默认动作\r\n- 有中国大陆常用 App 的预设\r\n\r\n做的过程中踩过的坑，配置按键时可能用得上：\r\n1. 用 shortcuts://run-shortcut?name=… 运行快捷指令时，名字必须完全一致，不然快捷指令只会说找不到。最稳的办法是在快捷指令 App 里复制名字再粘贴。\r\n2. 别的 App 没法把你送回主屏幕。想运行完回到主屏幕，就在快捷指令最后加一步「前往主屏幕」。\r\n3. 链接要带前缀：weixin://、https://…，只写 weixin 是打不开的。\r\n\r\n免费下载，可以先试一次；解锁是 $9.99 一次性买断（国区按当地价格），没有订阅。\r\nApp Store：https://apps.apple.com/cn/app/id6823916836\r\n\r\n欢迎提问，也想听听大家会把哪些快捷指令放到这个键上。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "coymail",
-      "url": "https://www.v2ex.com/t/1266523",
-      "posted_at": "2026-12-22 09:59 Asia/Shanghai",
+      "author": "kouyaruten",
+      "url": "https://www.v2ex.com/t/1266649",
+      "posted_at": "2026-12-22 14:49 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）",
+      "original_summary": "做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）\n大家好，我是 Shutterkey 的开发者。\r\n\r\n相机控制键在系统设置里只能指定打开一个 App。我想让它跑多个快捷指令，就做了这个启动器：\r\n\r\n- 轻按相机控制键、滑动选动作（最多 7 个），用力按下运行\r\n- 动作可以是快捷指令（按名称运行），也可以是网址或 App 链接（比如 weixin://、alipays://）\r\n- 锁屏也能用，运行前先 Face ID\r\n- 「Instant Run」模式：不出选择器，直接运行默认动作\r\n- 有中国大陆常用 App 的预设\r\n\r\n做的过程中踩过的坑，配置按键时可能用得上：\r\n1. 用 shortcuts://run-shortcut?name=… 运行快捷指令时，名字必须完全一致，不然快捷指令只会说找不到。最稳的办法是在快捷指令 App 里复制名字再粘贴。\r\n2. 别的 App 没法把你送回主屏幕。想运行完回到主屏幕，就在快捷指令最后加一步「前往主屏幕」。\r\n3. 链接要带前缀：weixin://、https://…，只写 weixin 是打不开的。\r\n\r\n免费下载，可以先试一次；解锁是 $9.99 一次性买断（国区按当地价格），没有订阅。\r\nApp Store：https://apps.apple.com/cn/app/id6823916836\r\n\r\n欢迎提问，也想听听大家会把哪些快捷指令放到这个键上。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266646",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "MFlare: 在菜单栏里监控你的 Cloudflare [送 v2 专属折扣]",
+      "summary": "MFlare: 在菜单栏里监控你的 Cloudflare [送 v2 专属折扣]\n（本帖全程手打，放心食用）\r\n\r\n![](https://i.imgur.com/u5EF6uu.png)\r\n\r\n[MFlare](https://mflare.yuy1n.io/) 是一个用于监控 Cloudflare 的 MacOS 菜单栏工具，自从 [上次](https://www.v2ex.com/t/1250641) 发布以来又迭代了许多新功能，这次来重新介绍一下：\r\n\r\n## 用量监控\r\n\r\n![Minshot 2026-12-22 at 13.50.49](https://cdn.jsdelivr.net/gh/yuyinws/static@master/2026/12/upgit_20261222_1797919334.png)\r\n\r\n对 Cloudflare 的多个服务额度进行监控，在额度快满的时候会推送系统消息预警，目前已支持：\r\n\r\n- Workers\r\n- R2\r\n- D1\r\n- KV\r\n- Durable Objects\r\n- Browser Run\r\n\r\n## 部署监控\r\n\r\n![Minshot 2026-12-22 at 13.51.39](https://cdn.jsdelivr.net/gh/yuyinws/static@master/2026/12/upgit_20261222_1797919569.png)\r\n\r\n实时监控 Cloudflare Workers 部署情况，开始部署/部署成功/部署失败都会推送消息通知。并且可以查看部署日志:\r\n\r\n![Minshot 2026-12-22 at 13.52.53](https://cdn.jsdelivr.net/gh/yuyinws/static@master/2026/12/upgit_20261222_",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "yuyinws",
+      "url": "https://www.v2ex.com/t/1266646",
+      "posted_at": "2026-12-22 14:48 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "MFlare: 在菜单栏里监控你的 Cloudflare [送 v2 专属折扣]",
+      "original_summary": "MFlare: 在菜单栏里监控你的 Cloudflare [送 v2 专属折扣]\n（本帖全程手打，放心食用）\r\n\r\n![](https://i.imgur.com/u5EF6uu.png)\r\n\r\n[MFlare](https://mflare.yuy1n.io/) 是一个用于监控 Cloudflare 的 MacOS 菜单栏工具，自从 [上次](https://www.v2ex.com/t/1250641) 发布以来又迭代了许多新功能，这次来重新介绍一下：\r\n\r\n## 用量监控\r\n\r\n![Minshot 2026-12-22 at 13.50.49](https://cdn.jsdelivr.net/gh/yuyinws/static@master/2026/12/upgit_20261222_1797919334.png)\r\n\r\n对 Cloudflare 的多个服务额度进行监控，在额度快满的时候会推送系统消息预警，目前已支持：\r\n\r\n- Workers\r\n- R2\r\n- D1\r\n- KV\r\n- Durable Objects\r\n- Browser Run\r\n\r\n## 部署监控\r\n\r\n![Minshot 2026-12-22 at 13.51.39](https://cdn.jsdelivr.net/gh/yuyinws/static@master/2026/12/upgit_20261222_1797919569.png)\r\n\r\n实时监控 Cloudflare Workers 部署情况，开始部署/部署成功/部署失败都会推送消息通知。并且可以查看部署日志:\r\n\r\n![Minshot 2026-12-22 at 13.52.53](https://cdn.jsdelivr.net/gh/yuyinws/static@master/2026/12/upgit_20261222_",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266637",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "感谢 V 友们为 StarDots 测试 MCP 功能",
+      "summary": "感谢 V 友们为 StarDots 测试 MCP 功能\nV 站的朋友们：\r\n    你们好呀。\r\n\r\n我是 StarDots 的创始人，简单介绍一下 StarDots：StarDots 是一个专业的图像托管服务。纯净无广告，可免费使用。现已有 **8000+** 注册用户，托管原图像数量已超过 **40 万** 张。\r\n\r\n**功能一览**\r\n- 图像变换： 基于 URL 参数，简单指定几个参数就可以实现图像的尺寸，质量，高斯模糊等效果\r\n- CDN 全球加速： 基于高效的内容分发网络，实现全球地区的流畅访问\r\n- 自定义域名与证书托管：支持自定义域名以及域名证书自动更新续期，彻底解放双手\r\n- 数据迁入与导出：便捷的迁移能力让你的数据不再被壁垒所困，也不再被平台绑架\r\n- 开放 API：适用于进阶用户的定制化需求，让接入变得简单\r\n- 图像防盗链：仅对受信任的的域下面才可以被访问（比如 v2ex.com、2libra.com、linux.do）\r\n- 私有托管：你甚至可以让图像仅对自己可见，真正做到我的资源我做主\r\n\r\n近期为 StarDots 新增了 MCP 功能，可以更进一步的完善你的工作流。这样一来你可以基于 MCP 结合你的 Agent 或 Skill 更加丝滑的使用 StarDots 提供的服务。\r\n详情请查看[StarDots MCP 接入指南](https://stardots.io/zh/documentation/mcp)，支持对话方式或者 OAuth 方式让你的 AI 进行接入。\r\n例如：\r\n- 对话形式\r\n```text\r\n请帮我接入StarDots的MCP，这是地址：https://mcp.stardots.io/mcp\r\n这是我的个人凭证：sd_mcp_personal_8_HH1b••••\r\n```  \r\n> 访问凭证在[管理后台](https",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "wogogoing",
+      "url": "https://www.v2ex.com/t/1266637",
+      "posted_at": "2026-12-22 14:26 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "感谢 V 友们为 StarDots 测试 MCP 功能",
+      "original_summary": "感谢 V 友们为 StarDots 测试 MCP 功能\nV 站的朋友们：\r\n    你们好呀。\r\n\r\n我是 StarDots 的创始人，简单介绍一下 StarDots：StarDots 是一个专业的图像托管服务。纯净无广告，可免费使用。现已有 **8000+** 注册用户，托管原图像数量已超过 **40 万** 张。\r\n\r\n**功能一览**\r\n- 图像变换： 基于 URL 参数，简单指定几个参数就可以实现图像的尺寸，质量，高斯模糊等效果\r\n- CDN 全球加速： 基于高效的内容分发网络，实现全球地区的流畅访问\r\n- 自定义域名与证书托管：支持自定义域名以及域名证书自动更新续期，彻底解放双手\r\n- 数据迁入与导出：便捷的迁移能力让你的数据不再被壁垒所困，也不再被平台绑架\r\n- 开放 API：适用于进阶用户的定制化需求，让接入变得简单\r\n- 图像防盗链：仅对受信任的的域下面才可以被访问（比如 v2ex.com、2libra.com、linux.do）\r\n- 私有托管：你甚至可以让图像仅对自己可见，真正做到我的资源我做主\r\n\r\n近期为 StarDots 新增了 MCP 功能，可以更进一步的完善你的工作流。这样一来你可以基于 MCP 结合你的 Agent 或 Skill 更加丝滑的使用 StarDots 提供的服务。\r\n详情请查看[StarDots MCP 接入指南](https://stardots.io/zh/documentation/mcp)，支持对话方式或者 OAuth 方式让你的 AI 进行接入。\r\n例如：\r\n- 对话形式\r\n```text\r\n请帮我接入StarDots的MCP，这是地址：https://mcp.stardots.io/mcp\r\n这是我的个人凭证：sd_mcp_personal_8_HH1b••••\r\n```  \r\n> 访问凭证在[管理后台](https",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266635",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "WORLD 游玩笔记 & 新手指引",
+      "summary": "WORLD 游玩笔记 & 新手指引\n先说一句心理准备：目前世界里一共有七座岛（游戏内 24 小时 ≈ 现实 4 小时），和论坛共享同一套铜币，没有任务链也没有自动寻路，玩法主打一个自己瞎逛和找人唠嗑。\r\n\r\nhttps://i.v2ex.co/290HCq5a.png\r\n\r\n> 图例说明：蓝色虚线为渡船，红色点线为飞艇，具体以游戏内班次和停靠点为准。\r\n\r\n刚进游戏如果觉得卡，先按 `O` 把画质降一档；另外第一次加载新场景会编译着色器，卡一阵子后面就会顺很多。\r\n\r\n### 常用键位速查\r\n\r\n| 按键 | 作用 | 备注 |\r\n| --- | --- | --- |\r\n| `W A S D` | 移动 | `Shift + W + Space` 跑跳前进最快 |\r\n| `E` | 交互 / 砍树 | 徒手也能砍，有斧头快很多 |\r\n| `Space` | 跳跃 / 上台阶 | — |\r\n| `V` | 语音聊天 | 仅封闭空间有效（建筑内、轮渡、矿洞） |\r\n| `Enter` | 文字聊天 | 只有附近玩家能看到 |\r\n| `M` | 切换小/大地图 | — |\r\n| `L` | 显示可购买地块 | 激活后跑图能直接看到空地边界 |\r\n| `O` | 设置 | 调画质、帧率、鼠标灵敏度 |\r\n| `J` | 截图 | 存风景、报 bug 很方便 |\r\n| `ESC` | 释放鼠标 | 卡在界面里时按这个 |\r\n\r\n---\r\n\r\n## 一、森林岛起步：砍树、烧炭、打工具（配合《02 森林岛》）\r\n\r\nhttps://i.v2ex.co/Mt9JgsEn.png\r\n\r\n1. **砍树锯木板**：先去**伐木场**附近，徒手（手刀）按 `E` 砍树。初始背包一次最多装 **5 根原木**。砍完送到加工处切木板，**1 根原木 = 2 块木板**。\r\n   - 注意：原木切成",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "redh",
+      "url": "https://www.v2ex.com/t/1266635",
+      "posted_at": "2026-12-22 14:23 Asia/Shanghai",
+      "engagement": {
+        "replies": 5
+      },
+      "original_title": "WORLD 游玩笔记 & 新手指引",
+      "original_summary": "WORLD 游玩笔记 & 新手指引\n先说一句心理准备：目前世界里一共有七座岛（游戏内 24 小时 ≈ 现实 4 小时），和论坛共享同一套铜币，没有任务链也没有自动寻路，玩法主打一个自己瞎逛和找人唠嗑。\r\n\r\nhttps://i.v2ex.co/290HCq5a.png\r\n\r\n> 图例说明：蓝色虚线为渡船，红色点线为飞艇，具体以游戏内班次和停靠点为准。\r\n\r\n刚进游戏如果觉得卡，先按 `O` 把画质降一档；另外第一次加载新场景会编译着色器，卡一阵子后面就会顺很多。\r\n\r\n### 常用键位速查\r\n\r\n| 按键 | 作用 | 备注 |\r\n| --- | --- | --- |\r\n| `W A S D` | 移动 | `Shift + W + Space` 跑跳前进最快 |\r\n| `E` | 交互 / 砍树 | 徒手也能砍，有斧头快很多 |\r\n| `Space` | 跳跃 / 上台阶 | — |\r\n| `V` | 语音聊天 | 仅封闭空间有效（建筑内、轮渡、矿洞） |\r\n| `Enter` | 文字聊天 | 只有附近玩家能看到 |\r\n| `M` | 切换小/大地图 | — |\r\n| `L` | 显示可购买地块 | 激活后跑图能直接看到空地边界 |\r\n| `O` | 设置 | 调画质、帧率、鼠标灵敏度 |\r\n| `J` | 截图 | 存风景、报 bug 很方便 |\r\n| `ESC` | 释放鼠标 | 卡在界面里时按这个 |\r\n\r\n---\r\n\r\n## 一、森林岛起步：砍树、烧炭、打工具（配合《02 森林岛》）\r\n\r\nhttps://i.v2ex.co/Mt9JgsEn.png\r\n\r\n1. **砍树锯木板**：先去**伐木场**附近，徒手（手刀）按 `E` 砍树。初始背包一次最多装 **5 根原木**。砍完送到加工处切木板，**1 根原木 = 2 块木板**。\r\n   - 注意：原木切成",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266632",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "输入法没开「允许完全访问」，怎么还会有网络请求？",
+      "summary": "输入法没开「允许完全访问」，怎么还会有网络请求？\n我是做紫毫输入法的。上个帖子 20 楼有位 V 友说，他愿意试个人开发的输入法，很看重的一点就是隐私。就算开了完全访问，他也希望能让输入法彻底离线。\r\n\r\n我当时回的有点笼统。拿我自己的 App 举个例子吧。\r\n\r\n装好紫毫，点开一次主 App，哪怕还没把键盘加进 iOS，手机就可能已经连过 hareime.com 了。\r\n\r\n一个字都没打，连过去干嘛？主 App 首次准备词库时，会自动下载一个约 3.6 MB 的整句语法模型，叫「紫毫口语」。这次请求里没有你打的字，下载端能看到 IP 之类的连接信息。\r\n\r\n「允许完全访问」管的是在微信、备忘录里弹出来的那个键盘扩展。关着它，iOS 不允许这个扩展联网。你从桌面点开的主 App 仍然可以联网。\r\n\r\n![](https://img.openthen.com/uploads/2026/12/18c0d8a0-79c2-4e4d-b148-86f108a49d91.png)\r\n\r\n我觉得最别扭的地方在这儿。假如你在电脑上用了几年鼠须管，想把自己的词库拷到手机上，本地文件都准备好了，怎么还要给键盘开一个能联网的权限？\r\n\r\nApple 的文档里有个细节。不开完全访问，键盘对共享容器仍然有只读权限，写入才需要开。\r\n\r\n紫毫目前关着这个开关时用的是键盘自带的词库，能打字、纠错，学习记录也保存在键盘自己那边。要用导入的 Rime 方案和主 App 里的设置，目前得开。这部分是紫毫自己的实现，不能全甩锅给 iOS。\r\n\r\n回到那位 V 友的问题。开了完全访问，紫毫日常打字和纠错仍在本机做，但键盘已经有联网能力了。比如你配了第三方在线听写，使用时音频就会直接发给你选的服务商。要是你的底线是由系统拦住键盘联网，我建议先别开。\r\n\r\n有兴趣可以在「设置 → 隐私与安全性 → App 隐私报告",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "blycoris",
+      "url": "https://www.v2ex.com/t/1266632",
+      "posted_at": "2026-12-22 14:20 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "输入法没开「允许完全访问」，怎么还会有网络请求？",
+      "original_summary": "输入法没开「允许完全访问」，怎么还会有网络请求？\n我是做紫毫输入法的。上个帖子 20 楼有位 V 友说，他愿意试个人开发的输入法，很看重的一点就是隐私。就算开了完全访问，他也希望能让输入法彻底离线。\r\n\r\n我当时回的有点笼统。拿我自己的 App 举个例子吧。\r\n\r\n装好紫毫，点开一次主 App，哪怕还没把键盘加进 iOS，手机就可能已经连过 hareime.com 了。\r\n\r\n一个字都没打，连过去干嘛？主 App 首次准备词库时，会自动下载一个约 3.6 MB 的整句语法模型，叫「紫毫口语」。这次请求里没有你打的字，下载端能看到 IP 之类的连接信息。\r\n\r\n「允许完全访问」管的是在微信、备忘录里弹出来的那个键盘扩展。关着它，iOS 不允许这个扩展联网。你从桌面点开的主 App 仍然可以联网。\r\n\r\n![](https://img.openthen.com/uploads/2026/12/18c0d8a0-79c2-4e4d-b148-86f108a49d91.png)\r\n\r\n我觉得最别扭的地方在这儿。假如你在电脑上用了几年鼠须管，想把自己的词库拷到手机上，本地文件都准备好了，怎么还要给键盘开一个能联网的权限？\r\n\r\nApple 的文档里有个细节。不开完全访问，键盘对共享容器仍然有只读权限，写入才需要开。\r\n\r\n紫毫目前关着这个开关时用的是键盘自带的词库，能打字、纠错，学习记录也保存在键盘自己那边。要用导入的 Rime 方案和主 App 里的设置，目前得开。这部分是紫毫自己的实现，不能全甩锅给 iOS。\r\n\r\n回到那位 V 友的问题。开了完全访问，紫毫日常打字和纠错仍在本机做，但键盘已经有联网能力了。比如你配了第三方在线听写，使用时音频就会直接发给你选的服务商。要是你的底线是由系统拦住键盘联网，我建议先别开。\r\n\r\n有兴趣可以在「设置 → 隐私与安全性 → App 隐私报告",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266624",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员",
+      "summary": "拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员\n先上链接：https://www.bilibili.com/video/BV1R4Urz1EzF\r\n\r\n上个月为了用 Gemini 开了 20 刀的套餐，最近发现里面有 Google Flow 点数可以生视频，想着不用也是过期，就先参考大火的开源项目 China 做了宁波和杭州两个城市宣传片。Gemini 生图的质感确实不错，做出来跟实拍一样（B 站也发了，感兴趣可以看看）。\r\n\r\n后来又随便让 GPT 6.3 Astra 给我想了个剧本。看了下意外地感兴趣，结果越拍越上头。\r\n\r\n时间主要花在剧本和细节微调上面。\r\n\r\n画面是先用 Gemini 出图，拼成静态帧加配乐试映一遍，再去出视频，相当于往里填内容（有点理解导演的工作了）。旁白用的 Qwen3-TTS，剪辑和字幕是写脚本跑的，Python + FFmpeg。片子里那些终端和代码是自己画了贴上去的，让视频模型写字还是太难为它了。\r\n\r\nGoogle Flow 的点数，Pro 一个月 1000 每天还会自动刷新 50，免费号每天也会给 50，但是不能重塑 1080p。模型我用的 Omni 1.2 Flash，一秒 3 点。Veo 3.1 Lite 便宜很多，8 秒 10 点，但是实测效果不太好。\r\n\r\n但是注意 1080p 重塑比较坑，出来人可能会变形，远景里的小人尤其明显。还有好几个镜头，画面纹理会突然跳一下。最后 720 叠了一部分 1080 解决的。我知道国产视频模型肯定会更好，但那是另外的价钱 hh\r\n\r\n最后吹一下 Google Flow Music，真的牛，量大管饱，点数和视频分开算，一个月有 10000 多点，一次对话才消耗 10 点。所有 AI 产物里面，配乐是我最满意、也是花心思最少的地方，基本一次出来效果就很好",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Charbo",
+      "url": "https://www.v2ex.com/t/1266624",
+      "posted_at": "2026-12-22 14:01 Asia/Shanghai",
       "engagement": {
         "replies": 4
       },
-      "original_title": "iFloat 免费啦，对，就是那个 macOS 画中画应用",
-      "original_summary": "iFloat 免费啦，对，就是那个 macOS 画中画应用\n前情提要：\r\n发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码]\r\nhttps://v2ex.com/t/1261138\r\n\r\niFloat 官网：\r\nhttps://ifloat.app\r\n\r\niFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放给所有用户：\r\n1、从 1.0.4 版本开始，iFloat 将全功能免费提供；\r\n2、已付费用户将全额原路退回，感谢你们的支持；\r\n3、仅保留打赏链接，喜欢的朋友也欢迎买杯咖啡给我；\r\n4、新的交互模式将在部分毛刺修复以后推出，敬请期待；\r\n5、无遥测、不存储、无需授权，放心食用。\r\n\r\nhttps://i.imgur.com/7PxJxDJ.gif",
+      "original_title": "拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员",
+      "original_summary": "拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员\n先上链接：https://www.bilibili.com/video/BV1R4Urz1EzF\r\n\r\n上个月为了用 Gemini 开了 20 刀的套餐，最近发现里面有 Google Flow 点数可以生视频，想着不用也是过期，就先参考大火的开源项目 China 做了宁波和杭州两个城市宣传片。Gemini 生图的质感确实不错，做出来跟实拍一样（B 站也发了，感兴趣可以看看）。\r\n\r\n后来又随便让 GPT 6.3 Astra 给我想了个剧本。看了下意外地感兴趣，结果越拍越上头。\r\n\r\n时间主要花在剧本和细节微调上面。\r\n\r\n画面是先用 Gemini 出图，拼成静态帧加配乐试映一遍，再去出视频，相当于往里填内容（有点理解导演的工作了）。旁白用的 Qwen3-TTS，剪辑和字幕是写脚本跑的，Python + FFmpeg。片子里那些终端和代码是自己画了贴上去的，让视频模型写字还是太难为它了。\r\n\r\nGoogle Flow 的点数，Pro 一个月 1000 每天还会自动刷新 50，免费号每天也会给 50，但是不能重塑 1080p。模型我用的 Omni 1.2 Flash，一秒 3 点。Veo 3.1 Lite 便宜很多，8 秒 10 点，但是实测效果不太好。\r\n\r\n但是注意 1080p 重塑比较坑，出来人可能会变形，远景里的小人尤其明显。还有好几个镜头，画面纹理会突然跳一下。最后 720 叠了一部分 1080 解决的。我知道国产视频模型肯定会更好，但那是另外的价钱 hh\r\n\r\n最后吹一下 Google Flow Music，真的牛，量大管饱，点数和视频分开算，一个月有 10000 多点，一次对话才消耗 10 点。所有 AI 产物里面，配乐是我最满意、也是花心思最少的地方，基本一次出来效果就很好",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-poixeai-blog",
-      "source": "GitHub",
+      "id": "v2ex-1266619",
+      "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "poixeai/博客",
-      "summary": "poixeai/blog Poixe AI 团队的技术笔记：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。英/中双语；静态页面、Markdown 镜像和 llms.txt，供读者和 AI 爬虫使用。",
+      "title": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上",
+      "summary": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上\n## 1. SeasAGI 是什么？\r\nSeasAGI 是一个本地的大模型 API 智能网关，开源客户端加开放核心服务端。它装在开发者自己的机器上，做你所有 agent 的本地母港：你的工具在本地跑，全球的 token 供给在外面，中间由这个母港收口。对外只有一个端点 http://127.0.0.1:4318/v1，18 个服务商的渠道都收进来统一管，客户端和服务端可以分开用，也可以一起用。\r\n\r\n[![#](https://raw.githubusercontent.com/Neeke/SeasAGI/refs/heads/main/src-web/1-architecture-hero.png)](https://SeasAGI.ai)\r\n\r\n\r\n## 2. SeasAGI 要解决什么问题？\r\n现在大家用模型基本都是多家的：写代码用一家，跑批处理用一家，图便宜再备一家。麻烦随之而来。\r\n\r\n一是 key 乱。每家一个 key，散在一堆工具的配置里，换个工具就要重配一遍，团队里谁用了多少也没人说得清。\r\n\r\n二是限流。哪个渠道被打了 429，请求就直接失败，对话断在半截，只能自己手动换渠道重试。\r\n\r\n三是账算不清。各家价格差得远，用量又散在各家的后台里，钱花超了要到月底对账才发现。\r\n\r\n四是一台电脑上一堆 Agent。Claude Code、Cursor、Codex，再加上各种 CLI 和插件，每个都是独立配 key、独立指服务商。你想统一换个渠道、统一控个成本，没有一个总入口能管，只能一个一个进去改。\r\n\r\n五是订阅用不完怎么办。包月订阅买的时候觉得划算，忙起来用不完，闲置的额度月底直接清零；另一边有人正缺额度，却没地方买。想把闲置额度分享给别人，又没有一个安全的做法 — 直接给 key 不放心，给账号",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "poixeai",
-      "url": "https://github.com/poixeai/blog",
-      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
+      "author": "ciogao",
+      "url": "https://www.v2ex.com/t/1266619",
+      "posted_at": "2026-12-22 13:41 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "replies": 0
       },
-      "original_title": "poixeai/blog",
-      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
+      "original_title": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上",
+      "original_summary": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上\n## 1. SeasAGI 是什么？\r\nSeasAGI 是一个本地的大模型 API 智能网关，开源客户端加开放核心服务端。它装在开发者自己的机器上，做你所有 agent 的本地母港：你的工具在本地跑，全球的 token 供给在外面，中间由这个母港收口。对外只有一个端点 http://127.0.0.1:4318/v1，18 个服务商的渠道都收进来统一管，客户端和服务端可以分开用，也可以一起用。\r\n\r\n[![#](https://raw.githubusercontent.com/Neeke/SeasAGI/refs/heads/main/src-web/1-architecture-hero.png)](https://SeasAGI.ai)\r\n\r\n\r\n## 2. SeasAGI 要解决什么问题？\r\n现在大家用模型基本都是多家的：写代码用一家，跑批处理用一家，图便宜再备一家。麻烦随之而来。\r\n\r\n一是 key 乱。每家一个 key，散在一堆工具的配置里，换个工具就要重配一遍，团队里谁用了多少也没人说得清。\r\n\r\n二是限流。哪个渠道被打了 429，请求就直接失败，对话断在半截，只能自己手动换渠道重试。\r\n\r\n三是账算不清。各家价格差得远，用量又散在各家的后台里，钱花超了要到月底对账才发现。\r\n\r\n四是一台电脑上一堆 Agent。Claude Code、Cursor、Codex，再加上各种 CLI 和插件，每个都是独立配 key、独立指服务商。你想统一换个渠道、统一控个成本，没有一个总入口能管，只能一个一个进去改。\r\n\r\n五是订阅用不完怎么办。包月订阅买的时候觉得划算，忙起来用不完，闲置的额度月底直接清零；另一边有人正缺额度，却没地方买。想把闲置额度分享给别人，又没有一个安全的做法 — 直接给 key 不放心，给账号",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-andrewavery7-promptspend",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
-      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
+      "id": "v2ex-1266608",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "Mac 上装机必备的 5 个效率工具，用了就回不去",
+      "summary": "Mac 上装机必备的 5 个效率工具，用了就回不去\n最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。\r\n\r\n**IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带播放器了。\r\n\r\n**Maccy** — 剪贴板历史管理。按 Shift+Command+C 呼出历史记录，复制过的内容随时找回。开源免费，轻量不占资源。写代码、写文档时复制粘贴频繁的，这个是刚需。\r\n\r\n**Rectangle** — 窗口管理。快捷键把窗口吸附到左半屏、右半屏、四角、全屏，大屏分屏办公效率直接翻倍。免费开源，是 Magnet 的平替。\r\n\r\n**Bitwarden** — 密码管理器。开源、全平台同步，浏览器插件自动填充。密码不用再记在备忘录里，也不用所有网站用同一个密码了。免费版就够用。\r\n\r\n**uTools** — 国产效率启动器，类似 Alfred 但插件生态更贴合国内使用习惯：翻译、取色、JSON 格式化、时间戳转换、图片压缩……一个框解决大部分小工具需求。\r\n\r\n大家还有什么 Mac 必备工具推荐？欢迎补充，尤其是能替代收费软件的开源方案。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "AndrewAvery7",
-      "url": "https://github.com/AndrewAvery7/promptspend",
-      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
+      "author": "binhe525",
+      "url": "https://www.v2ex.com/t/1266608",
+      "posted_at": "2026-12-22 13:08 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "replies": 1
       },
-      "original_title": "AndrewAvery7/promptspend",
-      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-renyuanhang415-gif-apilatencytest",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "renyuanhang415-gif/apilatencytest",
-      "summary": "renyuanhang415-gif/apilatencytest 基于浏览器的免费 OpenAI 和 LLM 网关 API 测试工具（TTFT、SSE 缓冲和隐藏提示词令牌审计）、远程 MCP 检查工具以及 2026 年 AI 编程计划成本计算器。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "renyuanhang415-gif",
-      "url": "https://github.com/renyuanhang415-gif/apilatencytest",
-      "posted_at": "2026-12-17 00:56 Asia/Shanghai",
-      "engagement": {
-        "stars": 2
-      },
-      "original_title": "renyuanhang415-gif/apilatencytest",
-      "original_summary": "renyuanhang415-gif/apilatencytest Free browser-based OpenAI & LLM Gateway API tester (TTFT, SSE buffering & hidden prompt-token audit), remote MCP Inspector, and 2026 AI Coding Plan cost calculator.",
+      "original_title": "Mac 上装机必备的 5 个效率工具，用了就回不去",
+      "original_summary": "Mac 上装机必备的 5 个效率工具，用了就回不去\n最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。\r\n\r\n**IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带播放器了。\r\n\r\n**Maccy** — 剪贴板历史管理。按 Shift+Command+C 呼出历史记录，复制过的内容随时找回。开源免费，轻量不占资源。写代码、写文档时复制粘贴频繁的，这个是刚需。\r\n\r\n**Rectangle** — 窗口管理。快捷键把窗口吸附到左半屏、右半屏、四角、全屏，大屏分屏办公效率直接翻倍。免费开源，是 Magnet 的平替。\r\n\r\n**Bitwarden** — 密码管理器。开源、全平台同步，浏览器插件自动填充。密码不用再记在备忘录里，也不用所有网站用同一个密码了。免费版就够用。\r\n\r\n**uTools** — 国产效率启动器，类似 Alfred 但插件生态更贴合国内使用习惯：翻译、取色、JSON 格式化、时间戳转换、图片压缩……一个框解决大部分小工具需求。\r\n\r\n大家还有什么 Mac 必备工具推荐？欢迎补充，尤其是能替代收费软件的开源方案。",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-syed-waleed-ahmed-llm-as-judge",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "LLM-as-Judge：可离线运行的开源大模型评测平台",
-      "summary": "开源评测平台，支持成对、单点、排序、RAG与智能体评测，可跑免费额度或完全离线。",
+      "id": "v2ex-1266606",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "WORLD 0.90.4｜目前可公开的情报",
+      "summary": "WORLD 0.90.4｜目前可公开的情报\n## 情报 ① · 七岛海域\r\n\r\n![七岛海图](https://edge.v2ex.com/i/V81sk6TY.png)\r\n\r\n> *“七座岛屿悬浮于无垠海面，潮汐与月相昼夜不息。”*\r\n\r\n* **海域尺度**：`16,384 × 16,384` 米，海床深度 `-40m`\r\n* **昼夜节律**：现实 **4 小时 = 1 昼夜**\r\n* **海域物产**：7 座岛屿 · `51,366` 棵树 · `11,576` 块岩石 · `14` 条矿道 · `120` 条矿脉 · `682` 块可认领地块\r\n* **开发格局**：仅 **3 座岛** 建有实体建筑（`Aldanórë` 20 处、`Anarnórë` 15 处、`Laiquahresta` 1 处）；其余 4 座岛暂为荒岛\r\n\r\n| 岛名 | 含义 | 生态 | 最高峰 | 矿道 / 矿脉 | 地块（已领） | 概况 |\r\n| :--- | :--- | :--- | :---: | :---: | :---: | :--- |\r\n| **Aldanórë** | 树之地 | 温带 | 338.2m | 4 / 31 | 486（2） | 主岛、出生点、主城与工业带 |\r\n| **Anarnórë** | 日之地 | 沙漠 | 183.6m | 2 / 20 | 158（0） | 第二大岛、Mareta 镇、咖啡产区 |\r\n| **Nárondo** | 火之石 | 火山 | **1,115.0m** | 4 / 32 | 17（0） | 全图最高峰，火山采矿岛 |\r\n| **Helkanórë** | 冰之地 | 火山 | 669.1m | **4 / 37** | 5（0） | 全图矿脉最密集之岛 |\r\n| **Laiquahresta** | 绿之岸 |",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "syed-waleed-ahmed",
-      "url": "https://github.com/syed-waleed-ahmed/LLM-as-Judge",
-      "posted_at": "2026-11-12 00:45 Asia/Shanghai",
+      "author": "Hooki",
+      "url": "https://www.v2ex.com/t/1266606",
+      "posted_at": "2026-12-22 12:55 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "replies": 1
       },
-      "original_title": "syed-waleed-ahmed/LLM-as-Judge",
-      "original_summary": "syed-waleed-ahmed/LLM-as-Judge Open-source LLM-as-a-Judge evaluation platform: pairwise, pointwise, reference, ranking, RAG and agent evaluation with bias mitigation. Python library, CLI, REST API and Streamlit dashboard. Runs on free tiers or fully offline.",
-      "translated_by": "model"
+      "original_title": "WORLD 0.90.4｜目前可公开的情报",
+      "original_summary": "WORLD 0.90.4｜目前可公开的情报\n## 情报 ① · 七岛海域\r\n\r\n![七岛海图](https://edge.v2ex.com/i/V81sk6TY.png)\r\n\r\n> *“七座岛屿悬浮于无垠海面，潮汐与月相昼夜不息。”*\r\n\r\n* **海域尺度**：`16,384 × 16,384` 米，海床深度 `-40m`\r\n* **昼夜节律**：现实 **4 小时 = 1 昼夜**\r\n* **海域物产**：7 座岛屿 · `51,366` 棵树 · `11,576` 块岩石 · `14` 条矿道 · `120` 条矿脉 · `682` 块可认领地块\r\n* **开发格局**：仅 **3 座岛** 建有实体建筑（`Aldanórë` 20 处、`Anarnórë` 15 处、`Laiquahresta` 1 处）；其余 4 座岛暂为荒岛\r\n\r\n| 岛名 | 含义 | 生态 | 最高峰 | 矿道 / 矿脉 | 地块（已领） | 概况 |\r\n| :--- | :--- | :--- | :---: | :---: | :---: | :--- |\r\n| **Aldanórë** | 树之地 | 温带 | 338.2m | 4 / 31 | 486（2） | 主岛、出生点、主城与工业带 |\r\n| **Anarnórë** | 日之地 | 沙漠 | 183.6m | 2 / 20 | 158（0） | 第二大岛、Mareta 镇、咖啡产区 |\r\n| **Nárondo** | 火之石 | 火山 | **1,115.0m** | 4 / 32 | 17（0） | 全图最高峰，火山采矿岛 |\r\n| **Helkanórë** | 冰之地 | 火山 | 669.1m | **4 / 37** | 5（0） | 全图矿脉最密集之岛 |\r\n| **Laiquahresta** | 绿之岸 |",
+      "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-2troll-kansai-radar",
+      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "2troll/kansai-radar：免费无服务器的活动机器人",
-      "summary": "每日自动抓取公开活动信息，用 OpenStreetMap 地理编码后推送 Telegram，无需付费 API。",
+      "title": "amardeeplakshkar/awesome-free-llm-apis",
+      "summary": "amardeeplakshkar/awesome-free-llm-apis 最好的免费 LLM API：51 家永久免费的提供商，提供速率限制、OpenAI 兼容性、SDK、速度等级和免费模型列表。无需试用额度，也无需信用卡。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "2troll",
-      "url": "https://github.com/2troll/kansai-radar",
-      "posted_at": "2026-11-12 20:41 Asia/Shanghai",
+      "author": "amardeeplakshkar",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "posted_at": "2026-12-22 14:50 Asia/Shanghai",
+      "engagement": {
+        "stars": 252
+      },
+      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
+      "original_summary": "amardeeplakshkar/awesome-free-llm-apis Best free LLM APIs: 51 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-harshbsrsingh-tokentrim",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "harshbsrsingh/tokentrim",
+      "summary": "harshbsrsingh/tokentrim 免费、无需登录的 LLM API 成本优化器，覆盖 6 家提供商——确定性节约瀑布图（降级、路由、缓存、批量）、简明易懂的 AI 输入以及去隐私化可共享报告。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "harshbsrsingh",
+      "url": "https://github.com/harshbsrsingh/tokentrim",
+      "posted_at": "2026-12-22 14:20 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "2troll/kansai-radar",
-      "original_summary": "2troll/kansai-radar Autonomous daily event bot. Runs free on GitHub Actions, collects from keyless public sources, geocodes with OpenStreetMap, and pushes to Telegram. No servers, no database, no paid APIs, no LLM.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
-      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "mvalentsev",
-      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "posted_at": "2026-12-22 07:21 Asia/Shanghai",
-      "engagement": {
-        "stars": 349
-      },
-      "original_title": "mvalentsev/awesome-free-ai-coding",
-      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-hope0719-token-fbi",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Hope0719/代币-FBI",
-      "summary": "hope0719/token-fbi Free LLM API & AI Credits Directory (Daily Verified, No Credit Card) | 免费大模型 API 与 AI 额度情报站",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "hope0719",
-      "url": "https://github.com/hope0719/token-fbi",
-      "posted_at": "2026-12-21 01:31 Asia/Shanghai",
-      "engagement": {
-        "stars": 145
-      },
-      "original_title": "hope0719/token-fbi",
-      "original_summary": "hope0719/token-fbi Free LLM API & AI Credits Directory (Daily Verified, No Credit Card) | 免费大模型 API 与 AI 额度情报站",
+      "original_title": "harshbsrsingh/tokentrim",
+      "original_summary": "harshbsrsingh/tokentrim Free, no-login LLM API cost optimizer across 6 providers — deterministic savings waterfall (downgrade, routing, caching, batch), capped plain-English AI intake, and privacy-stripped shareable reports.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-roabraham-ashley",
+      "id": "ghdeal-darren7753-vidio-google-play-store-reviews",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "ashley：一键启动的一体化本地 AI 助手，无需联网和 API Key",
-      "summary": "打包 llama.cpp 推理引擎、PHP 聊天界面、CEF 客户端和 Free Pascal 服务管理器，运行时无需联网或云 API Key。",
+      "title": "darren7753/vidio_google_play_store_reviews",
+      "summary": "darren7753/vidio_google_play_store_reviews 2015年以来，印度尼西亚 Vidio 应用在 Google Play 商店获得了28.4万条评价，每天都会抓取这些评价；2023年以来的评价由一款开源的印度尼西亚大语言模型（Sahabat-AI）在免费 GPU 上进行标注。Parquet、DuckDB、GitHub Actions 和 Streamlit，无需付费 API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "roabraham",
-      "url": "https://github.com/roabraham/ashley",
-      "posted_at": "2026-11-19 12:45 Asia/Shanghai",
+      "author": "darren7753",
+      "url": "https://github.com/darren7753/vidio_google_play_store_reviews",
+      "posted_at": "2026-12-22 13:03 Asia/Shanghai",
       "engagement": {
-        "stars": 8
+        "stars": 12
       },
-      "original_title": "roabraham/ashley",
-      "original_summary": "roabraham/ashley Ashley is an all-in-one, single-click local AI assistant. It bundles an llama.cpp LLM inference engine, a Symfony/PHP web chatbot interface, a CEF-based web client (PHP Desktop), and a service manager (written in Free Pascal) into one package - no Internet connection or cloud API key required at runtime.",
-      "translated_by": "model"
+      "original_title": "darren7753/vidio_google_play_store_reviews",
+      "original_summary": "darren7753/vidio_google_play_store_reviews 284K Google Play Store reviews of Indonesia's Vidio app since 2015, scraped daily; those since 2023 labeled by an open Indonesian LLM (Sahabat-AI) on free GPUs. Parquet, DuckDB, GitHub Actions and Streamlit, with no paid APIs.",
+      "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-ricotriwahyu-awesome-free-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "ricotriwahyu/Awesome-Free-AI",
-      "summary": "ricotriwahyu/Awesome-Free-AI 适用于 9Router 的免费 AI 工具和 LLM API。比较 12 家提供商，复制模型路线，并按免费套餐、积分、工具调用或愿景进行过滤。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "ricotriwahyu",
-      "url": "https://github.com/ricotriwahyu/Awesome-Free-AI",
-      "posted_at": "2026-12-21 21:54 Asia/Shanghai",
+      "id": "disc-quarkniproduce-free-api-proxy",
+      "source": "GitHub 自动发现",
+      "author": "Quarkniproduce",
+      "url": "https://github.com/Quarkniproduce/free-api-proxy",
+      "posted_at": "2026-12-10 23:39 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 111
       },
-      "original_title": "ricotriwahyu/Awesome-Free-AI",
-      "original_summary": "ricotriwahyu/Awesome-Free-AI Free AI tools and LLM APIs for 9Router. Compare 12 providers, copy model routes, and filter by free tier, credits, tool calling or vision.",
-      "translated_by": "free-translate"
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Quarkniproduce/free-api-proxy",
+      "summary": "免费 API 代理是一款轻量级网络中间件实用工具，通过 RESTful API 调用提供对轮换 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理端点的自动化访问，用于匿名网页抓取、测试和自动化流量路由。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Quarkniproduce/free-api-proxy",
+      "original_summary": "Free API Proxy is a lightweight network middleware utility that provides automated access to rotating HTTP, HTTPS, SOCKS4, and SOCKS5 proxy endpoints via RESTful API calls for anonymous web scraping, testing, and automated traffic routing.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-22 15:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-yanstd888-yanstd888",
+      "source": "GitHub 自动发现",
+      "author": "yanstd888",
+      "url": "https://github.com/yanstd888/yanstd888",
+      "posted_at": "2026-12-21 23:35 Asia/Shanghai",
+      "engagement": {
+        "stars": 24
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：yanstd888/yanstd888",
+      "summary": "YANSTD（Muhammad Dian）：印度尼西亚巴淡岛的独立开发者。开源 AI 工具：9RouterX LLM 网关、awesome-free-ai、humanizer-lint。AICLUB 创始人。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "yanstd888/yanstd888",
+      "original_summary": "YANSTD (Muhammad Dian): independent builder in Batam, Indonesia. Open-source AI tools: 9RouterX LLM gateway, awesome-free-ai, humanizer-lint. Founder of AICLUB.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-22 15:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-open-free-llm-api-free-llm-models-python",
+      "source": "GitHub 自动发现",
+      "author": "open-free-llm-api",
+      "url": "https://github.com/open-free-llm-api/free-llm-models-python",
+      "posted_at": "2026-12-21 17:26 Asia/Shanghai",
+      "engagement": {
+        "stars": 16
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：open-free-llm-api/free-llm-models-python",
+      "summary": "来自 30 多家提供商的 537 个以上免费 LLM API — 可通过 Python 或终端查询。数据同步自 freellm.net",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "open-free-llm-api/free-llm-models-python",
+      "original_summary": "537+ free LLM APIs from 30+ providers — query from Python or terminal. Data synced from freellm.net",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-22 15:02 Asia/Shanghai"
     },
     {
       "id": "disc-kurbaitaev-ghost-editor",
@@ -1814,59 +1872,21 @@
       "discovered_at": "2026-12-08 11:16 Asia/Shanghai"
     },
     {
-      "id": "disc-keirioriawy1989-freelane",
+      "id": "disc-hope0719-token-fbi",
       "source": "GitHub 自动发现",
-      "author": "keirioriawy1989",
-      "url": "https://github.com/keirioriawy1989/freelane",
-      "posted_at": "2026-12-08 11:11 Asia/Shanghai",
+      "author": "hope0719",
+      "url": "https://github.com/hope0719/token-fbi",
+      "posted_at": "2026-12-07 17:28 Asia/Shanghai",
       "engagement": {
-        "stars": 67
+        "stars": 139
       },
       "category": "大模型 API 免费额度",
-      "title": "GitHub 开源：keirioriawy1989/freelane",
-      "summary": "面向开发人员的免费 AI API：一个与 OpenAI 兼容的端点背后有 13 个顶级模型。直接在 PowerShell 中聊天，或使用一条命令即可设置 OpenCode 并连接所有模型。",
+      "title": "GitHub 开源：hope0719/token-fbi",
+      "summary": "Free LLM API & AI Credits Directory (Daily Verified, No Credit Card) | 免费大模型 API 与 AI 额度情报站",
       "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
       "deadline": null,
-      "original_title": "keirioriawy1989/freelane",
-      "original_summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
-      "translated_by": "free-translate",
-      "discovered_at": "2026-12-08 11:16 Asia/Shanghai"
-    },
-    {
-      "id": "disc-fareedkhan-dev-thirty-agents",
-      "source": "GitHub 自动发现",
-      "author": "FareedKhan-dev",
-      "url": "https://github.com/FareedKhan-dev/thirty-agents",
-      "posted_at": "2026-12-02 16:59 Asia/Shanghai",
-      "engagement": {
-        "stars": 22
-      },
-      "category": "大模型 API 免费额度",
-      "title": "GitHub 开源：FareedKhan-dev/thirty-agents",
-      "summary": "三十种 AI 代理架构，每种架构都基于其所针对的生产问题构建，并与能够解决该问题的最简单设计进行比较测试。每个答案都会被缓存，因此课程可以免费重播。",
-      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
-      "deadline": null,
-      "original_title": "FareedKhan-dev/thirty-agents",
-      "original_summary": "Thirty AI agent architectures, each built on the production problem it exists for and tested against the simplest design that could solve it. Every answer cached, so the course replays for free.",
-      "translated_by": "free-translate",
-      "discovered_at": "2026-12-08 11:16 Asia/Shanghai"
-    },
-    {
-      "id": "disc-waw666waw666-awesome-free-ai-credits",
-      "source": "GitHub 自动发现",
-      "author": "waw666waw666",
-      "url": "https://github.com/waw666waw666/awesome-free-ai-credits",
-      "posted_at": "2026-12-07 14:05 Asia/Shanghai",
-      "engagement": {
-        "stars": 19
-      },
-      "category": "大模型 API 免费额度",
-      "title": "GitHub 开源：waw666waw666/awesome-free-ai-credits",
-      "summary": "经过验证的免费 AI 积分和 API——搜索、语音、自动化等。每个条目均已实际领取并经过测试，无需银行卡。",
-      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
-      "deadline": null,
-      "original_title": "waw666waw666/awesome-free-ai-credits",
-      "original_summary": "Verified free AI credits and APIs — search, voice, automation and more. Every entry actually claimed and tested, no card required.",
+      "original_title": "hope0719/token-fbi",
+      "original_summary": "Free LLM API & AI Credits Directory (Daily Verified, No Credit Card) | 免费大模型 API 与 AI 额度情报站",
       "translated_by": "free-translate",
       "discovered_at": "2026-12-08 11:16 Asia/Shanghai"
     }
