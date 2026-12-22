@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-22T00:16+08:00",
+ "updated_at": "2026-12-23T00:06+08:00",
  "days": [
+  {
+   "date": "2026-12-23",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 682 条新内容，最靠谱。",
+    "我调整了：Lilian Weng、The Gradient 等 3 个来源总是重复，我放慢了去看它的频率。",
+    "我淘汰了：Synced 最近不太行，先歇几天，之后我再去试。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "retest",
+     "name": "Nature",
+     "key": "nature-com-nature-rss",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "Chromium Blog",
+     "key": "blog-chromium-org-feeds-posts-default",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "reject",
+     "name": "science.nasa.gov",
+     "why": "试用不合格"
+    }
+   ],
+   "at": "2026-12-23T00:06+08:00"
+  },
   {
    "date": "2026-12-22",
    "lines": [
@@ -607,48 +654,6 @@
     }
    ],
    "at": "2026-12-10T00:28+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-09",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 360 条新内容，最靠谱。",
-    "我淘汰了：Civitai 热门模型、DEV 社区 等 5 个来源最近不太行，先歇几天，之后我再去试。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "pause",
-     "name": "Civitai 热门模型",
-     "key": "civitai-models",
-     "why": "最近总是打不开"
-    },
-    {
-     "op": "pause",
-     "name": "DEV 社区",
-     "key": "DEV.to",
-     "why": "复测还是没有内容"
-    },
-    {
-     "op": "pause",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "pause",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "pause",
-     "name": "The Gradient",
-     "key": "thegradient-pub-rss",
-     "why": "一周都没有新东西"
-    }
-   ],
-   "at": "2026-12-09T00:35+08:00",
    "model_tried": true
   }
  ]

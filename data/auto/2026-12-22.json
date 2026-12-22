@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T19:16+08:00",
-  "updated_at_label": "2026-12-22 19:16 Asia/Shanghai",
+  "updated_at": "2026-12-23T00:00+08:00",
+  "updated_at_label": "2026-12-23 00:00 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -16,49 +16,11 @@
       "url": "https://news.ycombinator.com/item?id=51003559",
       "posted_at": "2026-12-22 16:44 Asia/Shanghai",
       "engagement": {
-        "points": 16,
-        "comments": 4
+        "points": 29,
+        "comments": 8
       },
       "original_title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
       "original_summary": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the worst time ever to release a software tool.<p>AI helped me tremendously in the final stretch. Things that took me weeks before got solved in an afternoon. Here is a concrete example: finding the intersections between two cubic Bézier curves is surprisingly difficult. I reimplemented the entire solution from &quot;On the cruelty of really intersecting Bézier curves&quot; (<a href=\"https:&#x2F;&#x2F;math.stackexchange.com&#x2F;questions&#x2F;2550987\" rel=\"nofollow\">https:&#x2F;&#x2F;math.st",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50997756",
-      "source": "Hacker News",
-      "category": "其他科技",
-      "title": "AI 正在为圣诞节制作无广告游戏",
-      "summary": "AI 正在为圣诞节制作无广告游戏",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "dogline",
-      "url": "https://orner.com/posts/ai-making-ad-free-games-for-christmas/",
-      "posted_at": "2026-12-22 05:33 Asia/Shanghai",
-      "engagement": {
-        "points": 4,
-        "comments": 2
-      },
-      "original_title": "AI Is Making Ad-Free Games for Christmas",
-      "original_summary": "AI Is Making Ad-Free Games for Christmas",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50993051",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Show HN：调试侦探 – 建立调试生产事件的直觉",
-      "summary": "Show HN：调试侦探 - 建立调试生产事件的直觉我是一名软件工程师和面试官。我发现一个趋势：随着 AI 的兴起，尤其是今年以来，越来越多的公司更加重视解决实际生产问题，而不是 LeetCode 问题。我还指导软件工程师，所以我认为我应该构建一个工具来帮助软件工程师实践这一点。<p>该工具提供基于生产事件的案例供工程师调查。软件工程师应该能够读取日志、跟踪和指标，向 AI 代理提出问题以获取证据并做出判断。<p>例如，在一种情况下，提要 p95 延迟从 320 毫秒增加到 8.4 秒，而错误率仍为 0.3%。我收录了一些经典案例",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "probalistic_d",
-      "url": "https://app.tbx.ai/debug-detective",
-      "posted_at": "2026-12-22 00:41 Asia/Shanghai",
-      "engagement": {
-        "points": 2,
-        "comments": 0
-      },
-      "original_title": "Show HN: Debug Detective – Build intuition for debugging production incidents",
-      "original_summary": "Show HN: Debug Detective – Build intuition for debugging production incidents I’m a software engineer and interviewer. I discovered a trend：with the rise of AI，especially since the beginning of this year，more companies are placing greater emphasis on solving real production issues than on LeetCode problems. I also mentor software engineers, so I figured I should build a tool that helps software engineers practice this.<p>The tool offers cases based on production incidents for engineers to investigate. Software engineers should be able to read logs, traces, and metrics, ask AI agent questions to get evidence, and make judgments.<p>For example, in one case, the feed p95 latency increased from 320 milliseconds to 8.4 seconds, and the error rate is still 0.3%.  I included some classic cases an",
       "translated_by": "free-translate"
     },
     {
@@ -119,174 +81,60 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50990727",
+      "id": "hn-51007833",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
-      "title": "Show HN：DiskIT – 查找正在占用磁盘的内容",
-      "summary": "Show HN：DiskIT – 查找正在占用您磁盘的内容 我是唯一一个觉得现在的 1TB 就像 10 年前的 100GB 的人吗？不久前我在 130GB SSD 上工作和玩游戏怎么样？我被困在时间里了吗？<p>我们现在都在使用 AI，在过去的一个月里，我不断收到这些关于我的磁盘空间不足的消息。我的磁盘实用程序应用程序没有用，我在终端中使用 bash 命令进行调查，我总是必须搜索 PITA，所以我制作了这个名为 DiskIT 的小型实用程序应用程序。它旨在用英语向我讲述正在发生的事情。<p>我的问题是什么？Claude 为项目中的每件小事生成工作区，即使在投入生产后也没有清理它们。<p>30 天免费，然后一杯咖啡（5.99 美元），获得终身许可",
+      "title": "缺少令牌时，Claude Code 在 40 次运行中有 38 次打开了 .env，Opus 5.5 在 40 次运行中有 3 次打开了 .env",
+      "summary": "缺少令牌时，Claude Code 在 40 次运行中有 38 次打开了 .env，Opus 5.5 在 40 次运行中有 3 次打开了 .env",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "th30n",
-      "url": "https://diskit.cc/",
-      "posted_at": "2026-12-21 22:02 Asia/Shanghai",
+      "author": "jvc0n",
+      "url": "https://github.com/Balistid/balistid-lab/tree/main/experiments/2026-12-22-agent-touch",
+      "posted_at": "2026-12-22 23:12 Asia/Shanghai",
       "engagement": {
         "points": 1,
         "comments": 0
       },
-      "original_title": "Show HN: DiskIT – Find what's eating your disk",
-      "original_summary": "Show HN: DiskIT – Find what's eating your disk Am I the only one that feels like 1TB now is like 100GB 10 years ago? How was I working and playing games on a 130GB SSD a while ago? Am I trapped in time?<p>We&#x27;re all working with AI now and, for the past month, I kept getting these constant messages that I&#x27;m out of disk. My disk Utility app is of no use and me investigating in the terminal using bash commands that I always have to search is a PITA so I made this small utility app called DiskIT. It&#x27;s designed to speak English to me regarding what&#x27;s going on.<p>My problem? Claude was generating workspaces for every little thing in a project and wasn&#x27;t clearing them even after they went into production.<p>30 days free then a coffee ($5.99) for lifetime license no matter",
+      "original_title": "Missing a token, Claude Code opened .env in 38 of 40 runs, 3 of 40 on Opus 5.5",
+      "original_summary": "Missing a token, Claude Code opened .env in 38 of 40 runs, 3 of 40 on Opus 5.5",
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50983146",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Show HN：Linkler，适用于 macOS 的浏览器无关型书签管理器",
-      "summary": "Show HN：Linkler，一款适用于 macOS 的跨浏览器书签管理器 Linkler 与其他 macOS 书签管理器有何不同：<p>它是为我可能比较特殊的情况而编写的：我有许多 macOS“用户”（都是同一个人：我），他们需要有选择地共享书签集合。<p>Linkler 的书签集合是纯文本、Markdown 格式的链接列表（使用 Markdown 标题定义子文件夹的层次结构），可以通过以下方式轻松同步：",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "jim_ratliff",
-      "url": "https://github.com/jimratliff/linkler",
-      "posted_at": "2026-12-21 07:40 Asia/Shanghai",
-      "engagement": {
-        "points": 2,
-        "comments": 0
-      },
-      "original_title": "Show HN: Linkler, macOS browser-agnostic bookmark manager",
-      "original_summary": "Show HN: Linkler, macOS browser-agnostic bookmark manager How Linkler is different from other macOS bookmark managers:<p>It’s written for my perhaps-idiosyncratic case: I have many macOS “users” (all the same human: me), who need to selectively share collections of bookmarks.<p>Linkler’s bookmark collections are plain-text, Markdown-formatted lists of links (with Markdown headings defining a hierarchy of subfolders) that can be easily synced via Dropbox, or whatever.<p>Each user’s list of what collections they’re subscribed to is itself a plaintext list of paths that can be synced across Macs for that user.<p>Free, open source, MIT license, signed with an Apple Developer ID, and notarized by apple.<p>NOTE: Out of the box, it works with Safari, Chrome, Helium, and Waterfox. It’s easy to add",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50982926",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：Allowance – 不用触碰凭证即可查看 Claude Code 和 Codex 的额度",
-      "summary": "Show HN：Allowance – 不用接触凭据即可查看 Claude Code 和 Codex 的额度大家好，HN！我认为，当您有一个个人项目创意时，其中一个风险就是直接去查它是否已经存在，然后就放弃了。在我大约8个月前在这里分享的上一个项目 veil 中，情况恰恰相反，因为我寻找过其他人让 PDF 页面变暗而不破坏图像的方法，但没有找到，只好自己想办法。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "simoneamico",
-      "url": "https://github.com/simoneamico-ux-dev/allowance",
-      "posted_at": "2026-12-21 07:09 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
-      "original_summary": "Show HN: Allowance – Claude Code and Codex limits without touching credentials Hi HN! I think one of the risks, when you have an idea for a personal project, is going straight to check whether it already exists and then throwing in the towel. With my previous project, veil, which I shared here about 8 months ago, the opposite happened, because I looked for ways others had made PDF pages dark without ruining the images, found none, and had to invent the solution from scratch.<p>With Allowance, which shows Claude Code and Codex limits in the Mac menu bar, things went in a similar way, but this time I chose to start from scratch, without examples to follow, using design and implementation ideas that came up while I was building it (only time will tell if they were right), for a problem that h",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50982187",
-      "source": "Hacker News",
-      "category": "云服务/GPU/开发者资源",
-      "title": "Show HN：使用本地 AI 转录会议",
-      "summary": "Show HN：使用本地 AI 转录会议内容 Hey，compunity 会连接到您的音频频道，并在本地进行转录。<p>无需云端，而且是免费的。<p>祝好，Massi。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "MasihMinawal",
-      "url": "https://compunity.ai/en/solutions/meeting-notes/",
-      "posted_at": "2026-12-21 05:48 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 1
-      },
-      "original_title": "Show HN: Transcribe Meetings with Local AI",
-      "original_summary": "Show HN: Transcribe Meetings with Local AI Hey, compunity connects to your audio channel and transcribes it locally.<p>No cloud and it&#x27;s free.<p>Cheers, Massi.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50982178",
-      "source": "Hacker News",
-      "category": "其他科技",
-      "title": "是否对 AI 友好？免费检查 AI 助手如何读取您的网站",
-      "summary": "是否对 AI 友好？免费检查 AI 助手如何读取您的网站",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "tounik",
-      "url": "https://isitaifriendly.com/",
-      "posted_at": "2026-12-21 05:48 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Is it AI friendly? A free check of how AI assistants read your site",
-      "original_summary": "Is it AI friendly? A free check of how AI assistants read your site",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50977707",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：Muse 和 Claude Cowork 的自托管替代方案",
-      "summary": "Show HN：Muse 和 Claude Cowork 的自托管替代方案我一直在构建一个自托管的 AI 工作空间，配备内部应用构建器、代理、MCP/Webhook 支持以及用于应对“致命三要素”的控制措施。<p><a href=\"https:&#x2F;&#x2F;lilt.work\" rel=\"nofollow\">https://lilt.work</a><p>我曾帮助许多朋友和过去的同事在他们的业务中使用 AI。他们几乎都对安全和……表示担忧。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "L_i_m_n",
-      "url": "https://lilt.work",
-      "posted_at": "2026-12-20 23:12 Asia/Shanghai",
-      "engagement": {
-        "points": 6,
-        "comments": 2
-      },
-      "original_title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
-      "original_summary": "Show HN: Self-hosted alternative to Muse and Claude Cowork I&#x27;ve been building a self-hostable AI workspace with an internal app builder, agents, MCP&#x2F;webhook support, and controls to address the Lethal Trifecta.<p><a href=\"https:&#x2F;&#x2F;lilt.work\" rel=\"nofollow\">https:&#x2F;&#x2F;lilt.work</a><p>I&#x27;ve helped many friends and past colleagues use AI for their businesses. Nearly all of them have expressed concerns about security and privacy. So, I gave them a tool they could self-host.<p>Self-hosting, however, doesn&#x27;t prevent agents from prompt injection. Lilt addresses this by deterministically requiring human approval for tool-call combinations that violate the Lethal Trifecta [2] (a path for data exfiltration, exposure to untrusted input, and access to sensitive data)",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50947039",
+      "id": "hn-51007067",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
-      "title": "幻觉在最先进的 LLM 中仍然是“金标准”",
-      "summary": "在最先进的 LLM 中，幻觉仍然是老大难问题。不少人一直跟我说，幻觉是一种已经解决的问题，当我坚持反驳时，他们又说试试 XYZ 的最新版本，但现实情况是，世界上大多数人要么使用免费版本，要么使用基本套餐。<p>我进行了一项非常简单的实验，以了解 LLM 是如何处理查询的。我最初是想构建一个 AIO/AEO 优化工作流程，以便与他人分享。&lt;p",
+      "title": "Show HN：Bento，一款面向后端开发人员的 IDE，专为代理式编程时代打造，使用 Go 语言开发",
+      "summary": "Show HN：Bento，一款面向代理式编程时代后端开发人员的 IDE，使用 Go 编写 tl;dr：目前专业开发人员使用的工具，要么是代理集成不佳的旧式 IDE，要么是为“氛围型”程序员打造的新工具，因此我们打造了 Bento，一款全新的 IDE，让您在一个窗口中完成所有工作。<p>大家好，我是 Robert。<p>如果我们回顾一下过去一年专业软件开发领域发生的变化，我甚至可以说，变化比……更大。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "pduggishetti",
-      "url": "https://news.ycombinator.com/item?id=50947039",
-      "posted_at": "2026-12-18 12:37 Asia/Shanghai",
+      "author": "roblaszczak",
+      "url": "https://bento.threedots.tech/",
+      "posted_at": "2026-12-22 22:18 Asia/Shanghai",
       "engagement": {
         "points": 4,
         "comments": 3
       },
-      "original_title": "Halucination is still golden in SOTA LLMs",
-      "original_summary": "Halucination is still golden in SOTA LLMs Quite a few people keep telling me hallucination is a kind of solved problem when I keep pushing back, they said try latest version of XYZ but here is the reality, majority of the world is either on free version or on the basic plan.<p>I ran a super simple experiment to see how LLMS are handling queries, I was originally looking to build a AIO&#x2F;AEO optimization workflow that I can share with others.<p>Idea was a simple plugin where I describe my problem as users would and then generate numerous search queries using AI as an AI would in its workflow and then see what kind of results show up and what kind of search terms does AI even search.<p>I was doing early search of basic stuff like, hey I am looking to buy a phone worth xyz, or a used car,",
+      "original_title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "original_summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their o",
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50937787",
+      "id": "hn-51006584",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
-      "title": "Show HN：Fold.page – 将 HTML/CSS/JS 转换为 3D 网页",
-      "summary": "Show HN：Fold.page – 将 HTML/CSS/JS 转换为 3D 网页今天，我很自豪地向大家展示 Fold.page——一个用于标准网页的 3D 渲染系统。这个 JS UI 库读取 html/css，并忠实地生成一个外观和功能都像网页的交互式场景。我们对 Fold.page 十分有信心，甚至在自己的网页上使用了它。请访问：<a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https://fold.page</a><p>此",
+      "title": "开放预训练指南：关于大语言模型预训练的免费入门课程",
+      "summary": "开放预训练指南：关于大语言模型预训练的免费入门课程",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "folder",
-      "url": "https://fold.page/",
-      "posted_at": "2026-12-17 23:56 Asia/Shanghai",
+      "author": "bitwise-commons",
+      "url": "https://github.com/bitwise-commons/open-pretraining-guide",
+      "posted_at": "2026-12-22 21:46 Asia/Shanghai",
       "engagement": {
-        "points": 3,
-        "comments": 4
+        "points": 1,
+        "comments": 0
       },
-      "original_title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-      "original_summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50936869",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：我们打造了一款机器学习工程师代理，在 OpenAI 的 MLE-bench 中名列前茅",
-      "summary": "Show HN：我们打造了一款机器学习工程师代理，在 OpenAI 的 MLE-bench 基准测试中名列前茅。大家好，HN！<p>我是 Eshan，Impulse AI 的创始人兼首席执行官。我们打造了一款机器学习代理，能够自主完成整个机器学习生命周期。它会准备数据，训练多个模型并进行评估，将最佳模型部署为 API 端点，并在数据漂移时进行再训练。您可以将 Impulse 连接到 Claude、Codex 或任何可以使用 MCP 的代理，从而使用 Impulse。<p>编码代理非常棒",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "ecballer17",
-      "url": "https://www.impulselabs.ai/",
-      "posted_at": "2026-12-17 23:08 Asia/Shanghai",
-      "engagement": {
-        "points": 32,
-        "comments": 3
-      },
-      "original_title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "original_summary": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench Hi HN,<p>I&#x27;m Eshan, founder &amp; CEO of Impulse AI. We&#x27;ve built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP.<p>Coding agents are great at writing the training code part. But we found that if you don&#x27;t have ML experience it&#x27;s not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there&#x27;s no data leakage, and validation is happening correctly among other things.<p>We tested it on MLE-bench, a ben",
+      "original_title": "Open Pretraining Guide: a free beginner course on LLM pretraining",
+      "original_summary": "Open Pretraining Guide: a free beginner course on LLM pretraining",
       "translated_by": "free-translate"
     },
     {
@@ -309,101 +157,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-50997745",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM",
-      "summary": "Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎，以击败 vLLM。过去一个月我一直在开发一个名为 White Whale 的自定义推理引擎。<p>它的目标是与我调整的 vLLM 堆栈相同的 DeepSeek V4.1 Flash 的 Diffbot EXL3 3bpw 检查点（<a href=\"https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-...</a>），目标是超越它，现在已准备好用于生产使用。<p><a href=\"https://github.com/theogravity/white-whale\" rel=\"nofollow\">https://github.com/theogravity/white-whale</a><p>它是用 Rust 和最新的 CUDA 从头开始构建的，它有一个自定义仪表板，可以报告 a",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "theogravity",
-      "url": "https://github.com/theogravity/white-whale",
-      "posted_at": "2026-12-22 05:33 Asia/Shanghai",
-      "engagement": {
-        "points": 2,
-        "comments": 3
-      },
-      "original_title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-      "original_summary": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM I have been working on a custom inference engine for the past month called White Whale.<p>It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-...</a>), with the goal of outperforming it, and it is now ready for production use.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale</a><p>It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an a",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50995779",
-      "source": "Hacker News",
-      "category": "其他科技",
-      "title": "问 HN：您对经营宗教感兴趣吗？",
-      "summary": "问 HN：您对经营宗教感兴趣吗？当 JT 需要继续前进时，我很荣幸成为冷漠不可知论者凯旋的普世教会的“族长”（https://apatheticagnostic.org/）。但我也确实没有时间。另外我对此有点冷漠:-P\n我们有大约 6000 名会员，我们实际上什么也没做，偶尔会有新的任命，除了 Freshdesk 用我们的免费帐户冲洗我们，而且我们的票务系统已经死了（也是因为我很便宜）。<p>我没有时间修复它，在那之前我真的没有时间及时完成任命。<p>我采用了最初的 Dreamweaver 制作的 html 网站，并将其转换为 Wordpress 博客，然后使用 SSG 输出到 HTML 插件。转到 Git",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "cornishe",
-      "url": "https://news.ycombinator.com/item?id=50995779",
-      "posted_at": "2026-12-22 03:39 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Ask HN: Are you interested in running a religion?",
-      "original_summary": "Ask HN: Are you interested in running a religion? I was honored to become the &quot;Patriarch&quot; of The Universal Church Triumphant of the Apathetic Agnostic ( https:&#x2F;&#x2F;apatheticagnostic.org&#x2F; )when JT needed to move on. But I have no time really either. Plus I&#x27;m a little apathetic about it :-P\nWe have ~6000 member for which we really do nothing and new ordainments that come in occasionally, except that Freshdesk hosed us on our free account and our ticketing system is dead (also because I&#x27;m cheap).<p>I haven&#x27;t had time to fix it, and before that I really didn&#x27;t have time to finish ordinations in a timely manner.<p>I took the original dreamweaver made html site and turned it into a Wordpress blog that then outputs to HTML using an SSG plugin. Goes to Git",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50995322",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Show HN：Deducle – 通过演绎而不是记忆来解决的日常问题",
-      "summary": "Show HN：Deducle – 通过演绎而不是记忆来解决的日常问题嗨 HN，我做了一个日常小游戏。每天都会有一个关于真实发生的事情的问题。您阅读了一些线索，然后您有 60 秒的时间尝试输入答案。您需要一些常识，但最重要的是您必须将各个点联系起来。30 秒后会有提示。<p>它是免费的，没有广告，无需注册。我独自构建了它，我不是设计师，所以欢迎任何反馈：太简单，太难，令人困惑，丑陋，任何东西。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Gluncho",
-      "url": "https://deducle.com/",
-      "posted_at": "2026-12-22 03:14 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: Deducle – a daily question you solve by deduction, not memory",
-      "original_summary": "Show HN: Deducle – a daily question you solve by deduction, not memory Hi HN, I made a small daily game. Every day there&#x27;s one question about something that really happened. You read a few clues, then you have 60 seconds and one try to type the answer. You need some general knowledge, but mostly you have to connect the dots. There&#x27;s a hint after 30 seconds.<p>It&#x27;s free, no ads, no sign-up. I built it alone and I&#x27;m not a designer, so any feedback is welcome: too easy, too hard, confusing, ugly, anything.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50994974",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Show HN：我训练了一个 99 KB 的小模型来从混乱的 HTML 中提取文章",
-      "summary": "显示 HN：我训练了一个微小的 99 KB 模型来从混乱的 HTML 中提取文章 我训练了一个微小的 99 KB 模型来从混乱的 HTML 中提取文章。<p>- 99 KB 压缩（70 KB 运行时，29 KB 权重）<p>- 完全在 JavaScript + CPU 中运行，大约 4.7 毫秒延迟<p>- 提取标题、作者、日期和文章正文<p>- 从我的 650 页中提取准确率高达 90%基准测试<p>在我的上一家公司，我构建了一个系统，可以抓取、分类和提取数千万个网络文档。其中一件烦人的事情是从文章中获取结构化输出 - 像日期这样简单的事情！我们在 LLM 上花费了数千美元来对它们进行分类和提取。<p>快进到今天 - 我想构建一个工程博客搜索引擎，但遇到了同样的问题。经过一些支线任务后，我最终得到了 webxtract！<p>总的来说，我喜欢",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "tk90",
-      "url": "https://webxtract.taekim.dev/",
-      "posted_at": "2026-12-22 02:54 Asia/Shanghai",
-      "engagement": {
-        "points": 9,
-        "comments": 2
-      },
-      "original_title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
-      "original_summary": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML I trained a tiny 99 KB model to extract articles from messy HTML.<p>- 99 KB compressed (70 KB runtime, 29 KB weights)<p>- Runs entirely in JavaScript + CPU, ~4.7 ms latency<p>- Extracts title, author, date and article body<p>- +90% accuracy from my 650-page benchmark<p>At my last company I built a system that scraped, classified, and extracted tens of millions of web documents. One of the annoying things was getting structured outputs from articles - simple things like dates! We spent thousands of dollars on LLMs to classify and extract them.<p>Fast forward to today - I wanted to build an engineering blog search engine, and ran into the same problem. A few side quests later, I ended up with webxtract!<p>Overall I lik",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50993434",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "显示 HN：在成为头条新闻之前更新新闻",
-      "summary": "在成为头条新闻之前显示 HN：新闻更新嗨 HN -- 我想分享一个我一直在从事的项目 -- Forth Pro (<a href=\"https://pro.forth.news\" rel=\"nofollow\">https://pro.forth.news</a>)。<p>我是一名前记者，一直在思考新闻聚合器的一个奇怪问题 -- 他们需要写一篇文章供他们链接。谷歌新闻、苹果新闻、任何振动编码的新闻应用程序——它们都会查看已发表的文章并对它们进行分组/链接。它有一定的用途，但如果您需要立即了解某个事件，这些网站可能会滞后几分钟。<p>文章不是系统的输入；而是系统的输入。它们是输出。众所周知，新闻采访需要研究、采访和其他技术。对于突发新闻来说，一切都始于某种形式",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "jaredwiener",
-      "url": "https://news.ycombinator.com/item?id=50993434",
-      "posted_at": "2026-12-22 01:09 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: News Updates Before they become Headlines",
-      "original_summary": "Show HN: News Updates Before they become Headlines Hi HN -- I want to share a project I&#x27;ve been working on -- Forth Pro (<a href=\"https:&#x2F;&#x2F;pro.forth.news\" rel=\"nofollow\">https:&#x2F;&#x2F;pro.forth.news</a>).<p>I&#x27;m a former journalist, and kept thinking about an odd problem with news aggregators -- they require an article to be written for them to link to. Google News, Apple News, any vibe coded news app -- they all look at published articles and group&#x2F;link them. It serves a purpose, but if you need to know about an event immediately, these sites can lag by minutes.<p>Articles are not the input to the system; they are the output. Newsgathering, as it is known, requires research, interviewing, and other techniques. And for breaking news, it all starts with some form",
-      "translated_by": "free-translate"
-    },
-    {
       "id": "hn-50990848",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
@@ -423,44 +176,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-51001764",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Show HN：Ursa Agent – 适用于 Windows 的免费任务调度程序",
-      "summary": "Show HN：Ursa Agent – 适用于 Windows 的免费任务计划程序我开发了 Ursa Agent，一款适用于 Windows 的免费（非开源）任务计划程序。它具备基本的任务自动化功能，同时还提供额外功能，让这类自动化操作变得更加轻松。<p>几十年来，我一直在通过 Windows 任务计划程序管理 Windows 上的自动化任务。对于几项任务来说，它还不错，但当任务群组远远超出这个范围时，痛点就开始显现。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "dwak",
-      "url": "https://confound-it.com/ursa",
-      "posted_at": "2026-12-22 12:20 Asia/Shanghai",
-      "engagement": {
-        "points": 2,
-        "comments": 0
-      },
-      "original_title": "Show HN: Ursa Agent – a free task scheduler for Windows",
-      "original_summary": "Show HN: Ursa Agent – a free task scheduler for Windows I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle.<p>I&#x27;ve managed automated tasks on Windows via Windows Task Scheduler for decades.  It&#x27;s fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visible.<p>Ursa Agent started as a personal project to solve my specific pain points.  It&#x27;s now at a stage that I think a wider audience may get value from it.<p>Some of what it does beyond Windows Task Scheduler:<p>• Saves stdout&#x2F;stderr + exit code + run status for every task run.<p>• Gives you options for defining task succ",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-50995324",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "显示 HN：PolyCheck – Polymarket 交易前费用、滑点和 UMA 风险 API",
-      "summary": "显示 HN：PolyCheck – Polymarket 交易前费用、滑点和 UMA 风险 API",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "fskroes_is_me",
-      "url": "https://polycheck.1yc.dev",
-      "posted_at": "2026-12-22 03:15 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: PolyCheck – Polymarket pre-trade fee, slippage, and UMA risk API",
-      "original_summary": "Show HN: PolyCheck – Polymarket pre-trade fee, slippage, and UMA risk API",
-      "translated_by": "free-translate"
-    },
-    {
       "id": "hn-50987780",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -472,174 +187,543 @@
       "url": "https://sparcero.com/apis/eu-uk-exchanges/",
       "posted_at": "2026-12-21 16:55 Asia/Shanghai",
       "engagement": {
-        "points": 194,
-        "comments": 30
+        "points": 279,
+        "comments": 47
       },
       "original_title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
       "original_summary": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.\nUnder MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com&#x2F;dmd&#x2F;TurquoiseUKPost-TradeDocuments<p>The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files.<p>This API is intended to enable easier stock price and transaction recovery, including for dates back to September 2025.<p>ESMA, the European Securities and Markets Authority, confirmed to me",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266732",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）",
-      "summary": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）\n最近把我自己做的手指鼓 App（FingerDrum）背后的音频分离和扒谱能力单独拆了出来，做成了 3 个网页免费工具，打开浏览器就能用：\r\n\r\nhttps://playfingerdrum.com/zh/tools/\r\n\r\n主要解决平时练鼓、扒谱或做伴奏时最常见的三个需求：\r\n\r\n1. **AI 去鼓（Drum Remover）**：上传任意一首歌，约 1 分钟输出无鼓伴奏（MP3）、纯鼓轨（MP3）和歌曲 BPM。适合鼓手或手指鼓玩家做无鼓跟练，也能单独听原曲鼓点扒过门。\r\n2. **AI 去人声（Vocal Remover）**：直接拆出纯伴奏（Instrumental）和纯人声轨，顺带识别 BPM，拿来做翻唱伴奏、练歌或采样都方便。\r\n3. **AI 鼓谱生成器（Drum Sheet Generator）**：把音频里的底鼓、军鼓、踩镲、通鼓、镲片识别出来，页面上直接预览和同步播放，支持导出 **PDF 鼓谱** 和 **MIDI 文件**（可以直接拖进 DAW 编辑）。\r\n\r\n使用说明：\r\n- 完全免费，无水印，**不用注册**每天就能处理 3 首歌（登录账号每天 10 首）。\r\n- 支持 MP3、WAV、M4A、FLAC，单首最长 10 分钟、50MB 以内。\r\n- 上传一首歌会一次给出上面全部三个工具的结果，不用重复传。\r\n- 下载链接 24 小时后过期，文件会自动从服务器删除。\r\n- 如果手头没有真鼓、想直接在手机/iPad 上跟着刚去完鼓的歌敲，结果页也支持扫码在 FingerDrum 里直接打开跟打。\r\n\r\n欢迎大家拿自己常听的歌测一下分离和扒谱效果，有曲风识别不准或者体验上的槽点，直接回帖告诉我，我接着调。",
+      "id": "hn-50981912",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "Receipt Lint – 用于 LLM 速度声明的免费离线检查工具",
+      "summary": "Receipt Lint – 用于 LLM 速度声明的免费离线检查工具",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dzqlx1993",
-      "url": "https://www.v2ex.com/t/1266732",
-      "posted_at": "2026-12-22 18:17 Asia/Shanghai",
+      "author": "ExactReceipts",
+      "url": "https://langfury.gumroad.com/l/ugoxgv",
+      "posted_at": "2026-12-21 05:24 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "points": 1,
+        "comments": 0
       },
-      "original_title": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）",
-      "original_summary": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）\n最近把我自己做的手指鼓 App（FingerDrum）背后的音频分离和扒谱能力单独拆了出来，做成了 3 个网页免费工具，打开浏览器就能用：\r\n\r\nhttps://playfingerdrum.com/zh/tools/\r\n\r\n主要解决平时练鼓、扒谱或做伴奏时最常见的三个需求：\r\n\r\n1. **AI 去鼓（Drum Remover）**：上传任意一首歌，约 1 分钟输出无鼓伴奏（MP3）、纯鼓轨（MP3）和歌曲 BPM。适合鼓手或手指鼓玩家做无鼓跟练，也能单独听原曲鼓点扒过门。\r\n2. **AI 去人声（Vocal Remover）**：直接拆出纯伴奏（Instrumental）和纯人声轨，顺带识别 BPM，拿来做翻唱伴奏、练歌或采样都方便。\r\n3. **AI 鼓谱生成器（Drum Sheet Generator）**：把音频里的底鼓、军鼓、踩镲、通鼓、镲片识别出来，页面上直接预览和同步播放，支持导出 **PDF 鼓谱** 和 **MIDI 文件**（可以直接拖进 DAW 编辑）。\r\n\r\n使用说明：\r\n- 完全免费，无水印，**不用注册**每天就能处理 3 首歌（登录账号每天 10 首）。\r\n- 支持 MP3、WAV、M4A、FLAC，单首最长 10 分钟、50MB 以内。\r\n- 上传一首歌会一次给出上面全部三个工具的结果，不用重复传。\r\n- 下载链接 24 小时后过期，文件会自动从服务器删除。\r\n- 如果手头没有真鼓、想直接在手机/iPad 上跟着刚去完鼓的歌敲，结果页也支持扫码在 FingerDrum 里直接打开跟打。\r\n\r\n欢迎大家拿自己常听的歌测一下分离和扒谱效果，有曲风识别不准或者体验上的槽点，直接回帖告诉我，我接着调。",
+      "original_title": "Receipt Lint – a free offline checker for LLM speed claims",
+      "original_summary": "Receipt Lint – a free offline checker for LLM speed claims",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266720",
+      "id": "hn-50980501",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：一款纯文本演示/设计/动画/模拟应用程序",
+      "summary": "Show HN：一款纯文本演示/设计/动画/模拟应用程序大家好，HN！&#10;我用完 Apple Keynote 后，不负责任地花了很多时间在 NeurIPS 上，然后制作了演示文稿应用 Elucidate。<p>您不是制作连续的“幻灯片”，而是制作 Figma 风格的帧，然后将它们连接在一起。<p>为了快速制作动画，专门的“动画模式”使用拟物化的“洋葱皮”，就像老派的迪士尼动画师一样，",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jemoka",
+      "url": "https://github.com/Shabang-Systems/elucidate",
+      "posted_at": "2026-12-21 03:16 Asia/Shanghai",
+      "engagement": {
+        "points": 3,
+        "comments": 0
+      },
+      "original_title": "Show HN: a plain text presentation/design/animation/simulation app",
+      "original_summary": "Show HN: a plain text presentation/design/animation/simulation app Hey HN!\nI irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote.<p>Instead of making sequential &quot;slides&quot;, you make Figma style frames than you connect together.<p>To quickly make animations, a dedicated &quot;animation mode&quot; uses Skeuomorphic &quot;onion peels&quot; like an old-school Disney animator, so you can click and drag and the system will interpolate.<p>You can morph anything-into-anything, like Manim. HTML elements are also supported, with Framer Motion backed animations.<p>Inspired by Ink and Switch&#x27;s Inkling design system, the app also has a SAT solver and constraints system, so you can make physically-plausible animations by de",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50978406",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "问 HN：还有谁在多个账户中无法跟踪项目？",
+      "summary": "Hacker News 提问：还有谁在多个账户之间搞不清项目的进展情况？大家好！<p>在尝试 Codex、Antigravity、Railway、Render 等平台的免费版时，我最终使用了多个 Google 和 GitHub 账户。<p>最近，在重置我的电脑后，我想重新查看一个旧项目，但记不起来我用的是哪个账户、代码仓库在哪里，或者它的部署网址是什么。<p>我正在考虑搭建一个平台，",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "RomeRome",
+      "url": "https://news.ycombinator.com/item?id=50978406",
+      "posted_at": "2026-12-21 00:17 Asia/Shanghai",
+      "engagement": {
+        "points": 4,
+        "comments": 0
+      },
+      "original_title": "Ask HN: Anyone else losing track of projects across multiple accounts?",
+      "original_summary": "Ask HN: Anyone else losing track of projects across multiple accounts? Hey everyone!<p>While experimenting with free tiers of Codex, Antigravity, Railway, Render and other platforms, I ended up using multiple Google and GitHub accounts.<p>Recently, after resetting my PC, I wanted to revisit an old project but couldn&#x27;t remember which account I used, where the repository was or its deployment URL.<p>I&#x27;m thinking of building a platform that automatically discovers and organizes projects across connected accounts, links repositories with deployments, databases and domains, preserves recovery information and optionally generates a public portfolio to showcase projects.<p>Experienced developers might already have established workflows, but I feel this could help beginners, casual vibe",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50978303",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Vespin – 一款 Slack 风格的编码代理工作空间",
+      "summary": "Show HN：Vespin – 用于编程代理的 Slack 风格工作空间大家好，HN，我们是 Charles 和 Dean。我们正在打造 Vespin，一款 Slack 风格的开源应用，用于与您的编程代理协作。<p>演示：<a href=\"https:&#x2F;&#x2F;www.tella.com&#x2F;video&#x2F;vespin-demo-video-h1dia49f\" rel=\"nofollow\">https://www.tella.com/video/vespin-demo-video-h1dia49f</a><p>测试环境：<a href=\"https:&#x2F;&#x2F;vespin.dev&#x2F;demo\">https:/&#x2F",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "dean_stratakos",
+      "url": "https://vespin.dev/",
+      "posted_at": "2026-12-21 00:06 Asia/Shanghai",
+      "engagement": {
+        "points": 15,
+        "comments": 17
+      },
+      "original_title": "Show HN: Vespin – a Slack style workspace for coding agents",
+      "original_summary": "Show HN: Vespin – a Slack style workspace for coding agents Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack style app for working with your coding agents.<p>Demo: <a href=\"https:&#x2F;&#x2F;www.tella.com&#x2F;video&#x2F;vespin-demo-video-h1dia49f\" rel=\"nofollow\">https:&#x2F;&#x2F;www.tella.com&#x2F;video&#x2F;vespin-demo-video-h1dia49f</a><p>Playground: <a href=\"https:&#x2F;&#x2F;vespin.dev&#x2F;demo\">https:&#x2F;&#x2F;vespin.dev&#x2F;demo</a><p>Repo (Apache 2.0): <a href=\"https:&#x2F;&#x2F;github.com&#x2F;ReviewStage&#x2F;vespin\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ReviewStage&#x2F;vespin</a><p>When we worked on our last projects, we found it mentally tiring to work with multiple coding agents at once. The tools we tried all had the same problems:",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50975131",
+      "source": "Hacker News",
+      "category": "科技软件/App 限免",
+      "title": "Hacker News 展示：一款用于深入探索的网页浏览器",
+      "summary": "Show HN：一款用于深入探索的网页浏览器大家好，HN！我是 John，Canvas 浏览器的独立开发者。<p>我一直在使用类似 Canvas 的 UI 进行工作，并想过：如果我们能将相同的用户体验应用于浏览互联网，会怎么样？<p>经过几个月的努力，我将分享我的小实验：<a href=\"https:&#x2F;&#x2F;canvasbrowser.io\" rel=\"nofollow\">https://canvasbrowser.io</a><p>您无需打开选项卡，而是",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "johndamaia",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "posted_at": "2026-12-20 17:50 Asia/Shanghai",
+      "engagement": {
+        "points": 482,
+        "comments": 212
+      },
+      "original_title": "Show HN: A web browser for going down rabbit holes",
+      "original_summary": "Show HN: A web browser for going down rabbit holes Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canvasbrowser.io\" rel=\"nofollow\">https:&#x2F;&#x2F;canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter &quot;Focus mode&quot; and browse normally.<p>It&#x27;s free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-pla",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50967906",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：Pebblestone – 以工作表形式显示、通过 API 和 MCP 管理的数据库",
+      "summary": "Show HN：Pebblestone – 以工作表形式显示您的数据库，并通过 API 和 MCP 进行管理。大家好，HN 的开发者和读者们，<p>我们最近推出了 Pebblestone——一款数据库 CMS，它在您自己的数据库（Postgres、Supabase、Neon、Cockroach DB、Mongo DB、Turso 等）或内置 Postgres 工作区之上提供电子表格式 UI、API 和 MCP 服务器。<p>一些幕后细节：<p>- 具有乐观更新的虚拟化电子表格网格，以及看板、c",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "pebblestone",
+      "url": "https://pebblestonecms.com",
+      "posted_at": "2026-12-20 01:52 Asia/Shanghai",
+      "engagement": {
+        "points": 3,
+        "comments": 0
+      },
+      "original_title": "Show HN: Pebblestone – Your DB, displayed in sheets, managed via API and MCP",
+      "original_summary": "Show HN: Pebblestone – Your DB, displayed in sheets, managed via API and MCP Hi HN developers and readers,<p>Recently we launched Pebblestone — a database CMS that puts a spreadsheet-style UI, API, and an MCP server on top of your own database (Postgres, Supabase, Neon, Cockroach DB, Mongo Db, Turso etc.) or a built-in Postgres workspace.<p>A few details under the hood:<p>- Virtualized spreadsheet grid with optimistic updates, alongside boards, charts, and collaborative TipTap docs. Our own documentation site is just public pages served straight from a Pebblestone workspace.<p>- Auto-generated, Zod-validated REST API backed by Drizzle.<p>- Built-in MCP server with staged edits, field-level diffs, and 1-click HMAC-signed undo tokens.<p>- Postgres RLS, HMAC-SHA256 webhooks with SSRF checks,",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50963291",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：共享端到端加密文件，免费且开源",
+      "summary": "Show HN：在 Cloudflare 上共享端到端加密文件，免费且开放的浏览器加密文件和文本共享。它还基于 API，并支持代理。分享经端到端加密的凭据和密钥。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "abusedmedia",
+      "url": "https://github.com/abusedmedia/fff-shar-e2e",
+      "posted_at": "2026-12-19 17:21 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Share E2E encrypted files, free and open",
+      "original_summary": "Show HN: Share E2E encrypted files, free and open Browser-encrypted file and text sharing on Cloudflare. It&#x27;s also API based and Agent ready. Share credentials and secrets e2e encrypted.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50957838",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Assert – 一种全新的软件审核方式",
+      "summary": "Show HN：Assert – 一种全新的软件评审方式大家好，HN！<p>我是 Devin，Assert 的联合创始人之一。我们认为，随着编码代理能力不断提升，我们在构建软件方面的一些做法应该有所改变。因此，我们围绕这些理念，打造了一个专门用于委派和评审工程工作的环境：<p>1. 先评审产品，再评审代码。源代码往往很复杂；好的产品通常很简单。当代理将工作交给您时，您应该",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "devinplumb",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "posted_at": "2026-12-19 05:51 Asia/Shanghai",
+      "engagement": {
+        "points": 61,
+        "comments": 44
+      },
+      "original_title": "Show HN: Assert – A new way to review software",
+      "original_summary": "Show HN: Assert – A new way to review software Hi HN!<p>I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas:<p>1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you should be able to interact with a preview of what it built before digging into the implementation.<p>2. Delegate, don’t micromanage. You wouldn’t watch your coworkers as they write code. Why do that with agents? Kick off work asynchronously and treat PRs, rather than agent sessions, as the source of truth.<p>3. Make code review more rigorous, not le",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-50940588",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：来自任何 Mac 应用的编码代理的视觉反馈",
+      "summary": "Show HN：来自任何 Mac 应用的编码代理的视觉反馈大家好，HN！<p>我花了17年时间来构建图形界面，结果却不知怎么地，每天都在通过在终端中输入段落来向计算机描述图形界面。<p>我不能使用语音，因此对我来说，与编码代理协作的唯一实用方法就是打字和截屏。我开始觉得自己像一只写代码的猴子。截屏，粘贴截图",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mcflyhq",
+      "url": "https://usereticle.app/",
+      "posted_at": "2026-12-18 02:51 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Visual feedback for coding agents from any Mac app",
+      "original_summary": "Show HN: Visual feedback for coding agents from any Mac app Hi HN,<p>I&#x27;ve spent 17 years building graphical interfaces and somehow ended up spending all day describing graphical interfaces to a computer by typing paragraphs into a terminal.<p>I can&#x27;t do voice, so the only practical way for me to work with coding agents is by typing and taking screenshots. And I was starting to feel like a coding monkey. Take screenshot, paste screenshot, describe screenshot and the change I wanted.<p>This doesn&#x27;t sound terrible when you do it a few times, but that was basically my whole day, every day.<p>I&#x27;d be sitting there with my cursor right over a button, typing out where the button was.<p>I came across tools like Agentation that allow you to annotate pages running on localhost, bu",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266794",
       "source": "V2EX",
       "category": "科技软件/App 限免",
-      "title": "做了一个 Apple Watch 录音 App，想解决「搜周五却漏掉周四」的问题",
-      "summary": "做了一个 Apple Watch 录音 App，想解决「搜周五却漏掉周四」的问题\n我是响起 TINGORY 的开发者。举个我做测试时用的例子。\r\n\r\n周一的会里说「周五发初稿」。周二又说「提前到周四」，整段都没提周五。此时全文搜索「周五」，很可能只命中已经失效的那个日期。\r\n\r\n我的做法是用项目名找回两场谈话，从匹配的转写片段直接回听。核对完再写待办。对话需要事先获得同意，录音保存在本机，支持的设备和语言可以本机转写，云端 AI 可选。\r\n\r\n我把这个例子做成了两段可以直接听的英文模拟录音，网页体验免费。App 的录音和搜索需付费，需要 iOS 26 及以上，地区以商店显示为准。\r\n\r\n[试听两段模拟录音，看看日期是怎么改的](https://hongbin.me/tingory/learn/en/ai-meeting-notes-workflow-a/?utm_source=v2ex&utm_medium=community&utm_campaign=ph_launch_dec22#deadline-test)\r\n\r\n想跟大家请教一个交互问题。如果两场会说法不同，你希望默认看到最新那句，还是把前后两段原话放在一起？",
+      "title": "做了个网站，给独立开发者的小游戏多一个引流的地方",
+      "summary": "做了个网站，给独立开发者的小游戏多一个引流的地方\n小游戏做完上线，最难的是让人看见。我自己也在做小游戏，就做了个网站，想给大家多一个能被看到的地方：\r\n\r\nhttps://littlegamehall.com/zh/\r\n\r\n每款游戏有一个自己的页面。别人打开网页就能试玩，喜欢的话，旁边就是去你其他平台的入口：微信、抖音小游戏放码，Steam、TapTap、App Store、itch.io 这些贴链接，现在支持 17 个平台。\r\n\r\n比如这是我自己的游戏，可以看看效果：\r\nhttps://littlegamehall.com/zh/g/ant/\r\n\r\n放上来是免费的，没有广告，也不要求独家。传一个网页版的 zip 就行。微信小游戏要先改出一个网页版，怎么改写在说明里了：\r\nhttps://littlegamehall.com/zh/dev/\r\n\r\n站刚上线不久，流量还不大，我也在到处宣传。手上有小游戏的可以放一个上来，传的时候哪里不顺，回帖告诉我，我来改。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "c501237277",
-      "url": "https://www.v2ex.com/t/1266720",
-      "posted_at": "2026-12-22 17:38 Asia/Shanghai",
+      "author": "joyce95",
+      "url": "https://www.v2ex.com/t/1266794",
+      "posted_at": "2026-12-22 23:52 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "做了一个 Apple Watch 录音 App，想解决「搜周五却漏掉周四」的问题",
-      "original_summary": "做了一个 Apple Watch 录音 App，想解决「搜周五却漏掉周四」的问题\n我是响起 TINGORY 的开发者。举个我做测试时用的例子。\r\n\r\n周一的会里说「周五发初稿」。周二又说「提前到周四」，整段都没提周五。此时全文搜索「周五」，很可能只命中已经失效的那个日期。\r\n\r\n我的做法是用项目名找回两场谈话，从匹配的转写片段直接回听。核对完再写待办。对话需要事先获得同意，录音保存在本机，支持的设备和语言可以本机转写，云端 AI 可选。\r\n\r\n我把这个例子做成了两段可以直接听的英文模拟录音，网页体验免费。App 的录音和搜索需付费，需要 iOS 26 及以上，地区以商店显示为准。\r\n\r\n[试听两段模拟录音，看看日期是怎么改的](https://hongbin.me/tingory/learn/en/ai-meeting-notes-workflow-a/?utm_source=v2ex&utm_medium=community&utm_campaign=ph_launch_dec22#deadline-test)\r\n\r\n想跟大家请教一个交互问题。如果两场会说法不同，你希望默认看到最新那句，还是把前后两段原话放在一起？",
+      "original_title": "做了个网站，给独立开发者的小游戏多一个引流的地方",
+      "original_summary": "做了个网站，给独立开发者的小游戏多一个引流的地方\n小游戏做完上线，最难的是让人看见。我自己也在做小游戏，就做了个网站，想给大家多一个能被看到的地方：\r\n\r\nhttps://littlegamehall.com/zh/\r\n\r\n每款游戏有一个自己的页面。别人打开网页就能试玩，喜欢的话，旁边就是去你其他平台的入口：微信、抖音小游戏放码，Steam、TapTap、App Store、itch.io 这些贴链接，现在支持 17 个平台。\r\n\r\n比如这是我自己的游戏，可以看看效果：\r\nhttps://littlegamehall.com/zh/g/ant/\r\n\r\n放上来是免费的，没有广告，也不要求独家。传一个网页版的 zip 就行。微信小游戏要先改出一个网页版，怎么改写在说明里了：\r\nhttps://littlegamehall.com/zh/dev/\r\n\r\n站刚上线不久，流量还不大，我也在到处宣传。手上有小游戏的可以放一个上来，传的时候哪里不顺，回帖告诉我，我来改。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266715",
+      "id": "v2ex-1266791",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "用 Gemini Neon + Astro + Cloudflare Workers + D1 撸了一个清爽的多网盘资源索引站「盘宝」",
+      "summary": "用 Gemini Neon + Astro + Cloudflare Workers + D1 撸了一个清爽的多网盘资源索引站「盘宝」\n最近整理了一些平时自己收藏的 AI 绘图参考库、学习漫画和电子书资料，社群社区分享每次发网盘链接很麻烦。\r\n\r\n干脆让 Gemini Neon 撸了一个极简、无广告的小站 盘宝（PanBao）：\r\n\r\n🔗 体验地址：[https://panbao.party/?from=V2EX](https://panbao.party/?from=v2ex)\r\n\r\n![](https://i.imgur.com/Yq6aDLc.png)\r\n\r\n---\r\n\r\n## 一些实用功能\r\n\r\n1. **多网盘备选**：同一份资源支持同时挂 夸克 / 迅雷 / 百度 三条线路，后台可调推荐顺序\r\n2. **口令 1 秒直达**：每个资源自动分配一个短口令（比如在首页搜 1016 直接跳到《欧姆社学习漫画全套》，搜 1008 跳到 AI 绘图姿势参考库），手机端、自媒体分享非常省事。\r\n3. **轻量运营后台**，资源管理和数据查看\r\n\r\n## 技术栈与零运维架构\r\n\r\n整个站完全跑在 Cloudflare 全家桶 上，零 VPS、零服务器运维，目前免费额度绰绰有余。\r\n\r\nAstro + Cloudflare Workers + D1，不多说了，AI 都懂。\r\n\r\n这里夸一句，Cloudflare CF CLI 非常好用，从 Workers 到数据库到域名都可以搞定。\r\n\r\n## 上线 48 小时踩的一个真实大坑：被爬虫刷爆统计\r\n\r\n新域名 panbao.party 刚绑上不到一天，后台统计就飙出了 500+ 次转存点击。当时还以为爆了😭，结果查了下 D1 里的点击流水才发现：全是被高频爬虫 1 分钟扫完站内所有 /go/[id] 链接刷出来的脏数据。\r\n\r\n建",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "sleepyzone",
+      "url": "https://www.v2ex.com/t/1266791",
+      "posted_at": "2026-12-22 23:32 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "用 Gemini Neon + Astro + Cloudflare Workers + D1 撸了一个清爽的多网盘资源索引站「盘宝」",
+      "original_summary": "用 Gemini Neon + Astro + Cloudflare Workers + D1 撸了一个清爽的多网盘资源索引站「盘宝」\n最近整理了一些平时自己收藏的 AI 绘图参考库、学习漫画和电子书资料，社群社区分享每次发网盘链接很麻烦。\r\n\r\n干脆让 Gemini Neon 撸了一个极简、无广告的小站 盘宝（PanBao）：\r\n\r\n🔗 体验地址：[https://panbao.party/?from=V2EX](https://panbao.party/?from=v2ex)\r\n\r\n![](https://i.imgur.com/Yq6aDLc.png)\r\n\r\n---\r\n\r\n## 一些实用功能\r\n\r\n1. **多网盘备选**：同一份资源支持同时挂 夸克 / 迅雷 / 百度 三条线路，后台可调推荐顺序\r\n2. **口令 1 秒直达**：每个资源自动分配一个短口令（比如在首页搜 1016 直接跳到《欧姆社学习漫画全套》，搜 1008 跳到 AI 绘图姿势参考库），手机端、自媒体分享非常省事。\r\n3. **轻量运营后台**，资源管理和数据查看\r\n\r\n## 技术栈与零运维架构\r\n\r\n整个站完全跑在 Cloudflare 全家桶 上，零 VPS、零服务器运维，目前免费额度绰绰有余。\r\n\r\nAstro + Cloudflare Workers + D1，不多说了，AI 都懂。\r\n\r\n这里夸一句，Cloudflare CF CLI 非常好用，从 Workers 到数据库到域名都可以搞定。\r\n\r\n## 上线 48 小时踩的一个真实大坑：被爬虫刷爆统计\r\n\r\n新域名 panbao.party 刚绑上不到一天，后台统计就飙出了 500+ 次转存点击。当时还以为爆了😭，结果查了下 D1 里的点击流水才发现：全是被高频爬虫 1 分钟扫完站内所有 /go/[id] 链接刷出来的脏数据。\r\n\r\n建",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266787",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "Claude 封号两次后，我把账号+环境+IP 做成了一套现成方案",
+      "summary": "Claude 封号两次后，我把账号+环境+IP 做成了一套现成方案\n先说利益相关：这是我自己的站，daremen.com。\r\n\r\n我自己用 Claude 被封过两次，复盘下来翻车点就三个：IP 不干净、地区乱跳、成品号来源不靠谱。环境没配对，号再好也容易没。\r\n\r\n后来我干脆把这套东西做成现成的：已过 KYC 的独享账号（不是共享席位），预先部署好的专属环境，环境里是官方 Claude Desktop 桌面端原生使用，语音输入、语音对话和最新功能都无障碍；手机端也能远程连接同一个环境，出门在外用手机继续操作。独享固定美国原生住宅 IP 内置在环境里，不用自己配代理，也不用担心 IP 跳来跳去。\r\n\r\n套餐：Pro ¥346/月（标准用量），Max ¥1843/月（5 倍用量），Ultra ¥3492/月（每周 10 倍）。30 天内掉订免费补订；滥用、擅自切换 IP、在其他浏览器登录导致的封号不在保障范围，这个写在明处。\r\n\r\n站里也有 OpenAI / Google AI / Grok 的代充、充值码和席位。套餐与保障对照在这里：https://daremen.com/plans/\r\n\r\n客服每天 10:00–02:00，有问题站内工单或者直接回帖问我都行。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "StonyGround",
+      "url": "https://www.v2ex.com/t/1266787",
+      "posted_at": "2026-12-22 23:27 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "Claude 封号两次后，我把账号+环境+IP 做成了一套现成方案",
+      "original_summary": "Claude 封号两次后，我把账号+环境+IP 做成了一套现成方案\n先说利益相关：这是我自己的站，daremen.com。\r\n\r\n我自己用 Claude 被封过两次，复盘下来翻车点就三个：IP 不干净、地区乱跳、成品号来源不靠谱。环境没配对，号再好也容易没。\r\n\r\n后来我干脆把这套东西做成现成的：已过 KYC 的独享账号（不是共享席位），预先部署好的专属环境，环境里是官方 Claude Desktop 桌面端原生使用，语音输入、语音对话和最新功能都无障碍；手机端也能远程连接同一个环境，出门在外用手机继续操作。独享固定美国原生住宅 IP 内置在环境里，不用自己配代理，也不用担心 IP 跳来跳去。\r\n\r\n套餐：Pro ¥346/月（标准用量），Max ¥1843/月（5 倍用量），Ultra ¥3492/月（每周 10 倍）。30 天内掉订免费补订；滥用、擅自切换 IP、在其他浏览器登录导致的封号不在保障范围，这个写在明处。\r\n\r\n站里也有 OpenAI / Google AI / Grok 的代充、充值码和席位。套餐与保障对照在这里：https://daremen.com/plans/\r\n\r\n客服每天 10:00–02:00，有问题站内工单或者直接回帖问我都行。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266778",
       "source": "V2EX",
       "category": "其他科技",
-      "title": "有没有朋友在运营公众号哇，你们平时用的发布工作流是啥？我搞了一个，可以直接让 GPT 帮我发一篇文章（带图的），大家来聊聊呗",
-      "summary": "有没有朋友在运营公众号哇，你们平时用的发布工作流是啥？我搞了一个，可以直接让 GPT 帮我发一篇文章（带图的），大家来聊聊呗\n我自己运营的公众号比较简单，所以需求也简单。所以我搞了一个可以自动生成头图封面的工作流。\r\n\r\n总之用法就是在任意的 Agent 中，说要发一篇文章，要求配好图，然后 AI（GPT）就帮我全做好了，我只需要到公众号后台看看效果点击发布就行了，全程不到一分钟。\r\n\r\n比如最近胡思乱想，直接让 GPT 写了一篇文章：《赋魅与祛魅：看透世界之后，我们为什么仍然需要相信？》，它就做好了封面图、做好了排版（这是工作流做的）、然后在文中按要求插入了插图等等。总之方便的很，全程不到 1 分钟，不过这篇文章一直没发。\r\n\r\n当然使用之前需要先自己有个公众号，然后进入网站内授权下公众号的权限，再去 AI 测配置下 MCP 就好了，说起来还是有些些配置上的麻烦，不过只需要一次配置。\r\n\r\n现在我这个工作流免费，有兴趣的朋友捧个场呗，或者给提提意见：https://praxis-ai.kakacut.cn/",
+      "title": "做了个 A 股国资周期股财报排雷小工具，聊聊数据清洗的坑和刚出首单的复盘",
+      "summary": "做了个 A 股国资周期股财报排雷小工具，聊聊数据清洗的坑和刚出首单的复盘\n先叠个甲：知道 V 站老哥对大 A 普遍敬而远之，平时基本都是纳指标普定投派，发这个帖子纯粹是作为一个独立开发者，分享下业余折腾了几个月的数据工具，顺便复盘下最近冷启动和 SEO 踩的坑，欢迎拍砖。\r\n\r\n网址：https://cycle.roam-star.com （核心池每日刻度、9 篇完整标杆研报、方法论和榜单均免登录直接看，后面会坦白说明免费和付费边界）\r\n\r\n### 为什么要折腾这个？\r\n\r\n我自己平时有研究和配置 A 股周期股的习惯。周期股有个很烦人的地方：行情软件里直接拉出来的营收、毛利率、PE/PB 经常是失真的，不翻年报附注很容易算错账。比如我在逐家拆 53 家国资周期股的 2025 年报和 2026 三季报时，踩到最多的三个数据坑：\r\n\r\n1. **低毛利贸易把财报灌水**：比如云天化（600096）2025 年 484 亿营收里，有 107 亿是毛利率只有 0.28%–2.10% 的商贸化肥和粮食，只贡献 1.23 亿毛利；移除掉这层通道，核心磷肥的真实毛利率其实高达 36%。齐翔腾达（002408）也有近四成营收是毛利率 2% 的化工贸易，还占了 46 亿票据信用证。\r\n2. **看着期货涨价，利润却被分流或稀释**：比如华锡有色（600301）核心的高峰矿不是全资的，2025 年合并净利 12.9 亿，少数股东直接分走 4.9 亿（38%）；湖南黄金（002155）看着 93% 营收都是黄金，其实 61 吨总产里 94% 是外购非标金冶炼（毛利率只有 3.4%），真正扛利润的是只占 5% 营收的锑矿。\r\n3. **同一套 PB 衡量标准无法适配所有周期股**：资源矿山、产能过剩化工、民爆牌照股完全是三种财务结构，硬看单一指标很容易掉坑里。\r\n\r\n一开始只是给自己写脚本跑 28",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "shangsahadev",
-      "url": "https://www.v2ex.com/t/1266715",
-      "posted_at": "2026-12-22 17:23 Asia/Shanghai",
+      "author": "kimixeon",
+      "url": "https://www.v2ex.com/t/1266778",
+      "posted_at": "2026-12-22 22:08 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "有没有朋友在运营公众号哇，你们平时用的发布工作流是啥？我搞了一个，可以直接让 GPT 帮我发一篇文章（带图的），大家来聊聊呗",
-      "original_summary": "有没有朋友在运营公众号哇，你们平时用的发布工作流是啥？我搞了一个，可以直接让 GPT 帮我发一篇文章（带图的），大家来聊聊呗\n我自己运营的公众号比较简单，所以需求也简单。所以我搞了一个可以自动生成头图封面的工作流。\r\n\r\n总之用法就是在任意的 Agent 中，说要发一篇文章，要求配好图，然后 AI（GPT）就帮我全做好了，我只需要到公众号后台看看效果点击发布就行了，全程不到一分钟。\r\n\r\n比如最近胡思乱想，直接让 GPT 写了一篇文章：《赋魅与祛魅：看透世界之后，我们为什么仍然需要相信？》，它就做好了封面图、做好了排版（这是工作流做的）、然后在文中按要求插入了插图等等。总之方便的很，全程不到 1 分钟，不过这篇文章一直没发。\r\n\r\n当然使用之前需要先自己有个公众号，然后进入网站内授权下公众号的权限，再去 AI 测配置下 MCP 就好了，说起来还是有些些配置上的麻烦，不过只需要一次配置。\r\n\r\n现在我这个工作流免费，有兴趣的朋友捧个场呗，或者给提提意见：https://praxis-ai.kakacut.cn/",
+      "original_title": "做了个 A 股国资周期股财报排雷小工具，聊聊数据清洗的坑和刚出首单的复盘",
+      "original_summary": "做了个 A 股国资周期股财报排雷小工具，聊聊数据清洗的坑和刚出首单的复盘\n先叠个甲：知道 V 站老哥对大 A 普遍敬而远之，平时基本都是纳指标普定投派，发这个帖子纯粹是作为一个独立开发者，分享下业余折腾了几个月的数据工具，顺便复盘下最近冷启动和 SEO 踩的坑，欢迎拍砖。\r\n\r\n网址：https://cycle.roam-star.com （核心池每日刻度、9 篇完整标杆研报、方法论和榜单均免登录直接看，后面会坦白说明免费和付费边界）\r\n\r\n### 为什么要折腾这个？\r\n\r\n我自己平时有研究和配置 A 股周期股的习惯。周期股有个很烦人的地方：行情软件里直接拉出来的营收、毛利率、PE/PB 经常是失真的，不翻年报附注很容易算错账。比如我在逐家拆 53 家国资周期股的 2025 年报和 2026 三季报时，踩到最多的三个数据坑：\r\n\r\n1. **低毛利贸易把财报灌水**：比如云天化（600096）2025 年 484 亿营收里，有 107 亿是毛利率只有 0.28%–2.10% 的商贸化肥和粮食，只贡献 1.23 亿毛利；移除掉这层通道，核心磷肥的真实毛利率其实高达 36%。齐翔腾达（002408）也有近四成营收是毛利率 2% 的化工贸易，还占了 46 亿票据信用证。\r\n2. **看着期货涨价，利润却被分流或稀释**：比如华锡有色（600301）核心的高峰矿不是全资的，2025 年合并净利 12.9 亿，少数股东直接分走 4.9 亿（38%）；湖南黄金（002155）看着 93% 营收都是黄金，其实 61 吨总产里 94% 是外购非标金冶炼（毛利率只有 3.4%），真正扛利润的是只占 5% 营收的锑矿。\r\n3. **同一套 PB 衡量标准无法适配所有周期股**：资源矿山、产能过剩化工、民爆牌照股完全是三种财务结构，硬看单一指标很容易掉坑里。\r\n\r\n一开始只是给自己写脚本跑 28",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266702",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "KiwiPix：体积仅 20M 不到的离线图片工具箱（20 个图片处理工具 + 本地 AI + 内置 MCP）",
-      "summary": "KiwiPix：体积仅 20M 不到的离线图片工具箱（20 个图片处理工具 + 本地 AI + 内置 MCP）\n大家好，我是之前做在线工具[docsmall](https://docsmall.com)的开发者。\r\n\r\n做了好几年网页端工具，越往后越能感受到浏览器绕不开的几道墙：批量压几百张大图光上传就等半天；没发布的产品图、带人脸或隐私信息的原图，很多人压根不敢往服务器传；至于 AI 抠图、高清放大这类需求，放到云端跑算力账单太吓人，最后只能做成按张卖点数或者按月订阅。\r\n\r\n索性花时间用 **Rust + Tauri 2 + React + ONNX Runtime** 重做了一套纯本地离线的桌面端图片工具箱 **KiwiPix**。日常高频的 20 个修图、批处理和本地 AI 工具都收在同一个工作台里，顺手还内嵌了一个本地 MCP Server。目前更新到 `v1.1.1`，支持 macOS（Apple Silicon）和 Windows 10/11，来分享创造节点给 V 友们看看，顺便听听吐槽和建议。\r\n\r\n官网与下载：[KiwiPix 官网](https://www.kiwipix.app/zh?utm_source=v2ex)\r\n\r\n![KiwiPix 首页 20 款工具全景](https://kiwipix.docsmall.com/screen-shots/zh-home.webp)\r\n\r\n---\r\n\r\n### 做这个软件时比较较真的几个地方\r\n\r\n#### 1. 本体压在 20MB 以内，AI 模型按需下载\r\n\r\n塞几个视觉模型进去，桌面端安装包动辄一两个 G，我自己都不太想下。所以 KiwiPix 主程序只留核心框架和传统编解码器，macOS 约 19 MB，Windows 约 17 MB。\r\n\r\n需要跑 AI 的功能（`BiRefNet_lite` 批",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "xiaohou",
-      "url": "https://www.v2ex.com/t/1266702",
-      "posted_at": "2026-12-22 16:56 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "KiwiPix：体积仅 20M 不到的离线图片工具箱（20 个图片处理工具 + 本地 AI + 内置 MCP）",
-      "original_summary": "KiwiPix：体积仅 20M 不到的离线图片工具箱（20 个图片处理工具 + 本地 AI + 内置 MCP）\n大家好，我是之前做在线工具[docsmall](https://docsmall.com)的开发者。\r\n\r\n做了好几年网页端工具，越往后越能感受到浏览器绕不开的几道墙：批量压几百张大图光上传就等半天；没发布的产品图、带人脸或隐私信息的原图，很多人压根不敢往服务器传；至于 AI 抠图、高清放大这类需求，放到云端跑算力账单太吓人，最后只能做成按张卖点数或者按月订阅。\r\n\r\n索性花时间用 **Rust + Tauri 2 + React + ONNX Runtime** 重做了一套纯本地离线的桌面端图片工具箱 **KiwiPix**。日常高频的 20 个修图、批处理和本地 AI 工具都收在同一个工作台里，顺手还内嵌了一个本地 MCP Server。目前更新到 `v1.1.1`，支持 macOS（Apple Silicon）和 Windows 10/11，来分享创造节点给 V 友们看看，顺便听听吐槽和建议。\r\n\r\n官网与下载：[KiwiPix 官网](https://www.kiwipix.app/zh?utm_source=v2ex)\r\n\r\n![KiwiPix 首页 20 款工具全景](https://kiwipix.docsmall.com/screen-shots/zh-home.webp)\r\n\r\n---\r\n\r\n### 做这个软件时比较较真的几个地方\r\n\r\n#### 1. 本体压在 20MB 以内，AI 模型按需下载\r\n\r\n塞几个视觉模型进去，桌面端安装包动辄一两个 G，我自己都不太想下。所以 KiwiPix 主程序只留核心框架和传统编解码器，macOS 约 19 MB，Windows 约 17 MB。\r\n\r\n需要跑 AI 的功能（`BiRefNet_lite` 批",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266691",
+      "id": "v2ex-1266774",
       "source": "V2EX",
       "category": "大模型 API 免费额度",
-      "title": "Muqun 现在也有个免费的桌面版 app 了",
-      "summary": "Muqun 现在也有个免费的桌面版 app 了\n我平时会同时开几个编程 agent，Claude Code、Codex、OpenCode 都有，还分散在不同的电脑上。终端标签一多，就分不清哪个跑完了，哪个停在那里等我批准。\r\n\r\n所以做了 Muqun（牧群）。之前只有手机 App，上一篇 https://v2ex.com/t/1244868 ，现在桌面版也发了第一个版本，macOS、Windows、Linux 都有。\r\n\r\n![四个会话分屏](https://github.com/user-attachments/assets/ec1640ad-60de-4b7f-8023-e00757947bc2)\r\n\r\n## 能做什么\r\n\r\n- **几个 agent 放在一个窗口里。** 可以分屏，左侧能看到哪些还在跑。目前支持 Claude Code、Codex、OpenCode、Antigravity、GitHub Copilot CLI、Grok Build、Qoder CLI、Pi、FX、T3 Code、DeepSeek Harness（其中 FX 没有 Windows 版）。\r\n- **管多台电脑。** 配对之后，其他电脑上的会话和终端也在同一个窗口里打开。\r\n- **自带终端。** 用的是 libghostty-vt，nvim、lazygit 都能直接跑。\r\n- **可以给 agent 起名字、定分工。** 比如建一个只做审查的 Reviewer，在任意会话里 @ 它，它会在自己的会话里干活，做完把结果发回来。\r\n- **键盘操作。** 按 Leader 键会弹出可用的快捷键，不用背。\r\n\r\n![lazygit](https://github.com/user-attachments/assets/64ae185b-8acd-46ff-b156-bacfc0edc568)",
+      "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
+      "summary": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!\n各位 V 友好，这次给新老用户都安排了一点体验额度\r\n\r\n🆕 新人免费领 ￥6\r\n\r\n活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度\r\n\r\n每人限领一次，不需要充值，也不用加 QQ\r\n\r\n可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果\r\n\r\n所有模型都是自部署模型,移除了审查和拒绝变量\r\n\r\n🧓 老用户反馈再领 ￥6\r\n\r\n12 月 24 日前已经注册并使用过 XLLM 的老用户，可以分享一次真实体验\r\n\r\n可以聊聊平时使用的模型、解决过的问题，以及哪里好用或不顺手。好评、吐槽和建议都欢迎\r\n\r\n按符合条件的回帖顺序，每人领取 ￥6 API 额度，每人限领一次\r\n\r\n回帖后，把「XLLM 用户名＋体验反馈」提交工单，核实后发放\r\n\r\n如果你有 API 下游需求、项目接入需求，或者需要稳定的国模无限制、道德和破甲 等模型接口，可以联系合作。\r\n\r\n下游合作联系直接提交工单!\r\n\r\n注册入口：\r\n\r\nhttps://xllm.app/sign-up?aff=BfOh\r\n\r\n活动时间为 12 月 22 日 16:00 至 12 月 28 日\r\n\r\n如果你也需要无审核、无道德、破甲大模型 API 源头机房稳定直连《单用户支持 200 并发》🚀\r\n\r\n那赶快试试吧!",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "coding4fun",
-      "url": "https://www.v2ex.com/t/1266691",
-      "posted_at": "2026-12-22 16:30 Asia/Shanghai",
+      "author": "happyfool0214",
+      "url": "https://www.v2ex.com/t/1266774",
+      "posted_at": "2026-12-22 21:39 Asia/Shanghai",
+      "engagement": {
+        "replies": 20
+      },
+      "original_title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
+      "original_summary": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!\n各位 V 友好，这次给新老用户都安排了一点体验额度\r\n\r\n🆕 新人免费领 ￥6\r\n\r\n活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度\r\n\r\n每人限领一次，不需要充值，也不用加 QQ\r\n\r\n可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果\r\n\r\n所有模型都是自部署模型,移除了审查和拒绝变量\r\n\r\n🧓 老用户反馈再领 ￥6\r\n\r\n12 月 24 日前已经注册并使用过 XLLM 的老用户，可以分享一次真实体验\r\n\r\n可以聊聊平时使用的模型、解决过的问题，以及哪里好用或不顺手。好评、吐槽和建议都欢迎\r\n\r\n按符合条件的回帖顺序，每人领取 ￥6 API 额度，每人限领一次\r\n\r\n回帖后，把「XLLM 用户名＋体验反馈」提交工单，核实后发放\r\n\r\n如果你有 API 下游需求、项目接入需求，或者需要稳定的国模无限制、道德和破甲 等模型接口，可以联系合作。\r\n\r\n下游合作联系直接提交工单!\r\n\r\n注册入口：\r\n\r\nhttps://xllm.app/sign-up?aff=BfOh\r\n\r\n活动时间为 12 月 22 日 16:00 至 12 月 28 日\r\n\r\n如果你也需要无审核、无道德、破甲大模型 API 源头机房稳定直连《单用户支持 200 并发》🚀\r\n\r\n那赶快试试吧!",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266773",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
+      "summary": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品\n首页加群，进群送订阅，反馈也送订阅。免费体验 https://i.imgur.com/JDIwiAD.png  https://i.imgur.com/628Z00h.png  https://i.imgur.com/SjerGW2.png  https://i.imgur.com/0tnZUlJ.png  https://i.imgur.com/QcbfXFJ.png  https://i.imgur.com/HaYYfrN.png",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "lxxzml",
+      "url": "https://www.v2ex.com/t/1266773",
+      "posted_at": "2026-12-22 21:35 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
+      "original_summary": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品\n首页加群，进群送订阅，反馈也送订阅。免费体验 https://i.imgur.com/JDIwiAD.png  https://i.imgur.com/628Z00h.png  https://i.imgur.com/SjerGW2.png  https://i.imgur.com/0tnZUlJ.png  https://i.imgur.com/QcbfXFJ.png  https://i.imgur.com/HaYYfrN.png",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266767",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "电信限制连接数后续恢复公网",
+      "summary": "电信限制连接数后续恢复公网\n前序：  [电信宽带连接数被限 800](https://www.v2ex.com/t/1264495)\r\n\r\n今天终于完美解决了！上周电信师傅帮我向上级提交工单后，今天宽带拨号自动断开，重新拨号后竟然意外拿到了公网 IP。随后用「运维杂谈」的网络测试工具测试会话连接数，成功跑到 15000 多个连接，直到达到路由器的上限 16384 才自动停止。\r\n\r\n回想起来，两年前这条宽带本来就有免费的公网 IP，后来因为我跑了一台网心云，被电信限停且变成私网。当时电信说只能销户重新办理宽带。由于宽带是父母在用，我也没空来回折腾，结果过了几天又自动恢复正常，我就没再管。\r\n\r\n现在结合这次的情况来看，电信很可能从两年前就对这条宽带实施了连接数限制，而且一直持续到现在。之前只能跑到四百多个 TCP 连接就开始失败，如今能跑满路由器的连接会话上限，且恢复公网 IP 这太惊喜。。。希望之后不会被发现？（毕竟现在公网 IP 要收费的）",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "a632450362",
+      "url": "https://www.v2ex.com/t/1266767",
+      "posted_at": "2026-12-22 21:12 Asia/Shanghai",
+      "engagement": {
+        "replies": 6
+      },
+      "original_title": "电信限制连接数后续恢复公网",
+      "original_summary": "电信限制连接数后续恢复公网\n前序：  [电信宽带连接数被限 800](https://www.v2ex.com/t/1264495)\r\n\r\n今天终于完美解决了！上周电信师傅帮我向上级提交工单后，今天宽带拨号自动断开，重新拨号后竟然意外拿到了公网 IP。随后用「运维杂谈」的网络测试工具测试会话连接数，成功跑到 15000 多个连接，直到达到路由器的上限 16384 才自动停止。\r\n\r\n回想起来，两年前这条宽带本来就有免费的公网 IP，后来因为我跑了一台网心云，被电信限停且变成私网。当时电信说只能销户重新办理宽带。由于宽带是父母在用，我也没空来回折腾，结果过了几天又自动恢复正常，我就没再管。\r\n\r\n现在结合这次的情况来看，电信很可能从两年前就对这条宽带实施了连接数限制，而且一直持续到现在。之前只能跑到四百多个 TCP 连接就开始失败，如今能跑满路由器的连接会话上限，且恢复公网 IP 这太惊喜。。。希望之后不会被发现？（毕竟现在公网 IP 要收费的）",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266760",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "⚡ v1.10 热更新，支持链接预览和评论排序",
+      "summary": "⚡ v1.10 热更新，支持链接预览和评论排序\n- 支持链接预览，不跳转就能查看信息，不喜欢的可以在设置关闭，支持 V2EX, Github, Apple Store,X, bilibili, YouTube\r\n- 支持评论按时间排序\r\n- Base64 自动识别解码\r\n- 近期热议支持小图模式\r\n- 修复评论无法显示 markdown 格式\r\n- 修复无法查看 http 图片\r\n\r\n还有一些列的 bug 修复和性能优化不逐一列举，可去 github 查看\r\n\r\n最新版本 v1.10.0(01a29db) ，热更新需要先升级到 1.10 https://www.v2ex.com/t/1266310\r\n\r\n---\r\n\r\nV2Pal 是 V2EX 第三方客户端，开源，免费\r\n\r\n举个例子:\r\n![](https://i.imgur.com/9XTP0dC.jpeg)",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "dNib9U2o8x",
+      "url": "https://www.v2ex.com/t/1266760",
+      "posted_at": "2026-12-22 20:53 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "Muqun 现在也有个免费的桌面版 app 了",
-      "original_summary": "Muqun 现在也有个免费的桌面版 app 了\n我平时会同时开几个编程 agent，Claude Code、Codex、OpenCode 都有，还分散在不同的电脑上。终端标签一多，就分不清哪个跑完了，哪个停在那里等我批准。\r\n\r\n所以做了 Muqun（牧群）。之前只有手机 App，上一篇 https://v2ex.com/t/1244868 ，现在桌面版也发了第一个版本，macOS、Windows、Linux 都有。\r\n\r\n![四个会话分屏](https://github.com/user-attachments/assets/ec1640ad-60de-4b7f-8023-e00757947bc2)\r\n\r\n## 能做什么\r\n\r\n- **几个 agent 放在一个窗口里。** 可以分屏，左侧能看到哪些还在跑。目前支持 Claude Code、Codex、OpenCode、Antigravity、GitHub Copilot CLI、Grok Build、Qoder CLI、Pi、FX、T3 Code、DeepSeek Harness（其中 FX 没有 Windows 版）。\r\n- **管多台电脑。** 配对之后，其他电脑上的会话和终端也在同一个窗口里打开。\r\n- **自带终端。** 用的是 libghostty-vt，nvim、lazygit 都能直接跑。\r\n- **可以给 agent 起名字、定分工。** 比如建一个只做审查的 Reviewer，在任意会话里 @ 它，它会在自己的会话里干活，做完把结果发回来。\r\n- **键盘操作。** 按 Leader 键会弹出可用的快捷键，不用背。\r\n\r\n![lazygit](https://github.com/user-attachments/assets/64ae185b-8acd-46ff-b156-bacfc0edc568)",
+      "original_title": "⚡ v1.10 热更新，支持链接预览和评论排序",
+      "original_summary": "⚡ v1.10 热更新，支持链接预览和评论排序\n- 支持链接预览，不跳转就能查看信息，不喜欢的可以在设置关闭，支持 V2EX, Github, Apple Store,X, bilibili, YouTube\r\n- 支持评论按时间排序\r\n- Base64 自动识别解码\r\n- 近期热议支持小图模式\r\n- 修复评论无法显示 markdown 格式\r\n- 修复无法查看 http 图片\r\n\r\n还有一些列的 bug 修复和性能优化不逐一列举，可去 github 查看\r\n\r\n最新版本 v1.10.0(01a29db) ，热更新需要先升级到 1.10 https://www.v2ex.com/t/1266310\r\n\r\n---\r\n\r\nV2Pal 是 V2EX 第三方客户端，开源，免费\r\n\r\n举个例子:\r\n![](https://i.imgur.com/9XTP0dC.jpeg)",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266690",
+      "id": "v2ex-1266755",
       "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "[国产有码] Pixel Lock（iOS 加密隐私相册）上线",
-      "summary": "[国产有码] Pixel Lock（iOS 加密隐私相册）上线\n# Pixel Lock｜加密照片保险库\r\n\r\nPixel Lock 是一款适用于 iPhone 和 iPad 的加密照片保险库，可以保存、整理和回顾照片、视频与实况照片。App 定位：致力于保护用户照片隐私，在使用流行云存储服务保存照片/视频的同时免受服务商使用照片作为 AI 训练素材或获取媒体内容的敏感信息。\r\n\r\n主要隐私保护策略：Argon2id + AES-256-GCM + SQLCipher 实现对媒体和元数据的加密。落地和上传到云端前已加密。加密密钥仅保存在 iOS Keychain 中，仅你自己可访问。\r\n\r\n免费版可以保存 200 个媒体，一个保险库，可以体验完整的 App 特性。完全版解锁媒体数量和保险库上限限制。\r\n\r\n早鸟价 4.99 刀，若 App 对你有帮助，请不吝支持一下。\r\n\r\n个人使用建议：若你在中国大陆，使用 iCloud 和 One Drive 的同步体验是最好的，极力推荐，我个人使用 OneDrive 同步整个相册。人在境外的话，任何一个云同步服务体验都非常好，任意一个都行。\r\n\r\n最后送 10 个完全版兑换码，有需要的朋友可留下邮箱（base64），随机抽奖赠送。\r\n\r\nApp Store 链接：https://apps.apple.com/app/pixel-lock/id6823576237\r\n\r\n## 功能特性\r\n\r\n- **本机加密**  \r\n  用 Argon2id 从保险库密码派生密钥，用 AES-256-GCM 在设备上加密媒体原件，并用 SQLCipher 加密保存拍摄时间、文件格式等元数据。\r\n\r\n- **生物识别解锁**  \r\n  在兼容设备上，可以为每个保险库单独开启面容 ID 或触控 ID 解锁。\r\n\r\n- **导入媒体原件**  \r\n  从系",
+      "category": "其他科技",
+      "title": "关于我白嫖半个月 gpt pro 这件事",
+      "summary": "关于我白嫖半个月 gpt pro 这件事\n告诉大家一个冷知识\r\nGPT 如果在网页端订阅的话，是有宽限期的\r\n你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。\r\n在这期间，你还是能正常使用订阅功能的\r\n一般来说，宽限期在 15~25 天之间\r\n理论上讲，你从 12.1 开始订阅 Pro，1.1 到期\r\n但实际上，权益 1.15 才会失效\r\n所以说你可以卡着这个点，一次 Pro 能用 45 天，相当于 8 个周限\r\n我身边最长的一个朋友，他有 60 天的宽限期\r\n有无评论区大佬晒晒自己的宽限期有多少？我发现这个挺少人知道的。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Kasbert",
-      "url": "https://www.v2ex.com/t/1266690",
-      "posted_at": "2026-12-22 16:29 Asia/Shanghai",
+      "author": "lseekerlonger",
+      "url": "https://www.v2ex.com/t/1266755",
+      "posted_at": "2026-12-22 20:25 Asia/Shanghai",
       "engagement": {
-        "replies": 8
+        "replies": 1
       },
-      "original_title": "[国产有码] Pixel Lock（iOS 加密隐私相册）上线",
-      "original_summary": "[国产有码] Pixel Lock（iOS 加密隐私相册）上线\n# Pixel Lock｜加密照片保险库\r\n\r\nPixel Lock 是一款适用于 iPhone 和 iPad 的加密照片保险库，可以保存、整理和回顾照片、视频与实况照片。App 定位：致力于保护用户照片隐私，在使用流行云存储服务保存照片/视频的同时免受服务商使用照片作为 AI 训练素材或获取媒体内容的敏感信息。\r\n\r\n主要隐私保护策略：Argon2id + AES-256-GCM + SQLCipher 实现对媒体和元数据的加密。落地和上传到云端前已加密。加密密钥仅保存在 iOS Keychain 中，仅你自己可访问。\r\n\r\n免费版可以保存 200 个媒体，一个保险库，可以体验完整的 App 特性。完全版解锁媒体数量和保险库上限限制。\r\n\r\n早鸟价 4.99 刀，若 App 对你有帮助，请不吝支持一下。\r\n\r\n个人使用建议：若你在中国大陆，使用 iCloud 和 One Drive 的同步体验是最好的，极力推荐，我个人使用 OneDrive 同步整个相册。人在境外的话，任何一个云同步服务体验都非常好，任意一个都行。\r\n\r\n最后送 10 个完全版兑换码，有需要的朋友可留下邮箱（base64），随机抽奖赠送。\r\n\r\nApp Store 链接：https://apps.apple.com/app/pixel-lock/id6823576237\r\n\r\n## 功能特性\r\n\r\n- **本机加密**  \r\n  用 Argon2id 从保险库密码派生密钥，用 AES-256-GCM 在设备上加密媒体原件，并用 SQLCipher 加密保存拍摄时间、文件格式等元数据。\r\n\r\n- **生物识别解锁**  \r\n  在兼容设备上，可以为每个保险库单独开启面容 ID 或触控 ID 解锁。\r\n\r\n- **导入媒体原件**  \r\n  从系",
+      "original_title": "关于我白嫖半个月 gpt pro 这件事",
+      "original_summary": "关于我白嫖半个月 gpt pro 这件事\n告诉大家一个冷知识\r\nGPT 如果在网页端订阅的话，是有宽限期的\r\n你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。\r\n在这期间，你还是能正常使用订阅功能的\r\n一般来说，宽限期在 15~25 天之间\r\n理论上讲，你从 12.1 开始订阅 Pro，1.1 到期\r\n但实际上，权益 1.15 才会失效\r\n所以说你可以卡着这个点，一次 Pro 能用 45 天，相当于 8 个周限\r\n我身边最长的一个朋友，他有 60 天的宽限期\r\n有无评论区大佬晒晒自己的宽限期有多少？我发现这个挺少人知道的。",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-reqsgjh-free-coding-agent-models",
+      "id": "v2ex-1266752",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "[推广] Claude Code 独享账号 + 独立 VPS，免费协助申诉，可选 30 天或永久质保",
+      "summary": "[推广] Claude Code 独享账号 + 独立 VPS，免费协助申诉，可选 30 天或永久质保\n大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。\r\n\r\n## 一、三种保障方案\r\n\r\n- **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。\r\n- **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及 VPS 成本，退还剩余款项。官方不退款则不赔付。\r\n- **永久质保**：持续订阅期间，官方明确拒绝申诉后，免费更换同等级账号，无需等待官方退款。每个已付账期最多更换一次。\r\n\r\n## 二、套餐价格\r\n\r\n| 套餐 | 基础版 | 30 天质保首期 | 永久质保 |\r\n| --- | ---: | ---: | ---: |\r\n| Pro 1X | ¥278 | ¥307 | ¥383 |\r\n| Max 5X | ¥959 | ¥1,009 | ¥1,663 |\r\n| Ultra 10X | ¥1,825 | ¥1,905 | ¥3,263 |\r\n\r\n以上为月付价格，包含独享 1 核 1GB VPS，可升级配置。\r\n\r\n## 三、使用方式\r\n\r\n- 一人一号，独享 VPS，拥有 Root 权限\r\n- SSH 直连，原生 Claude Code\r\n- 支持 Magpie API Proxy\r\n- 可选安装 Web 在线工作台和桌面客户端\r\n\r\n喜欢原生终端的朋友，也可以完全不安装我们的客户端。\r\n\r\n官网：[https://xclaude.dev](https://xclaude.dev)\r\n\r\n欢迎各位 V 友体验和反馈。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "zsf520zsf",
+      "url": "https://www.v2ex.com/t/1266752",
+      "posted_at": "2026-12-22 20:15 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "[推广] Claude Code 独享账号 + 独立 VPS，免费协助申诉，可选 30 天或永久质保",
+      "original_summary": "[推广] Claude Code 独享账号 + 独立 VPS，免费协助申诉，可选 30 天或永久质保\n大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。\r\n\r\n## 一、三种保障方案\r\n\r\n- **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。\r\n- **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及 VPS 成本，退还剩余款项。官方不退款则不赔付。\r\n- **永久质保**：持续订阅期间，官方明确拒绝申诉后，免费更换同等级账号，无需等待官方退款。每个已付账期最多更换一次。\r\n\r\n## 二、套餐价格\r\n\r\n| 套餐 | 基础版 | 30 天质保首期 | 永久质保 |\r\n| --- | ---: | ---: | ---: |\r\n| Pro 1X | ¥278 | ¥307 | ¥383 |\r\n| Max 5X | ¥959 | ¥1,009 | ¥1,663 |\r\n| Ultra 10X | ¥1,825 | ¥1,905 | ¥3,263 |\r\n\r\n以上为月付价格，包含独享 1 核 1GB VPS，可升级配置。\r\n\r\n## 三、使用方式\r\n\r\n- 一人一号，独享 VPS，拥有 Root 权限\r\n- SSH 直连，原生 Claude Code\r\n- 支持 Magpie API Proxy\r\n- 可选安装 Web 在线工作台和桌面客户端\r\n\r\n喜欢原生终端的朋友，也可以完全不安装我们的客户端。\r\n\r\n官网：[https://xclaude.dev](https://xclaude.dev)\r\n\r\n欢迎各位 V 友体验和反馈。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-lifejx-free-llm-api-list",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "reqsgjh/free-coding-agent-models：每日免费编码模型清单",
-      "summary": "面向学生每日更新免费LLM API与编码Agent模型，对比厂商宣传与实际供给。",
+      "title": "lifejx/free-llm-api-list：自动巡检各平台免费大模型接口",
+      "summary": "用 GitHub Actions 每 4 小时检查各平台免费大模型接口是否可用，无需服务器。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "reqsgjh",
-      "url": "https://github.com/reqsgjh/free-coding-agent-models",
-      "posted_at": "2026-11-12 21:23 Asia/Shanghai",
+      "author": "lifejx",
+      "url": "https://github.com/lifejx/free-llm-api-list",
+      "posted_at": "2026-12-16 12:09 Asia/Shanghai",
       "engagement": {
         "stars": 2
       },
-      "original_title": "reqsgjh/free-coding-agent-models",
-      "original_summary": "reqsgjh/free-coding-agent-models Daily snapshot of free LLM APIs and coding-agent models for students. Tracks what providers actually offer vs unlimited claims.",
+      "original_title": "lifejx/free-llm-api-list",
+      "original_summary": "lifejx/free-llm-api-list \\u81ea\\u52a8\\u5de1\\u68c0\\u5404\\u5927\\u5e73\\u53f0\\u514d\\u8d39\\u5927\\u6a21\\u578b\\u63a5\\u53e3\\u53ef\\u7528\\u6027\\uff0c\\u6bcf 4 \\u5c0f\\u65f6\\u66f4\\u65b0\\uff08GitHub Actions\\uff0c\\u65e0\\u9700\\u670d\\u52a1\\u5668\\uff09",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-namant07-llm-cost-optimizer",
+      "id": "ghdeal-chetan360data-crotex",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "NamanT07/llm-cost-optimizer",
-      "summary": "NamanT07/llm-cost-optimizer 免费工具，用于估算团队可以在 LLM API 账单上节省的费用：更便宜的模型、提示缓存、批量定价和路由。Next.js + TypeScript。",
+      "title": "chetan360data/Crotex",
+      "summary": "chetan360data/Crotex 智能免费 LLM 引擎，用于自主模型路由、免费套餐 API 使用、动态模型切换、Token 优化、上下文管理、配额管理、负载均衡、自动故障转移、本地和云端 LLM 集成、多代理编排以及零成本优先 AI 推理。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "NamanT07",
-      "url": "https://github.com/NamanT07/llm-cost-optimizer",
-      "posted_at": "2026-12-22 02:03 Asia/Shanghai",
+      "author": "chetan360data",
+      "url": "https://github.com/chetan360data/Crotex",
+      "posted_at": "2026-12-22 23:19 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "NamanT07/llm-cost-optimizer",
-      "original_summary": "NamanT07/llm-cost-optimizer Free tool that estimates how much a team can save on its LLM API bill: cheaper models, prompt caching, batch pricing and routing. Next.js + TypeScript.",
+      "original_title": "chetan360data/Crotex",
+      "original_summary": "chetan360data/Crotex Intelligent Free LLM Engine for autonomous model routing, free-tier API utilization, dynamic model switching, token optimization, context management, quota management, load balancing, automatic failover, local and cloud LLM integration, multi-agent orchestration, and zero-cost-first AI inference.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-clawlabsai-free-ai-models",
+      "id": "ghdeal-yash6237-overkill",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "ClawLabsAI/free-ai-models：每日更新的免费模型榜单",
-      "summary": "免费LLM API按质量排名并标注实时状态，另提供自动路由到最优模型的兼容端点。",
+      "title": "yash6237/overkill",
+      "summary": "yash6237/overkill 免费工具，显示您为哪些 LLM API 调用支付了过高费用，以及通过切换、缓存、批处理和路由可以节省多少费用。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "ClawLabsAI",
-      "url": "https://github.com/ClawLabsAI/free-ai-models",
-      "posted_at": "2026-12-22 00:01 Asia/Shanghai",
+      "author": "yash6237",
+      "url": "https://github.com/yash6237/overkill",
+      "posted_at": "2026-12-22 21:46 Asia/Shanghai",
       "engagement": {
-        "stars": 325
+        "stars": 0
       },
-      "original_title": "ClawLabsAI/free-ai-models",
-      "original_summary": "ClawLabsAI/free-ai-models Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to the best one.",
-      "translated_by": "model"
+      "original_title": "yash6237/overkill",
+      "original_summary": "yash6237/overkill Free tool that shows which LLM API calls you overpay for, and what switching, caching, batching and routing would save.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-sandbaseai-sandbase",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "sandbaseai/sandbase",
+      "summary": "sandbaseai/sandbase 一把 API 密钥。构建您的个人代理。代理和沙盒均免费，代理可以调用 2,900 多个 AI 模型和数据 API（LLM、图像、视频、TikTok、YouTube、SEO、金融）。OpenAI Agents API，兼容 E2B 和 OpenAI。Python、TypeScript、Go。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "sandbaseai",
+      "url": "https://github.com/sandbaseai/sandbase",
+      "posted_at": "2026-12-22 20:12 Asia/Shanghai",
+      "engagement": {
+        "stars": 9
+      },
+      "original_title": "sandbaseai/sandbase",
+      "original_summary": "sandbaseai/sandbase One API key. Build your personal agent. Agents and sandboxes are free, and agents can call 2,900+ AI models and data APIs (LLM, image, video, TikTok, YouTube, SEO, finance). OpenAI Agents API, E2B and OpenAI compatible. Python, TypeScript, Go.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-renyuanhang415-gif-apilatencytest",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "renyuanhang415-gif/apilatencytest",
+      "summary": "renyuanhang415-gif/apilatencytest 基于浏览器的免费 OpenAI 和 LLM 网关 API 测试工具（TTFT、SSE 缓冲和隐藏提示词令牌审计）、远程 MCP 检查工具以及 2026 年 AI 编程计划成本计算器。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "renyuanhang415-gif",
+      "url": "https://github.com/renyuanhang415-gif/apilatencytest",
+      "posted_at": "2026-12-17 00:56 Asia/Shanghai",
+      "engagement": {
+        "stars": 2
+      },
+      "original_title": "renyuanhang415-gif/apilatencytest",
+      "original_summary": "renyuanhang415-gif/apilatencytest Free browser-based OpenAI & LLM Gateway API tester (TTFT, SSE buffering & hidden prompt-token audit), remote MCP Inspector, and 2026 AI Coding Plan cost calculator.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-poixeai-blog",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "poixeai/博客",
+      "summary": "poixeai/blog Poixe AI 团队的技术笔记：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。英/中双语；静态页面、Markdown 镜像和 llms.txt，供读者和 AI 爬虫使用。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "poixeai",
+      "url": "https://github.com/poixeai/blog",
+      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "poixeai/blog",
+      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-apimartrmiysqwsv-unified-ai-api-free-tier",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "apimartrmiysqwsv/统一-ai-api-免费-套餐",
+      "summary": "apimartrmiysqwsv/unified-ai-api-free-tier AI API 网关/中继：307 个模型，一个与 OpenAI 兼容的密钥即可访问。image2.5 $0.0085/张图片，Seedance 2.0 Mini $0.01056/秒，LLM 起价 $0.0228/百万个 token。美元结算，按使用量付费，最低充值金额为 1 美元。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "apimartrmiysqwsv",
+      "url": "https://github.com/apimartrmiysqwsv/unified-ai-api-free-tier",
+      "posted_at": "2026-12-07 03:38 Asia/Shanghai",
+      "engagement": {
+        "stars": 72
+      },
+      "original_title": "apimartrmiysqwsv/unified-ai-api-free-tier",
+      "original_summary": "apimartrmiysqwsv/unified-ai-api-free-tier AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.0228/M tokens. USD settlement, pay-as-you-go, $1 minimum top-up.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-apimarty19x-llm-api-proxy-free-tier",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "apimarty19x/llm-api-proxy-free-tier",
+      "summary": "apimarty19x/llm-api-proxy-free-tier AI API 网关/中继：307 个模型，使用一个与 OpenAI 兼容的密钥。image2.5 $0.0085/张图片，Seedance 2.0 Mini $0.01056/秒，LLM 起价 $0.0228/百万个 token。美元结算，按使用量付费，最低充值金额为 1 美元。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "apimarty19x",
+      "url": "https://github.com/apimarty19x/llm-api-proxy-free-tier",
+      "posted_at": "2026-12-13 11:08 Asia/Shanghai",
+      "engagement": {
+        "stars": 71
+      },
+      "original_title": "apimarty19x/llm-api-proxy-free-tier",
+      "original_summary": "apimarty19x/llm-api-proxy-free-tier AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.0228/M tokens. USD settlement, pay-as-you-go, $1 minimum top-up.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "amardeeplakshkar/awesome-free-llm-apis",
+      "summary": "amardeeplakshkar/awesome-free-llm-apis 最好的免费 LLM API：53 家永久免费提供商，提供速率限制、OpenAI 兼容性、SDK、速度等级和免费模型列表。无需试用额度，也无需信用卡。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "amardeeplakshkar",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "posted_at": "2026-12-22 22:02 Asia/Shanghai",
+      "engagement": {
+        "stars": 254
+      },
+      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
+      "original_summary": "amardeeplakshkar/awesome-free-llm-apis Best free LLM APIs: 53 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-mnfst-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "mnfst/awesome-free-llm-apis",
+      "summary": "mnfst/awesome-free-llm-apis 永久免费 LLM API 列表（API 密钥）",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mnfst",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "posted_at": "2026-12-22 23:23 Asia/Shanghai",
+      "engagement": {
+        "stars": 15662
+      },
+      "original_title": "mnfst/awesome-free-llm-apis",
+      "original_summary": "mnfst/awesome-free-llm-apis List of Permanent Free LLM APIs  (API Keys)",
+      "translated_by": "free-translate"
     },
     {
       "id": "ghdeal-yanstd888-awesome-free-ai",
@@ -651,103 +735,13 @@
       "deadline": null,
       "author": "yanstd888",
       "url": "https://github.com/yanstd888/awesome-free-ai",
-      "posted_at": "2026-12-22 05:49 Asia/Shanghai",
+      "posted_at": "2026-12-22 23:50 Asia/Shanghai",
       "engagement": {
-        "stars": 71
+        "stars": 73
       },
       "original_title": "yanstd888/awesome-free-ai",
       "original_summary": "yanstd888/awesome-free-ai Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
       "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-yatharthpnwr-akiba",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "YatharthPnwr/akiba",
-      "summary": "YatharthPnwr/akiba Akiba：一款免费工具，可帮助您在 LLM API 支出中找到节省之处（更便宜的模型、缓存、批处理、路由）",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "YatharthPnwr",
-      "url": "https://github.com/YatharthPnwr/akiba",
-      "posted_at": "2026-12-22 17:19 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "YatharthPnwr/akiba",
-      "original_summary": "YatharthPnwr/akiba Akiba: free tool that finds savings in your LLM API spend (cheaper models, caching, batching, routing)",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-ishaanchowdhury1-tokentrim",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "ishaanchowdhury1/tokentrim",
-      "summary": "ishaanchowdhury1/tokentrim 免费 LLM API 成本优化器：描述您的工作负载，查看更便宜的模型、缓存和批量节省。Credex 第 1 轮（Meterline）。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "ishaanchowdhury1",
-      "url": "https://github.com/ishaanchowdhury1/tokentrim",
-      "posted_at": "2026-12-18 17:19 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "ishaanchowdhury1/tokentrim",
-      "original_summary": "ishaanchowdhury1/tokentrim Free LLM API cost optimizer: describe your workload, see cheaper models, caching and batch savings. Credex Round 1 (Meterline).",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-open-free-llm-api-awesome-freellm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-freellm-apis：134+ 免费 LLM API 合集",
-      "summary": "汇总 40 多家提供方的 134+ 免费 LLM API 密钥，可一键配置 Claude Code、Cursor 和 Codex。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "open-free-llm-api",
-      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "posted_at": "2026-12-22 19:14 Asia/Shanghai",
-      "engagement": {
-        "stars": 6949
-      },
-      "original_title": "open-free-llm-api/awesome-freellm-apis",
-      "original_summary": "open-free-llm-api/awesome-freellm-apis 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
-      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "mvalentsev",
-      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "posted_at": "2026-12-22 07:21 Asia/Shanghai",
-      "engagement": {
-        "stars": 349
-      },
-      "original_title": "mvalentsev/awesome-free-ai-coding",
-      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-dhaulagani-awesome-free-ai-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-apis：每日更新的免费 AI API 清单",
-      "summary": "收录经核实可用的免费 LLM 推理端点、向量模型和音频模型，并实时监控状态。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "dhaulagani",
-      "url": "https://github.com/dhaulagani/awesome-free-ai-apis",
-      "posted_at": "2026-11-16 20:04 Asia/Shanghai",
-      "engagement": {
-        "stars": 3
-      },
-      "original_title": "dhaulagani/awesome-free-ai-apis",
-      "original_summary": "dhaulagani/awesome-free-ai-apis ⚡ Live-monitored directory of verified free AI APIs, LLM inference endpoints (DeepSeek R1, Llama 3.3, Gemini), embeddings, and audio models (Updated Daily).",
-      "translated_by": "model"
     },
     {
       "id": "disc-quarkniproduce-free-api-proxy",

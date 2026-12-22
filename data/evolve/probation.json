@@ -11,16 +11,6 @@
    "added": "2026-11-26",
    "trials": [
     {
-     "date": "2026-12-16",
-     "ok": true,
-     "rows": 30,
-     "recent": 2,
-     "blocked": 0,
-     "on_topic": 16,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
      "date": "2026-12-17",
      "ok": true,
      "rows": 30,
@@ -79,6 +69,16 @@
      "on_topic": 16,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-12-23",
+     "ok": true,
+     "rows": 30,
+     "recent": 6,
+     "blocked": 0,
+     "on_topic": 16,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
@@ -86,7 +86,7 @@
     "ok": 7,
     "blocked": 0,
     "on_topic": 0.53,
-    "recent": 3.6,
+    "recent": 4.1,
     "block_rate": 0.0
    }
   },
@@ -100,16 +100,6 @@
    "origin": "seed",
    "added": "2026-11-26",
    "trials": [
-    {
-     "date": "2026-12-16",
-     "ok": true,
-     "rows": 20,
-     "recent": 3,
-     "blocked": 1,
-     "on_topic": 17,
-     "offtopic": 0,
-     "zh": false
-    },
     {
      "date": "2026-12-17",
      "ok": true,
@@ -169,85 +159,25 @@
      "on_topic": 16,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-12-23",
+     "ok": true,
+     "rows": 20,
+     "recent": 4,
+     "blocked": 2,
+     "on_topic": 16,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
     "trials": 7,
     "ok": 7,
-    "blocked": 11,
-    "on_topic": 0.82,
-    "recent": 3.0,
-    "block_rate": 0.08
-   }
-  },
-  {
-   "key": "cand-science-nasa-gov",
-   "name": "science.nasa.gov",
-   "home": "https://science.nasa.gov/",
-   "feed": "https://science.nasa.gov/feed/",
-   "channel": "space",
-   "lang": "en",
-   "origin": "mined",
-   "added": "2026-12-18",
-   "trials": [
-    {
-     "date": "2026-12-18",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-19",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-20",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 1,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-21",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    },
-    {
-     "date": "2026-12-22",
-     "ok": true,
-     "rows": 10,
-     "recent": 10,
-     "blocked": 0,
-     "on_topic": 0,
-     "offtopic": 0,
-     "zh": false
-    }
-   ],
-   "score": {
-    "trials": 5,
-    "ok": 5,
-    "blocked": 0,
-    "on_topic": 0.02,
-    "recent": 10.0,
-    "block_rate": 0.0
+    "blocked": 12,
+    "on_topic": 0.81,
+    "recent": 3.1,
+    "block_rate": 0.09
    }
   },
   {
@@ -299,15 +229,25 @@
      "on_topic": 9,
      "offtopic": 0,
      "zh": true
+    },
+    {
+     "date": "2026-12-23",
+     "ok": true,
+     "rows": 20,
+     "recent": 20,
+     "blocked": 2,
+     "on_topic": 13,
+     "offtopic": 0,
+     "zh": true
     }
    ],
    "score": {
-    "trials": 4,
-    "ok": 4,
-    "blocked": 6,
-    "on_topic": 0.3,
+    "trials": 5,
+    "ok": 5,
+    "blocked": 8,
+    "on_topic": 0.37,
     "recent": 20.0,
-    "block_rate": 0.07
+    "block_rate": 0.08
    }
   },
   {
@@ -359,14 +299,24 @@
      "on_topic": 4,
      "offtopic": 0,
      "zh": false
+    },
+    {
+     "date": "2026-12-23",
+     "ok": true,
+     "rows": 10,
+     "recent": 6,
+     "blocked": 0,
+     "on_topic": 5,
+     "offtopic": 0,
+     "zh": false
     }
    ],
    "score": {
-    "trials": 4,
-    "ok": 4,
+    "trials": 5,
+    "ok": 5,
     "blocked": 0,
-    "on_topic": 0.4,
-    "recent": 4.2,
+    "on_topic": 0.42,
+    "recent": 4.6,
     "block_rate": 0.0
    }
   }
@@ -394,7 +344,8 @@
   "pytorch-blog",
   "cand-landian-news",
   "cand-science-nasa-gov",
-  "cand-landian-news"
+  "cand-landian-news",
+  "cand-science-nasa-gov"
  ],
  "rejected_domains": [
   "arstechnica.com"

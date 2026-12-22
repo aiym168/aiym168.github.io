@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "changes": [
    {
-    "op": "restore",
-    "name": "IEEE Spectrum",
-    "key": "spectrum-ieee-org-feeds-feed-rss",
-    "why": ""
-   },
-   {
-    "op": "restore",
-    "name": "Kubernetes 博客",
-    "key": "kubernetes-io-feed-xml",
+    "op": "retest",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
     "why": ""
    },
    {
     "op": "pause",
-    "name": "Lobsters",
-    "key": "Lobsters",
-    "why": "复测还是没有内容"
-   },
-   {
-    "op": "pause",
-    "name": "React 博客",
-    "key": "react-dev-rss-xml",
+    "name": "Synced",
+    "key": "syncedreview-com-feed",
     "why": "一周都没有新东西"
    },
    {
     "op": "slower",
-    "name": "Synced",
-    "key": "syncedreview-com-feed",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-22.json",
+  "snapshot": "data/evolve/snapshots/2026-12-23.json",
   "baseline": {
-   "kept": 5259,
-   "runs": 30,
-   "dead": 38,
-   "checked": 1078,
-   "build_ok": 26,
+   "kept": 5166,
+   "runs": 27,
+   "dead": 41,
+   "checked": 1097,
+   "build_ok": 23,
    "build_bad": 0,
-   "kept_per_run": 175.3,
-   "dead_rate": 0.0353,
+   "kept_per_run": 191.33,
+   "dead_rate": 0.0374,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-23",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-22",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "model"
-  },
-  {
-   "date": "2026-11-23",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-22"
+ "last_evolve_date": "2026-12-23"
 }
