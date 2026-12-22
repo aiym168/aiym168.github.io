@@ -2,19 +2,21 @@
  "counts": {
   "archived": 206,
   "deadline_extracted": 8,
-  "drop:duplicate": 1447,
+  "drop:duplicate": 1448,
   "drop:empty_summary": 157,
-  "drop:google_news_unresolved": 3,
-  "drop:negative_signal": 481,
-  "drop:no_clear_offer": 1784,
-  "drop:not_ai": 1813,
-  "drop:too_old_pre2025": 66,
-  "google_news_resolved": 1711,
-  "google_news_total": 1714,
+  "drop:google_news_unresolved": 2,
+  "drop:negative_signal": 483,
+  "drop:no_clear_offer": 1786,
+  "drop:not_ai": 1814,
+  "drop:too_old_pre2025": 67,
+  "google_news_resolved": 1718,
+  "google_news_total": 1720,
   "kept_total": 485,
-  "net:gnews_cache_hit": 1714,
-  "new_this_run": 2,
-  "raw_total": 6236
+  "net:gnews_cache_hit": 1713,
+  "net:gnews_resolved_net": 7,
+  "net:tco_expanded": 5,
+  "net:tco_failed": 24,
+  "raw_total": 6242
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -48,10 +50,11 @@
   ],
   "google_news_unresolved": [
    "圣诞节前有很多裁员 🥲 所以我将向被解雇的 PM 免费提供 AI PM OS，并在下周提供现场设置课程。项目经理",
-   "Claude Opus 5.6 和 Claude Sonnet 5.6 现已上市，每个代币的价格与 Opus 5.5 和",
-   "如何使用斯坦福大学的免费 AI 像博士一样研究任何主题 - X"
+   "Claude Opus 5.6 和 Claude Sonnet 5.6 现已上市，每个代币的价格与 Opus 5.5 和"
   ],
   "negative_signal": [
+   "以下是视频中的所有内容：YouTube 上的完整视频，每个模型都有章节：我使用的免费钩子技能",
+   "@jasonhowell 分享：学校将获得不含 AI 答案的 Google 搜索",
    "@Sam_McCandlish 这是极其邪恶的",
    "Solo 创始人在六个月内构建了临床试验 AI，并以数百万美元的价格出售",
    "AI 写作的另一个赠品：缺失的“那个”？",
@@ -61,11 +64,13 @@
    "@iScienceLuvr 分享：首先，我同意不会有一种药物能治愈癌症",
    "@MistralAI 分享：当全世界都在争论开源权重的命运时，我们正在重新推出7B……并让 NemoChonks 自由发",
    "@MistralAI 分享：当全世界都在争论 开放权重的命运，我们正在重新运行 7B…… 并释放 NemoChonks",
-   "@AnthropicAI 分享：其他细菌在医学领域具有潜力",
-   "Claude = 编程，（$20/月） - Supabase = 后端",
-   "Claude Pro 1 Year Giveaway"
+   "@AnthropicAI 分享：其他细菌在医学领域具有潜力"
   ],
   "no_clear_offer": [
+   "@NaceAI 分享：欢迎使用您可用的本地编码代理会话进行测试和比较",
+   "@ABC7 分享：伊顿大火幸存者开发免费 AI 工具，帮助他人处理保险理赔事宜 伊顿大火幸存者打造免费 AI 工具，帮助",
+   "@michaelschwab13 分享：消耗了大量 AI 积分",
+   "@hasantoxr 分享：如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
    "85岁的老奶奶现在都在用 ChatGPT",
    "我们的消息来源与我们分享了这些可定制的面板：wall，AI 抓取的中心",
    "@GoogleDeepMind 分享：从癌症疫苗研究和跟踪海洋野生动物到加速 10 个最常引用的开源模拟工具中的 9 个",
@@ -73,11 +78,7 @@
    "@hasantoxr 分享：如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
    "@hasantoxr 分享：如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
    "@bscholl 分享：我认为，很多在 AI 实验室工作的聪明人根本不知道，如果 AI 监管成功，他们的生活将变得多么悲",
-   "独立游戏开发者 Rozz Games 即将退出游戏行业，此前有人使用 ChatGPT 克隆了他的赛车游戏",
-   "Free AI voice agents for non-profits and public institutions",
-   "Both Claude and Codex now offer API credits as part of their",
-   "If you don’t like what Anthropic is doing, the best thing yo",
-   "this is a golden age of engineering. i can feel it in my bon"
+   "独立游戏开发者 Rozz Games 即将退出游戏行业，此前有人使用 ChatGPT 克隆了他的赛车游戏"
   ],
   "not_ai": [
    "印度有一个参考问题，发送到 ICLR 2026 的 9 篇论文中，有 1 篇因参考文献不存在或存在严重错误而被拒绝",
@@ -94,6 +95,7 @@
    "@RaymanGame，如果你们有空，我们也有空"
   ],
   "too_old_pre2025": [
+   "面向教师的免费 ChatGPT 教程，包含一系列创意 https://t.co/SjDycuxNAK 欢迎分享 - X",
    "谨防“免费”AI 课程和认证——通常这些课程和认证的重点是吸引构建者的注意力",
    "PowerGPU - X",
    "有什么好的（最好是免费的）AI 应用程序/软件可以用来修复照片并提高其分辨率？- X",
@@ -104,21 +106,20 @@
    "由 @StabilityAI 的新动画技术提供支持 → 我们 @revelxyz 的朋友推出了一项免费消费者服务",
    "我们努力优化模型以在单个 GPU 上运行，让尽可能多的人可以使用它",
    "我们听说你想要控制权。🎮",
-   "📢推出 Stable studio，#DreamStudio 的开源版本，标志着我们的成像流程翻开了新的篇章。",
-   "Stable Diffusion 3.5 Medium 就在这里——这个开放模型可免费用于商业和非商业用途。2.5 比利"
+   "📢推出 Stable studio，#DreamStudio 的开源版本，标志着我们的成像流程翻开了新的篇章。"
   ]
  },
- "generated_at": "2026-12-22T07:16:48+08:00",
+ "generated_at": "2026-12-22T09:45:29+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-22T07:16:48+08:00",
+  "checked_at": "2026-12-22T09:45:28+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 267,
-   "recheck": 2
+   "gone": 2,
+   "ok": 268,
+   "recheck": 6
   },
-  "hidden": 4
+  "hidden": 2
  },
- "seconds": 3.9,
+ "seconds": 8.2,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -126,10 +127,10 @@
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 1,
-   "drop:not_ai": 15,
-   "drop:not_ai_strict": 4,
-   "kept": 20,
+   "drop:negative_signal": 5,
+   "drop:not_ai": 9,
+   "drop:not_ai_strict": 3,
+   "kept": 23,
    "raw": 40
   }
  }

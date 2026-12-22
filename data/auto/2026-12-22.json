@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T07:14+08:00",
-  "updated_at_label": "2026-12-22 07:14 Asia/Shanghai",
+  "updated_at": "2026-12-22T09:39+08:00",
+  "updated_at_label": "2026-12-22 09:39 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -302,7 +302,7 @@
       "posted_at": "2026-12-22 06:52 Asia/Shanghai",
       "engagement": {
         "points": 1,
-        "comments": 0
+        "comments": 1
       },
       "original_title": "Show HN: OpenLeads the new open-source Apollo alternative, no API keys",
       "original_summary": "Show HN: OpenLeads the new open-source Apollo alternative, no API keys Hey you!<p>Are you tired of paying $70 a month just to get some emails, and then none of the leads convert? Well, I was too. So I started building OpenLeads in June.<p>You give it your website. It tells you who would buy from you, then goes and finds their emails. It also tells you which emails it really found and which ones are a guess, so you&#x27;re not sending blind.<p>It&#x27;s free, it&#x27;s open source, and it runs on your own computer. You don&#x27;t need an account.<p>You should check it out and tell me what&#x27;s broken: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Samyrrrrrr990&#x2F;openleads\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Samyrrrrrr990&#x2F;openleads</a>",
@@ -321,7 +321,7 @@
       "posted_at": "2026-12-22 05:33 Asia/Shanghai",
       "engagement": {
         "points": 2,
-        "comments": 1
+        "comments": 2
       },
       "original_title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
       "original_summary": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM I have been working on a custom inference engine for the past month called White Whale.<p>It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-...</a>), with the goal of outperforming it, and it is now ready for production use.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale</a><p>It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an a",
@@ -378,7 +378,7 @@
       "posted_at": "2026-12-22 02:54 Asia/Shanghai",
       "engagement": {
         "points": 5,
-        "comments": 0
+        "comments": 1
       },
       "original_title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
       "original_summary": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML I trained a tiny 99 KB model to extract articles from messy HTML.<p>- 99 KB compressed (70 KB runtime, 29 KB weights)<p>- Runs entirely in JavaScript + CPU, ~4.7 ms latency<p>- Extracts title, author, date and article body<p>- +90% accuracy from my 650-page benchmark<p>At my last company I built a system that scraped, classified, and extracted tens of millions of web documents. One of the annoying things was getting structured outputs from articles - simple things like dates! We spent thousands of dollars on LLMs to classify and extract them.<p>Fast forward to today - I wanted to build an engineering blog search engine, and ran into the same problem. A few side quests later, I ended up with webxtract!<p>Overall I lik",
@@ -434,7 +434,7 @@
       "url": "https://sparcero.com/apis/eu-uk-exchanges/",
       "posted_at": "2026-12-21 16:55 Asia/Shanghai",
       "engagement": {
-        "points": 3,
+        "points": 4,
         "comments": 0
       },
       "original_title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
@@ -534,94 +534,22 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266459",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "独立开发者产品发布站实测：一晚上提交了 10 个，哪些真免费、要排多久（2026 年 12 月）",
-      "summary": "独立开发者产品发布站实测：一晚上提交了 10 个，哪些真免费、要排多久（2026 年 12 月）\n前几天给自己的 Mac 小工具做冷启动，把各种「产品发布站合集」里常被推荐的站挨个注册、提交了一遍。不少合集是一两年前写的，价格和规则已经变了。下面是我 12 月 19 日提交时实际看到的情况，给准备发产品的朋友省点时间。\r\n\r\n先说结论：\r\n- 当天就能上线：Indie Hackers 产品页，以及 dev.to、Hashnode、Medium 这三个写文章的站\r\n- 免费但要排很久：Uneed（排到 2027 年 10 月）、TinyLaunch（排到 2027 年 1 月）\r\n- 免费、人工审核：macapp.directory（只收 Mac 应用）\r\n- 已经没有免费档：BetaList\r\n- 免费但有附加条件：Fazier\r\n\r\n逐个说：\r\n\r\n1. Uneed\r\n提交只要填名字和网址，其他信息自动抓。免费发布要排队，我 12 月 19 日提交，排到的发布日是 2027 年 10 月 4 日。付费跳队有 $19.99 和 $39.99 两档。免费队列一次只能放一个产品，第二个只能先存草稿。\r\n\r\n2. TinyLaunch\r\n要填网址、名字（30 字符内）、一句话介绍（60 字符内）、200 KB 以内的 PNG 图标、描述和分类，还要勾一个「不会给自己的产品投票超过一次」的承诺框。免费发布排到 2027 年 1 月 18 日，提交后是待审核。同样一次只能有一个产品在免费队列，前一个那周结束才能排下一个。\r\n\r\n3. BetaList\r\n以前常被说成免费，现在走到最后一步只有付费档：Lite $39、Standard $99。我存了草稿没付。描述有字数上限，我删了两句才放得下。\r\n\r\n4. macapp.directory\r\n只收 Mac 应用，免费，人工审核。要准备",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "maxlove1",
-      "url": "https://www.v2ex.com/t/1266459",
-      "posted_at": "2026-12-21 23:30 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "独立开发者产品发布站实测：一晚上提交了 10 个，哪些真免费、要排多久（2026 年 12 月）",
-      "original_summary": "独立开发者产品发布站实测：一晚上提交了 10 个，哪些真免费、要排多久（2026 年 12 月）\n前几天给自己的 Mac 小工具做冷启动，把各种「产品发布站合集」里常被推荐的站挨个注册、提交了一遍。不少合集是一两年前写的，价格和规则已经变了。下面是我 12 月 19 日提交时实际看到的情况，给准备发产品的朋友省点时间。\r\n\r\n先说结论：\r\n- 当天就能上线：Indie Hackers 产品页，以及 dev.to、Hashnode、Medium 这三个写文章的站\r\n- 免费但要排很久：Uneed（排到 2027 年 10 月）、TinyLaunch（排到 2027 年 1 月）\r\n- 免费、人工审核：macapp.directory（只收 Mac 应用）\r\n- 已经没有免费档：BetaList\r\n- 免费但有附加条件：Fazier\r\n\r\n逐个说：\r\n\r\n1. Uneed\r\n提交只要填名字和网址，其他信息自动抓。免费发布要排队，我 12 月 19 日提交，排到的发布日是 2027 年 10 月 4 日。付费跳队有 $19.99 和 $39.99 两档。免费队列一次只能放一个产品，第二个只能先存草稿。\r\n\r\n2. TinyLaunch\r\n要填网址、名字（30 字符内）、一句话介绍（60 字符内）、200 KB 以内的 PNG 图标、描述和分类，还要勾一个「不会给自己的产品投票超过一次」的承诺框。免费发布排到 2027 年 1 月 18 日，提交后是待审核。同样一次只能有一个产品在免费队列，前一个那周结束才能排下一个。\r\n\r\n3. BetaList\r\n以前常被说成免费，现在走到最后一步只有付费档：Lite $39、Standard $99。我存了草稿没付。描述有字数上限，我删了两句才放得下。\r\n\r\n4. macapp.directory\r\n只收 Mac 应用，免费，人工审核。要准备",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266446",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户",
-      "summary": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户\n各位大佬好，分享一个自己做的图床系统：**栖图 Qitu —— 图片栖身之处**。\r\n\r\n起因很简单：博客、论坛、笔记里贴图，第三方图床怕跑路、怕删图、怕限速；现成的开源图床要么界面老旧，要么功能缺一块。干脆自己写了一个，图片和数据都放在自己服务器上，链接长久有效。\r\n\r\n- 官网：https://slove.github.io/qitu/\r\n- 演示站：https://img.cangbao.ge （演示账号 `demo@qitu.example` / `qitu-demo`，登录即可试上传，演示站已开启专业版体验）\r\n- 开源仓库：https://github.com/slove/qitu\r\n\r\n![栖图首页](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/home.png)\r\n\r\n## 界面\r\n\r\n前台是画廊式排版，暖白底、宋体标题，图片本身是主角；后台和前台同一套风格，不是那种千篇一律的后台模板。明暗主题、小屏适配都有。\r\n\r\n![公开图库](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/gallery.jpg)\r\n\r\n![后台数据概览](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/admin.png)\r\n\r\n![深色模式](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/home-dark.png)\r\n\r\n## 功能\r\n\r\n- 上传：",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "slove",
-      "url": "https://www.v2ex.com/t/1266446",
-      "posted_at": "2026-12-21 22:28 Asia/Shanghai",
-      "engagement": {
-        "replies": 2
-      },
-      "original_title": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户",
-      "original_summary": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户\n各位大佬好，分享一个自己做的图床系统：**栖图 Qitu —— 图片栖身之处**。\r\n\r\n起因很简单：博客、论坛、笔记里贴图，第三方图床怕跑路、怕删图、怕限速；现成的开源图床要么界面老旧，要么功能缺一块。干脆自己写了一个，图片和数据都放在自己服务器上，链接长久有效。\r\n\r\n- 官网：https://slove.github.io/qitu/\r\n- 演示站：https://img.cangbao.ge （演示账号 `demo@qitu.example` / `qitu-demo`，登录即可试上传，演示站已开启专业版体验）\r\n- 开源仓库：https://github.com/slove/qitu\r\n\r\n![栖图首页](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/home.png)\r\n\r\n## 界面\r\n\r\n前台是画廊式排版，暖白底、宋体标题，图片本身是主角；后台和前台同一套风格，不是那种千篇一律的后台模板。明暗主题、小屏适配都有。\r\n\r\n![公开图库](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/gallery.jpg)\r\n\r\n![后台数据概览](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/admin.png)\r\n\r\n![深色模式](https://raw.githubusercontent.com/slove/qitu/main/docs/screenshots/home-dark.png)\r\n\r\n## 功能\r\n\r\n- 上传：",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266435",
-      "source": "V2EX",
+      "id": "ghdeal-enapt-swarmllm",
+      "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "2026 国内 ChatGPT 充值与 ChatGPT 代充实测对比：礼品卡、虚拟卡、免密直充怎么选？",
-      "summary": "2026 国内 ChatGPT 充值与 ChatGPT 代充实测对比：礼品卡、虚拟卡、免密直充怎么选？\n2026 年底，国内给 **ChatGPT 充值** 依然是高频痛点：国内双币卡基本被拒、虚拟卡风控变严、美区 Apple ID 动不动锁余额。最近重新梳理了一遍目前跑得通的几种个人账号升级与 **ChatGPT 代充** 方案，把成本、风控和几个容易踩的实操坑整理成笔记，给最近要续费或升级 Plus / Pro / Codex / Gemini Pro 的朋友做个参考。\r\n\r\n---\r\n\r\n### 一、2026 三种主流 ChatGPT 充值方案横向对比\r\n\r\n| 维度 | 美区 Apple ID + 苹果礼品卡 | 海外虚拟卡 / U 卡 | 第三方免密自助代充 |\r\n| --- | --- | --- | --- |\r\n| **支付方式** | 买美区礼品卡兑换 | USDT / 外币充值开卡 | **微信 / 支付宝直接付人民币** |\r\n| **操作门槛** | 中高（需维护美区号 + 苹果设备） | 高（开卡费 + 账单地址 + 节点要求） | **低（几分钟自助完成）** |\r\n| **主要风控点** | 买到非正规礼品卡易锁 Apple ID | Stripe 频繁拒付、卡段失效 | 怕遇到黑卡或索要账号密码的野鸡站 |\r\n| **是否需要交密码** | 否（自己操作） | 否（自己操作） | **正规渠道不需要（仅用 Account ID）** |\r\n| **公司报销开票** | 难开国内正规发票 | 无法开国内发票 | **部分规范站点支持正规电子发票** |\r\n| **适合人群** | 已有稳定美区号的 iOS 重度用户 | 需要自己绑卡跑 OpenAI API 的极客 | **图省事、用微信支付宝或需报销的个人/企业** |\r\n\r\n**一句话选型结",
+      "title": "enapt/SwarmLLM：在自己电脑上免费跑 AI 模型的开源应用",
+      "summary": "多台电脑可经互联网联手运行单机跑不动的大模型，无需账号，兼容 OpenAI 与 Anthropic API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "liuyao729",
-      "url": "https://www.v2ex.com/t/1266435",
-      "posted_at": "2026-12-21 21:23 Asia/Shanghai",
+      "author": "enapt",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "posted_at": "2026-12-21 01:41 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "stars": 109
       },
-      "original_title": "2026 国内 ChatGPT 充值与 ChatGPT 代充实测对比：礼品卡、虚拟卡、免密直充怎么选？",
-      "original_summary": "2026 国内 ChatGPT 充值与 ChatGPT 代充实测对比：礼品卡、虚拟卡、免密直充怎么选？\n2026 年底，国内给 **ChatGPT 充值** 依然是高频痛点：国内双币卡基本被拒、虚拟卡风控变严、美区 Apple ID 动不动锁余额。最近重新梳理了一遍目前跑得通的几种个人账号升级与 **ChatGPT 代充** 方案，把成本、风控和几个容易踩的实操坑整理成笔记，给最近要续费或升级 Plus / Pro / Codex / Gemini Pro 的朋友做个参考。\r\n\r\n---\r\n\r\n### 一、2026 三种主流 ChatGPT 充值方案横向对比\r\n\r\n| 维度 | 美区 Apple ID + 苹果礼品卡 | 海外虚拟卡 / U 卡 | 第三方免密自助代充 |\r\n| --- | --- | --- | --- |\r\n| **支付方式** | 买美区礼品卡兑换 | USDT / 外币充值开卡 | **微信 / 支付宝直接付人民币** |\r\n| **操作门槛** | 中高（需维护美区号 + 苹果设备） | 高（开卡费 + 账单地址 + 节点要求） | **低（几分钟自助完成）** |\r\n| **主要风控点** | 买到非正规礼品卡易锁 Apple ID | Stripe 频繁拒付、卡段失效 | 怕遇到黑卡或索要账号密码的野鸡站 |\r\n| **是否需要交密码** | 否（自己操作） | 否（自己操作） | **正规渠道不需要（仅用 Account ID）** |\r\n| **公司报销开票** | 难开国内正规发票 | 无法开国内发票 | **部分规范站点支持正规电子发票** |\r\n| **适合人群** | 已有稳定美区号的 iOS 重度用户 | 需要自己绑卡跑 OpenAI API 的极客 | **图省事、用微信支付宝或需报销的个人/企业** |\r\n\r\n**一句话选型结",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266430",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "做了个在世界地图上给国家打 1 到 10 分的小游戏 Rate Country",
-      "summary": "做了个在世界地图上给国家打 1 到 10 分的小游戏 Rate Country\n最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。\r\n\r\n玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。\r\n\r\n全球排名、World Map 和对比用的是同一份社区评分。每个国家的分数是当前评分的平均值。\r\n\r\n另外还有几块：\r\n- Daily Battle：每天两个国家对决，投票不影响 1 到 10 的评分；\r\n- Build：大家一起给地标添砖，每天有一块免费砖；\r\n- World Cup、Compare、Allies & Rivals，用来看排名和对比。\r\n\r\n地址：[Rate Country](https://ratecountry.com/)\r\n\r\n欢迎试用，有建议直接回帖。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "baoyashishui",
-      "url": "https://www.v2ex.com/t/1266430",
-      "posted_at": "2026-12-21 20:41 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了个在世界地图上给国家打 1 到 10 分的小游戏 Rate Country",
-      "original_summary": "做了个在世界地图上给国家打 1 到 10 分的小游戏 Rate Country\n最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。\r\n\r\n玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。\r\n\r\n全球排名、World Map 和对比用的是同一份社区评分。每个国家的分数是当前评分的平均值。\r\n\r\n另外还有几块：\r\n- Daily Battle：每天两个国家对决，投票不影响 1 到 10 的评分；\r\n- Build：大家一起给地标添砖，每天有一块免费砖；\r\n- World Cup、Compare、Allies & Rivals，用来看排名和对比。\r\n\r\n地址：[Rate Country](https://ratecountry.com/)\r\n\r\n欢迎试用，有建议直接回帖。",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266141",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-      "summary": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了\n**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)**\r\n\r\n刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。\r\n\r\n觉得合适再下载，网站会自动识别你的系统。\r\n\r\n---\r\n\r\n之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。\r\n\r\n最近把大家呼声比较高的 Mermaid 图表也补上了，连着迭代到了 v1.9.0，干脆单独开个帖子，正式介绍一下。\r\n\r\n![Blue Editor 编辑界面](https://raw.githubusercontent.com/betterblueblue/blue-editor/main/docs/screenshots/hero-editor.png)\r\n\r\n### 为什么又做了一个 Markdown 编辑器？\r\n\r\n我自己的需求一直挺简单的。\r\n\r\n电脑里散着一堆 `.md` 文件，有时候只是想双击打开看两眼 README，有时候想顺手改几段，有时候又要坐下来认真写篇长文。\r\n\r\n希望双击就能秒开，想看就看，想写就写，写完关掉，文件还在原来的地方。\r\n\r\n所以做了 Blue Editor，大家可以把它当成一个免费开源的 Typora 平替。云同步、双链",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "betterblue",
-      "url": "https://www.v2ex.com/t/1266141",
-      "posted_at": "2026-12-21 08:10 Asia/Shanghai",
-      "engagement": {
-        "replies": 98
-      },
-      "original_title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-      "original_summary": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了\n**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)**\r\n\r\n刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。\r\n\r\n觉得合适再下载，网站会自动识别你的系统。\r\n\r\n---\r\n\r\n之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。\r\n\r\n最近把大家呼声比较高的 Mermaid 图表也补上了，连着迭代到了 v1.9.0，干脆单独开个帖子，正式介绍一下。\r\n\r\n![Blue Editor 编辑界面](https://raw.githubusercontent.com/betterblueblue/blue-editor/main/docs/screenshots/hero-editor.png)\r\n\r\n### 为什么又做了一个 Markdown 编辑器？\r\n\r\n我自己的需求一直挺简单的。\r\n\r\n电脑里散着一堆 `.md` 文件，有时候只是想双击打开看两眼 README，有时候想顺手改几段，有时候又要坐下来认真写篇长文。\r\n\r\n希望双击就能秒开，想看就看，想写就写，写完关掉，文件还在原来的地方。\r\n\r\n所以做了 Blue Editor，大家可以把它当成一个免费开源的 Typora 平替。云同步、双链",
-      "translated_by": "free-translate"
+      "original_title": "enapt/SwarmLLM",
+      "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "translated_by": "model"
     },
     {
       "id": "ghdeal-poixeai-blog",
@@ -642,57 +570,111 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-wpplugins-tensorust-tools",
+      "id": "ghdeal-shatteredsovereign-sovereign-llm-stream-parsers",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "WPPlugins/tensorust-工具",
-      "summary": "WPPlugins/tensorust-tools 实时 LLM API 价格表和成本计算器、美国受限方名称检查、无人机 TFR 地图以及其他免费工具（例如块和短代码）。",
+      "title": "ShatteredSovereign/sovereign-llm-stream-parsers",
+      "summary": "ShatteredSovereign/sovereign-llm-stream-parsers 无依赖项的 SSE 流解析器和工具调用累积，适用于 OpenAI 兼容和 Anthropic 流式 API（TypeScript）。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "WPPlugins",
-      "url": "https://github.com/WPPlugins/tensorust-tools",
-      "posted_at": "2026-12-22 07:03 Asia/Shanghai",
+      "author": "ShatteredSovereign",
+      "url": "https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers",
+      "posted_at": "2026-12-22 08:15 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "WPPlugins/tensorust-tools",
-      "original_summary": "WPPlugins/tensorust-tools Live LLM API price tables and a cost calculator, a US restricted-party name check, a drone TFR map and other free tools as blocks and shortcodes.",
+      "original_title": "ShatteredSovereign/sovereign-llm-stream-parsers",
+      "original_summary": "ShatteredSovereign/sovereign-llm-stream-parsers Dependency-free SSE stream parsers and tool-call accumulation for OpenAI-compatible and Anthropic streaming APIs (TypeScript).",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-fancazista-colab-run-llm",
+      "id": "ghdeal-nejib1-free-llm",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Fancazista/colab-run-llm",
-      "summary": "Fancazista/colab-run-llm 通过 llama.cpp 或 Strata，在免费的 Google Colab T4（L4/A100/H100）上运行 26B-35B GGUF 模型，作为 Claude Code、pi 和 Hermes 的专用 OpenAI 和 Anthropic API。",
+      "title": "nejib1/Free-LLM",
+      "summary": "nejib1/Free-LLM 82 家免费 LLM API 提供商和 480 多个免费模型——免费 AI API 密钥，提供速率限制和无需银行卡选项，每日验证。Gemini、Groq、NVIDIA NIM、OpenRouter、DeepSeek、Qwen…… + Free-LLM 路由器：一个 OpenAI/Anthropic 端点，提供 Claude Code、Codex、Cursor 的故障转移功能。JSON 订阅 + 代理技能。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Fancazista",
-      "url": "https://github.com/Fancazista/colab-run-llm",
-      "posted_at": "2026-12-20 06:54 Asia/Shanghai",
+      "author": "nejib1",
+      "url": "https://github.com/nejib1/Free-LLM",
+      "posted_at": "2026-12-22 08:57 Asia/Shanghai",
       "engagement": {
-        "stars": 2
+        "stars": 1416
       },
-      "original_title": "Fancazista/colab-run-llm",
-      "original_summary": "Fancazista/colab-run-llm Run 26B-35B GGUF models on a free Google Colab T4 (L4/A100/H100) as a private OpenAI & Anthropic API for Claude Code, pi, and Hermes via llama.cpp or Strata.",
+      "original_title": "nejib1/Free-LLM",
+      "original_summary": "nejib1/Free-LLM 82 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-andrewavery7-promptspend",
+      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
-      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
+      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
+      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "AndrewAvery7",
-      "url": "https://github.com/AndrewAvery7/promptspend",
-      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
+      "author": "mvalentsev",
+      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "posted_at": "2026-12-22 07:21 Asia/Shanghai",
+      "engagement": {
+        "stars": 349
+      },
+      "original_title": "mvalentsev/awesome-free-ai-coding",
+      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-geyfon-live-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Geyfon/live-free-llm-apis",
+      "summary": "Geyfon/live-free-llm-apis",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Geyfon",
+      "url": "https://github.com/Geyfon/live-free-llm-apis",
+      "posted_at": "2026-12-20 02:26 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "Geyfon/live-free-llm-apis",
+      "original_summary": "Geyfon/live-free-llm-apis",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-syed-waleed-ahmed-llm-as-judge",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "LLM-as-Judge：可离线运行的开源大模型评测平台",
+      "summary": "开源评测平台，支持成对、单点、排序、RAG与智能体评测，可跑免费额度或完全离线。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "syed-waleed-ahmed",
+      "url": "https://github.com/syed-waleed-ahmed/LLM-as-Judge",
+      "posted_at": "2026-11-12 00:45 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "AndrewAvery7/promptspend",
-      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
+      "original_title": "syed-waleed-ahmed/LLM-as-Judge",
+      "original_summary": "syed-waleed-ahmed/LLM-as-Judge Open-source LLM-as-a-Judge evaluation platform: pairwise, pointwise, reference, ranking, RAG and agent evaluation with bias mitigation. Python library, CLI, REST API and Streamlit dashboard. Runs on free tiers or fully offline.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-ons96-free-llm-index",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "免费 LLM API 提供方索引，靠 GitHub Actions 定时抓取",
+      "summary": "汇总各家免费 LLM API 提供商，用定时抓取、后端去重和配额感知排序，仅依赖 GitHub Actions。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ons96",
+      "url": "https://github.com/ons96/free-llm-index",
+      "posted_at": "2026-11-26 05:04 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "ons96/free-llm-index",
+      "original_summary": "ons96/free-llm-index Free LLM API provider index: scheduled scraping, backend dedupe, quota-aware ranking (GitHub Actions only)",
       "translated_by": "model"
     },
     {
@@ -714,39 +696,57 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-mvalentsev-awesome-free-ai-coding",
+      "id": "ghdeal-yanstd888-awesome-free-ai",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "awesome-free-ai-coding：免费 LLM API 与编程代理清单",
-      "summary": "收录合法免费的 LLM API 与编程代理，每周两次自动探测校验并更新。",
+      "title": "yanstd888/awesome-free-ai",
+      "summary": "yanstd888/awesome-free-ai 所有免费 AI 一网打尽：免费的 LLM API、聊天应用、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目均显示限制、陷阱及其来源。每日检查。JSON API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "mvalentsev",
-      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "posted_at": "2026-12-22 03:07 Asia/Shanghai",
+      "author": "yanstd888",
+      "url": "https://github.com/yanstd888/awesome-free-ai",
+      "posted_at": "2026-12-22 05:49 Asia/Shanghai",
       "engagement": {
-        "stars": 350
+        "stars": 71
       },
-      "original_title": "mvalentsev/awesome-free-ai-coding",
-      "original_summary": "mvalentsev/awesome-free-ai-coding 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
-      "translated_by": "model"
+      "original_title": "yanstd888/awesome-free-ai",
+      "original_summary": "yanstd888/awesome-free-ai Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+      "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-dorkagent-free-llm-models",
+      "id": "ghdeal-gaurav1344-awesome-free-llm-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "free-llm-models：每日自动验证可用的免费 LLM API 模型清单",
-      "summary": "该仓库由自动化程序每天更新，收录实测确实可用的免费 LLM API 模型。",
+      "title": "Gaurav1344/awesome-free-llm-apis",
+      "summary": "Gaurav1344/awesome-free-llm-apis",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dorkagent",
-      "url": "https://github.com/dorkagent/free-llm-models",
-      "posted_at": "2026-11-16 21:12 Asia/Shanghai",
+      "author": "Gaurav1344",
+      "url": "https://github.com/Gaurav1344/awesome-free-llm-apis",
+      "posted_at": "2026-12-22 02:44 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "Gaurav1344/awesome-free-llm-apis",
+      "original_summary": "Gaurav1344/awesome-free-llm-apis",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-priestkos-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "awesome-free-llm-apis：卡片式免费 LLM API 目录",
+      "summary": "以可折叠卡片列出各家免费 LLM API，支持一键复制 base URL，每周刷新，内容镜像自 mnfst 仓库。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "priestkos",
+      "url": "https://github.com/priestkos/awesome-free-llm-apis",
+      "posted_at": "2026-12-14 05:19 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "dorkagent/free-llm-models",
-      "original_summary": "dorkagent/free-llm-models Daily-verified registry of free LLM API models that actually work. Updated by automation.",
+      "original_title": "priestkos/awesome-free-llm-apis",
+      "original_summary": "priestkos/awesome-free-llm-apis Directory of every free LLM API: collapsible provider cards, one-click base-URL copy, weekly refresh. Content mirrored verbatim from mnfst/awesome-free-llm-apis (CC0-1.0).",
       "translated_by": "model"
     },
     {
