@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T13:42+08:00",
-  "updated_at_label": "2026-12-23 13:42 Asia/Shanghai",
+  "updated_at": "2026-12-23T15:57+08:00",
+  "updated_at_label": "2026-12-23 15:57 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -16,8 +16,8 @@
       "url": "https://news.ycombinator.com/item?id=51018530",
       "posted_at": "2026-12-23 12:54 Asia/Shanghai",
       "engagement": {
-        "points": 5,
-        "comments": 2
+        "points": 6,
+        "comments": 5
       },
       "original_title": "Ask HN: Why don't we accelerate AI faster?",
       "original_summary": "Ask HN: Why don't we accelerate AI faster? I want someone who is part of the safety community (or anyone) to explain why we can&#x27;t do this.<p>Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare.<p>We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well.<p>Cyber attacks are terrible for hospitals, but that&#x27;s because we live in a world where we still need to go to one. Consider that if we accelerate AI, we won&#x27;t need to go to a hospital for more-and-more issues.<p>Just like we have a team of software engineers at our",
@@ -168,8 +168,8 @@
       "url": "https://news.ycombinator.com/item?id=51003559",
       "posted_at": "2026-12-22 16:44 Asia/Shanghai",
       "engagement": {
-        "points": 44,
-        "comments": 14
+        "points": 46,
+        "comments": 15
       },
       "original_title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
       "original_summary": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the worst time ever to release a software tool.<p>AI helped me tremendously in the final stretch. Things that took me weeks before got solved in an afternoon. Here is a concrete example: finding the intersections between two cubic Bézier curves is surprisingly difficult. I reimplemented the entire solution from &quot;On the cruelty of really intersecting Bézier curves&quot; (<a href=\"https:&#x2F;&#x2F;math.stackexchange.com&#x2F;questions&#x2F;2550987\" rel=\"nofollow\">https:&#x2F;&#x2F;math.st",
@@ -245,7 +245,7 @@
       "posted_at": "2026-12-23 04:58 Asia/Shanghai",
       "engagement": {
         "points": 1,
-        "comments": 3
+        "comments": 5
       },
       "original_title": "Show HN: SkillRabbit – know what startup ideas to kill this Xmas",
       "original_summary": "Show HN: SkillRabbit – know what startup ideas to kill this Xmas Hi HN, I&#x27;m Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out different business ideas since around Sept.<p>As I’ve been ideating, I wanted a framework to help me cut through some of my own bias. It’s really easy to get carried away building - especially nowadays.<p>I started building skills for myself as I went along and have now published them on an MCP server.<p>SkillRabbit connects to Claude and currently has 17 skills, covering everything from sharpening the problem to planning customer interviews and designing validation experiments.<p>It keeps track of where you are with each idea, what you&#x27;ve already established and what to work on next.<p>It&",
@@ -283,7 +283,7 @@
       "posted_at": "2026-12-23 03:39 Asia/Shanghai",
       "engagement": {
         "points": 2,
-        "comments": 2
+        "comments": 3
       },
       "original_title": "Show HN: Frontier – a little sci-fi mmo",
       "original_summary": "Show HN: Frontier – a little sci-fi mmo built a little sci-fi mmo a month ago. I plan to keep working on it, but i&#x27;m a bit busy with other stuff so I figured I&#x27;d post it and let people have fun with it and maybe contribute or fork it or get inspired by it.<p>inital idea came from that i think mmos are great and that other sci-fi mmos, at least the ones i&#x27;ve played like destiny or swtor never let you fly around. here you can. most of the solar system has planets, and there&#x27;s quests around low earth orbit, the sun, and the moon. you can fly out to mars or venus and shoot asteroids, too.<p>there&#x27;s a full tutorial, which i&#x27;ve playtested quite a bit. mobile hasn&#x27;t been tested as extensively, but works great on desktop (hit g if you would rather mouselook rathe",
@@ -480,147 +480,75 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1266928",
+      "id": "v2ex-1266986",
       "source": "V2EX",
-      "category": "其他科技",
-      "title": "做了一个纯本地 Windows 多机容错并联 + 72DPI 防伪彩分流 + 热文件夹自动打印引擎 PrintSplitter v1.7.0，支持 21 种格式直打与所见即所得双面预览",
-      "summary": "做了一个纯本地 Windows 多机容错并联 + 72DPI 防伪彩分流 + 热文件夹自动打印引擎 PrintSplitter v1.7.0，支持 21 种格式直打与所见即所得双面预览\n大家好，分享一个打磨了挺久的 Windows 原生桌面生产力工具 **PrintSplitter (v1.7.0)**（.NET 10 / WPF x64，全链 Certum Authenticode + RFC3161 签名，已过微软 SmartScreen，Microsoft Store 审核中）。\r\n\r\n最初做它是为了解决办公、教务印卷与招投标场景里 Windows 原生 `Printer Pooling` 的几个硬伤，现在已经把「防伪彩分流」「A3/A4 矢量几何自动切盒」「热文件夹 7×24 无人值守自动打印（对标海外 $499 FolderMill）」「21 种格式直打 + 真实双面预览」和「本地 AI / MCP 硬件安全护栏」做成了闭环：\r\n\r\n1. **所见即所得双面预览 & 21 种格式直打（v1.7.0 新增）**：内置交互式真实双面打印预览（支持 `Ctrl+S` 热重载），可直接拖入 PDF、图片及 21 种常见办公格式直打（Office/WPS 优先调用，无授权环境自动走 LibreOffice 开源兜底），发往打印机前就能逐页看清正反面与分流结果。\r\n2. **热文件夹 7×24 后台无人值守容错流水线（对标海外 $499 FolderMill）**：把业务系统导出的 PDF/图片/Office 丢进监控目录，后台自动走文件就绪稳定性检测、SHA-256 去重、彩黑/双纸盒/多机容错路由，并在完成后自动归档或隔离异常文件（详见 https://printsplitter.com/foldermill-alternative.html ）。免费版直接开放 1 条模",
+      "category": "AI 产品会员/试用",
+      "title": "免费盒子装了半年，把我家宽带给卖了",
+      "summary": "免费盒子装了半年，把我家宽带给卖了\n事情是这样的。\r\n\r\n有次我爸过来看大孙女，顺便给了我一套机顶盒，说是他朋友送他的。他说这盒子带终身会员，里面影视全都免费看。\r\n\r\n我自己家里本来办的移动宽带，送了一套移动机顶盒，之前一直用着。电视平时也就我女儿看看动画片，我和媳妇基本都刷手机，电视看得不多。\r\n\r\n那天刚好媳妇买的视频会员到期了，我就想起老爸拿来的这个盒子，捣鼓了一会儿，把移动机顶盒换了下来。换完我还特意打开看了看，跟移动送的盒子差不了多少，原本要会员的内容也都能看，当时还觉得挺划算。\r\n\r\n就这样过了大概半年。\r\n\r\n直到有天在家打游戏，网络差得根本玩不下去。我一开始以为是网线接头不行，还特意买了新的网线水晶头换上；结果手机连 WiFi，连个视频都刷不出来。\r\n\r\n没办法，我就打移动电话叫网络工程师过来看看。\r\n\r\n电话里他先说，是不是盒子用久了内存满了，让我重启一下试试。我照做了，网络还是不行。后来他上门检查，先用工具测了入口网络，数据一切正常。我当着他的面，拿手机连着 WiFi，视频照样加载不出来。\r\n\r\n他也纳闷：看测试数据网络应该没问题，可就是找不出原因。\r\n\r\n我想了想，跟他提了一嘴——是不是跟换的这套机顶盒有关系(因为这网络用了三四年了一直没出过问题)。\r\n\r\n他一听说，这应该就是罪魁祸首。\r\n\r\n这个盒子一直在偷我家的网络，把带宽全占满了。他说这东西属于黑产，本质是把我家宽带卖给别人用，一天能卖两三块钱。\r\n\r\n我当时听完人都傻了。合着这半年我家网络又卡又慢，游戏打不了、视频刷不动，全是这套\"终身免费、影视全看\"的盒子在背后偷偷卖我带宽。免费的才是最贵的，这话真没说错。\r\n\r\n提醒一下大家，要是遇到来路不明、号称终身会员、影视全免费的机顶盒，别随便装。尤其是家里老人朋友转手送来的，先查查清楚，别像我一样，卡了半年才找到元凶。\r\n\r\n问下，站里的老哥有没",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "zsqo",
-      "url": "https://www.v2ex.com/t/1266928",
-      "posted_at": "2026-12-23 13:23 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "做了一个纯本地 Windows 多机容错并联 + 72DPI 防伪彩分流 + 热文件夹自动打印引擎 PrintSplitter v1.7.0，支持 21 种格式直打与所见即所得双面预览",
-      "original_summary": "做了一个纯本地 Windows 多机容错并联 + 72DPI 防伪彩分流 + 热文件夹自动打印引擎 PrintSplitter v1.7.0，支持 21 种格式直打与所见即所得双面预览\n大家好，分享一个打磨了挺久的 Windows 原生桌面生产力工具 **PrintSplitter (v1.7.0)**（.NET 10 / WPF x64，全链 Certum Authenticode + RFC3161 签名，已过微软 SmartScreen，Microsoft Store 审核中）。\r\n\r\n最初做它是为了解决办公、教务印卷与招投标场景里 Windows 原生 `Printer Pooling` 的几个硬伤，现在已经把「防伪彩分流」「A3/A4 矢量几何自动切盒」「热文件夹 7×24 无人值守自动打印（对标海外 $499 FolderMill）」「21 种格式直打 + 真实双面预览」和「本地 AI / MCP 硬件安全护栏」做成了闭环：\r\n\r\n1. **所见即所得双面预览 & 21 种格式直打（v1.7.0 新增）**：内置交互式真实双面打印预览（支持 `Ctrl+S` 热重载），可直接拖入 PDF、图片及 21 种常见办公格式直打（Office/WPS 优先调用，无授权环境自动走 LibreOffice 开源兜底），发往打印机前就能逐页看清正反面与分流结果。\r\n2. **热文件夹 7×24 后台无人值守容错流水线（对标海外 $499 FolderMill）**：把业务系统导出的 PDF/图片/Office 丢进监控目录，后台自动走文件就绪稳定性检测、SHA-256 去重、彩黑/双纸盒/多机容错路由，并在完成后自动归档或隔离异常文件（详见 https://printsplitter.com/foldermill-alternative.html ）。免费版直接开放 1 条模",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266925",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "用 AI 出图、修图后，发布前我会先清掉文件里的 AI 标签和 EXIF——分享我的做法",
-      "summary": "用 AI 出图、修图后，发布前我会先清掉文件里的 AI 标签和 EXIF——分享我的做法\n节点里讲工具使用，这篇就按「我怎么用」来写，顺带介绍工具本身（我自己做的，链接放后面）。\r\n\r\n## 我为什么要在流程里加这一步\r\n\r\n我用 AI 出图、修图的流程大概是：生成 → 挑图 → 局部改 → 导出 → 发给客户 / 发到平台。\r\n以前以为「导出」之后就干净了，直到把导出的图丢进元数据查看器（exiftool 或在线 viewer 都行）看了一眼：\r\n\r\n- 相机拍的：GPS 坐标、手机型号、拍摄时间全在 EXIF 里\r\n- 编辑软件导出的：XMP 里有软件名和编辑历史\r\n- AI 生成的：C2PA / Content Credentials 清单、JUMBF 容器，有的还带 prompt、seed、steps 这类生成参数\r\n\r\n预览图上看不见，但文件发给客户或被人下载时就一起出去了。\r\n\r\n## 我现在的做法（工作流里的位置）\r\n\r\n导出之后、交付之前过一遍清理：\r\n1. 先看这个文件带了什么（有没有 C2PA、有没有 GPS）——只对要发给客户的图做\r\n2. 剥掉元数据\r\n3. 再用查看器打开确认一次干净\r\n\r\n我用的工具：[AI Metadata Remove](https://ai-metadata-remove.com/) （自己做的，纯浏览器本地跑）\r\n\r\n## 好用在哪\r\n\r\n- 文件不上传。用 File API 读进浏览器，JS 解析、删元数据容器、Blob URL 下载。客户图这种不方便上传的东西这点很关键。\r\n- JPEG / PNG / WebP / GIF 是无损剥：不动压缩数据，只删元数据块，画质和文件大小基本不变。\r\n- 删完不留空，用测出来的事实重建一份小记录（格式、尺寸、宽高比、方向、色彩模型）。这点对交付重要——很多看图软件看到完全没有元数",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "superitkang",
-      "url": "https://www.v2ex.com/t/1266925",
-      "posted_at": "2026-12-23 13:01 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "用 AI 出图、修图后，发布前我会先清掉文件里的 AI 标签和 EXIF——分享我的做法",
-      "original_summary": "用 AI 出图、修图后，发布前我会先清掉文件里的 AI 标签和 EXIF——分享我的做法\n节点里讲工具使用，这篇就按「我怎么用」来写，顺带介绍工具本身（我自己做的，链接放后面）。\r\n\r\n## 我为什么要在流程里加这一步\r\n\r\n我用 AI 出图、修图的流程大概是：生成 → 挑图 → 局部改 → 导出 → 发给客户 / 发到平台。\r\n以前以为「导出」之后就干净了，直到把导出的图丢进元数据查看器（exiftool 或在线 viewer 都行）看了一眼：\r\n\r\n- 相机拍的：GPS 坐标、手机型号、拍摄时间全在 EXIF 里\r\n- 编辑软件导出的：XMP 里有软件名和编辑历史\r\n- AI 生成的：C2PA / Content Credentials 清单、JUMBF 容器，有的还带 prompt、seed、steps 这类生成参数\r\n\r\n预览图上看不见，但文件发给客户或被人下载时就一起出去了。\r\n\r\n## 我现在的做法（工作流里的位置）\r\n\r\n导出之后、交付之前过一遍清理：\r\n1. 先看这个文件带了什么（有没有 C2PA、有没有 GPS）——只对要发给客户的图做\r\n2. 剥掉元数据\r\n3. 再用查看器打开确认一次干净\r\n\r\n我用的工具：[AI Metadata Remove](https://ai-metadata-remove.com/) （自己做的，纯浏览器本地跑）\r\n\r\n## 好用在哪\r\n\r\n- 文件不上传。用 File API 读进浏览器，JS 解析、删元数据容器、Blob URL 下载。客户图这种不方便上传的东西这点很关键。\r\n- JPEG / PNG / WebP / GIF 是无损剥：不动压缩数据，只删元数据块，画质和文件大小基本不变。\r\n- 删完不留空，用测出来的事实重建一份小记录（格式、尺寸、宽高比、方向、色彩模型）。这点对交付重要——很多看图软件看到完全没有元数",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266921",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）",
-      "summary": "我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）\n大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验\r\n\r\n## 为什么开发 Peeka\r\n\r\n在有开源 quicklook、其他快速预览软件的情况下为什么重复开发\r\n\r\n1. 电脑上安装的好多开源 ql 插件已经停止更新了\r\n2. 部分预览 app 支持的文件类型有限，我需要少安装 app，一款 app 能够预览尽可能多的文件类型\r\n3. 预览的信息偏少，缺少信息的结构化展示，例如预览 JSON 可以以列表、思维导图形式预览，log 文件通过表格形式预览，查看音频、视频元信息等\r\n\r\n\r\n## Peeka App 目前支持什么类型的文件预览：\r\n\r\n1. 开发文件：APK、IPA、APP、AAB、AAR、Xcode 工程、XCFramework 等，可以查看应用版本、架构、依赖等信息。\r\n2. 文档和代码：Markdown 渲染、JSON、YAML、TOML 及源代码高亮。\r\n3. 数据库：SQLite 表结构、字段和数据记录预览。\r\n4. 压缩包：ZIP、TAR、7z、JAR 等，无需解压即可查看文件列表。\r\n5. 音视频：支持兼容的 FLAC、MKV、WebM、AVI 等文件，还补充了部分系统无法正常播放的 MP4 编码支持。\r\n\r\n其他文件类型的支持还在开发中\r\n\r\n## 实际产品截图\r\n\r\n| APK 预览 | App 预览 |\r\n| :---: | :---: |\r\n| ![APK](https://social-image.mellowbit.studio/peeka/Peeka_APK.png) | ![App](https://social-image.m",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "ZTfer",
-      "url": "https://www.v2ex.com/t/1266921",
-      "posted_at": "2026-12-23 12:33 Asia/Shanghai",
-      "engagement": {
-        "replies": 17
-      },
-      "original_title": "我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）",
-      "original_summary": "我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）\n大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验\r\n\r\n## 为什么开发 Peeka\r\n\r\n在有开源 quicklook、其他快速预览软件的情况下为什么重复开发\r\n\r\n1. 电脑上安装的好多开源 ql 插件已经停止更新了\r\n2. 部分预览 app 支持的文件类型有限，我需要少安装 app，一款 app 能够预览尽可能多的文件类型\r\n3. 预览的信息偏少，缺少信息的结构化展示，例如预览 JSON 可以以列表、思维导图形式预览，log 文件通过表格形式预览，查看音频、视频元信息等\r\n\r\n\r\n## Peeka App 目前支持什么类型的文件预览：\r\n\r\n1. 开发文件：APK、IPA、APP、AAB、AAR、Xcode 工程、XCFramework 等，可以查看应用版本、架构、依赖等信息。\r\n2. 文档和代码：Markdown 渲染、JSON、YAML、TOML 及源代码高亮。\r\n3. 数据库：SQLite 表结构、字段和数据记录预览。\r\n4. 压缩包：ZIP、TAR、7z、JAR 等，无需解压即可查看文件列表。\r\n5. 音视频：支持兼容的 FLAC、MKV、WebM、AVI 等文件，还补充了部分系统无法正常播放的 MP4 编码支持。\r\n\r\n其他文件类型的支持还在开发中\r\n\r\n## 实际产品截图\r\n\r\n| APK 预览 | App 预览 |\r\n| :---: | :---: |\r\n| ![APK](https://social-image.mellowbit.studio/peeka/Peeka_APK.png) | ![App](https://social-image.m",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266917",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "我用自己做的 AI + Rime 输入法写了 34.4 万字，把 macOS / Windows / Android 三端正式版全发了",
-      "summary": "我用自己做的 AI + Rime 输入法写了 34.4 万字，把 macOS / Windows / Android 三端正式版全发了\nV 友们好，之前在站里发过 Android 早期版本，今天来交个大作业：**灵言 TypeFree v4.1.0（macOS / Windows / Android 三端正式版）** 这两天刚挂上官网。\r\n\r\n过去一个多月我全职拿它当主力输入法，在手机和电脑上实打实敲了 34.4 万字。把真正顺手、能省步骤的几个点列一下：\r\n\r\n1. **说话可以随时改口（耳语模式）**\r\n   工位上压低声音说「下周进度会周三下午五点半……哦不对，周三下午四点半」，松手直接整理成两条会议记录，自动删掉废话和错误时间。同时支持选中改写、AI 帮写、语音快译和读聊天上下文给建议的 Jev 军师（代码写死**物理零回车**，绝不替你误发消息）。\r\n2. **底层是原生 Rime + 15ms Fail-Open，不牺牲打字手感**\r\n   - macOS 是原生 `InputMethodKit` + SwiftUI 状态栏伴侣（已过 Apple Notary 公证）；\r\n   - Windows 是 64/32 位双架构 C++17 TSF + Fluent 2 非激活候选窗；\r\n   - 本地 UDS 击键硬超时 15ms，超时直接 Fail-Open 放行物理键，不吞字不卡宿主；终端环境里禁用 `Ctrl+C` 读选区防误杀前台进程；\r\n   - 全拼/双拼/86 五笔/虎码/自挂 Rime 方案三端一致。\r\n3. **斜杠直通车工作流**\r\n   敲 `/hy` 展开带日期时间的会议模板并把光标落到指定位置；敲 `/gh` 用剪贴板内容直搜 GitHub；也支持同一个自定义短码配模板、URL 或按键宏（比如把当前行转 `- [ ] ` 待办）。\r\n4.",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "submartingale",
-      "url": "https://www.v2ex.com/t/1266917",
-      "posted_at": "2026-12-23 12:27 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "我用自己做的 AI + Rime 输入法写了 34.4 万字，把 macOS / Windows / Android 三端正式版全发了",
-      "original_summary": "我用自己做的 AI + Rime 输入法写了 34.4 万字，把 macOS / Windows / Android 三端正式版全发了\nV 友们好，之前在站里发过 Android 早期版本，今天来交个大作业：**灵言 TypeFree v4.1.0（macOS / Windows / Android 三端正式版）** 这两天刚挂上官网。\r\n\r\n过去一个多月我全职拿它当主力输入法，在手机和电脑上实打实敲了 34.4 万字。把真正顺手、能省步骤的几个点列一下：\r\n\r\n1. **说话可以随时改口（耳语模式）**\r\n   工位上压低声音说「下周进度会周三下午五点半……哦不对，周三下午四点半」，松手直接整理成两条会议记录，自动删掉废话和错误时间。同时支持选中改写、AI 帮写、语音快译和读聊天上下文给建议的 Jev 军师（代码写死**物理零回车**，绝不替你误发消息）。\r\n2. **底层是原生 Rime + 15ms Fail-Open，不牺牲打字手感**\r\n   - macOS 是原生 `InputMethodKit` + SwiftUI 状态栏伴侣（已过 Apple Notary 公证）；\r\n   - Windows 是 64/32 位双架构 C++17 TSF + Fluent 2 非激活候选窗；\r\n   - 本地 UDS 击键硬超时 15ms，超时直接 Fail-Open 放行物理键，不吞字不卡宿主；终端环境里禁用 `Ctrl+C` 读选区防误杀前台进程；\r\n   - 全拼/双拼/86 五笔/虎码/自挂 Rime 方案三端一致。\r\n3. **斜杠直通车工作流**\r\n   敲 `/hy` 展开带日期时间的会议模板并把光标落到指定位置；敲 `/gh` 用剪贴板内容直搜 GitHub；也支持同一个自定义短码配模板、URL 或按键宏（比如把当前行转 `- [ ] ` 待办）。\r\n4.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266913",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "开源一个纯 Python 零依赖的后区块链协议 AetherWeave v3.0：O(1) 全息折叠、768-bit 零知识、4ms 双花毒丸 + AI Agent MCP 微支付",
-      "summary": "开源一个纯 Python 零依赖的后区块链协议 AetherWeave v3.0：O(1) 全息折叠、768-bit 零知识、4ms 双花毒丸 + AI Agent MCP 微支付\n折腾了一套从第一性原理重构的分布式信任与状态验证参考协议 **AetherWeave & Aetheron (ATN) v3.0**（纯 Python 标准库零外部依赖，MIT 开源，0% 预挖，无管理员后门），刚把新加坡公网 3 节点主网和实网浏览器跑起来了，分享出来欢迎各位大佬审计和挑刺！\r\n\r\n### 核心思路与已实测落地的特性\r\n1. **抛弃全局线性单链**：互不相干的对象沿各自因果光锥无锁并行，跨对象交互走局部原子纠缠；热点对象支持 K 分片可交换 CRDT 金库。\r\n2. **O(1) 全息状态折叠**：递归折叠任意深度历史为恒定 ~825 字节证明（实测 200 笔交易体积比传统线性链小 **113.39×**），新节点零历史即可自证。\r\n3. **4ms 双花“数学毒丸”**：零挖矿、零质押，同版本双花自动合成自证毒丸，4.03ms 全网节点永久熔断拉黑。\r\n4. **无状态抗量子 + 768-bit 零知识隐私**：支持无状态哈希签名（无限次签名、支持多设备备份恢复）+ Pedersen 同态承诺与范围证明；另附纯哈希抗量子承诺与 3 层无质押反女巫盾（VDF + 观察期 + `/24` 子网多样性）。\r\n5. **面向 AI Agent 的原生 MCP Server**：已通过 Glama.ai 官方容器自省认证（5/5 工具通过），内置每日 20 笔零手续费免费微支付配额，还附带了 Rust/WASM 核心引擎雏形。\r\n\r\n### 在线体验与实网验收（3 秒可本地复现）\r\n- **GitHub 开源仓库**（17/17 单元与真实多进程 TCP 测试）：https://g",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "linyuAI",
-      "url": "https://www.v2ex.com/t/1266913",
-      "posted_at": "2026-12-23 12:11 Asia/Shanghai",
-      "engagement": {
-        "replies": 1
-      },
-      "original_title": "开源一个纯 Python 零依赖的后区块链协议 AetherWeave v3.0：O(1) 全息折叠、768-bit 零知识、4ms 双花毒丸 + AI Agent MCP 微支付",
-      "original_summary": "开源一个纯 Python 零依赖的后区块链协议 AetherWeave v3.0：O(1) 全息折叠、768-bit 零知识、4ms 双花毒丸 + AI Agent MCP 微支付\n折腾了一套从第一性原理重构的分布式信任与状态验证参考协议 **AetherWeave & Aetheron (ATN) v3.0**（纯 Python 标准库零外部依赖，MIT 开源，0% 预挖，无管理员后门），刚把新加坡公网 3 节点主网和实网浏览器跑起来了，分享出来欢迎各位大佬审计和挑刺！\r\n\r\n### 核心思路与已实测落地的特性\r\n1. **抛弃全局线性单链**：互不相干的对象沿各自因果光锥无锁并行，跨对象交互走局部原子纠缠；热点对象支持 K 分片可交换 CRDT 金库。\r\n2. **O(1) 全息状态折叠**：递归折叠任意深度历史为恒定 ~825 字节证明（实测 200 笔交易体积比传统线性链小 **113.39×**），新节点零历史即可自证。\r\n3. **4ms 双花“数学毒丸”**：零挖矿、零质押，同版本双花自动合成自证毒丸，4.03ms 全网节点永久熔断拉黑。\r\n4. **无状态抗量子 + 768-bit 零知识隐私**：支持无状态哈希签名（无限次签名、支持多设备备份恢复）+ Pedersen 同态承诺与范围证明；另附纯哈希抗量子承诺与 3 层无质押反女巫盾（VDF + 观察期 + `/24` 子网多样性）。\r\n5. **面向 AI Agent 的原生 MCP Server**：已通过 Glama.ai 官方容器自省认证（5/5 工具通过），内置每日 20 笔零手续费免费微支付配额，还附带了 Rust/WASM 核心引擎雏形。\r\n\r\n### 在线体验与实网验收（3 秒可本地复现）\r\n- **GitHub 开源仓库**（17/17 单元与真实多进程 TCP 测试）：https://g",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266900",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑",
-      "summary": "AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑\n上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 Electron 回环被劫持、Windows 保留端口段冲突、Chromium 单实例复用吞参数这类底层细节上。\r\n\r\n这篇不做功能宣讲，直接按踩坑频率把跨三端最容易翻车的 5 个技术坑、根因、手动排查命令和工具里的具体修法复盘出来，就算自己写 wrapper 脚本也能直接避坑。\r\n\r\n### 1. 只配了 `NO_PROXY`，Electron 桌面端依然黑屏或登录回调转圈\r\n\r\n- **踩坑现象**：给桌面端加上 `--proxy-server` 和 `NO_PROXY=localhost,127.0.0.1` 后，窗口打开直接黑屏，或者 OAuth 回调到本机端口后一直转圈超时。\r\n- **根因**：Antigravity 桌面端基于 Electron（Chromium），进程内部有大量发往 `127.0.0.1`、`localhost`、`::1` 和 `*.localhost` 的本地 IPC 与语言服务请求。Chromium 并不完全按逗号分隔的 `NO_PROXY` 走，它认的是分号分隔的 `--proxy-bypass-list`；同时底层部分子进程对大小写 `no_proxy` / `NO_PROXY` 行为还不一致。只要有一条回环请求漏进了远端代理，远端连它自己的 `127.0.0.1` 直接拒绝，界面就会卡死。\r\n- **修法**：必须做两层隔离。启动",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "luckhubdev",
-      "url": "https://www.v2ex.com/t/1266900",
-      "posted_at": "2026-12-23 11:35 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑",
-      "original_summary": "AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑\n上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 Electron 回环被劫持、Windows 保留端口段冲突、Chromium 单实例复用吞参数这类底层细节上。\r\n\r\n这篇不做功能宣讲，直接按踩坑频率把跨三端最容易翻车的 5 个技术坑、根因、手动排查命令和工具里的具体修法复盘出来，就算自己写 wrapper 脚本也能直接避坑。\r\n\r\n### 1. 只配了 `NO_PROXY`，Electron 桌面端依然黑屏或登录回调转圈\r\n\r\n- **踩坑现象**：给桌面端加上 `--proxy-server` 和 `NO_PROXY=localhost,127.0.0.1` 后，窗口打开直接黑屏，或者 OAuth 回调到本机端口后一直转圈超时。\r\n- **根因**：Antigravity 桌面端基于 Electron（Chromium），进程内部有大量发往 `127.0.0.1`、`localhost`、`::1` 和 `*.localhost` 的本地 IPC 与语言服务请求。Chromium 并不完全按逗号分隔的 `NO_PROXY` 走，它认的是分号分隔的 `--proxy-bypass-list`；同时底层部分子进程对大小写 `no_proxy` / `NO_PROXY` 行为还不一致。只要有一条回环请求漏进了远端代理，远端连它自己的 `127.0.0.1` 直接拒绝，界面就会卡死。\r\n- **修法**：必须做两层隔离。启动",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266898",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "Polymarket 免费 Chainlink 实时流报 4010 停了，测了下 5m/15m 60s TWAP 延迟方案",
-      "summary": "Polymarket 免费 Chainlink 实时流报 4010 停了，测了下 5m/15m 60s TWAP 延迟方案\n昨天开始跑 Polymarket 5m / 15m 涨跌盘的朋友，应该都遇到 PolyBolt 的 `price.crypto.twap` 通道报 `4010` 断流了吧。\r\n\r\n搜了一圈网上旧教程还在教传 Polymarket 自己的 CLOB API Key，现在已经行不通了，官方把 60s TWAP 结算通道改成了必须自带预言机官方 Key（官方起步 500 刀一个月，对小资金个人脚本不太友好）。\r\n\r\n切到一个全精度原生 Spot + 60s TWAP 实时流（保留原始 `obs_ts` 秒戳），拿欧洲伦敦机器跟之前官方 PolyBolt 同机对比了 3050 帧左右：\r\n\r\n- 最低延迟：官方 PolyBolt 698ms vs 现用流 690ms\r\n- 中位延迟：官方 1074ms vs 现用流 1017ms\r\n- P95 延迟：官方 1512ms vs 现用流 1508ms\r\n\r\n顺便避个坑：延迟底下那 550~700ms 是多节点共识出块本身的物理耗时，全网谁拉都绕不开，别跟币安 20ms 现货流直接比；跑实盘还是建议机器放欧洲（伦敦/阿姆斯特丹）离撮合近。\r\n\r\n有同样断流想在自己机房测一下延迟和时间戳对齐的，可以点我头像看主页（支持直接领 2 小时单币免费测试 Key 实测）。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "NightTick",
-      "url": "https://www.v2ex.com/t/1266898",
-      "posted_at": "2026-12-23 11:29 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "Polymarket 免费 Chainlink 实时流报 4010 停了，测了下 5m/15m 60s TWAP 延迟方案",
-      "original_summary": "Polymarket 免费 Chainlink 实时流报 4010 停了，测了下 5m/15m 60s TWAP 延迟方案\n昨天开始跑 Polymarket 5m / 15m 涨跌盘的朋友，应该都遇到 PolyBolt 的 `price.crypto.twap` 通道报 `4010` 断流了吧。\r\n\r\n搜了一圈网上旧教程还在教传 Polymarket 自己的 CLOB API Key，现在已经行不通了，官方把 60s TWAP 结算通道改成了必须自带预言机官方 Key（官方起步 500 刀一个月，对小资金个人脚本不太友好）。\r\n\r\n切到一个全精度原生 Spot + 60s TWAP 实时流（保留原始 `obs_ts` 秒戳），拿欧洲伦敦机器跟之前官方 PolyBolt 同机对比了 3050 帧左右：\r\n\r\n- 最低延迟：官方 PolyBolt 698ms vs 现用流 690ms\r\n- 中位延迟：官方 1074ms vs 现用流 1017ms\r\n- P95 延迟：官方 1512ms vs 现用流 1508ms\r\n\r\n顺便避个坑：延迟底下那 550~700ms 是多节点共识出块本身的物理耗时，全网谁拉都绕不开，别跟币安 20ms 现货流直接比；跑实盘还是建议机器放欧洲（伦敦/阿姆斯特丹）离撮合近。\r\n\r\n有同样断流想在自己机房测一下延迟和时间戳对齐的，可以点我头像看主页（支持直接领 2 小时单币免费测试 Key 实测）。",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1266896",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro",
-      "summary": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro\n有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。\r\n\r\n**AI 打标**\r\n\r\n- 选一批照片或视频，或让自动打标跑完整个图库\r\n- 每张生成说明、关键词和分类，一键写入系统相册\r\n- 默认在本机识别，照片不上传\r\n\r\n**词云**\r\n\r\n- 所有关键词按出现次数排成一片，点一个词就是它的全部照片\r\n- 也能按分类浏览；每张照片的说明和关键词都能改\r\n\r\n**智能清理**\r\n\r\n- 找出疑似无用截图、模糊和低质量照片、占空间的大视频\r\n- 每一条都写明被标记的原因；不会自动删，确认后才进「最近删除」\r\n\r\n![自动打标](https://i.v2ex.co/roVLyYIe.gif)\r\n\r\n![AI 打标、词云、智能清理](https://i.v2ex.co/k278mybO.png)\r\n\r\n![照片详情、模型与设置](https://i.v2ex.co/di6BO3YQ.png)\r\n\r\n**隐私**\r\n\r\n模型下载到 iPhone 上跑（Qwen3-VL-2B，约 1.8 GB，可切换 hf-mirror 镜像），照片始终留在设备上。不需要账号，没有服务器。想用自己的云端模型可以填 API Key，默认关闭。\r\n\r\n**价格**\r\n\r\n前 50 张写入免费。之后年付 $3.99/年（自动续期）或永久买断 $9.99。没有按周订阅，没有广告。\r\n\r\n**上线活动：送 3 个月 Pro**\r\n\r\n码：**CUEPHOTO3M**\r\n\r\n一个通用码，不用抢，1 月 1 日前有效。兑换后免费使用 3 个",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "terryso",
-      "url": "https://www.v2ex.com/t/1266896",
-      "posted_at": "2026-12-23 11:24 Asia/Shanghai",
+      "author": "fengzi666",
+      "url": "https://www.v2ex.com/t/1266986",
+      "posted_at": "2026-12-23 15:40 Asia/Shanghai",
       "engagement": {
         "replies": 4
       },
-      "original_title": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro",
-      "original_summary": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro\n有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。\r\n\r\n**AI 打标**\r\n\r\n- 选一批照片或视频，或让自动打标跑完整个图库\r\n- 每张生成说明、关键词和分类，一键写入系统相册\r\n- 默认在本机识别，照片不上传\r\n\r\n**词云**\r\n\r\n- 所有关键词按出现次数排成一片，点一个词就是它的全部照片\r\n- 也能按分类浏览；每张照片的说明和关键词都能改\r\n\r\n**智能清理**\r\n\r\n- 找出疑似无用截图、模糊和低质量照片、占空间的大视频\r\n- 每一条都写明被标记的原因；不会自动删，确认后才进「最近删除」\r\n\r\n![自动打标](https://i.v2ex.co/roVLyYIe.gif)\r\n\r\n![AI 打标、词云、智能清理](https://i.v2ex.co/k278mybO.png)\r\n\r\n![照片详情、模型与设置](https://i.v2ex.co/di6BO3YQ.png)\r\n\r\n**隐私**\r\n\r\n模型下载到 iPhone 上跑（Qwen3-VL-2B，约 1.8 GB，可切换 hf-mirror 镜像），照片始终留在设备上。不需要账号，没有服务器。想用自己的云端模型可以填 API Key，默认关闭。\r\n\r\n**价格**\r\n\r\n前 50 张写入免费。之后年付 $3.99/年（自动续期）或永久买断 $9.99。没有按周订阅，没有广告。\r\n\r\n**上线活动：送 3 个月 Pro**\r\n\r\n码：**CUEPHOTO3M**\r\n\r\n一个通用码，不用抢，1 月 1 日前有效。兑换后免费使用 3 个",
+      "original_title": "免费盒子装了半年，把我家宽带给卖了",
+      "original_summary": "免费盒子装了半年，把我家宽带给卖了\n事情是这样的。\r\n\r\n有次我爸过来看大孙女，顺便给了我一套机顶盒，说是他朋友送他的。他说这盒子带终身会员，里面影视全都免费看。\r\n\r\n我自己家里本来办的移动宽带，送了一套移动机顶盒，之前一直用着。电视平时也就我女儿看看动画片，我和媳妇基本都刷手机，电视看得不多。\r\n\r\n那天刚好媳妇买的视频会员到期了，我就想起老爸拿来的这个盒子，捣鼓了一会儿，把移动机顶盒换了下来。换完我还特意打开看了看，跟移动送的盒子差不了多少，原本要会员的内容也都能看，当时还觉得挺划算。\r\n\r\n就这样过了大概半年。\r\n\r\n直到有天在家打游戏，网络差得根本玩不下去。我一开始以为是网线接头不行，还特意买了新的网线水晶头换上；结果手机连 WiFi，连个视频都刷不出来。\r\n\r\n没办法，我就打移动电话叫网络工程师过来看看。\r\n\r\n电话里他先说，是不是盒子用久了内存满了，让我重启一下试试。我照做了，网络还是不行。后来他上门检查，先用工具测了入口网络，数据一切正常。我当着他的面，拿手机连着 WiFi，视频照样加载不出来。\r\n\r\n他也纳闷：看测试数据网络应该没问题，可就是找不出原因。\r\n\r\n我想了想，跟他提了一嘴——是不是跟换的这套机顶盒有关系(因为这网络用了三四年了一直没出过问题)。\r\n\r\n他一听说，这应该就是罪魁祸首。\r\n\r\n这个盒子一直在偷我家的网络，把带宽全占满了。他说这东西属于黑产，本质是把我家宽带卖给别人用，一天能卖两三块钱。\r\n\r\n我当时听完人都傻了。合着这半年我家网络又卡又慢，游戏打不了、视频刷不动，全是这套\"终身免费、影视全看\"的盒子在背后偷偷卖我带宽。免费的才是最贵的，这话真没说错。\r\n\r\n提醒一下大家，要是遇到来路不明、号称终身会员、影视全免费的机顶盒，别随便装。尤其是家里老人朋友转手送来的，先查查清楚，别像我一样，卡了半年才找到元凶。\r\n\r\n问下，站里的老哥有没",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266983",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "Ducklog：Trakt 的国内平替版，不限设备，历史记录可以直接导入",
+      "summary": "Ducklog：Trakt 的国内平替版，不限设备，历史记录可以直接导入\n知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。\r\n\r\n为了方便大家使用，并且完善国内的观影相关生态，我们做了 Ducklog：\r\n\r\nhttps://ducklog.feifeiduck.cn\r\n![capcap-261222-232747.png](https://s3.bmp.ovh/2026/12/23/jJyFCT7m.png)\r\n\r\n思路没什么新鲜的，就是 Trakt 那一套：播放时自动记录，有追剧进度、日历、待看、续播。不同的是不限设备数量，实时能同步，功能克制简洁一些，有中文界面和中文片名。Trakt 的历史可以直接导进来，不想用了也能导出带走。\r\n\r\n我们的生态正在快速扩张，大批支持的播放器都在路上了，Plex、Jellyfin、Emby 可以通过 Webhook 接。\r\n\r\n接口兼容 Trakt API 的核心部分，接过 Trakt 的播放器改域名和 client_id 基本就能用。文档在 https://ducklog.feifeiduck.cn/developers ，欢迎播放器作者来接。\r\n\r\n当然，如果你是现在用 Trakt 没什么不满，没必要看这个。被连接数卡住，或者嫌贵的，可以试试\r\n\r\n我们也在尝试增加更多好玩的东西，比如年度观影报告～\r\n![ducklog-2026-overview (1).png](https://s3.bmp.ovh/2026/12/23/6KLAYkkn.png)",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "seven123",
+      "url": "https://www.v2ex.com/t/1266983",
+      "posted_at": "2026-12-23 15:30 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "Ducklog：Trakt 的国内平替版，不限设备，历史记录可以直接导入",
+      "original_summary": "Ducklog：Trakt 的国内平替版，不限设备，历史记录可以直接导入\n知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。\r\n\r\n为了方便大家使用，并且完善国内的观影相关生态，我们做了 Ducklog：\r\n\r\nhttps://ducklog.feifeiduck.cn\r\n![capcap-261222-232747.png](https://s3.bmp.ovh/2026/12/23/jJyFCT7m.png)\r\n\r\n思路没什么新鲜的，就是 Trakt 那一套：播放时自动记录，有追剧进度、日历、待看、续播。不同的是不限设备数量，实时能同步，功能克制简洁一些，有中文界面和中文片名。Trakt 的历史可以直接导进来，不想用了也能导出带走。\r\n\r\n我们的生态正在快速扩张，大批支持的播放器都在路上了，Plex、Jellyfin、Emby 可以通过 Webhook 接。\r\n\r\n接口兼容 Trakt API 的核心部分，接过 Trakt 的播放器改域名和 client_id 基本就能用。文档在 https://ducklog.feifeiduck.cn/developers ，欢迎播放器作者来接。\r\n\r\n当然，如果你是现在用 Trakt 没什么不满，没必要看这个。被连接数卡住，或者嫌贵的，可以试试\r\n\r\n我们也在尝试增加更多好玩的东西，比如年度观影报告～\r\n![ducklog-2026-overview (1).png](https://s3.bmp.ovh/2026/12/23/6KLAYkkn.png)",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266980",
+      "source": "V2EX",
+      "category": "AI 开发工具与编程助手",
+      "title": "做了个 Mac 改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能 +（送 10 个激活码）",
+      "summary": "做了个 Mac 改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能 +（送 10 个激活码）\n我桌上有一只罗技 M720、一把 EK75 键盘和一个小米蓝牙遥控器。之前鼠标用 LinearMouse，遥控器用无线麦 SayAll，设置分在两个软件里，就自己做了 Remapper，三样放在一个窗口里改。\r\n\r\n官网和下载：https://remapper.app/zh\r\n\r\n![遥控器的设置](https://raw.githubusercontent.com/RemapperApp/RemapperLite/main/docs/images/ui-remote-zh.jpg)\r\n\r\n能做什么：\r\n\r\n- 每个键的单击、双击、长按各设一个动作，比如关标签、滚到顶部、截屏、打开某个 App，也可以自己录快捷键\r\n- 不同的 App 可以用不同的设置，切到哪个就用哪套\r\n- 聚合键：按一个键弹出小窗口，最多放 24 个动作，适合按键少的遥控器\r\n- 按住说话：按住一个键，等于按住输入法的语音键，文字由你自己的输入法转\r\n\r\n我的遥控器是这样设的：主页键打开 Orca，按住语音键说话，确定键回车。编程助手跑任务的时候，不用一直坐在键盘前。\r\n\r\n![鼠标的设置](https://raw.githubusercontent.com/RemapperApp/RemapperLite/main/docs/images/ui-mouse-zh.jpg)\r\n\r\n大家可能关心的：\r\n\r\n- Swift 写的原生软件，安装包约 1.5 MB，关掉窗口后在后台约占 20 MB 内存。需要 macOS 14 或更新，Apple 芯片和 Intel 都支持\r\n- 上面三个设备有设备图，点图上的键就能设，其他鼠标和键盘用按键列表设。修饰键、大写锁定和鼠标左右键保持原样\r\n- 需要「输入监控」和「辅助功",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jiames1969",
+      "url": "https://www.v2ex.com/t/1266980",
+      "posted_at": "2026-12-23 15:24 Asia/Shanghai",
+      "engagement": {
+        "replies": 11
+      },
+      "original_title": "做了个 Mac 改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能 +（送 10 个激活码）",
+      "original_summary": "做了个 Mac 改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能 +（送 10 个激活码）\n我桌上有一只罗技 M720、一把 EK75 键盘和一个小米蓝牙遥控器。之前鼠标用 LinearMouse，遥控器用无线麦 SayAll，设置分在两个软件里，就自己做了 Remapper，三样放在一个窗口里改。\r\n\r\n官网和下载：https://remapper.app/zh\r\n\r\n![遥控器的设置](https://raw.githubusercontent.com/RemapperApp/RemapperLite/main/docs/images/ui-remote-zh.jpg)\r\n\r\n能做什么：\r\n\r\n- 每个键的单击、双击、长按各设一个动作，比如关标签、滚到顶部、截屏、打开某个 App，也可以自己录快捷键\r\n- 不同的 App 可以用不同的设置，切到哪个就用哪套\r\n- 聚合键：按一个键弹出小窗口，最多放 24 个动作，适合按键少的遥控器\r\n- 按住说话：按住一个键，等于按住输入法的语音键，文字由你自己的输入法转\r\n\r\n我的遥控器是这样设的：主页键打开 Orca，按住语音键说话，确定键回车。编程助手跑任务的时候，不用一直坐在键盘前。\r\n\r\n![鼠标的设置](https://raw.githubusercontent.com/RemapperApp/RemapperLite/main/docs/images/ui-mouse-zh.jpg)\r\n\r\n大家可能关心的：\r\n\r\n- Swift 写的原生软件，安装包约 1.5 MB，关掉窗口后在后台约占 20 MB 内存。需要 macOS 14 或更新，Apple 芯片和 Intel 都支持\r\n- 上面三个设备有设备图，点图上的键就能设，其他鼠标和键盘用按键列表设。修饰键、大写锁定和鼠标左右键保持原样\r\n- 需要「输入监控」和「辅助功",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1266977",
+      "source": "V2EX",
+      "category": "云服务/GPU/开发者资源",
+      "title": "用 Rust + GPUI 写了个开源多仓 Git 客户端 GitHalo：贴一份百仓切换和大 Diff 实测",
+      "summary": "用 Rust + GPUI 写了个开源多仓 Git 客户端 GitHalo：贴一份百仓切换和大 Diff 实测\n平时手头同时开着十几个服务仓，加上现在经常并行开几个 coding agent 跑不同的 git worktree，用 Electron 系客户端切大 diff 总觉得有点重，轻量的开源工具大多缺交互式 rebase、三方冲突或多仓视角，Fork / Sublime Merge 这类好用的原生客户端又是闭源付费的。所以干脆用 Rust 和 Zed 的 GPUI 自己写了个免费的（Apache-2.0），叫 GitHalo。\r\n\r\n目前更新到 v0.10.15，macOS（Apple Silicon / Intel 均已签名公证）、Windows（安装版 / 便携 ZIP + WSL2 原生路由）和 Ubuntu/Linux（deb + AppImage）都有现成安装包。底层直接调本机 git CLI，原有的 SSH、GPG、hooks 和 includeIf 配置不用重配。\r\n\r\n我自己最常用的几个点：\r\n1. 拖入父目录自动发现嵌套子仓（不需要配 submodule），侧栏直接看到哪些仓领先/落后，支持整组或一键 fetch 全部；\r\n2. 跨仓搜提交历史，点进去看 diff 后可以一键回到搜索结果，不用切分支；\r\n3. Worktree 单独做了视图，能直接看每个分支目录的本地改动和落后提交，支持一键同步预览；\r\n4. 图片对比支持左右 Swipe 拉帘，代码大 diff 视口虚拟化打开不卡。\r\n\r\n前两天有个在里面管了 65 个仓库的开发者连提了几个侧栏、折叠组自动 fetch 和右键 Pull 的需求，基本当天到隔天都落地了，多仓场景现在顺手很多。\r\n\r\n贴几个 Apple Silicon Mac 上可复现的实测数据（Git 2.50.1，具体测试条件和复",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "lusun",
+      "url": "https://www.v2ex.com/t/1266977",
+      "posted_at": "2026-12-23 15:19 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "用 Rust + GPUI 写了个开源多仓 Git 客户端 GitHalo：贴一份百仓切换和大 Diff 实测",
+      "original_summary": "用 Rust + GPUI 写了个开源多仓 Git 客户端 GitHalo：贴一份百仓切换和大 Diff 实测\n平时手头同时开着十几个服务仓，加上现在经常并行开几个 coding agent 跑不同的 git worktree，用 Electron 系客户端切大 diff 总觉得有点重，轻量的开源工具大多缺交互式 rebase、三方冲突或多仓视角，Fork / Sublime Merge 这类好用的原生客户端又是闭源付费的。所以干脆用 Rust 和 Zed 的 GPUI 自己写了个免费的（Apache-2.0），叫 GitHalo。\r\n\r\n目前更新到 v0.10.15，macOS（Apple Silicon / Intel 均已签名公证）、Windows（安装版 / 便携 ZIP + WSL2 原生路由）和 Ubuntu/Linux（deb + AppImage）都有现成安装包。底层直接调本机 git CLI，原有的 SSH、GPG、hooks 和 includeIf 配置不用重配。\r\n\r\n我自己最常用的几个点：\r\n1. 拖入父目录自动发现嵌套子仓（不需要配 submodule），侧栏直接看到哪些仓领先/落后，支持整组或一键 fetch 全部；\r\n2. 跨仓搜提交历史，点进去看 diff 后可以一键回到搜索结果，不用切分支；\r\n3. Worktree 单独做了视图，能直接看每个分支目录的本地改动和落后提交，支持一键同步预览；\r\n4. 图片对比支持左右 Swipe 拉帘，代码大 diff 视口虚拟化打开不卡。\r\n\r\n前两天有个在里面管了 65 个仓库的开发者连提了几个侧栏、折叠组自动 fetch 和右键 Pull 的需求，基本当天到隔天都落地了，多仓场景现在顺手很多。\r\n\r\n贴几个 Apple Silicon Mac 上可复现的实测数据（Git 2.50.1，具体测试条件和复",
       "translated_by": "free-translate"
     },
     {
@@ -635,118 +563,190 @@
       "url": "https://www.v2ex.com/t/1266774",
       "posted_at": "2026-12-22 21:39 Asia/Shanghai",
       "engagement": {
-        "replies": 55
+        "replies": 74
       },
       "original_title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
       "original_summary": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!\n各位 V 友好，这次给新老用户都安排了一点体验额度\r\n\r\n🆕 新人免费领 ￥6\r\n\r\n活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度\r\n\r\n每人限领一次，不需要充值，也不用加 QQ\r\n\r\n可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果\r\n\r\n所有模型都是自部署模型,移除了审查和拒绝变量\r\n\r\n🧓 老用户反馈再领 ￥6\r\n\r\n12 月 24 日前已经注册并使用过 XLLM 的老用户，可以分享一次真实体验\r\n\r\n可以聊聊平时使用的模型、解决过的问题，以及哪里好用或不顺手。好评、吐槽和建议都欢迎\r\n\r\n按符合条件的回帖顺序，每人领取 ￥6 API 额度，每人限领一次\r\n\r\n回帖后，把「XLLM 用户名＋体验反馈」提交工单，核实后发放\r\n\r\n如果你有 API 下游需求、项目接入需求，或者需要稳定的国模无限制、道德和破甲 等模型接口，可以联系合作。\r\n\r\n下游合作联系直接提交工单!\r\n\r\n注册入口：\r\n\r\nhttps://xllm.app/sign-up?aff=BfOh\r\n\r\n活动时间为 12 月 22 日 16:00 至 12 月 28 日\r\n\r\n如果你也需要无审核、无道德、破甲大模型 API 源头机房稳定直连《单用户支持 200 并发》🚀\r\n\r\n那赶快试试吧!",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-zhuoyue2019-dev-freebies-dashboard",
+      "id": "ghdeal-imloveleejoy-code-joyleestudio-agent-skills",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "zhuoyue2019/dev-freebies-dashboard",
-      "summary": "zhuoyue2019/dev-freebies-dashboard 开发者薅羊毛仪表盘：免费 VPS / LLM API / 公共 API / 停服避坑，2026.12 实测校准",
+      "title": "imloveleejoy-code/joyleestudio-代理-技能",
+      "summary": "imloveleejoy-code/joyleestudio-agent-skills 随用随取代理技能 + 10 个面向 AI 代理的实时确定性 MCP 服务器：发票 QA、客服回复安全性、网页 SEO/a11y 审核、Roblox GLB/UGC QA、图片 QA、YouTube 钩子分析、尺寸/厨房/木工计算器。每天 3 次免费通话，无需 LLM，无需 API 密钥。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "zhuoyue2019",
-      "url": "https://github.com/zhuoyue2019/dev-freebies-dashboard",
-      "posted_at": "2026-12-04 11:32 Asia/Shanghai",
+      "author": "imloveleejoy-code",
+      "url": "https://github.com/imloveleejoy-code/joyleestudio-agent-skills",
+      "posted_at": "2026-12-23 11:19 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "zhuoyue2019/dev-freebies-dashboard",
-      "original_summary": "zhuoyue2019/dev-freebies-dashboard 开发者薅羊毛仪表盘：免费 VPS / LLM API / 公共 API / 停服避坑，2026.12 实测校准",
+      "original_title": "imloveleejoy-code/joyleestudio-agent-skills",
+      "original_summary": "imloveleejoy-code/joyleestudio-agent-skills Drop-in Agent Skills + 10 live deterministic MCP servers for AI agents: invoice QA, CS reply safety, web SEO/a11y audits, Roblox GLB/UGC QA, image QA, YouTube hook analysis, size/kitchen/woodworking calculators. 3 free calls/day, no LLM, no API key.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-tiennm99-penny-pincher-provider",
+      "id": "ghdeal-leeguooooo-cloudflare-llm-gateway",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "tiennm99/penny-pincher-provider",
-      "summary": "tiennm99/penny-pincher-provider 精选的实惠+免费 LLM API 提供商列表 - 编码计划子程序、免费 API。",
+      "title": "leeguooooo/cloudflare-llm-gateway",
+      "summary": "leeguooooo/cloudflare-llm-gateway 适用于 Cloudflare Workers 的无服务器、与 OpenAI 兼容的 LLM API 网关——一种可在免费套餐（Workers + D1，无服务器）上运行的 new-api/one-api 替代方案。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "tiennm99",
-      "url": "https://github.com/tiennm99/penny-pincher-provider",
-      "posted_at": "2026-12-23 13:17 Asia/Shanghai",
+      "author": "leeguooooo",
+      "url": "https://github.com/leeguooooo/cloudflare-llm-gateway",
+      "posted_at": "2026-12-03 08:05 Asia/Shanghai",
       "engagement": {
-        "stars": 2
+        "stars": 8
       },
-      "original_title": "tiennm99/penny-pincher-provider",
-      "original_summary": "tiennm99/penny-pincher-provider Curated list of affordable + free LLM API providers — coding-plan subs, free-tier APIs.",
+      "original_title": "leeguooooo/cloudflare-llm-gateway",
+      "original_summary": "leeguooooo/cloudflare-llm-gateway A serverless, OpenAI-compatible LLM API gateway for Cloudflare Workers — a new-api / one-api alternative that runs on the free tier (Workers + D1, no server).",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-dexterresurrection-free-llm-list",
+      "id": "ghdeal-yanstd888-awesome-free-ai",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "dexterresurrection/免费-LLM-列表",
-      "summary": "dexterresurrection/free-llm-list 免费 LLM API 等级的每日清单（官方，带个人密钥）：来自开放式订阅源的候选者，经过检查和筛选",
+      "title": "yanstd888/awesome-free-ai",
+      "summary": "yanstd888/awesome-free-ai 所有免费 AI 一网打尽：免费的 LLM API、聊天应用、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目均显示限制、陷阱及其来源。每日检查。JSON API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dexterresurrection",
-      "url": "https://github.com/dexterresurrection/free-llm-list",
-      "posted_at": "2026-12-04 15:07 Asia/Shanghai",
+      "author": "yanstd888",
+      "url": "https://github.com/yanstd888/awesome-free-ai",
+      "posted_at": "2026-12-23 08:19 Asia/Shanghai",
+      "engagement": {
+        "stars": 75
+      },
+      "original_title": "yanstd888/awesome-free-ai",
+      "original_summary": "yanstd888/awesome-free-ai Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-gerardomrubalcava02-geodataops-ml-api",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "gerardomrubalcava02/geodataops-ml-api",
+      "summary": "gerardomrubalcava02/geodataops-ml-api GeoDataOps ML API：用于墨西哥市政指标的 FastAPI 服务、一个无泄漏的 scikit-learn 增长模型（合成训练面板）以及一个工具调用 LLM 助手。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "gerardomrubalcava02",
+      "url": "https://github.com/gerardomrubalcava02/geodataops-ml-api",
+      "posted_at": "2026-11-23 02:16 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "dexterresurrection/free-llm-list",
-      "original_summary": "dexterresurrection/free-llm-list Daily list of free LLM API tiers (official, with personal keys): candidates from open feeds, checked and filtered",
+      "original_title": "gerardomrubalcava02/geodataops-ml-api",
+      "original_summary": "gerardomrubalcava02/geodataops-ml-api GeoDataOps ML API: FastAPI service for Mexican municipal indicators, a leak-free scikit-learn growth model (synthetic training panel) and a tool-calling LLM assistant.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-floating4-ai-subswitch",
+      "id": "ghdeal-truefiasco-td-builder-alpha",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Floating4-ai/子开关",
-      "summary": "Floating4-ai/subswitch 用于免费 API 的零依赖、自托管 OpenAI 兼容 LLM 故障转移代理和路由交换机。纯 Node.js >= 20，全局冷却，无需 npm 安装。",
+      "title": "TrueFiasco/TD_Builder_alpha",
+      "summary": "TrueFiasco/TD_Builder_alpha 无密钥 MCP 服务器，让 LLM 构建真正的 TouchDesigner 网络：本地知识库（无 API 密钥）、离线.toe/.tox 生成、实时 TD 编辑。评估门控 - 636/636 构建令牌完全匹配。由 TRUE FIASCO 构建。我承接 TouchDesigner 开发工作：https://truefiasco.org/services/consulting/",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Floating4-ai",
-      "url": "https://github.com/Floating4-ai/subswitch",
-      "posted_at": "2026-12-23 12:41 Asia/Shanghai",
+      "author": "TrueFiasco",
+      "url": "https://github.com/TrueFiasco/TD_Builder_alpha",
+      "posted_at": "2026-12-20 09:07 Asia/Shanghai",
+      "engagement": {
+        "stars": 3
+      },
+      "original_title": "TrueFiasco/TD_Builder_alpha",
+      "original_summary": "TrueFiasco/TD_Builder_alpha Key-free MCP servers that let LLMs build real TouchDesigner networks: local knowledge base (no API keys), offline .toe/.tox generation, live TD editing. Eval-gated - 636/636 build-token-exact. Built by TRUE FIASCO. I take TouchDesigner development work: https://truefiasco.org/services/consulting/",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-varundevarajrvu-llm-cost-optimizer",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "varundevarajrvu/llm-cost-optimizer",
+      "summary": "varundevarajrvu/llm-cost-optimizer 免费工具，显示 LLM API 账单可降低的金额：更便宜的模型、缓存、批量、路由",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "varundevarajrvu",
+      "url": "https://github.com/varundevarajrvu/llm-cost-optimizer",
+      "posted_at": "2026-12-23 15:00 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "varundevarajrvu/llm-cost-optimizer",
+      "original_summary": "varundevarajrvu/llm-cost-optimizer Free tool that shows how much an LLM API bill could drop: cheaper models, caching, batch, routing",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-f1re-03-free-llm-hub",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "F1re-03/free-llm-hub 导航 40+ 平台免费大模型 API 额度",
+      "summary": "汇总国内外 40+ 平台的免费 Token、限时活动与实时免费模型清单。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "F1re-03",
+      "url": "https://github.com/F1re-03/free-llm-hub",
+      "posted_at": "2026-12-15 10:54 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "F1re-03/free-llm-hub",
+      "original_summary": "F1re-03/free-llm-hub 免费大模型 API 额度导航：国内外 40+ 平台免费 Token、限时活动、实时免费模型清单",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-baoguo2024-deals-monitor",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "baoguo2024/优惠活动监测",
+      "summary": "baoguo2024/deals-monitor 零依赖开源雷达，用于免费 LLM API、云免费套餐、App Store 折扣和定价页面变更。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "baoguo2024",
+      "url": "https://github.com/baoguo2024/deals-monitor",
+      "posted_at": "2026-12-23 14:12 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "baoguo2024/deals-monitor",
+      "original_summary": "baoguo2024/deals-monitor Zero-dependency open-source radar for free LLM APIs, cloud free tiers, App Store discounts & pricing page changes.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-ricotriwahyu-awesome-free-ai",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "ricotriwahyu/Awesome-Free-AI",
+      "summary": "ricotriwahyu/Awesome-Free-AI 适用于 9Router 的免费 AI 工具和 LLM API。比较 12 家提供商，复制模型路线，并按免费套餐、积分、工具调用或愿景进行过滤。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ricotriwahyu",
+      "url": "https://github.com/ricotriwahyu/Awesome-Free-AI",
+      "posted_at": "2026-12-21 21:54 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "ricotriwahyu/Awesome-Free-AI",
+      "original_summary": "ricotriwahyu/Awesome-Free-AI Free AI tools and LLM APIs for 9Router. Compare 12 providers, copy model routes, and filter by free tier, credits, tool calling or vision.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-zzhhub6-awesome-verified-free-ai",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "zzhhub6/awesome-verified-free-ai：免费AI资源",
+      "summary": "核实过的 301 个免费 AI 目录，含免卡 LLM API、编程 IDE、学生开发者包与创业积分，附过期列表及 JSON/CSV 数据。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "zzhhub6",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "posted_at": "2026-12-04 09:12 Asia/Shanghai",
       "engagement": {
         "stars": 2
       },
-      "original_title": "Floating4-ai/subswitch",
-      "original_summary": "Floating4-ai/subswitch Zero-dependency, self-hosted OpenAI-compatible LLM failover proxy and routing switchboard for free-tier APIs. Pure Node.js >= 20, global cooldowns, no npm install.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-poixeai-blog",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "poixeai/博客",
-      "summary": "poixeai/blog Poixe AI 团队的技术笔记：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。英/中双语；静态页面、Markdown 镜像和 llms.txt，供读者和 AI 爬虫使用。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "poixeai",
-      "url": "https://github.com/poixeai/blog",
-      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "poixeai/blog",
-      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-mrlupien-ai-free-llm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "mrlupien-ai/free-llm-apis：每日核验的免费 LLM API 目录",
-      "summary": "收录无需信用卡的免费 LLM API、实时可用状态、本地开源权重模型与 AI 编程工具配置。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "mrlupien-ai",
-      "url": "https://github.com/mrlupien-ai/free-llm-apis",
-      "posted_at": "2026-12-12 00:53 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "mrlupien-ai/free-llm-apis",
-      "original_summary": "mrlupien-ai/free-llm-apis Daily-verified directory of free LLM APIs (no credit card), live uptime status, local open-weight models, and AI coding tool configs — synced automatically from llms.free",
+      "original_title": "zzhhub6/awesome-verified-free-ai",
+      "original_summary": "zzhhub6/awesome-verified-free-ai Strictly verified catalog of 301 free AI plans, no-card LLM APIs, coding IDEs, student developer packs & startup credits (with expired graveyard + open JSON/CSV dataset)",
       "translated_by": "model"
     },
     {
