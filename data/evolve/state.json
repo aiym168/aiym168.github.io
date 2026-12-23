@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "changes": [
    {
     "op": "retest",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
+    "name": "极客公园",
+    "key": "geekpark",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "DEV 社区",
+    "key": "DEV.to",
     "why": ""
    },
    {
     "op": "pause",
-    "name": "Synced",
-    "key": "syncedreview-com-feed",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
     "why": "一周都没有新东西"
    },
    {
-    "op": "slower",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
-    "why": "总是重复，没有新东西"
-   },
-   {
-    "op": "slower",
+    "op": "pause",
     "name": "The Gradient",
     "key": "thegradient-pub-rss",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    },
    {
-    "op": "slower",
+    "op": "pause",
     "name": "Chromium Blog",
     "key": "blog-chromium-org-feeds-posts-default",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-23.json",
+  "snapshot": "data/evolve/snapshots/2026-12-24.json",
   "baseline": {
-   "kept": 5191,
+   "kept": 5335,
    "runs": 27,
-   "dead": 40,
-   "checked": 1097,
-   "build_ok": 23,
+   "dead": 38,
+   "checked": 1099,
+   "build_ok": 24,
    "build_bad": 0,
-   "kept_per_run": 192.26,
-   "dead_rate": 0.0365,
+   "kept_per_run": 197.59,
+   "dead_rate": 0.0346,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-24",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-23",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-24",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "model"
   }
  ],
- "last_evolve_date": "2026-12-23"
+ "last_evolve_date": "2026-12-24"
 }
