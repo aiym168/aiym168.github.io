@@ -3,21 +3,14 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 9,
-  "generated_at": "2026-12-24T03:54:50+08:00",
+  "count": 11,
+  "generated_at": "2026-12-24T08:13:04+08:00",
   "items": [
     {
-      "id": "hnhot-51022963",
-      "title": "Show HN：Inferrax – Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 下运行 95B MoE",
+      "id": "hnhot-51027707",
+      "title": "告诉 HN：OpenAI 也在削弱他们的模型，即使有 Daybreak",
       "summary": "",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-51021542",
-      "title": "问 HN：您使用 DeepSeek Harness 的体验如何？",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51021542",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "Hacker News"
     },
     {
@@ -28,11 +21,46 @@
       "source": "Hacker News"
     },
     {
+      "id": "hnhot-51022963",
+      "title": "Show HN：Inferrax – Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 下运行 95B MoE",
+      "summary": "",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51028083",
+      "title": "用于 AI 代理沙盒的 Firecracker 与 GVisor 对比",
+      "summary": "",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News"
+    },
+    {
       "id": "hnhot-51025904",
       "title": "决策模型的推理工程",
       "summary": "",
       "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
       "source": "Hacker News"
+    },
+    {
+      "id": "v2hot-1267123",
+      "title": "以防你还不知道，现在的 Agent 已经可以轻松完成很多网页功能的自动化了",
+      "summary": "以我自己常用的 360 极速浏览器和 Chrome 浏览器为例：先加个启动参数 ``` remote-debugging-port=19222 ``` 然后就可以许愿了，让 Agent 来完成一系列的浏览器自动化操作（比如 V 站的签到） 只需要告诉 Agent: ``` 使用 XX 浏览器的 19222 的 CDP 端口完成自动化操作，帮我在 XX 网站完成 XX 操作 ``` 不需要直接给账号密码 只要浏览器保持登录或者可以自动填充密码就行，还是相当丝滑的 当然，一些复杂验证码可能过不去……",
+      "url": "https://www.v2ex.com/t/1267123",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267097",
+      "title": "做了个 100% 浏览器本地运行的无损图片 EXIF/GPS 清理与 ComfyUI 元数据工具（零上传、保 ICC 色彩）",
+      "summary": "最近折腾完一个小工具站 **MetaTool**（V 友体验拍砖。### 为什么做这个？平时给闲鱼/论坛发图或者给客户交稿前，经常想把照片里的 GPS 坐标、相机机身序列号、裁剪前残留的 EXIF 内嵌缩略图清理掉，但市面上的在线工具普遍有两个痛点：1. **隐私悖论**：本来就是为了保护隐私才清 GPS，结果很多“免费在线 EXIF 清理站”要求先把原图上传到对方服务器。2. **画质与偏色坑**：不少号称前端本地处理的工具，其实是把图片画到 HTML5 ` ` 里重新导出——虽然元",
+      "url": "https://www.v2ex.com/t/1267097",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267125",
+      "title": "Google AI Pro 土区 219.99₺，为期三个月",
+      "summary": "![IMG_6240.png](",
+      "url": "https://www.v2ex.com/t/1267125",
+      "source": "V2EX"
     },
     {
       "id": "v2hot-1267119",
@@ -53,20 +81,6 @@
       "title": "分享一个自用 Agent 工作台，支持原生的御三家 CLI，极简&极低资源占用，支持远程，说话好听，不教你做事",
       "summary": "除了截图的内容外，其余都是我手写的：） 分享一个自用的 Agent 工作台吧，自用迭代了一段时间，大概一百多个版本，虽然 AI 时代代码变得廉价，不用上自己造一个自己用的工具用都不好意思，但还是分享下这个工具，看能不能找到一些同好？### 我的痛点 同时用御三家，不想绑定哪家 ADHD，可以开七八个 CLI （Terminal），需要来回切，比较繁琐 找不到默认按 workspace 组织工作的客户端（like GPT GUI），很多满足我其他要求的客户端，都是按 git 仓库做工作单元 带娃，要用手机操控 Agent，或者出去吃饭忍不住要",
       "url": "https://www.v2ex.com/t/1267108",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1267097",
-      "title": "做了个 100% 浏览器本地运行的无损图片 EXIF/GPS 清理与 ComfyUI 元数据工具（零上传、保 ICC 色彩）",
-      "summary": "最近折腾完一个小工具站 **MetaTool**（V 友体验拍砖。### 为什么做这个？平时给闲鱼/论坛发图或者给客户交稿前，经常想把照片里的 GPS 坐标、相机机身序列号、裁剪前残留的 EXIF 内嵌缩略图清理掉，但市面上的在线工具普遍有两个痛点：1. **隐私悖论**：本来就是为了保护隐私才清 GPS，结果很多“免费在线 EXIF 清理站”要求先把原图上传到对方服务器。2. **画质与偏色坑**：不少号称前端本地处理的工具，其实是把图片画到 HTML5 ` ` 里重新导出——虽然元",
-      "url": "https://www.v2ex.com/t/1267097",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1267080",
-      "title": "一个查看整体进度的 Agent 小工具，分叉等判断。",
-      "summary": "昨晚用 cline 的时候最头疼的是看不到事情的整体，所以就做了 ForkMap 这么一个小工具,每走一步写一条 JSON 事件，屏幕上的施工图每 2 秒自己长。白框是现在在哪里，紫框是等你判的分叉（列在顶部），红叉是死路（留账不删，免得下次重走）。账本断号、缺 parent、混进疑似口令会红框报警 零依赖，Python 3.9+ 一条命令跑 demo：python3 forkmap.py --demo 带 Cline 适配器（.clinerules），别的能跑 shell 的 Agent 用同一个事件工具。MIT 开源",
-      "url": "https://www.v2ex.com/t/1267080",
       "source": "V2EX"
     }
   ]
