@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "changes": [
    {
     "op": "retest",
-    "name": "极客公园",
-    "key": "geekpark",
+    "name": "React 博客",
+    "key": "react-dev-rss-xml",
     "why": ""
    },
    {
     "op": "retest",
-    "name": "DEV 社区",
-    "key": "DEV.to",
+    "name": "Lobsters",
+    "key": "Lobsters",
     "why": ""
    },
    {
-    "op": "pause",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
-    "why": "一周都没有新东西"
+    "op": "slower",
+    "name": "Import AI",
+    "key": "jack-clark-net-feed",
+    "why": "总是重复，没有新东西"
    },
    {
-    "op": "pause",
-    "name": "The Gradient",
-    "key": "thegradient-pub-rss",
-    "why": "一周都没有新东西"
+    "op": "slower",
+    "name": "Go 博客",
+    "key": "go-dev-blog-feed-atom",
+    "why": "总是重复，没有新东西"
    },
    {
-    "op": "pause",
-    "name": "Chromium Blog",
-    "key": "blog-chromium-org-feeds-posts-default",
-    "why": "一周都没有新东西"
+    "op": "slower",
+    "name": "ComfyUI 发布",
+    "key": "comfyui-releases",
+    "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-24.json",
+  "snapshot": "data/evolve/snapshots/2026-12-25.json",
   "baseline": {
-   "kept": 5335,
-   "runs": 27,
-   "dead": 38,
-   "checked": 1099,
-   "build_ok": 24,
+   "kept": 5570,
+   "runs": 28,
+   "dead": 39,
+   "checked": 1118,
+   "build_ok": 25,
    "build_bad": 0,
-   "kept_per_run": 197.59,
-   "dead_rate": 0.0346,
+   "kept_per_run": 198.93,
+   "dead_rate": 0.0349,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-25",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-24",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-25",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-24"
+ "last_evolve_date": "2026-12-25"
 }

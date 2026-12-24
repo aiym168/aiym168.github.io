@@ -1,6 +1,47 @@
 {
- "updated_at": "2026-12-24T00:00+08:00",
+ "updated_at": "2026-12-25T01:28+08:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 663 条新内容，最靠谱。",
+    "我调整了：Import AI、Go 博客 等 3 个来源总是重复，我放慢了去看它的频率。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "retest",
+     "name": "React 博客",
+     "key": "react-dev-rss-xml",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Lobsters",
+     "key": "Lobsters",
+     "why": ""
+    },
+    {
+     "op": "slower",
+     "name": "Import AI",
+     "key": "jack-clark-net-feed",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "Go 博客",
+     "key": "go-dev-blog-feed-atom",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "ComfyUI 发布",
+     "key": "comfyui-releases",
+     "why": "总是重复，没有新东西"
+    }
+   ],
+   "at": "2026-12-25T01:28+08:00"
+  },
   {
    "date": "2026-12-24",
    "lines": [
@@ -610,55 +651,6 @@
     }
    ],
    "at": "2026-12-12T08:04+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-11",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 474 条新内容，最靠谱。",
-    "我调整了：React 博客、Python 博客 等 3 个来源总是重复，我放慢了去看它的频率。",
-    "我淘汰了：Go 博客最近不太行，先歇几天，之后我再去试。",
-    "Netflix 技术博客重新能用了，我把它请了回来。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "restore",
-     "name": "Netflix 技术博客",
-     "key": "netflixtechblog-com-feed",
-     "why": ""
-    },
-    {
-     "op": "pause",
-     "name": "Go 博客",
-     "key": "go-dev-blog-feed-atom",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "Python 博客",
-     "key": "blog-python-org-feeds-posts-default",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "ComfyUI 发布",
-     "key": "comfyui-releases",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "reject",
-     "name": "science.nasa.gov",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-12-11T04:13+08:00",
    "model_tried": true
   }
  ]
