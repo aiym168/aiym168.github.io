@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-25T01:28+08:00",
+ "updated_at": "2026-12-26T03:43+08:00",
  "days": [
+  {
+   "date": "2026-12-26",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 637 条新内容，最靠谱。",
+    "我淘汰了：Nature、Go 博客 等 3 个来源最近不太行，先歇几天，之后我再去试。",
+    "React 博客重新能用了，我把它请了回来。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "React 博客",
+     "key": "react-dev-rss-xml",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "Nature",
+     "key": "nature-com-nature-rss",
+     "why": "复测还是打不开"
+    },
+    {
+     "op": "pause",
+     "name": "Go 博客",
+     "key": "go-dev-blog-feed-atom",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "pause",
+     "name": "ComfyUI 发布",
+     "key": "comfyui-releases",
+     "why": "一周都没有新东西"
+    }
+   ],
+   "at": "2026-12-26T03:43+08:00"
+  },
   {
    "date": "2026-12-25",
    "lines": [
@@ -595,63 +637,6 @@
     }
    ],
    "at": "2026-12-13T03:09+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-12",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 482 条新内容，最靠谱。",
-    "我在试用新来源 science.nasa.gov，合格了才会上架。",
-    "今天各个来源都挺稳，我没有改动设置。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "retest",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "The Gradient",
-     "key": "thegradient-pub-rss",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Civitai 热门模型",
-     "key": "civitai-models",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "DEV 社区",
-     "key": "DEV.to",
-     "why": ""
-    },
-    {
-     "op": "probation",
-     "name": "science.nasa.gov"
-    },
-    {
-     "op": "reject",
-     "name": "PyTorch Blog",
-     "why": "试用不合格"
-    },
-    {
-     "op": "reject",
-     "name": "landian.news",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-12-12T08:04+08:00",
    "model_tried": true
   }
  ]

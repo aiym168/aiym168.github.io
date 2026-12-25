@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "changes": [
    {
-    "op": "retest",
+    "op": "restore",
     "name": "React 博客",
     "key": "react-dev-rss-xml",
     "why": ""
    },
    {
     "op": "retest",
-    "name": "Lobsters",
-    "key": "Lobsters",
+    "name": "Synced",
+    "key": "syncedreview-com-feed",
     "why": ""
    },
    {
-    "op": "slower",
-    "name": "Import AI",
-    "key": "jack-clark-net-feed",
-    "why": "总是重复，没有新东西"
+    "op": "pause",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
+    "why": "复测还是打不开"
    },
    {
-    "op": "slower",
+    "op": "pause",
     "name": "Go 博客",
     "key": "go-dev-blog-feed-atom",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    },
    {
-    "op": "slower",
+    "op": "pause",
     "name": "ComfyUI 发布",
     "key": "comfyui-releases",
-    "why": "总是重复，没有新东西"
+    "why": "一周都没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-25.json",
+  "snapshot": "data/evolve/snapshots/2026-12-26.json",
   "baseline": {
-   "kept": 5570,
-   "runs": 28,
-   "dead": 39,
-   "checked": 1118,
-   "build_ok": 25,
+   "kept": 5667,
+   "runs": 29,
+   "dead": 35,
+   "checked": 1123,
+   "build_ok": 26,
    "build_bad": 0,
-   "kept_per_run": 198.93,
-   "dead_rate": 0.0349,
+   "kept_per_run": 195.41,
+   "dead_rate": 0.0312,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-26",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-25",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-26",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-25"
+ "last_evolve_date": "2026-12-26"
 }
