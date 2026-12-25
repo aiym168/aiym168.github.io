@@ -1,22 +1,21 @@
 {
  "counts": {
-  "archived": 226,
+  "archived": 227,
   "deadline_extracted": 8,
-  "drop:duplicate": 1544,
+  "drop:duplicate": 1540,
   "drop:empty_summary": 161,
-  "drop:google_news_unresolved": 1,
-  "drop:negative_signal": 518,
-  "drop:no_clear_offer": 1878,
-  "drop:not_ai": 1938,
+  "drop:negative_signal": 521,
+  "drop:no_clear_offer": 1883,
+  "drop:not_ai": 1937,
   "drop:too_old_pre2025": 69,
-  "google_news_resolved": 1804,
+  "google_news_resolved": 1805,
   "google_news_total": 1805,
-  "kept_total": 519,
-  "net:gnews_cache_hit": 1798,
-  "net:gnews_failed_net": 1,
-  "net:gnews_resolved_net": 6,
-  "net:tco_expanded": 2,
-  "new_this_run": 1,
+  "kept_total": 517,
+  "net:gnews_cache_hit": 1804,
+  "net:gnews_resolved_net": 1,
+  "net:tco_expanded": 1,
+  "net:tco_failed": 30,
+  "new_this_run": 3,
   "raw_total": 6628
  },
  "curation_version": "2026-11-09.c3",
@@ -49,9 +48,6 @@
    "@kevinschawinski 分享：我们有针对这一问题的免费课程",
    "@fabrice_mayrand 分享：您可以在 上免费获得 AI"
   ],
-  "google_news_unresolved": [
-   "You can learn everything for Anthropic's Claude Certified De"
-  ],
   "negative_signal": [
    "今天早上，我的代理通过 OUSD 和 Tempo 使用我的 Stripe 账户中的余额购买了 10 美元的",
    "我将该方法变成了免费的 Claude 工件，这样您就可以在几分钟内构建自己的工件：我将该方法变成了免费的 Claude ",
@@ -67,6 +63,7 @@
    "@Sam_McCandlish 这是极其邪恶的"
   ],
   "no_clear_offer": [
+   "You can learn everything for Anthropic's Claude Certified",
    "AI can explain your rights in fluent Urdu and still get them",
    "@hasantoxr 分享：如何使用斯坦福大学的免费 AI 像博士一样研究任何主题",
    "Free AI voice agents for non-profits and public institutions",
@@ -77,8 +74,7 @@
    "@cbz 分享：为质量控制、预测性维护或生产效率而开发 AI 的制造商可能会忽视宝贵的税收机会",
    "雪佛兰索罗德和 GMC 塞拉将配备免费的 AI 助手",
    "@SimonHoiberg 分享：我们将我们对 AI 写作的 120 个不满之处转化为了一个免费的 Claude 技能",
-   "@SimonHoiberg 分享：我们将我们对 AI 写作的 120 个不满之处转化为了一个免费的 Claude 技能",
-   "@SimonHoiberg 分享：我在这段视频中测试了我们的 AI Slop Detector 以及其他6项免费的 Cl"
+   "@SimonHoiberg 分享：我们将我们对 AI 写作的 120 个不满之处转化为了一个免费的 Claude 技能"
   ],
   "not_ai": [
    "Drex Max v2.5 已上线，在 @ArtificialAnlys 决策指数上并列第一",
@@ -109,28 +105,28 @@
    "我们努力优化模型以在单个 GPU 上运行，让尽可能多的人可以使用它"
   ]
  },
- "generated_at": "2026-12-25T15:01:17+08:00",
+ "generated_at": "2026-12-25T21:31:38+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-25T15:01:17+08:00",
+  "checked_at": "2026-12-25T21:31:38+08:00",
   "counts": {
-   "gone": 5,
-   "ok": 279,
-   "recheck": 2
+   "gone": 2,
+   "ok": 281,
+   "recheck": 6
   },
-  "hidden": 5
+  "hidden": 2
  },
- "seconds": 5.9,
+ "seconds": 6.0,
  "side": {
   "github_hot": {
-   "drop:not_ai": 2,
-   "kept": 28,
+   "drop:not_ai": 1,
+   "kept": 29,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 6,
+   "drop:negative_signal": 4,
    "drop:not_ai": 8,
-   "drop:not_ai_strict": 11,
-   "kept": 15,
+   "drop:not_ai_strict": 9,
+   "kept": 19,
    "raw": 40
   }
  }
