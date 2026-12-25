@@ -2,18 +2,20 @@
  "counts": {
   "archived": 224,
   "deadline_extracted": 8,
-  "drop:duplicate": 1551,
+  "drop:duplicate": 1552,
   "drop:empty_summary": 161,
-  "drop:negative_signal": 518,
-  "drop:no_clear_offer": 1872,
-  "drop:not_ai": 1937,
+  "drop:negative_signal": 517,
+  "drop:no_clear_offer": 1871,
+  "drop:not_ai": 1940,
   "drop:too_old_pre2025": 69,
-  "google_news_resolved": 1793,
-  "google_news_total": 1793,
-  "kept_total": 508,
+  "google_news_resolved": 1798,
+  "google_news_total": 1798,
+  "kept_total": 511,
   "net:gnews_cache_hit": 1793,
-  "net:tco_failed": 29,
-  "raw_total": 6616
+  "net:gnews_resolved_net": 5,
+  "net:tco_expanded": 6,
+  "new_this_run": 2,
+  "raw_total": 6621
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -60,6 +62,8 @@
    "@Sam_McCandlish 这是极其邪恶的"
   ],
   "no_clear_offer": [
+   "用于学习 AI 和 LLM 的免费 GitHub 存储库 1",
+   "@cbz 分享：为质量控制、预测性维护或生产效率而开发 AI 的制造商可能会忽视宝贵的税收机会",
    "雪佛兰索罗德和 GMC 塞拉将配备免费的 AI 助手",
    "@SimonHoiberg 分享：我们将我们对 AI 写作的 120 个不满之处转化为了一个免费的 Claude 技能",
    "@SimonHoiberg 分享：我们将我们对 AI 写作的 120 个不满之处转化为了一个免费的 Claude 技能",
@@ -69,11 +73,10 @@
    "我的配置：- Opus 5.6 进行协调并做出判断 - GPT-6.2 Sol 完成大部分工作 - GPT-6.2 So",
    "DeepSeek V4.1 Flash 现已加入阶梯套餐",
    "@hcompany_ai 分享：我们认为，使用您电脑的 AI 应该具有开放性，人类不应该整天都在点击鼠标",
-   "@summoningsalt 分享：有人刚刚找到了在《超级马里奥兄弟》中直接跳到片尾字幕的方法，并在不到一分半钟的时间内",
-   "工作原理：连接您的 ChatGPT 帐户，Devin 使用您的 ChatGPT 模型配额",
-   "GPT-Ada 可以使用代码来模拟对象如何移动和交互，即使它们分裂也是如此"
+   "@summoningsalt 分享：有人刚刚找到了在《超级马里奥兄弟》中直接跳到片尾字幕的方法，并在不到一分半钟的时间内"
   ],
   "not_ai": [
+   "Drex Max v2.5 已上线，在 @ArtificialAnlys 决策指数上并列第一",
    "@higgsfield_ai 分享：零竞技场大赛正在进行中，制作以《零竞技场》世界为背景的 5-15 分钟剧集，争夺 5",
    "Google 正在为 Antigravity 准备免费的假期使用量重置",
    "从零开始了解 RoPE 我编写了一本免费的38页技术手册，介绍了现代 Transformer",
@@ -84,8 +87,7 @@
    "印度有一个参考问题，发送到 ICLR 2026 的 9 篇论文中，有 1 篇因参考文献不存在或存在严重错误而被拒绝",
    "timmy is begging for an ai pause in the SNL credits we have",
    "@nadhimzahawi 分享：世界即将发生翻天覆地的变化，而我们当中很少有人能够理解这种变化",
-   "@neal_k_patel 分享：我有几个问题",
-   "From brief storyboard final cut"
+   "@neal_k_patel 分享：我有几个问题"
   ],
   "too_old_pre2025": [
    "今年秋天，我们将与马克·库班基金会 (Mark Cuban Foundation) 一起举办免费的 AI 训练营。如果您",
@@ -102,28 +104,28 @@
    "我们努力优化模型以在单个 GPU 上运行，让尽可能多的人可以使用它"
   ]
  },
- "generated_at": "2026-12-25T07:15:51+08:00",
+ "generated_at": "2026-12-25T08:04:28+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-25T07:15:51+08:00",
+  "checked_at": "2026-12-25T08:04:27+08:00",
   "counts": {
-   "gone": 5,
-   "ok": 273,
-   "recheck": 2
+   "gone": 2,
+   "ok": 272,
+   "recheck": 6
   },
-  "hidden": 5
+  "hidden": 2
  },
  "seconds": 5.1,
  "side": {
   "github_hot": {
-   "drop:not_ai": 3,
-   "kept": 27,
+   "drop:not_ai": 2,
+   "kept": 28,
    "raw": 30
   },
   "hot_topics": {
    "drop:negative_signal": 2,
    "drop:not_ai": 15,
-   "drop:not_ai_strict": 6,
-   "kept": 17,
+   "drop:not_ai_strict": 7,
+   "kept": 16,
    "raw": 40
   }
  }
