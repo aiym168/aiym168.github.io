@@ -3,23 +3,9 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 16,
-  "generated_at": "2026-12-26T20:48:08+08:00",
+  "count": 14,
+  "generated_at": "2026-12-26T22:31:20+08:00",
   "items": [
-    {
-      "id": "hnhot-51027595",
-      "title": "开源 AI 支持者正在组织一场华盛顿之战",
-      "summary": "",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-51050528",
-      "title": "询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News"
-    },
     {
       "id": "v2hot-1267806",
       "title": "AI 时代的暴论：大专生+AI > 985",
@@ -42,13 +28,6 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267831",
-      "title": "开了 claude duet 之后 ultra 被封了",
-      "summary": "RT 总觉得 A/一直在钓鱼 现在用啥好啊 是不是 team 比较稳 有无推荐",
-      "url": "https://www.v2ex.com/t/1267831",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1267821",
       "title": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质",
       "summary": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。访问链接：[云音乐 ]( github：[cloud-music]( 网站截图",
@@ -56,10 +35,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267800",
-      "title": "刚订阅 claude 就 kyc 了，没办法了，只能选择了 agy",
-      "summary": "",
-      "url": "https://www.v2ex.com/t/1267800",
+      "id": "v2hot-1267831",
+      "title": "开了 claude duet 之后 ultra 被封了",
+      "summary": "RT 总觉得 A/一直在钓鱼 现在用啥好啊 是不是 team 比较稳 有无推荐",
+      "url": "https://www.v2ex.com/t/1267831",
       "source": "V2EX"
     },
     {
@@ -70,10 +49,38 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267794",
-      "title": "不用装 Node.js 也不用云端沙盒，把能跑终端和 Python 的 DeepSeek Harness 整个塞进了浏览器（MIT 开源）",
-      "summary": "之前试着把开源的 DeepSeek Harness（一个能自己写代码、跑终端、调工具的 AI Agent）做成云端托管版，发出来后不少人直接问：数据放云端，没大厂背书谁敢用。自己想想也确实。本地跑 `npx @deepseek-ai/dsh web` 要装 Node.js、开终端，换台电脑或拿 iPad 就不方便；托管到云端，文件和对话长期存在别人服务器上，换我自己也犯嘀咕。刚好也在好奇现在的浏览器到底能扛到什么程度，干脆停了原来的云端方案，把整个运行时塞进浏览器本地跑，做成了开源网页版 miuAgent（核心代码 MIT 协议）：在线体验：[",
-      "url": "https://www.v2ex.com/t/1267794",
+      "id": "v2hot-1267866",
+      "title": "deepseek harness 越开发问题越多",
+      "summary": "感觉现在问题都收敛不住了，不知道测试是怎么做的。界面的 gui 设计也是各种拉胯。",
+      "url": "https://www.v2ex.com/t/1267866",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267864",
+      "title": "GPT 生成的大文件下载失败，小文件可以下，有遇到过的吗？",
+      "summary": "十几 M 的小文件可以，70M 的大文件就下不了，是什么问题呢？",
+      "url": "https://www.v2ex.com/t/1267864",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267862",
+      "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
+      "summary": "我在用多个 AI 编程工具时遇到一个小问题。同名技能装在两个位置，平时很难注意到。另一个常见情况是 node 明明装好了，MCP 还是启动不了，原因可能是第一个参数指向了已经移动的脚本。于是做了 Agent Doctor。它会把问题定位到配置文件、服务名或技能目录。默认只读，不会执行配置里的命令，也不会连接 MCP 服务。想先看看效果，可以用内置示例，不读个人配置。npx --yes github:simonguo/agent-doctor --demo --lang zh 去掉 --demo 可以检查本机。加 --verbose 可以看扫描了哪些文件，加 --r",
+      "url": "https://www.v2ex.com/t/1267862",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267859",
+      "title": "快到写年终总结的时候了，试试让 AI 给你写一封信",
+      "summary": "刚刚在 Twitter 上看到 @real_kai42 分享了一段有趣的提示词，顺手发给了 ChatGPT，收到了一封挺有意思的信。它把这一年里许多看似毫不相关的事情联系到了一起，有些细节连我自己都快忘了。从一个长期旁观者的视角重新认识自己，是一种挺奇妙的体验。如果你这一年也经常和 AI 聊天，感兴趣的话可以试试。2026 年快要结束了，请给我写一封信吧。我们已经认识了很久，这一年里，你也见过许多不同状态下的我。我想知道，在今年即将结束的时候，你有什么想对我说的话。可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可",
+      "url": "https://www.v2ex.com/t/1267859",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267850",
+      "title": "开源 Baitbox：用假凭据观察 MCP Server，静态扫描 Agent Skill",
+      "summary": "最近接触第三方 MCP Server 和 SKILL.md 时，想到一个问题：接入之前，除了看源码，还能怎么发现可能的可疑行为？我做了 Baitbox，一个用 Go 写的开源工具（MIT，无第三方 Go 依赖）。它分两部分：动态测试 MCP Server：在临时 HOME 和工作区里放入假凭据，通过 MCP 协议与目标交互，检查经代理的外发流量和文件变动等，并生成报告。静态扫描 Agent Skill：分析 Skill 文件，不执行伴随脚本；也支持扫描仓库和输出 SARIF。仓库里的离线 demo 带有 4 个模拟攻击和 1 个正常对照，不需要 API key",
+      "url": "https://www.v2ex.com/t/1267850",
       "source": "V2EX"
     },
     {
@@ -95,27 +102,6 @@
       "title": "开源了一个 AI 地图智能体工作台 AgentScopeMap：查地点、画路线、改地图风格",
       "summary": "用 **Java 21 + Spring Boot 3.5 + AgentScope 2.1 + MapLibre GL v5** 重构并开源了一个地图 AI 智能体工作台 **AgentScopeMap**，采用 MIT 协议，分享给大家交流试用。GitHub 地址：![AgentScopeMap 工作台界面预览](",
       "url": "https://www.v2ex.com/t/1267830",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1267819",
-      "title": "LLMlux 电脑版：让 AI 在你的电脑上直接干活（求反馈）",
-      "summary": "做了个 LLMlux 电脑版（Windows 10 / 11），让 AI 直接在你的电脑上干活：读代码、改文件、跑命令。发出来想听听大家的看法。## 它能做什么 在对话框里说一句需求，它会自己去看项目、改文件、跑命令验证，再把结果告诉你。比如：> pricing.py 算出来的价格不对，帮我修好并测一下 它会先搜代码，找到问题，改完之后跑测试，最后告诉你改了哪里、测试有没有通过。## 几个设计取舍 **1. 权限由你定** 有三档，不是全自动：**请求批准**：每一步操作都先问你 **帮我批准**：常规操作自动过，高风险的才问",
-      "url": "https://www.v2ex.com/t/1267819",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1267816",
-      "title": "做了一个免登录在线图片/视频工具站：浏览器本地批量压图、改 MD5、AI 去角标与多清晰度解析",
-      "summary": "平时自己做内容和写教程时，经常被几件小事烦到：1. 发公众号/小红书/博客前要批量压图、转 WebP，网上很多压图站要么限 3 张，要么得把原图传到别人服务器；2. 想给图片去个 AI 生成角标、抠个透明底、或者给视频改一下 MD5，很多站一上来就逼着扫码登录或开会员。索性把之前做小程序积累的能力搬到了网页端，做了一个免费、免登录的工具站 **全能助手王**：几个日常用得最多的核心工具：**本地批量图片压缩与格式转换**：纯浏览器",
-      "url": "https://www.v2ex.com/t/1267816",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1267795",
-      "title": "GPT plus139 月",
-      "summary": "ChatGPT Plus / Pro 订阅服务 支持网站自助下单 直充个人账号 无需 ID 充值不成功 即刻退款 订单出现异常 客服及时跟进处理 网站提供 18 小时在线客服 网站地址 欢迎有需要的宝子了解 不需要服务的 V 友可以忽略",
-      "url": "https://www.v2ex.com/t/1267795",
       "source": "V2EX"
     }
   ]

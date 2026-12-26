@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:46:58+08:00",
+ "updated_at": "2026-12-26T22:29:50+08:00",
  "fx": {
   "usd_cny": 6.6886,
   "date": "Sat, 26 Dec 2026 00:02:31 +0000",
@@ -100,7 +100,7 @@
      "blend": 32.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "openai/gpt-6.2-astra",
@@ -222,7 +222,7 @@
      "blend": 48.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "openai/gpt-6.2-sol",
@@ -344,7 +344,7 @@
      "blend": 12.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "anthropic/claude-opus-5.6",
@@ -426,7 +426,7 @@
      "blend": 8.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "anthropic/claude-sonnet-5.6",
@@ -522,7 +522,7 @@
      "blend": 4.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "anthropic/claude-fable-5.2",
@@ -604,7 +604,7 @@
      "blend": 32.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "google/gemini-helium",
@@ -704,7 +704,7 @@
      "blend": 5.4
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "google/gemini-nano-banana-3",
@@ -758,7 +758,7 @@
      "blend": 3.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "google/gemini-4-neon",
@@ -858,7 +858,7 @@
      "blend": 10.8
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "google/gemini-4-hydrogen",
@@ -964,7 +964,7 @@
      "blend": 5.4
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -1111,7 +1111,7 @@
      "change": {
       "prev_in": 0.075,
       "prev_out": 0.6,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -1124,16 +1124,14 @@
      "quant": "unknown",
      "tier": null,
      "tag": "together/spot",
-     "caveats": [
-      "近 30 分钟可用率 90%"
-     ],
+     "caveats": [],
      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
      "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
      "blend": 0.105,
      "change": {
       "prev_in": 0.3,
       "prev_out": 1.2,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -1174,28 +1172,6 @@
      "blend": 0.1125
     },
     {
-     "provider": "Morph",
-     "channel": "openrouter",
-     "in": 0.051,
-     "out": 0.302,
-     "ctx": 1048576,
-     "quant": "fp8",
-     "tier": null,
-     "tag": "morph/fp8",
-     "caveats": [
-      "量化版本（fp8），输出质量可能略低于原版"
-     ],
-     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
-     "blend": 0.11375,
-     "change": {
-      "prev_in": 0.059,
-      "prev_out": 0.351,
-      "since": "2026-12-26T10:39:32+08:00",
-      "dir": "down"
-     }
-    },
-    {
      "provider": "Wafer",
      "channel": "openrouter",
      "in": 0.036,
@@ -1213,8 +1189,30 @@
      "change": {
       "prev_in": 0.066,
       "prev_out": 0.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
+     }
+    },
+    {
+     "provider": "Morph",
+     "channel": "openrouter",
+     "in": 0.057,
+     "out": 0.336,
+     "ctx": 1048576,
+     "quant": "fp8",
+     "tier": null,
+     "tag": "morph/fp8",
+     "caveats": [
+      "量化版本（fp8），输出质量可能略低于原版"
+     ],
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+     "blend": 0.12675,
+     "change": {
+      "prev_in": 0.051,
+      "prev_out": 0.302,
+      "since": "2026-12-26T10:39:32+08:00",
+      "dir": "up"
      }
     },
     {
@@ -1278,6 +1276,28 @@
      "blend": 0.13125
     },
     {
+     "provider": "StreamLake",
+     "channel": "openrouter",
+     "in": 0.075,
+     "out": 0.3,
+     "ctx": 1024000,
+     "quant": "fp8",
+     "tier": null,
+     "tag": "streamlake/fp8",
+     "caveats": [
+      "量化版本（fp8），输出质量可能略低于原版"
+     ],
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+     "blend": 0.13125,
+     "change": {
+      "prev_in": 0.12,
+      "prev_out": 0.48,
+      "since": "2026-12-26T10:39:32+08:00",
+      "dir": "down"
+     }
+    },
+    {
      "provider": "Fireworks",
      "channel": "openrouter",
      "in": 0.075,
@@ -1293,7 +1313,7 @@
      "change": {
       "prev_in": 0.1875,
       "prev_out": 0.75,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -1373,7 +1393,7 @@
      "change": {
       "prev_in": 0.1,
       "prev_out": 0.45,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -1395,7 +1415,7 @@
      "change": {
       "prev_in": 0.1,
       "prev_out": 0.45,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "down"
      }
     },
@@ -1596,7 +1616,7 @@
      "change": {
       "prev_in": 0.075,
       "prev_out": 0.3,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -1640,7 +1660,7 @@
      "change": {
       "prev_in": 0.036,
       "prev_out": 0.35,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -1768,7 +1788,7 @@
      "change": {
       "prev_in": 0.07,
       "prev_out": 0.32,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -1806,29 +1826,7 @@
      "change": {
       "prev_in": 0.0375,
       "prev_out": 0.3,
-      "since": "2026-12-26T20:46:58+08:00",
-      "dir": "up"
-     }
-    },
-    {
-     "provider": "StreamLake",
-     "channel": "openrouter",
-     "in": 0.12,
-     "out": 0.48,
-     "ctx": 1024000,
-     "quant": "fp8",
-     "tier": null,
-     "tag": "streamlake/fp8",
-     "caveats": [
-      "量化版本（fp8），输出质量可能略低于原版"
-     ],
-     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
-     "blend": 0.21,
-     "change": {
-      "prev_in": 0.075,
-      "prev_out": 0.3,
-      "since": "2026-12-26T10:39:32+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -1990,7 +1988,7 @@
      "change": {
       "prev_in": 0.09375,
       "prev_out": 0.375,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -2030,7 +2028,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.6,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -2050,7 +2048,7 @@
      "change": {
       "prev_in": 0.325,
       "prev_out": 1.3,
-      "since": "2026-12-26T15:31:11+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -2126,7 +2124,7 @@
      "change": {
       "prev_in": 0.06,
       "prev_out": 0.24,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -2176,7 +2174,7 @@
      "change": {
       "prev_in": 0.24,
       "prev_out": 0.96,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -2198,7 +2196,7 @@
      "change": {
       "prev_in": 0.1,
       "prev_out": 0.4,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "up"
      }
     },
@@ -2380,7 +2378,7 @@
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -2469,7 +2467,7 @@
      "change": {
       "prev_in": 0.066,
       "prev_out": 0.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -2574,7 +2572,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.6,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -2777,7 +2775,7 @@
      "change": {
       "prev_in": 0.04,
       "prev_out": 0.3,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -2983,7 +2981,7 @@
      "change": {
       "prev_in": 0.075,
       "prev_out": 0.3,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3003,7 +3001,7 @@
      "change": {
       "prev_in": 0.45,
       "prev_out": 1.8,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -3149,7 +3147,7 @@
      "change": {
       "prev_in": 0.375,
       "prev_out": 1.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -3213,7 +3211,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.6,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3267,7 +3265,8 @@
      "tier": null,
      "tag": "mistral/contributor",
      "caveats": [
-      "量化版本（fp8），输出质量可能略低于原版"
+      "量化版本（fp8），输出质量可能略低于原版",
+      "近 30 分钟可用率 0%"
      ],
      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
      "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints",
@@ -3275,7 +3274,7 @@
      "change": {
       "prev_in": 0.3,
       "prev_out": 1.2,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -3383,7 +3382,7 @@
      "change": {
       "prev_in": 0.24,
       "prev_out": 0.96,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3403,7 +3402,7 @@
      "change": {
       "prev_in": 0.2,
       "prev_out": 0.8,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3423,7 +3422,7 @@
      "change": {
       "prev_in": 0.225,
       "prev_out": 0.9,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3472,7 +3471,7 @@
      "change": {
       "prev_in": 0.3,
       "prev_out": 1.2,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3492,7 +3491,7 @@
      "change": {
       "prev_in": 0.3,
       "prev_out": 1.2,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3572,7 +3571,7 @@
      "change": {
       "prev_in": 0.6,
       "prev_out": 2.4,
-      "since": "2026-12-26T15:31:11+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "up"
      }
     },
@@ -3591,7 +3590,7 @@
      "blend": 2.1
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash",
@@ -3636,7 +3635,7 @@
      "change": {
       "prev_in": 0.19,
       "prev_out": 0.65,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -3840,7 +3839,7 @@
      "change": {
       "prev_in": 0.45,
       "prev_out": 1.8,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -3862,7 +3861,7 @@
      "change": {
       "prev_in": 0.05,
       "prev_out": 0.24,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -3956,7 +3955,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.6,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -4004,7 +4003,7 @@
      "change": {
       "prev_in": 0.375,
       "prev_out": 1.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -4084,7 +4083,7 @@
      "change": {
       "prev_in": 0.225,
       "prev_out": 0.9,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -4117,7 +4116,7 @@
      "change": {
       "prev_in": 0.3,
       "prev_out": 1.2,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -4153,7 +4152,7 @@
      "change": {
       "prev_in": 0.3,
       "prev_out": 1.2,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -4174,7 +4173,7 @@
      "blend": 1.035
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -4279,7 +4278,7 @@
      "blend": 0.4851
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "qwen/qwen4-35b-a3b",
@@ -4654,7 +4653,7 @@
      "blend": 0.27
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "qwen/qwen4-max",
@@ -4746,7 +4745,7 @@
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "qwen/qwen3.8-max-prime",
@@ -4786,7 +4785,7 @@
      "blend": 6.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "qwen/qwen3.8-omni-flash",
@@ -4826,7 +4825,7 @@
      "blend": 0.23
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "z-ai/glm-5.4",
@@ -5158,7 +5157,7 @@
      "change": {
       "prev_in": 1.54,
       "prev_out": 4.84,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -5265,7 +5264,7 @@
      "change": {
       "prev_in": 1.4,
       "prev_out": 4.4,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -5326,7 +5325,7 @@
      "blend": 4.3
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "z-ai/glm-5.3-prime",
@@ -5372,7 +5371,7 @@
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "z-ai/glm-5.3-flashx",
@@ -5429,7 +5428,7 @@
      "blend": 0.59
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "z-ai/glm-5.3-flash",
@@ -5474,7 +5473,7 @@
      "change": {
       "prev_in": 0.075,
       "prev_out": 0.25,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -5496,7 +5495,7 @@
      "change": {
       "prev_in": 0.065,
       "prev_out": 0.24,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -5540,7 +5539,7 @@
      "change": {
       "prev_in": 0.042,
       "prev_out": 0.184,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -5598,7 +5597,7 @@
      "change": {
       "prev_in": 0.225,
       "prev_out": 0.75,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -5620,7 +5619,7 @@
      "change": {
       "prev_in": 0.0375,
       "prev_out": 0.125,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -5764,7 +5763,7 @@
      "change": {
       "prev_in": 0.075,
       "prev_out": 0.25,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -5786,7 +5785,7 @@
      "change": {
       "prev_in": 0.195,
       "prev_out": 0.65,
-      "since": "2026-12-26T15:31:11+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -5840,7 +5839,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -6100,7 +6099,7 @@
      "change": {
       "prev_in": 0.12,
       "prev_out": 0.4,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -6136,7 +6135,7 @@
      "change": {
       "prev_in": 0.1125,
       "prev_out": 0.375,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -6170,7 +6169,7 @@
      "change": {
       "prev_in": 0.1875,
       "prev_out": 0.625,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -6310,7 +6309,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.5,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -6346,7 +6345,7 @@
      "change": {
       "prev_in": 0.15,
       "prev_out": 0.5,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -6393,7 +6392,7 @@
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -6433,7 +6432,7 @@
      "blend": 0.525
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "moonshotai/kimi-k3.1-pro",
@@ -6494,7 +6493,29 @@
      "change": {
       "prev_in": 2.5,
       "prev_out": 12.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
+      "dir": "down"
+     }
+    },
+    {
+     "provider": "Morph",
+     "channel": "openrouter",
+     "in": 0.885,
+     "out": 5.761,
+     "ctx": 1048576,
+     "quant": "fp8",
+     "tier": null,
+     "tag": "morph/fp8",
+     "caveats": [
+      "量化版本（fp8），输出质量可能略低于原版"
+     ],
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+     "blend": 2.104,
+     "change": {
+      "prev_in": 1.0,
+      "prev_out": 6.51,
+      "since": "2026-12-26T10:39:32+08:00",
       "dir": "down"
      }
     },
@@ -6515,28 +6536,6 @@
      "blend": 2.225
     },
     {
-     "provider": "Morph",
-     "channel": "openrouter",
-     "in": 1.0,
-     "out": 6.51,
-     "ctx": 1048576,
-     "quant": "fp8",
-     "tier": null,
-     "tag": "morph/fp8",
-     "caveats": [
-      "量化版本（fp8），输出质量可能略低于原版"
-     ],
-     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
-     "blend": 2.3775,
-     "change": {
-      "prev_in": 1.102,
-      "prev_out": 7.177,
-      "since": "2026-12-26T10:39:32+08:00",
-      "dir": "down"
-     }
-    },
-    {
      "provider": "Wafer",
      "channel": "openrouter",
      "in": 0.54,
@@ -6554,7 +6553,7 @@
      "change": {
       "prev_in": 1.8,
       "prev_out": 9.0,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -6590,8 +6589,7 @@
      "tier": null,
      "tag": "nex-agi/mxfp4",
      "caveats": [
-      "量化版本（mxfp4），输出质量可能略低于原版",
-      "近 30 分钟可用率 0%"
+      "量化版本（mxfp4），输出质量可能略低于原版"
      ],
      "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
      "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
@@ -6619,7 +6617,7 @@
      "change": {
       "prev_in": 1.0,
       "prev_out": 5.0,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -6687,6 +6685,50 @@
       "prev_out": 6.75,
       "since": "2026-12-23T05:43:53+08:00",
       "dir": "up"
+     }
+    },
+    {
+     "provider": "InferenceNet",
+     "channel": "openrouter",
+     "in": 2.1,
+     "out": 5.6,
+     "ctx": 1048576,
+     "quant": "mxfp4",
+     "tier": "priority",
+     "tag": "inference-net/us/fast",
+     "caveats": [
+      "量化版本（mxfp4），输出质量可能略低于原版"
+     ],
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+     "blend": 2.975,
+     "change": {
+      "prev_in": 2.1,
+      "prev_out": 8.0,
+      "since": "2026-12-23T23:55:26+08:00",
+      "dir": "down"
+     }
+    },
+    {
+     "provider": "InferenceNet",
+     "channel": "openrouter",
+     "in": 2.1,
+     "out": 5.6,
+     "ctx": 1048576,
+     "quant": "mxfp4",
+     "tier": "priority",
+     "tag": "inference-net/fast",
+     "caveats": [
+      "量化版本（mxfp4），输出质量可能略低于原版"
+     ],
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+     "blend": 2.975,
+     "change": {
+      "prev_in": 2.1,
+      "prev_out": 8.0,
+      "since": "2026-12-26T22:29:50+08:00",
+      "dir": "down"
      }
     },
     {
@@ -6866,50 +6908,6 @@
      }
     },
     {
-     "provider": "InferenceNet",
-     "channel": "openrouter",
-     "in": 2.1,
-     "out": 8.0,
-     "ctx": 1048576,
-     "quant": "mxfp4",
-     "tier": "priority",
-     "tag": "inference-net/us/fast",
-     "caveats": [
-      "量化版本（mxfp4），输出质量可能略低于原版"
-     ],
-     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
-     "blend": 3.575,
-     "change": {
-      "prev_in": 2.0,
-      "prev_out": 8.0,
-      "since": "2026-12-23T23:55:26+08:00",
-      "dir": "up"
-     }
-    },
-    {
-     "provider": "InferenceNet",
-     "channel": "openrouter",
-     "in": 2.1,
-     "out": 8.0,
-     "ctx": 1048576,
-     "quant": "mxfp4",
-     "tier": "priority",
-     "tag": "inference-net/fast",
-     "caveats": [
-      "量化版本（mxfp4），输出质量可能略低于原版"
-     ],
-     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
-     "blend": 3.575,
-     "change": {
-      "prev_in": 2.0,
-      "prev_out": 8.0,
-      "since": "2026-12-23T23:55:26+08:00",
-      "dir": "up"
-     }
-    },
-    {
      "provider": "Wafer",
      "channel": "openrouter",
      "in": 1.8,
@@ -6927,7 +6925,7 @@
      "change": {
       "prev_in": 0.54,
       "prev_out": 8.1,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7073,7 +7071,7 @@
      "change": {
       "prev_in": 1.25,
       "prev_out": 6.25,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7237,7 +7235,7 @@
      "change": {
       "prev_in": 2.0,
       "prev_out": 10.0,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7295,7 +7293,7 @@
      "change": {
       "prev_in": 4.4,
       "prev_out": 22.0,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -7315,7 +7313,7 @@
      "change": {
       "prev_in": 4.0,
       "prev_out": 20.0,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7354,7 +7352,7 @@
      "blend": 10.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "moonshotai/kimi-k3",
@@ -7399,7 +7397,7 @@
      "change": {
       "prev_in": 0.192,
       "prev_out": 15.9,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "down"
      }
     },
@@ -7419,7 +7417,7 @@
      "change": {
       "prev_in": 4.5,
       "prev_out": 22.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -7483,7 +7481,7 @@
      "change": {
       "prev_in": 0.30636,
       "prev_out": 10.656,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "up"
      }
     },
@@ -7705,9 +7703,7 @@
      "quant": "unknown",
      "tier": null,
      "tag": "moonshotai",
-     "caveats": [
-      "近 30 分钟可用率 79%"
-     ],
+     "caveats": [],
      "url": "https://openrouter.ai/moonshotai/kimi-k3",
      "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
      "blend": 6.0
@@ -7742,7 +7738,7 @@
      "change": {
       "prev_in": 3.3,
       "prev_out": 16.5,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -7794,7 +7790,7 @@
      "change": {
       "prev_in": 3.75,
       "prev_out": 18.75,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -7814,7 +7810,7 @@
      "change": {
       "prev_in": 1.5,
       "prev_out": 7.5,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7863,7 +7859,7 @@
      "change": {
       "prev_in": 3.0,
       "prev_out": 15.0,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7903,7 +7899,7 @@
      "change": {
       "prev_in": 3.0,
       "prev_out": 15.0,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7939,7 +7935,7 @@
      "change": {
       "prev_in": 3.0,
       "prev_out": 15.0,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     },
@@ -7958,7 +7954,7 @@
      "blend": 9.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "moonshotai/kimi-k2.7-code",
@@ -8098,7 +8094,7 @@
      "blend": 3.425
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "meta/muse-glimmer-1.5",
@@ -8209,7 +8205,7 @@
      "blend": 0.525
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "meta/muse-ember-1.1",
@@ -8257,7 +8253,9 @@
      "quant": "unknown",
      "tier": null,
      "tag": "azure",
-     "caveats": [],
+     "caveats": [
+      "近 30 分钟可用率 87%"
+     ],
      "url": "https://openrouter.ai/meta/muse-ember-1.1",
      "source": "https://openrouter.ai/api/v1/models/meta/muse-ember-1.1/endpoints",
      "blend": 0.14
@@ -8277,7 +8275,7 @@
      "blend": 0.14
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "meta/muse-ember",
@@ -8331,7 +8329,7 @@
      "blend": 0.2
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "meta/muse-spark-open",
@@ -8386,7 +8384,7 @@
      "change": {
       "prev_in": 1.5625,
       "prev_out": 5.3125,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -8436,12 +8434,12 @@
      "change": {
       "prev_in": 1.25,
       "prev_out": 4.25,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "mistralai/mistral-5-flash",
@@ -8482,7 +8480,7 @@
      "change": {
       "prev_in": 0.105,
       "prev_out": 0.3,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -8502,12 +8500,12 @@
      "change": {
       "prev_in": 0.084,
       "prev_out": 0.24,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "mistralai/mistral-5-nano",
@@ -8548,7 +8546,7 @@
      "change": {
       "prev_in": 0.0525,
       "prev_out": 0.15,
-      "since": "2026-12-26T17:05:07+08:00",
+      "since": "2026-12-26T20:46:58+08:00",
       "dir": "down"
      }
     },
@@ -8568,12 +8566,12 @@
      "change": {
       "prev_in": 0.042,
       "prev_out": 0.12,
-      "since": "2026-12-26T20:46:58+08:00",
+      "since": "2026-12-26T22:29:50+08:00",
       "dir": "up"
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "mistralai/pixtral-large-2502",
@@ -8613,7 +8611,7 @@
      "blend": 3.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "mistralai/mistral-large-4-0",
@@ -8659,7 +8657,7 @@
      }
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "x-ai/grok-4.7",
@@ -8781,7 +8779,7 @@
      "blend": 6.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "x-ai/grok-4.6",
@@ -8875,7 +8873,7 @@
      "blend": 6.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "x-ai/grok-4.5",
@@ -8957,7 +8955,7 @@
      "blend": 6.0
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "x-ai/grok-4.3",
@@ -9039,7 +9037,7 @@
      "blend": 3.125
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "minimax/minimax-m4",
@@ -9109,7 +9107,7 @@
      "blend": 1.375
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "minimax/minimax-m3.1-flash",
@@ -9285,9 +9283,7 @@
      "quant": "unknown",
      "tier": null,
      "tag": "sambanova",
-     "caveats": [
-      "近 30 分钟可用率 33%"
-     ],
+     "caveats": [],
      "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
      "source": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
      "blend": 0.2625,
@@ -9345,7 +9341,7 @@
      "blend": 0.2625
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "minimax/minimax-m3",
@@ -9484,7 +9480,7 @@
      "blend": 0.7875
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   },
   {
    "id": "minimax/minimax-m2.7",
@@ -9524,11 +9520,11 @@
      "blend": 0.9
     }
    ],
-   "verified_at": "2026-12-26T20:46:58+08:00"
+   "verified_at": "2026-12-26T22:29:50+08:00"
   }
  ],
  "stat": {
-  "started_at": "2026-12-26T20:46:58+08:00",
+  "started_at": "2026-12-26T22:29:50+08:00",
   "openrouter_models": 491,
   "deepinfra": 92,
   "novita": 41,
