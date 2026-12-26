@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T13:29+08:00",
-  "updated_at_label": "2026-12-26 13:29 Asia/Shanghai",
+  "updated_at": "2026-12-26T15:30+08:00",
+  "updated_at_label": "2026-12-26 15:30 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -17,7 +17,7 @@
       "posted_at": "2026-12-26 12:04 Asia/Shanghai",
       "engagement": {
         "points": 5,
-        "comments": 0
+        "comments": 1
       },
       "original_title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
       "original_summary": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc. My YouTube algorithm has always had a good smattering of engineering, science, and history content, but lately that genre of videos has been completely taken over by AI-generated slop: an AI script, voiced over by Elevenlabs AI voice, with Astra or Fable generated 3D visualizations. And inevitably these videos always have tons of filler to make them longer. If I wanted to learn about a topic from AI I&#x27;d just ask it and get a paragraph I could read in 3 minutes. It feels like a vampire draining my free time.<p>What are your favorite creators working in this space who are actual humans putting in real effort to create interesting videos? A few examples I currently like: Asianometry, Modern MBA, and Tasting Hi",
@@ -111,7 +111,7 @@
       "url": "https://news.ycombinator.com/item?id=51040177",
       "posted_at": "2026-12-25 01:14 Asia/Shanghai",
       "engagement": {
-        "points": 4,
+        "points": 5,
         "comments": 12
       },
       "original_title": "Ask HN: What should the true cost for AI stealing everyone's content be?",
@@ -320,7 +320,7 @@
       "url": "https://rejigged.app/",
       "posted_at": "2026-12-26 00:49 Asia/Shanghai",
       "engagement": {
-        "points": 77,
+        "points": 78,
         "comments": 22
       },
       "original_title": "Show HN: Rejigged - New Designs from Technic sets you already own",
@@ -358,8 +358,8 @@
       "url": "https://pixelart.studio/",
       "posted_at": "2026-12-25 19:34 Asia/Shanghai",
       "engagement": {
-        "points": 80,
-        "comments": 52
+        "points": 86,
+        "comments": 55
       },
       "original_title": "Show HN: Open-source Pixel Art games harness",
       "original_summary": "Show HN: Open-source Pixel Art games harness visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.<p>The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
@@ -518,6 +518,96 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "v2ex-1267794",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "不用装 Node.js 也不用云端沙盒，把能跑终端和 Python 的 DeepSeek Harness 整个塞进了浏览器（MIT 开源）",
+      "summary": "不用装 Node.js 也不用云端沙盒，把能跑终端和 Python 的 DeepSeek Harness 整个塞进了浏览器（MIT 开源）\n之前试着把开源的 DeepSeek Harness（一个能自己写代码、跑终端、调工具的 AI Agent）做成云端托管版，发出来后不少人直接问：数据放云端，没大厂背书谁敢用。\r\n\r\n自己想想也确实。本地跑 `npx @deepseek-ai/dsh web` 要装 Node.js、开终端，换台电脑或拿 iPad 就不方便；托管到云端，文件和对话长期存在别人服务器上，换我自己也犯嘀咕。\r\n\r\n刚好也在好奇现在的浏览器到底能扛到什么程度，干脆停了原来的云端方案，把整个运行时塞进浏览器本地跑，做成了开源网页版 miuAgent（核心代码 MIT 协议）：\r\n\r\n- 在线体验：[https://miuagent.com/zh](https://miuagent.com/zh) （免注册、免先填 Key，带每日免费额度）\r\n- 直接进工作台：[https://miuagent.com/app](https://miuagent.com/app)\r\n- GitHub：[https://github.com/tianshanghong/miuagent](https://github.com/tianshanghong/miuagent)\r\n\r\n顺手感受下今天浏览器能做到哪一步：\r\n\r\n- 整个 Agent 的终端、文件系统和检索都在浏览器 Web Worker 里本地跑，本地模式下会话和文件默认存在本机浏览器里；桌面 Chrome / Edge 可以直接挂本机目录，iPad 和手机也能打开就用，换设备导出压缩包就行。\r\n- 浏览器里套了一层断网隔离的 Python 沙盒（Pyodide），跑数据分析不卡页面，模型写出死循环会自动杀掉重建。\r\n- 填",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "wwang7",
+      "url": "https://www.v2ex.com/t/1267794",
+      "posted_at": "2026-12-26 15:17 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "不用装 Node.js 也不用云端沙盒，把能跑终端和 Python 的 DeepSeek Harness 整个塞进了浏览器（MIT 开源）",
+      "original_summary": "不用装 Node.js 也不用云端沙盒，把能跑终端和 Python 的 DeepSeek Harness 整个塞进了浏览器（MIT 开源）\n之前试着把开源的 DeepSeek Harness（一个能自己写代码、跑终端、调工具的 AI Agent）做成云端托管版，发出来后不少人直接问：数据放云端，没大厂背书谁敢用。\r\n\r\n自己想想也确实。本地跑 `npx @deepseek-ai/dsh web` 要装 Node.js、开终端，换台电脑或拿 iPad 就不方便；托管到云端，文件和对话长期存在别人服务器上，换我自己也犯嘀咕。\r\n\r\n刚好也在好奇现在的浏览器到底能扛到什么程度，干脆停了原来的云端方案，把整个运行时塞进浏览器本地跑，做成了开源网页版 miuAgent（核心代码 MIT 协议）：\r\n\r\n- 在线体验：[https://miuagent.com/zh](https://miuagent.com/zh) （免注册、免先填 Key，带每日免费额度）\r\n- 直接进工作台：[https://miuagent.com/app](https://miuagent.com/app)\r\n- GitHub：[https://github.com/tianshanghong/miuagent](https://github.com/tianshanghong/miuagent)\r\n\r\n顺手感受下今天浏览器能做到哪一步：\r\n\r\n- 整个 Agent 的终端、文件系统和检索都在浏览器 Web Worker 里本地跑，本地模式下会话和文件默认存在本机浏览器里；桌面 Chrome / Edge 可以直接挂本机目录，iPad 和手机也能打开就用，换设备导出压缩包就行。\r\n- 浏览器里套了一层断网隔离的 Python 沙盒（Pyodide），跑数据分析不卡页面，模型写出死循环会自动杀掉重建。\r\n- 填",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1267792",
+      "source": "V2EX",
+      "category": "AI 开发工具与编程助手",
+      "title": "做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）",
+      "summary": "做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）\n做独立产品的时候，最近基本都在用 Cursor / Lovable / v0 搭落地页。跑通业务很快，但每次写完官网都会卡在同一个地方：布局工整，但一眼「AI 模板味」——缺有质感的微交互、物理阻尼和光影层次。想自己手写 Framer Motion 或调贝塞尔曲线，又太费时间；直接把开源组件丢给 AI，AI 又经常改坏样式或丢掉动画状态。\r\n为了解决自己建站的痛点，最近花时间手搓了 Kine（动境），刚部署上线，来 V 站请大家拍砖。\r\n体验地址：https://kine.ailaile.cn （免登录可直接进免费区把玩）\r\n核心做了这几件事：\r\n1. 5 种视觉宇宙、28 套完整动效区块：覆盖 Editorial（杂志建筑）、Tactile（物理拟物，比如拉丝金属旋钮/机械键帽）、Shader（氛围光影）、Kinetic（先锋大字报）、Obsidian（深邃光学），另外单独做了 4 套针对微信小程序 / H5 的轻量化动效区块。\r\n2. 顶栏品牌名 & 强调色全站实时联动：不用登录，直接在页面顶栏输入你自己的项目名、选一个强调色，下面所有 28 个预览卡片和全屏演示会实时换字换色，方便直接看套在自己产品上的效果。\r\n3. 面向 AI 编程的「复制给 AI」粘贴包：不只是给一段裸代码，而是把你刚填好的品牌名、配色变量、Tailwind v4 / Framer Motion 依赖和动效结构约束一起打包成结构化上下文，直接贴给 Cursor / Lovable / v0 就能稳定落地，也配套写了 Cursor MCP 和 CLI 方便在编辑器里拉取。\r\n技术栈\r\nNext.js + React + Tailwind CSS v4 +",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "shunyitian",
+      "url": "https://www.v2ex.com/t/1267792",
+      "posted_at": "2026-12-26 15:02 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）",
+      "original_summary": "做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）\n做独立产品的时候，最近基本都在用 Cursor / Lovable / v0 搭落地页。跑通业务很快，但每次写完官网都会卡在同一个地方：布局工整，但一眼「AI 模板味」——缺有质感的微交互、物理阻尼和光影层次。想自己手写 Framer Motion 或调贝塞尔曲线，又太费时间；直接把开源组件丢给 AI，AI 又经常改坏样式或丢掉动画状态。\r\n为了解决自己建站的痛点，最近花时间手搓了 Kine（动境），刚部署上线，来 V 站请大家拍砖。\r\n体验地址：https://kine.ailaile.cn （免登录可直接进免费区把玩）\r\n核心做了这几件事：\r\n1. 5 种视觉宇宙、28 套完整动效区块：覆盖 Editorial（杂志建筑）、Tactile（物理拟物，比如拉丝金属旋钮/机械键帽）、Shader（氛围光影）、Kinetic（先锋大字报）、Obsidian（深邃光学），另外单独做了 4 套针对微信小程序 / H5 的轻量化动效区块。\r\n2. 顶栏品牌名 & 强调色全站实时联动：不用登录，直接在页面顶栏输入你自己的项目名、选一个强调色，下面所有 28 个预览卡片和全屏演示会实时换字换色，方便直接看套在自己产品上的效果。\r\n3. 面向 AI 编程的「复制给 AI」粘贴包：不只是给一段裸代码，而是把你刚填好的品牌名、配色变量、Tailwind v4 / Framer Motion 依赖和动效结构约束一起打包成结构化上下文，直接贴给 Cursor / Lovable / v0 就能稳定落地，也配套写了 Cursor MCP 和 CLI 方便在编辑器里拉取。\r\n技术栈\r\nNext.js + React + Tailwind CSS v4 +",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1267791",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "做了个免费纯前端的邮票生成器，想看看大家会挑今年的哪张照片",
+      "summary": "做了个免费纯前端的邮票生成器，想看看大家会挑今年的哪张照片\nhttps://xsame.cn/app-008-PixelGo-privacy/stamp.html\r\n\r\n如果今年只能留一张旅行照，你会选哪张？\r\n\r\n我给它做了个邮票框。地点那栏可以填「青岛」，也可以填「差点没赶上的末班车」。我更喜欢后面这个。\r\n\r\n浏览器里用 Canvas 把照片压成四种颜色，再加纸纹、齿孔和邮戳。可以拖动、缩放，换三套油墨。照片不上传，不用登录，导出 PNG。用手机的话，点保存后长按成图就行。\r\n\r\n顺带交代一下，我也是「像素足迹」的开发者。App 用带定位的原图找回去过的地方，这个网页单独就能玩。\r\n\r\n不用贴照片，挺想知道你们会在邮票上写哪几个字，哈哈",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "same486902",
+      "url": "https://www.v2ex.com/t/1267791",
+      "posted_at": "2026-12-26 14:58 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个免费纯前端的邮票生成器，想看看大家会挑今年的哪张照片",
+      "original_summary": "做了个免费纯前端的邮票生成器，想看看大家会挑今年的哪张照片\nhttps://xsame.cn/app-008-PixelGo-privacy/stamp.html\r\n\r\n如果今年只能留一张旅行照，你会选哪张？\r\n\r\n我给它做了个邮票框。地点那栏可以填「青岛」，也可以填「差点没赶上的末班车」。我更喜欢后面这个。\r\n\r\n浏览器里用 Canvas 把照片压成四种颜色，再加纸纹、齿孔和邮戳。可以拖动、缩放，换三套油墨。照片不上传，不用登录，导出 PNG。用手机的话，点保存后长按成图就行。\r\n\r\n顺带交代一下，我也是「像素足迹」的开发者。App 用带定位的原图找回去过的地方，这个网页单独就能玩。\r\n\r\n不用贴照片，挺想知道你们会在邮票上写哪几个字，哈哈",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1267789",
+      "source": "V2EX",
+      "category": "AI 产品会员/试用",
+      "title": "分享朋友做的影音客户端 Entryway，全平台永久免费，支持 Emby、Jellyfin、Plex、飞牛影视、极影视、IPTV 等",
+      "summary": "分享朋友做的影音客户端 Entryway，全平台永久免费，支持 Emby、Jellyfin、Plex、飞牛影视、极影视、IPTV 等\n跟大家分享一下朋友一直在打磨的家庭媒体库客户端 **Entryway**。\r\n\r\n> 一扇门，通往你的全部影音。\r\n\r\n先说几个重点：\r\n\r\n- **全平台永久免费**：无订阅、无内购、无功能付费墙，也没有广告和遥测。客户端目前闭源，不内置影视或音乐资源。Android 手机 / 平板、Android TV、macOS 和 Windows 版已上线，iOS 版还在开发中。\r\n- **直连与隐私**：无中央账号、不中转媒体流，客户端直连你自己的服务器与网盘，配置和凭据均加密保存在本地。\r\n- **全端统一新 UI 调研中**：无需安装，在网页上就能试用两套交互原型，圈选区域提建议。\r\n\r\n![Entryway 官网主图](https://www.entryway.top/assets/entryway-intro-zh.jpg)\r\n\r\n### 支持的终端与版本\r\n\r\n- **Android 手机 / 平板（v1.0.24，Android 8.1+）**：毛玻璃 / 液态玻璃界面、ExoPlayer + libmpv 双内核、平板双栏、离线下载、Google Cast / DLNA 投屏、通过局域网加密传输配置到电视。\r\n- **Android TV / 盒子 / 投影仪（v1.0.24，Android 6.0+）**：适配大屏和遥控器，可用拼音、语音或手机扫码搜片，支持 Dolby Vision Profile 5 和儿童观看时长限制。提供 64 位安装包，也有适配老盒子的 32 位版本。\r\n- **macOS（v1.0.4，macOS 15.0+ Universal）**：SwiftUI + AetherEngine 播放引擎（AVFound",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Finly",
+      "url": "https://www.v2ex.com/t/1267789",
+      "posted_at": "2026-12-26 14:48 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "分享朋友做的影音客户端 Entryway，全平台永久免费，支持 Emby、Jellyfin、Plex、飞牛影视、极影视、IPTV 等",
+      "original_summary": "分享朋友做的影音客户端 Entryway，全平台永久免费，支持 Emby、Jellyfin、Plex、飞牛影视、极影视、IPTV 等\n跟大家分享一下朋友一直在打磨的家庭媒体库客户端 **Entryway**。\r\n\r\n> 一扇门，通往你的全部影音。\r\n\r\n先说几个重点：\r\n\r\n- **全平台永久免费**：无订阅、无内购、无功能付费墙，也没有广告和遥测。客户端目前闭源，不内置影视或音乐资源。Android 手机 / 平板、Android TV、macOS 和 Windows 版已上线，iOS 版还在开发中。\r\n- **直连与隐私**：无中央账号、不中转媒体流，客户端直连你自己的服务器与网盘，配置和凭据均加密保存在本地。\r\n- **全端统一新 UI 调研中**：无需安装，在网页上就能试用两套交互原型，圈选区域提建议。\r\n\r\n![Entryway 官网主图](https://www.entryway.top/assets/entryway-intro-zh.jpg)\r\n\r\n### 支持的终端与版本\r\n\r\n- **Android 手机 / 平板（v1.0.24，Android 8.1+）**：毛玻璃 / 液态玻璃界面、ExoPlayer + libmpv 双内核、平板双栏、离线下载、Google Cast / DLNA 投屏、通过局域网加密传输配置到电视。\r\n- **Android TV / 盒子 / 投影仪（v1.0.24，Android 6.0+）**：适配大屏和遥控器，可用拼音、语音或手机扫码搜片，支持 Dolby Vision Profile 5 和儿童观看时长限制。提供 64 位安装包，也有适配老盒子的 32 位版本。\r\n- **macOS（v1.0.4，macOS 15.0+ Universal）**：SwiftUI + AetherEngine 播放引擎（AVFound",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1267788",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "如果开黑语音里真的有个科塔娜，会怎么样？我真做出来了---AI 开黑语音 PonyVox，自荐！",
+      "summary": "如果开黑语音里真的有个科塔娜，会怎么样？我真做出来了---AI 开黑语音 PonyVox，自荐！\n# \r\n本人程序员兼机甲迷，云锤粉，halo 粉（台配）。。。\r\n\r\n我就想试试，能不能让科塔娜就在开黑频道里用语音回你，队友听完也能接着聊。\r\n\r\n耗时大半月，和朋友开黑时强制体验、改进，最终做出了这个 [PonyVox](https://www.ponyvox.com/) 的桌面语音工具，最近给它加了几位能在语音房里接话的 AI 搭子。\r\n\r\n![PonyVox 开黑语音，一人成军！BT-7274、蒂法和科塔娜的语音互动示例](https://pub-160a0e48ce574cd7a9ec38d4e2e7997f.r2.dev/ponyvox-ai-squad-e90dea2ef3b9.webp)\r\n\r\n**一个人也能试。** 填个昵称开房，点顶部的 AI，选一位搭子进房。接下来直接喊名字就能聊，不用切出游戏打字。想换个搭子，也可以试试这两句。\r\n\r\n- 「蒂法，连输三把了，劝我别再点匹配。」\r\n- 「BT，对面有三个人，我们俩怎么分工守点？」\r\n\r\n它看不到游戏画面，得靠你描述战况。问出装最好先报游戏名和英雄，不然聊了半天，可能根本不在同一个峡谷。\r\n\r\n和朋友开黑，把邀请链接丢群里就行，免注册。谁的麦特别响，可以只在自己这边把他的音量调低。AI 按需邀请，平时就当普通语音房用。\r\n\r\n[去官网下载 PonyVox](https://www.ponyvox.com/)\r\n\r\n## 目前已在 Steam 上架流程中，本次 0.0.7 版本算是上架前的 Beta 测试，2027 年元旦前注册的用户可以免费升级半年会员，可享受每日 50 万 AI 对话 token 额度+所有音色抢先体验。目前在技术上我自己觉得还是挺有亮点的，在国内的延迟和音质、稳定性也不逊大厂。欢迎大家来玩",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "superPONY",
+      "url": "https://www.v2ex.com/t/1267788",
+      "posted_at": "2026-12-26 14:47 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "如果开黑语音里真的有个科塔娜，会怎么样？我真做出来了---AI 开黑语音 PonyVox，自荐！",
+      "original_summary": "如果开黑语音里真的有个科塔娜，会怎么样？我真做出来了---AI 开黑语音 PonyVox，自荐！\n# \r\n本人程序员兼机甲迷，云锤粉，halo 粉（台配）。。。\r\n\r\n我就想试试，能不能让科塔娜就在开黑频道里用语音回你，队友听完也能接着聊。\r\n\r\n耗时大半月，和朋友开黑时强制体验、改进，最终做出了这个 [PonyVox](https://www.ponyvox.com/) 的桌面语音工具，最近给它加了几位能在语音房里接话的 AI 搭子。\r\n\r\n![PonyVox 开黑语音，一人成军！BT-7274、蒂法和科塔娜的语音互动示例](https://pub-160a0e48ce574cd7a9ec38d4e2e7997f.r2.dev/ponyvox-ai-squad-e90dea2ef3b9.webp)\r\n\r\n**一个人也能试。** 填个昵称开房，点顶部的 AI，选一位搭子进房。接下来直接喊名字就能聊，不用切出游戏打字。想换个搭子，也可以试试这两句。\r\n\r\n- 「蒂法，连输三把了，劝我别再点匹配。」\r\n- 「BT，对面有三个人，我们俩怎么分工守点？」\r\n\r\n它看不到游戏画面，得靠你描述战况。问出装最好先报游戏名和英雄，不然聊了半天，可能根本不在同一个峡谷。\r\n\r\n和朋友开黑，把邀请链接丢群里就行，免注册。谁的麦特别响，可以只在自己这边把他的音量调低。AI 按需邀请，平时就当普通语音房用。\r\n\r\n[去官网下载 PonyVox](https://www.ponyvox.com/)\r\n\r\n## 目前已在 Steam 上架流程中，本次 0.0.7 版本算是上架前的 Beta 测试，2027 年元旦前注册的用户可以免费升级半年会员，可享受每日 50 万 AI 对话 token 额度+所有音色抢先体验。目前在技术上我自己觉得还是挺有亮点的，在国内的延迟和音质、稳定性也不逊大厂。欢迎大家来玩",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "v2ex-1267770",
       "source": "V2EX",
       "category": "AI 开发工具与编程助手",
@@ -565,7 +655,7 @@
       "url": "https://www.v2ex.com/t/1267765",
       "posted_at": "2026-12-26 12:19 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 2
       },
       "original_title": "之前在看到有人吐槽 PDF 转 Word 效果太差，于是我自己做了一个，免费开源，纯本地运行",
       "original_summary": "之前在看到有人吐槽 PDF 转 Word 效果太差，于是我自己做了一个，免费开源，纯本地运行\n之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。\r\n\r\n我自己也经常遇到这些问题：\r\n1.转换完之后表格全乱了，合并单元格对不上。\r\n2.看着排版挺像原稿，一修改文字就乱套。\r\n3.扫描件识别出来的数字、小数点经常出错。\r\n4.图片、印章丢失，多栏论文的文字串在一起。\r\n5.有些在线转换工具，转换完下载的时候才告诉你要收费。\r\n6.涉及合同、发票之类的文件，又不太放心上传到别人的服务器。\r\n于是就想着，能不能自己做一个免费、开源、本地运行，并且尽可能把转换精度做好的工具。\r\n\r\n折腾了一段时间，做出了现在这个版本，名字叫 女娲（Nuwa）。\r\n目前支持的功能\r\n- PDF、JPG、PNG 转 Word，支持批量转换。\r\n- 本地离线 OCR，支持中英日俄韩五种语言及自动判断。\r\n- 原生 Word 表格还原，支持部分复杂表格及合并单元格。\r\n- 扫描件、手机拍照件、图文混排及部分公式识别。\r\n- 高保真和自由编辑两种转换模式。\r\n- 转换质量自动评分，提示可能存在问题的页面。\r\n- 原件与转换结果逐页对照，支持局部修订。\r\n普通转换不需要安装 Office。如果电脑装了 Word 或 LibreOffice，还可以利用它们进行排版精校。\r\n\r\n免费、开源、无需注册、无需 API Key，文档在本机处理。\r\n转换效果如何？\r\n目前已经拿政府公开文件、标书、论文、表格、扫描件以及多语言资料做过不少测试。\r\n\r\n普通文档的效果个人感觉已经比较实用了，但是距离完美还有不少差距。\r\n\r\n比如低清扫描件、复杂公式、弯曲书页、历史文献以及非常复杂的排版，仍然可能出现识别错误或者位置偏移。\r\n\r\n### 桌面客户端\r\n\r\n![女娲桌面客户端](ht",
@@ -601,7 +691,7 @@
       "url": "https://www.v2ex.com/t/1267757",
       "posted_at": "2026-12-26 11:31 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 3
       },
       "original_title": "和孩子一起用 AI 做了一个小游戏",
       "original_summary": "和孩子一起用 AI 做了一个小游戏\n和孩子用 Muse 一起做了个小游戏：\r\n单词大战（拼音）.com。\r\n\r\n让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感\r\n\r\n代码放在 cloudflare，免费套餐。",
@@ -626,129 +716,39 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1267746",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "继续折腾我的开源 Mac 工具 Tarsier，这次从清理磁盘做到了擦键盘",
-      "summary": "继续折腾我的开源 Mac 工具 Tarsier，这次从清理磁盘做到了擦键盘\n之前在 V 站分享过自己开发的 Mac 系统监控工具 Tarsier，这段时间又陆陆续续加了一些功能，逐渐往 Mac 管家的方向发展了。\r\n\r\n这次主要分享一下空间清理和实用工具。\r\n\r\n先放个视频，清理和工具部分可以直接跳到 51 秒看。\r\n\r\n[▶ 点击观看 Tarsier 功能演示（1 分 15 秒）](https://orcha.tansuo.cloud/share/raw/zd3sk0p6ct2LhGvMQmfqiWgfveMO39djAFlkcWI6YrE)\r\n磁盘空间都去哪了？\r\nMac 用久了，各种编译产物、包管理器缓存，动不动就几十个 G。\r\n\r\n所以做了几个功能：\r\n- 空间分析，支持气泡图、旭日图、树图，逐层查看哪个目录最占空间。\r\n- 空间清理，支持 Xcode、Homebrew、npm、pnpm、Go、Rust、Python 等开发环境缓存，以及浏览器缓存、日志、旧安装包等。\r\n- 应用卸载，可以查看应用关联的文件，也可以单独扫描已经卸载的应用留下的残余文件。\r\n清理这块我做得比较保守。\r\n\r\n比如视频里扫出了 20.47 GB，默认只勾选了 12.30 GB。Xcode 的编译缓存可以重新生成，但历史归档可能还需要用来排查线上崩溃，所以会单独标记，留给用户自己决定。\r\n\r\n每一项都会说明清理后的影响，确认后移至废纸篓。\r\n顺手做了个工具箱\r\n原本只是想把自己平时经常用到的几个功能集成进来，做着做着已经有 24 个了。\r\n\r\n挑几个分享一下：\r\n- 长期插电办公，设置电池充电上限（部分机型支持）\r\n- 编译、下载时临时开启防休眠\r\n- 擦键盘时锁定键盘，终于可以放心擦了 😂\r\n- 查看究竟是哪个进程不让 Mac 休眠\r\n- 代理软件退出后无法上网，检查并关闭残留的系统代理",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "xuanmo",
-      "url": "https://www.v2ex.com/t/1267746",
-      "posted_at": "2026-12-26 10:43 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "继续折腾我的开源 Mac 工具 Tarsier，这次从清理磁盘做到了擦键盘",
-      "original_summary": "继续折腾我的开源 Mac 工具 Tarsier，这次从清理磁盘做到了擦键盘\n之前在 V 站分享过自己开发的 Mac 系统监控工具 Tarsier，这段时间又陆陆续续加了一些功能，逐渐往 Mac 管家的方向发展了。\r\n\r\n这次主要分享一下空间清理和实用工具。\r\n\r\n先放个视频，清理和工具部分可以直接跳到 51 秒看。\r\n\r\n[▶ 点击观看 Tarsier 功能演示（1 分 15 秒）](https://orcha.tansuo.cloud/share/raw/zd3sk0p6ct2LhGvMQmfqiWgfveMO39djAFlkcWI6YrE)\r\n磁盘空间都去哪了？\r\nMac 用久了，各种编译产物、包管理器缓存，动不动就几十个 G。\r\n\r\n所以做了几个功能：\r\n- 空间分析，支持气泡图、旭日图、树图，逐层查看哪个目录最占空间。\r\n- 空间清理，支持 Xcode、Homebrew、npm、pnpm、Go、Rust、Python 等开发环境缓存，以及浏览器缓存、日志、旧安装包等。\r\n- 应用卸载，可以查看应用关联的文件，也可以单独扫描已经卸载的应用留下的残余文件。\r\n清理这块我做得比较保守。\r\n\r\n比如视频里扫出了 20.47 GB，默认只勾选了 12.30 GB。Xcode 的编译缓存可以重新生成，但历史归档可能还需要用来排查线上崩溃，所以会单独标记，留给用户自己决定。\r\n\r\n每一项都会说明清理后的影响，确认后移至废纸篓。\r\n顺手做了个工具箱\r\n原本只是想把自己平时经常用到的几个功能集成进来，做着做着已经有 24 个了。\r\n\r\n挑几个分享一下：\r\n- 长期插电办公，设置电池充电上限（部分机型支持）\r\n- 编译、下载时临时开启防休眠\r\n- 擦键盘时锁定键盘，终于可以放心擦了 😂\r\n- 查看究竟是哪个进程不让 Mac 休眠\r\n- 代理软件退出后无法上网，检查并关闭残留的系统代理",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1267738",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时",
-      "summary": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时\n前两天刚在 V 站发了业余手搓的小站，昨晚圣诞夜（18:37 - 21:30）就喜提一位大佬长达 3 小时的实战安全教学：\r\n\r\n- 先是几十个美、德、加轮换代理 IP 扫了一轮后台目录，接着轮流撞订单查询和管理后台登录（还好 Cloudflare 挡了一波）；\r\n- 后面大佬换了正常浏览器标识，连过了我自绘的 8 次图形验证码，换着 5 个 IP 注册测试号、跑通了 7 笔测试单。\r\n\r\nhttps://i.imgur.com/EeaHMZS.png\r\n\r\n如果大佬正好也在逛 V 站，真诚递根烟求放过：谢谢手下留情没锁空库存，也帮我免费查出了漏护后台 API 的大坑。业余小破站日活几十人、实在没啥油水，求高抬贵手放一马 🙏\r\n\r\n顺便请教下各位 V 友：目前已经封了对应机房 ASN 并把管理 API 套了 WAF 质询，在 Cloudflare Free 套餐下，防这种轮换代理 + 自动识别图形码，直接换 Turnstile 靠谱吗？",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "PanChan",
-      "url": "https://www.v2ex.com/t/1267738",
-      "posted_at": "2026-12-26 09:56 Asia/Shanghai",
-      "engagement": {
-        "replies": 7
-      },
-      "original_title": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时",
-      "original_summary": "给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时\n前两天刚在 V 站发了业余手搓的小站，昨晚圣诞夜（18:37 - 21:30）就喜提一位大佬长达 3 小时的实战安全教学：\r\n\r\n- 先是几十个美、德、加轮换代理 IP 扫了一轮后台目录，接着轮流撞订单查询和管理后台登录（还好 Cloudflare 挡了一波）；\r\n- 后面大佬换了正常浏览器标识，连过了我自绘的 8 次图形验证码，换着 5 个 IP 注册测试号、跑通了 7 笔测试单。\r\n\r\nhttps://i.imgur.com/EeaHMZS.png\r\n\r\n如果大佬正好也在逛 V 站，真诚递根烟求放过：谢谢手下留情没锁空库存，也帮我免费查出了漏护后台 API 的大坑。业余小破站日活几十人、实在没啥油水，求高抬贵手放一马 🙏\r\n\r\n顺便请教下各位 V 友：目前已经封了对应机房 ASN 并把管理 API 套了 WAF 质询，在 Cloudflare Free 套餐下，防这种轮换代理 + 自动识别图形码，直接换 Turnstile 靠谱吗？",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1267736",
-      "source": "V2EX",
-      "category": "AI 开发工具与编程助手",
-      "title": "别把 PSL 当作极客勋章：免费域名背后的运营责任",
-      "summary": "别把 PSL 当作极客勋章：免费域名背后的运营责任\n近年来，随着开源管理面板、自动化部署工具以及 AI 编程技术的普及，搭建一个免费子域名分发平台的技术门槛正在不断降低。\r\n\r\n与此同时，GitHub 等开源社区中，越来越多的个人开发者开始尝试运营免费公共后缀，并向 Public Suffix List（PSL，公共后缀列表）提交收录申请。\r\n\r\n从表面上看，这似乎是一个值得鼓励的趋势：更多开发者参与互联网基础设施建设，更多免费域名资源进入公共生态。\r\n\r\n但热潮背后也存在一些值得警惕的问题。\r\n\r\n部分项目将 PSL 收录视为技术成就，将免费域名分发视为低成本的流量入口，却没有充分认识到公共后缀背后所涉及的安全责任、滥用治理和持续运营成本。\r\n\r\n**搭建一个域名分发平台并不困难，真正困难的是让它长期、安全、稳定地运行。**\r\n\r\nPSL 收录只是一个开始，而不是运营能力的证明。\r\n\r\n### 一、PSL 收录热潮：不要把基础设施当作个人荣誉\r\n\r\n#### 1. PSL 不是免费域名展示目录\r\n\r\nPublic Suffix List 并不是一个简单的域名收录目录。\r\n\r\n它是现代浏览器及相关软件判断公共后缀边界的重要基础数据，直接影响浏览器对注册域、Cookie 作用域以及部分安全策略的判断。\r\n\r\n对于免费子域名服务而言，PSL 收录具有实际意义：\r\n\r\n- 让不同用户分配的子域名获得更合理的注册域边界识别。\r\n- 减少不同用户之间因共享父域而产生的 Cookie 安全风险。\r\n- 改善部分依赖公共后缀数据的浏览器及应用程序的兼容性。\r\n- 影响部分依赖公共后缀数据的证书签发及其他安全机制的处理方式。\r\n\r\n例如，当 `example.com` 被识别为公共后缀时，其下游用户通常可以拥有独立的注册域边界，浏览器也能够据此执行相应的安全策略。\r\n\r\n但必须明确：PSL",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "iifeng",
-      "url": "https://www.v2ex.com/t/1267736",
-      "posted_at": "2026-12-26 09:42 Asia/Shanghai",
-      "engagement": {
-        "replies": 3
-      },
-      "original_title": "别把 PSL 当作极客勋章：免费域名背后的运营责任",
-      "original_summary": "别把 PSL 当作极客勋章：免费域名背后的运营责任\n近年来，随着开源管理面板、自动化部署工具以及 AI 编程技术的普及，搭建一个免费子域名分发平台的技术门槛正在不断降低。\r\n\r\n与此同时，GitHub 等开源社区中，越来越多的个人开发者开始尝试运营免费公共后缀，并向 Public Suffix List（PSL，公共后缀列表）提交收录申请。\r\n\r\n从表面上看，这似乎是一个值得鼓励的趋势：更多开发者参与互联网基础设施建设，更多免费域名资源进入公共生态。\r\n\r\n但热潮背后也存在一些值得警惕的问题。\r\n\r\n部分项目将 PSL 收录视为技术成就，将免费域名分发视为低成本的流量入口，却没有充分认识到公共后缀背后所涉及的安全责任、滥用治理和持续运营成本。\r\n\r\n**搭建一个域名分发平台并不困难，真正困难的是让它长期、安全、稳定地运行。**\r\n\r\nPSL 收录只是一个开始，而不是运营能力的证明。\r\n\r\n### 一、PSL 收录热潮：不要把基础设施当作个人荣誉\r\n\r\n#### 1. PSL 不是免费域名展示目录\r\n\r\nPublic Suffix List 并不是一个简单的域名收录目录。\r\n\r\n它是现代浏览器及相关软件判断公共后缀边界的重要基础数据，直接影响浏览器对注册域、Cookie 作用域以及部分安全策略的判断。\r\n\r\n对于免费子域名服务而言，PSL 收录具有实际意义：\r\n\r\n- 让不同用户分配的子域名获得更合理的注册域边界识别。\r\n- 减少不同用户之间因共享父域而产生的 Cookie 安全风险。\r\n- 改善部分依赖公共后缀数据的浏览器及应用程序的兼容性。\r\n- 影响部分依赖公共后缀数据的证书签发及其他安全机制的处理方式。\r\n\r\n例如，当 `example.com` 被识别为公共后缀时，其下游用户通常可以拥有独立的注册域边界，浏览器也能够据此执行相应的安全策略。\r\n\r\n但必须明确：PSL",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1267732",
-      "source": "V2EX",
-      "category": "AI 产品会员/试用",
-      "title": "智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！",
-      "summary": "智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！\n智友社上新啦\r\n\r\nBusiness 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！\r\n\r\n该账号属于 Business 成员子账号，非管理员号。\r\n\r\n商品购买链接：https://wzyp.cn/item/yw8627\r\n\r\n欢迎您加入：\r\n我们的官方 QQ 开放交流 4 群：27267519\r\n我们的官方 TG 开放交流群： https://t.me/+fzIWsUSbcq1kMDYx\r\n我们的官方 店铺地址： https://wzyp.cn/shop/ai2you",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Ai2You",
-      "url": "https://www.v2ex.com/t/1267732",
-      "posted_at": "2026-12-26 09:35 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！",
-      "original_summary": "智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！\n智友社上新啦\r\n\r\nBusiness 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！\r\n\r\n该账号属于 Business 成员子账号，非管理员号。\r\n\r\n商品购买链接：https://wzyp.cn/item/yw8627\r\n\r\n欢迎您加入：\r\n我们的官方 QQ 开放交流 4 群：27267519\r\n我们的官方 TG 开放交流群： https://t.me/+fzIWsUSbcq1kMDYx\r\n我们的官方 店铺地址： https://wzyp.cn/shop/ai2you",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-grisuno-readmenator",
+      "id": "ghdeal-aniketkolse-freestack",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "grisuno/ReadMenator",
-      "summary": "grisuno/ReadMenator ReadMenator 您的无令牌、离线代码库知识图生成器。纯静态分析。没有 LLM，没有 API 成本，没有会话限制，没有令牌。没有 Claude 会话烧毁。真正尊重您的极限的终极 Graphify 替代方案。",
+      "title": "aniketkolse/FreeStack",
+      "summary": "aniketkolse/FreeStack 开源目录，包含 8,500 多个免费开发人员工具（8,266 个已验证）：108 个免费 AI 和 LLM API、5,000 多个 MCP 服务器、2,400 多个公共 API（1,150 个无 API 密钥、1,098 个 CORS）、始终免费的云托管、数据库和学生包。实际使用限制、8,500 多个无信用卡选项、0 个免费试用诱饵和 0 个 cookie — thefreestack.com",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "grisuno",
-      "url": "https://github.com/grisuno/ReadMenator",
-      "posted_at": "2026-11-26 08:04 Asia/Shanghai",
+      "author": "aniketkolse",
+      "url": "https://github.com/aniketkolse/FreeStack",
+      "posted_at": "2026-12-25 14:35 Asia/Shanghai",
       "engagement": {
-        "stars": 13
+        "stars": 12
       },
-      "original_title": "grisuno/ReadMenator",
-      "original_summary": "grisuno/ReadMenator ReadMenator Your token-free, offline codebase knowledge graph generator. Pure static analysis. No LLMs, no API costs, no session limits, No tokens. No Claude session burned. The ultimate Graphify alternative that actually respects your limits.",
+      "original_title": "aniketkolse/FreeStack",
+      "original_summary": "aniketkolse/FreeStack Open-source directory of 8,500+ free developer tools (8,266 verified): 108 free AI & LLM APIs, 5,000+ MCP servers, 2,400+ public APIs (1,150 no-API-key, 1,098 CORS), always-free cloud hosting, databases & student packs. Real usage limits, 8,500+ no-credit-card options, 0 free-trial bait & 0 cookies — thefreestack.com",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-dexterresurrection-free-llm-list",
+      "id": "ghdeal-sandbaseai-sandbase",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "dexterresurrection/免费-LLM-列表",
-      "summary": "dexterresurrection/free-llm-list 免费 LLM API 等级的每日清单（官方，带个人密钥）：来自开放式订阅源的候选者，经过检查和筛选",
+      "title": "沙巴塞",
+      "summary": "sandbaseai/sandbase 一把 API 密钥。构建您的个人代理。代理和沙盒均免费，代理可以调用 2,900 多个 AI 模型和数据 API（LLM、图像、视频、TikTok、YouTube、SEO、金融）。OpenAI Agents API，兼容 E2B 和 OpenAI。Python、TypeScript、Go。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "dexterresurrection",
-      "url": "https://github.com/dexterresurrection/free-llm-list",
-      "posted_at": "2026-12-04 15:07 Asia/Shanghai",
+      "author": "sandbaseai",
+      "url": "https://github.com/sandbaseai/sandbase",
+      "posted_at": "2026-12-22 20:12 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 9
       },
-      "original_title": "dexterresurrection/free-llm-list",
-      "original_summary": "dexterresurrection/free-llm-list Daily list of free LLM API tiers (official, with personal keys): candidates from open feeds, checked and filtered",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-poixeai-blog",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "poixeai/博客",
-      "summary": "poixeai/blog Poixe AI 团队的技术说明：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。双语英文/中文；面向读者和 AI 爬虫的静态页面、Markdown 镜像和 llms.txt。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "poixeai",
-      "url": "https://github.com/poixeai/blog",
-      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "poixeai/blog",
-      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
+      "original_title": "sandbaseai/sandbase",
+      "original_summary": "sandbaseai/sandbase One API key. Build your personal agent. Agents and sandboxes are free, and agents can call 2,900+ AI models and data APIs (LLM, image, video, TikTok, YouTube, SEO, finance). OpenAI Agents API, E2B and OpenAI compatible. Python, TypeScript, Go.",
       "translated_by": "free-translate"
     },
     {
