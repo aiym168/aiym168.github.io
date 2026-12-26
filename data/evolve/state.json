@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "changes": [
    {
     "op": "restore",
-    "name": "React 博客",
-    "key": "react-dev-rss-xml",
-    "why": ""
-   },
-   {
-    "op": "retest",
     "name": "Synced",
     "key": "syncedreview-com-feed",
     "why": ""
    },
    {
+    "op": "retest",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
+    "why": ""
+   },
+   {
+    "op": "retest",
+    "name": "Chromium Blog",
+    "key": "blog-chromium-org-feeds-posts-default",
+    "why": ""
+   },
+   {
     "op": "pause",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
+    "name": "极客公园",
+    "key": "geekpark",
     "why": "复测还是打不开"
-   },
-   {
-    "op": "pause",
-    "name": "Go 博客",
-    "key": "go-dev-blog-feed-atom",
-    "why": "一周都没有新东西"
-   },
-   {
-    "op": "pause",
-    "name": "ComfyUI 发布",
-    "key": "comfyui-releases",
-    "why": "一周都没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-26.json",
+  "snapshot": "data/evolve/snapshots/2026-12-27.json",
   "baseline": {
-   "kept": 5667,
-   "runs": 29,
-   "dead": 35,
-   "checked": 1123,
-   "build_ok": 26,
+   "kept": 5497,
+   "runs": 28,
+   "dead": 31,
+   "checked": 1135,
+   "build_ok": 25,
    "build_bad": 0,
-   "kept_per_run": 195.41,
-   "dead_rate": 0.0312,
+   "kept_per_run": 196.32,
+   "dead_rate": 0.0273,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-27",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-26",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "model"
-  },
-  {
-   "date": "2026-11-27",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2026-12-26"
+ "last_evolve_date": "2026-12-27"
 }

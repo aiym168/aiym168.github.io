@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-26T03:43+08:00",
+ "updated_at": "2026-12-27T00:41+08:00",
  "days": [
+  {
+   "date": "2026-12-27",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 631 条新内容，最靠谱。",
+    "我淘汰了：极客公园最近不太行，先歇几天，之后我再去试。",
+    "Synced 重新能用了，我把它请了回来。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Chromium Blog",
+     "key": "blog-chromium-org-feeds-posts-default",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "极客公园",
+     "key": "geekpark",
+     "why": "复测还是打不开"
+    }
+   ],
+   "at": "2026-12-27T00:41+08:00"
+  },
   {
    "date": "2026-12-26",
    "lines": [
@@ -591,53 +633,6 @@
     }
    ],
    "at": "2026-12-14T06:26+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-13",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 481 条新内容，最靠谱。",
-    "Synced、Lilian Weng 等 4 个来源重新能用了，我把它请了回来。",
-    "我在试用新来源 landian.news，合格了才会上架。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "restore",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "The Gradient",
-     "key": "thegradient-pub-rss",
-     "why": ""
-    },
-    {
-     "op": "restore",
-     "name": "Civitai 热门模型",
-     "key": "civitai-models",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Chromium Blog",
-     "key": "blog-chromium-org-feeds-posts-default",
-     "why": ""
-    },
-    {
-     "op": "probation",
-     "name": "landian.news"
-    }
-   ],
-   "at": "2026-12-13T03:09+08:00",
    "model_tried": true
   }
  ]
