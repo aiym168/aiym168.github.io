@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-27T01:59:13+08:00",
+ "run_at": "2026-12-27T05:38:51+08:00",
  "sources": {
   "techcrunch-ai": {
    "ok": true,
    "error": "",
    "rows": 20,
    "new": 1,
-   "blocked": 4
+   "blocked": 3
   },
   "verge-ai": {
    "ok": true,
@@ -26,7 +26,7 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 2,
+   "new": 1,
    "blocked": 0
   },
   "google-ai": {
@@ -47,7 +47,7 @@
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "mittr-ai": {
@@ -173,8 +173,8 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
-   "blocked": 1
+   "new": 2,
+   "blocked": 0
   },
   "9to5google-com-feed": {
    "ok": true,
@@ -202,7 +202,7 @@
    "error": "",
    "rows": 10,
    "new": 2,
-   "blocked": 1
+   "blocked": 0
   },
   "ifanr": {
    "ok": true,
@@ -222,7 +222,7 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 2,
+   "new": 3,
    "blocked": 0
   },
   "engadget": {
@@ -230,7 +230,7 @@
    "error": "",
    "rows": 20,
    "new": 2,
-   "blocked": 1
+   "blocked": 0
   },
   "digitaltrends-com-feed": {
    "ok": true,
@@ -313,22 +313,22 @@
    "ok": true,
    "error": "",
    "rows": 17,
-   "new": 4,
-   "blocked": 2
+   "new": 2,
+   "blocked": 3
   },
   "cnbeta-com-tw-backend-php": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
-   "blocked": 5
+   "new": 3,
+   "blocked": 6
   },
   "199it-com-feed": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>",
-   "rows": 0,
-   "new": 0,
-   "blocked": 0
+   "ok": true,
+   "error": "",
+   "rows": 30,
+   "new": 8,
+   "blocked": 2
   },
   "36kr-com-feed-newsflash": {
    "ok": true,
@@ -362,8 +362,8 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
-   "blocked": 4
+   "new": 1,
+   "blocked": 3
   },
   "wired-com-feed-category-business-latest": {
    "ok": true,
@@ -496,7 +496,7 @@
    "error": "",
    "rows": 10,
    "new": 1,
-   "blocked": 2
+   "blocked": 1
   },
   "mshibanami-github-io-githubtrendingrss-daily-all": {
    "ok": true,
@@ -529,7 +529,7 @@
   "pcgamer-com-rss": {
    "ok": true,
    "error": "",
-   "rows": 8,
+   "rows": 12,
    "new": 1,
    "blocked": 1
   },
@@ -572,15 +572,15 @@
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 1,
-   "blocked": 4
+   "new": 0,
+   "blocked": 5
   },
   "cleantechnica-com-feed": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 0,
-   "blocked": 10
+   "new": 1,
+   "blocked": 8
   },
   "cnevpost-com-feed": {
    "ok": true,
@@ -593,8 +593,8 @@
    "ok": true,
    "error": "",
    "rows": 8,
-   "new": 1,
-   "blocked": 0
+   "new": 0,
+   "blocked": 1
   },
   "spacenews-com-feed": {
    "ok": true,
@@ -628,8 +628,8 @@
    "ok": true,
    "error": "",
    "rows": 20,
-   "new": 0,
-   "blocked": 3
+   "new": 1,
+   "blocked": 2
   },
   "sciencedaily-com-rss-top-technology-xml": {
    "ok": true,
@@ -650,7 +650,7 @@
    "error": "",
    "rows": 30,
    "new": 1,
-   "blocked": 2
+   "blocked": 3
   },
   "newscientist-com-feed-home": {
    "ok": true,
@@ -677,7 +677,7 @@
    "ok": true,
    "error": "",
    "rows": 24,
-   "new": 0,
+   "new": 1,
    "blocked": 2
   },
   "scientificamerican-com-platform-syndication-rss": {
@@ -711,7 +711,7 @@
   "hn": {
    "ok": true,
    "error": "",
-   "rows": 21,
+   "rows": 17,
    "new": 1,
    "blocked": 0
   },
@@ -719,7 +719,7 @@
    "ok": true,
    "error": "",
    "rows": 10,
-   "new": 0,
+   "new": 1,
    "blocked": 0
   },
   "dev-to-feed": {
@@ -849,11 +849,11 @@
    "blocked": 0
   },
   "rsshub-rssforever-com-github-trending-daily-any": {
-   "ok": true,
-   "error": "",
-   "rows": 15,
-   "new": 1,
-   "blocked": 1
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "rows": 0,
+   "new": 0,
+   "blocked": 0
   },
   "huawei-newsroom": {
    "ok": true,
@@ -879,15 +879,22 @@
   "civitai-workflows": {
    "ok": true,
    "error": "",
-   "rows": 8,
-   "new": 1,
+   "rows": 7,
+   "new": 0,
+   "blocked": 0
+  },
+  "civitai-models": {
+   "ok": false,
+   "error": "JSONDecodeError: Unterminated string starting at: line 1 column 2948661 (char 2948660)",
+   "rows": 0,
+   "new": 0,
    "blocked": 0
   },
   "hf-trending": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 12,
+   "new": 11,
    "blocked": 0
   },
   "gh-comfyui": {
@@ -943,20 +950,20 @@
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
+   "new": 0,
    "blocked": 1
   },
   "gn-kling": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 1,
+   "new": 0,
    "blocked": 2
   },
   "gn-sora": {
    "ok": true,
    "error": "",
-   "rows": 23,
+   "rows": 22,
    "new": 1,
    "blocked": 2
   },
@@ -977,14 +984,14 @@
   "gn-comfyui-en": {
    "ok": true,
    "error": "",
-   "rows": 7,
+   "rows": 6,
    "new": 0,
    "blocked": 0
   },
   "gn-aipaint-tut": {
    "ok": true,
    "error": "",
-   "rows": 5,
+   "rows": 4,
    "new": 0,
    "blocked": 0
   },
@@ -993,55 +1000,52 @@
    "error": "",
    "rows": 22,
    "new": 0,
-   "blocked": 5
+   "blocked": 6
   },
   "gn-harmony": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 10,
+   "new": 12,
    "blocked": 1
   },
   "gn-huawei-phone": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 3,
+   "new": 5,
    "blocked": 0
   },
   "gn-ascend": {
    "ok": true,
    "error": "",
    "rows": 30,
-   "new": 16,
+   "new": 13,
    "blocked": 0
   }
  },
  "skipped": [
   "leiphone-com-feed",
-  "civitai-models",
   "gn-aigc-tut"
  ],
  "dropped": {
   "federal": 8,
   "war": 1,
-  "government": 7,
   "election": 1,
   "Federal": 6,
-  "China": 26,
+  "China": 25,
   "religion": 2,
   "Russia": 1,
-  "Congress": 8,
+  "Congress": 7,
   "习": 23,
+  "government": 6,
   "Death": 4,
   "Chinese": 8,
-  "Army": 1,
-  "国防": 3,
-  "(非科技)": 19,
+  "国防": 2,
+  "(非科技)": 21,
   "Taiwan": 1,
   "shooter": 4,
   "Warfare": 1,
-  "senate": 1,
   "疫苗": 2,
   "新华社": 1,
   "政府": 4,
@@ -1049,9 +1053,11 @@
   "台独": 1,
   "新疆": 1,
   "荐股": 1,
+  "朝鲜": 2,
   "管制": 1,
   "关税": 1,
   "裸": 2,
+  "投票": 2,
   "网信办": 1,
   "监管": 2,
   "Ukraine": 2,
@@ -1065,9 +1071,7 @@
   "minister": 1,
   "Police": 1,
   "Explicit": 1,
-  "fraud": 1,
-  "killed": 2,
-  "Dies": 1,
+  "Dies": 2,
   "Wars": 2,
   "dies": 1,
   "guns": 1,
@@ -1091,6 +1095,7 @@
   "death": 1,
   "War": 1,
   "weapon": 1,
+  "killed": 2,
   "drug": 3,
   "vaccine": 1,
   "Betting": 1,
@@ -1099,33 +1104,32 @@
   "领袖": 1,
   "两岸": 2,
   "战争": 1,
-  "禁令": 3,
   "选举": 1,
   "审查": 1,
   "战机": 1,
-  "投票": 1,
-  "爆炸": 1,
+  "禁令": 2,
+  "黄色": 1,
   "袭击": 1,
   "诈骗": 1
  },
- "new": 168,
+ "new": 178,
  "sources_total": 148,
  "sources_ok": 144,
  "translated": 122,
  "counts": {
-  "software": 150,
-  "ai": 220,
-  "dev": 150,
-  "science": 150,
   "mobile": 150,
+  "dev": 150,
+  "software": 150,
+  "chip": 150,
+  "science": 150,
+  "ai": 220,
+  "internet": 150,
+  "launch": 65,
   "game": 150,
   "auto": 150,
-  "launch": 64,
-  "chip": 150,
-  "space": 84,
-  "internet": 150,
-  "comfyui": 108,
+  "space": 82,
   "huawei": 150,
+  "comfyui": 107,
   "aivideo": 150,
   "gossip": 55,
   "aidrama": 148,
