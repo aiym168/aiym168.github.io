@@ -3,14 +3,21 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 13,
-  "generated_at": "2026-12-27T06:24:30+08:00",
+  "count": 15,
+  "generated_at": "2026-12-27T09:23:47+08:00",
   "items": [
     {
       "id": "hnhot-51062875",
       "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
       "summary": "",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51066798",
+      "title": "Qwen3-32B 中的缓冲区溢出检测是否已经干净？",
+      "summary": "",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "source": "Hacker News"
     },
     {
@@ -35,13 +42,6 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267836",
-      "title": "今天用 ChatGPT 解决了 极米 H1S 无法投屏和卡顿问题",
-      "summary": "### 背景 极米 H1S 是 N 年前买的，厂家早已停止维护，一直无法投屏，有时候还莫名卡死。### 折腾过程 今天用 ChatGPT，告诉它局域网投影仪的 IP 地址并描述了以上两个问题，让它先排查系统自带的投屏软件，结果发现原厂自带的确实解决不了。于是让它下载开源项目进行兼容性修改。经过几轮对话（比如解决投屏后有声音无画面、有画面又出现延迟等问题），它就自己写测试程序和测试投屏画面去验证，最终把问题搞定了。随后又让它对系统做了精简和优化，安装简化桌面、禁用系统更新、静默下载等后台程序，最终使老设备焕发新机。> PS：效果杠杠的，现在可以顺畅地刷",
-      "url": "https://www.v2ex.com/t/1267836",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1267864",
       "title": "GPT 生成的大文件下载失败，小文件可以下，有遇到过的吗？",
       "summary": "十几 M 的小文件可以，70M 的大文件就下不了，是什么问题呢？",
@@ -49,10 +49,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267840",
-      "title": "GPT 用的人一多就蠢完了",
-      "summary": "OpenAI 的 Infra 是不是在算力分配和利用效率上有严重问题啊，圣诞连着重置一大堆人狂蹬，今天 6.3 Astra 都蠢成啥样了，项目中途要改需求，我让 Astra 对齐项目的新方案和执行表之后开改，工作流跑完怎么发现需求漏了一大半呢，打开执行表一看他直接在最前面写了两行新计划，然后用 把旧内容折叠起来就提交了，气笑了。测了模型指纹没问题",
-      "url": "https://www.v2ex.com/t/1267840",
+      "id": "v2hot-1267892",
+      "title": "有迹 CuePhoto 招募 30 位非国行 iPhone 用户，测试系统内置 AI 打标",
+      "summary": "我最近做了一个在 iPhone 本机给照片和视频生成关键词的 App「有迹」。1.2 版本接入了系统内置模型，但我手上没有能完整验证 Apple Intelligence 的非国行测试环境，想请大家帮忙测试一下。要求：非国行 iPhone、iOS 27+，支持并已开启 Apple Intelligence。约 10 分钟。测试内容：系统内置引擎能否选择、普通照片/截图/视频识别是否准确、耗时、批量打标稳定性。反馈机型、系统版本、语言及任何问题即可，不需要上传私人照片。前 30 位有效反馈者每人赠送一年 Pro（兑换码，不自动续费），无需评分或转发。TestFli",
+      "url": "https://www.v2ex.com/t/1267892",
       "source": "V2EX"
     },
     {
@@ -96,6 +96,20 @@
       "summary": "最近接触第三方 MCP Server 和 SKILL.md 时，想到一个问题：接入之前，除了看源码，还能怎么发现可能的可疑行为？我做了 Baitbox，一个用 Go 写的开源工具（MIT，无第三方 Go 依赖）。它分两部分：动态测试 MCP Server：在临时 HOME 和工作区里放入假凭据，通过 MCP 协议与目标交互，检查经代理的外发流量和文件变动等，并生成报告。静态扫描 Agent Skill：分析 Skill 文件，不执行伴随脚本；也支持扫描仓库和输出 SARIF。仓库里的离线 demo 带有 4 个模拟攻击和 1 个正常对照，不需要 API key",
       "url": "https://www.v2ex.com/t/1267850",
       "source": "V2EX"
+    },
+    {
+      "id": "xhot-xrss-7031898488",
+      "title": "我如何制作这场 AI 动画战斗以及如何将其货币化 150 美元的积分、122 个镜头、25 小时的工作 Opus 5.6 + Klin",
+      "summary": "我如何制作这场 AI 动漫战斗以及如何将其货币化 150 美元烧毁的积分，122 个镜头，25 小时的工作 Opus 5.6 + Kling 4.5 + Higgsfield + NB3 每个提示 + 可以窃取的 .md 文件形式的过程 我如何制作这场 AI 动漫战斗以及如何将其货币化 150 美元烧钱，122 个镜头，25 个小时的工作 Opus 5.6 + Kling 4.5 + Higgsfield + NB3 每个提示 + 可以窃取的 .md 文件形式的过程",
+      "url": "https://x.com/DeRonin_/status/2136177848843182384",
+      "source": "X"
+    },
+    {
+      "id": "xhot-xrss-2840938425",
+      "title": "圣诞快乐 5,000 个免费的 Claude Code 通行证 opus 5.6 + fable 5.2，在云端运行。没有卡，无需安装",
+      "summary": "圣诞快乐 5,000 个免费的 Claude Code 通行证 opus 5.6 + fable 5.2，在云端运行。没有卡，无需安装 将此发送给刚刚达到极限的人",
+      "url": "https://x.com/DerekNee/status/2136493159047897466",
+      "source": "X"
     }
   ]
 }
