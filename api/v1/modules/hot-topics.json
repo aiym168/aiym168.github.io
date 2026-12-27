@@ -3,16 +3,9 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 18,
-  "generated_at": "2026-12-28T01:09:44+08:00",
+  "count": 17,
+  "generated_at": "2026-12-28T04:36:14+08:00",
   "items": [
-    {
-      "id": "hnhot-51062875",
-      "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
-      "summary": "",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News"
-    },
     {
       "id": "hnhot-51072023",
       "title": "日本年度词汇是“gyurareru”，意思是“因为 AI 而失去工作”",
@@ -25,13 +18,6 @@
       "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
       "summary": "",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-51070459",
-      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-      "summary": "",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News"
     },
     {
@@ -98,10 +84,24 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267977",
-      "title": "claude 大哥我真的怕了",
-      "summary": "![图片]( 不是 我这一验证 你小子是不是直接把我封禁了 不要啊我一直稳定用了一年了 为何要突然痛下杀手",
-      "url": "https://www.v2ex.com/t/1267977",
+      "id": "v2hot-1268001",
+      "title": "写了一套零依赖的本地 AI 编程工具箱：用第二个 AI 当「监军」盯梢验收，顺手解决多 Agent 配置同步",
+      "summary": "平时同时用 Claude Code、Codex、Cursor、Antigravity 干活，最头疼的两件事：1. 把复杂需求交给干活 AI，它经常漏掉一两条细节或没真测就说「已完成」；自己写 `sleep` 循环盯屏既费 token 又容易冲掉输入框草稿。2. 换一个编程工具就要重新配一遍 Skills / MCP / 全局规则，还经常和原生插件撞车。于是把日常在用的脚本整理成了纯标准库、零第三方依赖的开源小工具（Apache-2.0）：**agent-watchdog（双 AI 监军，v0.3.0）**：CLI 负责按租约监听轮次结束钩子 + 每 2 分钟纯本",
+      "url": "https://www.v2ex.com/t/1268001",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268027",
+      "title": "XXL-AI 演示站点，请勿攻击",
+      "summary": "### 1.简介 XXL-AI 是一个「**云本结合**」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用：* **云版**：B/S Web 应用。以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产落地。* **本地版**：跨平台桌面客户端：面向个人的本地工作台，围绕本机项目目录提供对话、文件读写、终端命令、Git 审核与文件 / 浏览器工具面板",
+      "url": "https://www.v2ex.com/t/1268027",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268026",
+      "title": "给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？",
+      "summary": "给讲义排题号，已经写到 ⑳ 了，想让 Codex 直接补到 ㊿，要求是粘到文档里还能编辑，每个编号只占一个 Unicode 码位。这里有个挺适合测 Skill 的小坑。⑳ 是 U+2473，紧接着的 U+2474 是 ⑴。要拿到 ㉑ 得跳到 U+3251，到 ㉟ 后又要跳一次，㊱ 在 U+32B1。我把常用的符号表和取区间的方法写进了 [SymboPop 的 SKILL.md]( API Key。装好后可以在 Codex 里试这句：> $symbopop",
+      "url": "https://www.v2ex.com/t/1268026",
       "source": "V2EX"
     },
     {
@@ -123,13 +123,6 @@
       "title": "[开源] 电脑上的 AI 说文件发了，微信里却没收到，怎么取回原件？",
       "summary": "[微信桥 GitHub 源码]( 我在微信里让电脑上的 AI 发一部短片。它回了片名、时长、大小，聊天里却没有附件。我又说了一句「放到我的文件里面去」，再打开文件列表，找到了那份 10064 KiB 的 MP4。做微信桥时，我把这几件事分开了。AI 找到了文件，微信接口受理了请求，手机上能打开原件，这三步要分别确认。0.3.3 里，在个人聊天发「投递记录」，能看最近 8 条。附件发送失败或结果不确定时，微信桥会尝试把原件放进已启用的个人工作台。发「我的文件」就能查找、下载。确认没",
       "url": "https://www.v2ex.com/t/1268008",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268001",
-      "title": "写了一套零依赖的本地 AI 编程工具箱：用第二个 AI 当「监军」盯梢验收，顺手解决多 Agent 配置同步",
-      "summary": "平时同时用 Claude Code、Codex、Cursor、Antigravity 干活，最头疼的两件事：1. 把复杂需求交给干活 AI，它经常漏掉一两条细节或没真测就说「已完成」；自己写 `sleep` 循环盯屏既费 token 又容易冲掉输入框草稿。2. 换一个编程工具就要重新配一遍 Skills / MCP / 全局规则，还经常和原生插件撞车。于是把日常在用的脚本整理成了纯标准库、零第三方依赖的开源小工具（Apache-2.0）：**agent-watchdog（双 AI 监军，v0.3.0）**：CLI 负责按租约监听轮次结束钩子 + 每 2 分钟纯本",
-      "url": "https://www.v2ex.com/t/1268001",
       "source": "V2EX"
     }
   ]
