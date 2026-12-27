@@ -3,8 +3,8 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 12,
-  "generated_at": "2026-12-27T17:27:45+08:00",
+  "count": 19,
+  "generated_at": "2026-12-28T00:06:49+08:00",
   "items": [
     {
       "id": "hnhot-51062875",
@@ -14,18 +14,25 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-51066798",
-      "title": "Qwen3-32B 中的缓冲区溢出检测是否已经干净？",
+      "id": "hnhot-51072023",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "summary": "",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "Hacker News"
     },
     {
-      "id": "v2hot-1267866",
-      "title": "deepseek harness 越开发问题越多",
-      "summary": "感觉现在问题都收敛不住了，不知道测试是怎么做的。界面的 gui 设计也是各种拉胯。",
-      "url": "https://www.v2ex.com/t/1267866",
-      "source": "V2EX"
+      "id": "hnhot-51070459",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51074534",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Hacker News"
     },
     {
       "id": "v2hot-1267951",
@@ -35,59 +42,101 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267930",
-      "title": "有了 agent，感觉 esp32 这种小板子是真好玩啊",
-      "summary": "最近折腾了几个 esp32 的小板子，简单分享一下折腾的几个事 自己本身没有太多嵌入式基础，但感觉有了 agent，似乎人人都可能可以做点有意思的东西 第一个事是之前在网上买的 01studio 的四轴飞行器把陀螺仪似乎搞坏了，后来直接从淘宝上买了墨水屏，用 codex 把它的主板改造成了墨水屏的控制器，上面会有一个网页，连上它的热点后可以上传图片，设置文字什么的，放在电脑附近，有时候换换照片挺有趣的 第二个事是之前买过一个 folotoy 米兔的改造主板，它之前的部署方不太喜欢，而且似乎现在也不更新了，于是用 codex 把它的系统直接换了，改造成一个智能助理，给孩子用来对",
-      "url": "https://www.v2ex.com/t/1267930",
+      "id": "v2hot-1267985",
+      "title": "重复暴论：AI 真正让 Linux 桌面好用了",
+      "summary": "如果纯干活，以前 jb 全家桶，VSCode 加命令行工具，配个浏览器完全满足需求。但是一旦涉及其他日常使用一堆问题：什么叫配好的输入法只能在 Wayland 用，X11 和 Xwayland 弹不出来，大部分日常应用都没有，以前 wine 和 proton 不成熟，改一堆配置还不一定能用，用的 4K 屏，开发软件都清晰锐利，但其他的一堆缩放问题，广色域和 HDR 支持也很差，想看个视频吧 Linux 根本没好用的 Emby 客户端，浏览器也因为 DRM 只能看低清，叠加上面问题体验就很差，还有桌面组件也不稳定，什么叫更新了系统桌面一半全是黑块还巨卡，排查了老半天才",
+      "url": "https://www.v2ex.com/t/1267985",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267924",
-      "title": "做了个开源 skill，让 agent 自己改自己的工作规则，第一个任务是给自己涨 star",
-      "summary": "平时用 Claude Code 做事，做完就忘，下次还是从零开始。我想试试让它长期负责一个数字，所以做了 rsi-anything。它有两个循环：1. 改进它负责的东西。每次运行先量数据，再下一个注，动手前写好预测和检查日期，到期对答案。2. 改自己的工作方法。每周看一遍自己的记录，挑一条规则试改，写清楚用什么指标判断。没变好就撤回。改的是一份 Markdown 写的规则，不是模型权重。整个东西就是一个 skill 加一个文件夹，没有服务器和数据库：npx skills add williamjinq/rsi-anything -g 然后对 a",
-      "url": "https://www.v2ex.com/t/1267924",
+      "id": "v2hot-1267982",
+      "title": "有没有什么允许写爬虫的模型？",
+      "summary": "想写个爬虫，目标有比较重的防护，会检测浏览器特征判断是不是爬虫。我想让 ai 帮我绕过检测，但是先后被 claude opus / sonnet 各个版本，还有 gpt astra / sol 各个版本拒绝。有什么别的模型可以写吗，比如 deepseek？或者 gemini 可以么",
+      "url": "https://www.v2ex.com/t/1267982",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267916",
-      "title": "一直感觉 ChatGPT 的文件上传速度很慢，怎么破？",
-      "summary": "经常需要把文件上传到 GPT 用于一些分析。比如 15m 的 PDF，50m 的语音文件。但一直觉得 GPT 的上传速度很慢，15m 的文件上传需要 1 分钟～2 分钟，一直都是如此，这个怎么解决。在不考虑本地空间 work 模式的前提下。感谢各位，谢谢 背景信息：macos 电信 1000m 下行，50m 上行 代理为新加坡节点，speedtest 测试上传速度 能基本跑满宽带上行",
-      "url": "https://www.v2ex.com/t/1267916",
+      "id": "v2hot-1267981",
+      "title": "deepseek 这次真的站起来了！",
+      "summary": "deepseek 一直以来，说实话，白送都用不上。每个新版本都在尝试，即使 1017 版本，也是再次让我失望。尝试后没有完成过任何一次工作....（一次都没有...） 直到 1214 这个版本 刮目相看，用着 6.2sol，没额度后，切换到 1214 干净利落。真的值得点赞。",
+      "url": "https://www.v2ex.com/t/1267981",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267925",
-      "title": "开源了一个移动端优先的 GLSL 离线着色器分析服务（支持 Mali / Adreno / AMD，可用于给 AI Agent 提供真实 GPU 性能反馈）",
-      "summary": "最近整理并开源了一个小工具：**Shader Offline Compiler Server**。仓库地址：### 为什么做这个？平时做图形/移动端渲染开发，优化 S",
-      "url": "https://www.v2ex.com/t/1267925",
+      "id": "v2hot-1267983",
+      "title": "对很多行业产生较大影响的真的只是 AI 吗？",
+      "summary": "# 前置背景 我的父母在山东一家民营工厂上班，早期工厂是普通机械制造，后来产业丰富，目前已有化工，冶金，机械制造，矿场，发电储能，热力供热，制药，还有其他产业。我的母亲已经退休，我父亲比我母亲年龄小一些，还剩 3 年退休，近期工厂开始清理老员工，大量招新人，让懂业务会用 AI，敢用 AI 的，开始优化生产，优化每个环节，把以前需要传话的环节，全都改成自动传递，优化审批流程，目标是让一把手更牢稳抓住所有流程，全面监管所有产线的状态。# 关于对这类工厂的影响的思考 我看到这里有人分享了对 AI 影响就业的思考，我结合老家工厂的情况，分享我的看法，1. 大睡理论的",
+      "url": "https://www.v2ex.com/t/1267983",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267964",
-      "title": "当下 AI 机器视觉和 AI 漫剧到底怎么样？是风口吗？",
-      "summary": "现在人人都在用 AI，人人都在宣传 AI，人人都离不开 AI，并且 AI 替代了很多行业。同时国家也在推动 AI 机器视觉和 AI 漫剧，但是这两个行业真的可以吗？会被 AI 代替吗？",
-      "url": "https://www.v2ex.com/t/1267964",
+      "id": "v2hot-1267989",
+      "title": "今天刚考完上海 AI 训练师三级，顺手整理了一份 2026 年底的考场避坑和补贴现状",
+      "summary": "今天（2026-12-27）刚考完上海 AI 训练师三级（高级工）。备考的时候发现网上很多帖子还是 2024–2025 年的，里面不少补贴信息和考场细节已经过时了，趁记忆还热乎记录一下，给后面准备考的上海 V 友省点时间。### 一、补贴现状（截至 2026.12 上海口径，别被老帖误导） 1. **不能抵扣 3600 元个税**：之前搜到的好几篇老帖都写能抵个税，但 AI 训练师属于「职业技能等级证书」，不在《国家职业资格目录》里，个税 App 填不了继续教育扣除。2. **居住证 +60 分与本科/硕士不叠加**：上海居住证积分里教育背景和技能等级二选一取高者，本科及以上学历",
+      "url": "https://www.v2ex.com/t/1267989",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267960",
-      "title": "感觉 GPT 今天降智严重 啊",
-      "summary": "大家有没有同感，6.3 Astra 这两天有点像智障。。。",
-      "url": "https://www.v2ex.com/t/1267960",
+      "id": "v2hot-1267987",
+      "title": "为什么 deepseek 还是会说自己是 Claude code?",
+      "summary": "自己写的极简 tui，前情提要：[t/1261139]( 里面没有任何系统提示词，问它是什么模型，他居然回答自己是 Claude Code. 做了两轮测试，一轮使用基元律动的 API，我怕是第三方 API 做了什么手脚，然后第二轮接入 Deepseek 的官方 api，答案基本一致。难道还是蒸馏导致的结果？我纠正它，它还死不承认（P3）",
+      "url": "https://www.v2ex.com/t/1267987",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267946",
-      "title": "2026 GPT 代充平台对比：ChatGPT Plus 代充 9 家，标价和实付差多少",
-      "summary": "先说清楚，我就是做代充的（瑶瑶），表里第一行是自己家，别的 8 家是 12-27 一家家打开官网抄的，没下单测过，你们自己再核一下 看比价表的时候发现，标价和实付真不是一回事，有家标 165，用支付宝付大概要 179，索性把 9 家都翻了一遍 | 平台 | Plus 月卡标价 | 实际大概付 | 差在哪 | | --- | --- | --- | --- | | 瑶瑶（自家） | 129 | 129 | 支付宝直接付，多几分钱尾数用来认单 | | GetPlus | 约 148 | 约 148 | 按美元收 22.14，要企业发票再加 2.1 美元 | | AIXiamo",
-      "url": "https://www.v2ex.com/t/1267946",
+      "id": "v2hot-1268012",
+      "title": "各位大佬现在都用啥 agent？另外还在用 ccswitch 吗？",
+      "summary": "",
+      "url": "https://www.v2ex.com/t/1268012",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267932",
-      "title": "ChatGPT 直冲 59RMB 起",
-      "summary": "ChatGPT GO/ Plus / Pro 订阅服务 支持网站自助下单 直充个人账号 无需 ID 充值不成功 即刻退款 订单出现异常 客服及时跟进处理 网站提供 18 小时在线客服 (正版 plus 订阅代充，不需要的话请嘴下留情)",
-      "url": "https://www.v2ex.com/t/1267932",
+      "id": "v2hot-1267977",
+      "title": "claude 大哥我真的怕了",
+      "summary": "![图片]( 不是 我这一验证 你小子是不是直接把我封禁了 不要啊我一直稳定用了一年了 为何要突然痛下杀手",
+      "url": "https://www.v2ex.com/t/1267977",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267974",
+      "title": "分享个跨 Agent 传消息的小工具，解放我双手",
+      "summary": "最近同时开好几个 claude code / codex，家里电脑和远端机器上也各挂着几个，现在让云端的干活，但是有时候需要本地机器配合连接设备测试。以前我都是手动复制粘贴上下文，最近实在受不了。就用 cf workers 随手写了个小中继，本地跑个单文件 python 脚本就能把几台机子的会话连起来互发消息，网页上我自己也能直接插话。目前够我自用了，不过感觉做得还挺粗糙的，发出来大家随便看看。顺便好奇一下，你们平时多会话或者跨机器的 agent 协作都是咋传消息的？",
+      "url": "https://www.v2ex.com/t/1267974",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268018",
+      "title": "国内 ChatGPT 充值和代充怎么选更省心？整理了 12 月最新实测和几个高频翻车点",
+      "summary": "前两天给自己续 ChatGPT，顺带把 Plus 换成了 Pro 跑 Codex，中间踩了两个之前没注意过的坑，发出来给最近也要续费的 V 友提个醒。## 续费前容易踩的两个坑 1. **银行卡订阅没到期，别直接走 iOS 渠道** 续费前先去 `Settings -> Billing` 看一眼上次的扣款方式。如果原来是网页端绑银行卡扣的、而且还没到期，走 iOS 渠道是覆盖不了的，得先关掉自动续费，等到期掉回 Free 再充。只有原本就是 App Store 订阅的，才能直接升级覆盖（不过苹果内购也不补差价，新周期从升级当天重算，快到期再换划算点）。2. **续了 P",
+      "url": "https://www.v2ex.com/t/1268018",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268013",
+      "title": "出 Claude 成品号，开通时使用海外实体卡（一机一卡一 IP），支持 Pro / Max / Team",
+      "summary": "出 **Claude 成品号**，可选 **Pro、Max、Team** 三种套餐，开通后交付账号。**开通方式** 用海外实体银行卡开通，每个账号独立绑卡，目前免 KYC。**开通环境** 每个账号均在独立环境下开通。「一机一卡一 IP」仅指开通环节，不涉及交付后的使用环境。感兴趣的 V 友可以联系，具体价格及售后私聊，添加时备注 V2EX。微信：cello-summer0610 QQ：154337045",
+      "url": "https://www.v2ex.com/t/1268013",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268008",
+      "title": "[开源] 电脑上的 AI 说文件发了，微信里却没收到，怎么取回原件？",
+      "summary": "[微信桥 GitHub 源码]( 我在微信里让电脑上的 AI 发一部短片。它回了片名、时长、大小，聊天里却没有附件。我又说了一句「放到我的文件里面去」，再打开文件列表，找到了那份 10064 KiB 的 MP4。做微信桥时，我把这几件事分开了。AI 找到了文件，微信接口受理了请求，手机上能打开原件，这三步要分别确认。0.3.3 里，在个人聊天发「投递记录」，能看最近 8 条。附件发送失败或结果不确定时，微信桥会尝试把原件放进已启用的个人工作台。发「我的文件」就能查找、下载。确认没",
+      "url": "https://www.v2ex.com/t/1268008",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268001",
+      "title": "写了一套零依赖的本地 AI 编程工具箱：用第二个 AI 当「监军」盯梢验收，顺手解决多 Agent 配置同步",
+      "summary": "平时同时用 Claude Code、Codex、Cursor、Antigravity 干活，最头疼的两件事：1. 把复杂需求交给干活 AI，它经常漏掉一两条细节或没真测就说「已完成」；自己写 `sleep` 循环盯屏既费 token 又容易冲掉输入框草稿。2. 换一个编程工具就要重新配一遍 Skills / MCP / 全局规则，还经常和原生插件撞车。于是把日常在用的脚本整理成了纯标准库、零第三方依赖的开源小工具（Apache-2.0）：**agent-watchdog（双 AI 监军，v0.3.0）**：CLI 负责按租约监听轮次结束钩子 + 每 2 分钟纯本",
+      "url": "https://www.v2ex.com/t/1268001",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1267978",
+      "title": "有没有聊 AI 比较活跃的群？微信、TG、QQ 都行",
+      "summary": "最近 AI 变化太快，一个人看不过来。想找个工具、模型、行业消息都聊的群。有推荐的吗？",
+      "url": "https://www.v2ex.com/t/1267978",
       "source": "V2EX"
     }
   ]
