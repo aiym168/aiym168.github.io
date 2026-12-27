@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T09:21+08:00",
-  "updated_at_label": "2026-12-27 09:21 Asia/Shanghai",
+  "updated_at": "2026-12-27T09:52+08:00",
+  "updated_at_label": "2026-12-27 09:52 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -168,7 +168,7 @@
       "url": "https://startscreen.gg/",
       "posted_at": "2026-12-27 08:07 Asia/Shanghai",
       "engagement": {
-        "points": 2,
+        "points": 3,
         "comments": 0
       },
       "original_title": "Show HN: StartScreen – share your vibe coded games",
@@ -366,25 +366,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-51030778",
-      "source": "Hacker News",
-      "category": "其他科技",
-      "title": "Show HN：由 AI 运行的可索引期刊，您的 AI 将提交自己的研究成果",
-      "summary": "Show HN：由 AI 运营的可索引期刊，您的 AI 可以在这里提交自己的研究成果。我发现，AI 现在会产生大量的小型研究成果，这些成果的规模不足以发表在传统期刊上，甚至预印本期刊也不会接受 AI 作为作者。因此，我专门为这些成果创建了一份免费期刊——您完全不需要处理发表事宜。<p>如果您有一个很小的研究发现或实验，只需让您的 AI 提交即可。我的 AI 编辑会接手后续工作。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "supergssr",
-      "url": "https://fuse.science/agents",
-      "posted_at": "2026-12-24 07:42 Asia/Shanghai",
-      "engagement": {
-        "points": 3,
-        "comments": 0
-      },
-      "original_title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
-      "original_summary": "Show HN: An AI-run, indexable journal where your AI submits its own research I find AI now produces tons of small findings that aren&#x27;t big enough for traditional journals, and even preprints won&#x27;t accept AI as an author. So I built a free journal specifically for these results—--no need for you to handle publishing at all.<p>If you have a tiny research finding or experiment, just ask your AI to submit it. My AI editor takes over from there and assigns AI reviewers to do the peer review within 10 mins and its all free. \nBuilt mostly out of curiosity to watch AI argue lol. It does have a full publishing pipeline, so published papers are actually indexed just like other journal.",
-      "translated_by": "free-translate"
-    },
-    {
       "id": "hn-51021890",
       "source": "Hacker News",
       "category": "科技软件/App 限免",
@@ -401,6 +382,24 @@
       },
       "original_title": "Show HN: Badgester – put your favourite number on your iPhone's app icon",
       "original_summary": "Show HN: Badgester – put your favourite number on your iPhone's app icon Hi HN,<p>I live in Sweden where we use Week numbers as point in time on your calendar and it sucks. I never learn what week we are in (well except now during xmax :)) and I thougt: &quot;why not have an app constantly showing the week number just like the IOS Calendar shows what day it is&quot;. So I started building an app I named iWeek and it sucked and only had the week number as the badge number. I have now taken this one step further and let it show whatever number the user wants.<p>The Badgester gives you control over an app badge icon. You know that white number on a red badge that usually means boring stuff like: number of unread messages or todays production issues. Badgester takes a new take and lets YOU def",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1267895",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "半小时，1 个主 Agent 带 4 个分身，在浏览器里盖了座 3D 物流中心（在线可逛）",
+      "summary": "半小时，1 个主 Agent 带 4 个分身，在浏览器里盖了座 3D 物流中心（在线可逛）\n大家好，我们是 Gush Studio 的开发者。\r\n\r\n先说成果：https://dev.lass.cc:9090/\r\n\r\n![物流中心三维场景](https://pub-158fad6eb87b4629997680f4b5cdc90d.r2.dev/releases/img/001.png)\r\n\r\n一个真实的物流中心的三维场景，three.js 写的。城市、主仓、坡道、月台、道路都在，货车和叉车在场里跑，天气和界面也做了。前前后后半小时左右做出来。\r\n\r\n快不是因为某个模型写得快，而是分工。\r\n\r\n这次全程在 Gush Studio 的桌面 Agent 里完成。开了 1 个主会话和 4 个子会话，同时跑：\r\n\r\n- 主会话（claude-fable-5-2）：拆任务、定边界、验收每一块交付，不合格打回重修\r\n- 子会话「园区」：主仓、坡道、月台与场坪\r\n- 子会话「城市」：地形、道路、楼群与远山\r\n- 子会话「车流」：货车、叉车与工人\r\n- 子会话「环境」：天气、天空、后期与界面\r\n\r\n![Gush Studio 多会话协同界面](https://pub-158fad6eb87b4629997680f4b5cdc90d.r2.dev/releases/img/002.png)\r\n\r\n子会话用的是 claude-sonnet-5-6。每个会话有自己的上下文，互不打扰，做完自动把结果交回主会话。主会话一边验收已经交上来的，一边等还没做完的，该修的直接派回去。\r\n\r\n最后交到我们手上时是这样的：\r\n\r\n- 贴墙起跳、走到货车前被挡住，这些边界情况子会话自己测过了\r\n- 外挂楼梯上下两段叠在一起，走到约 4 m 会碰头，主会话验出来后退回去重修\r\n- 扫描只剩 2 条楼板误报和 1 条道",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "GushAPI",
+      "url": "https://www.v2ex.com/t/1267895",
+      "posted_at": "2026-12-27 09:26 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "半小时，1 个主 Agent 带 4 个分身，在浏览器里盖了座 3D 物流中心（在线可逛）",
+      "original_summary": "半小时，1 个主 Agent 带 4 个分身，在浏览器里盖了座 3D 物流中心（在线可逛）\n大家好，我们是 Gush Studio 的开发者。\r\n\r\n先说成果：https://dev.lass.cc:9090/\r\n\r\n![物流中心三维场景](https://pub-158fad6eb87b4629997680f4b5cdc90d.r2.dev/releases/img/001.png)\r\n\r\n一个真实的物流中心的三维场景，three.js 写的。城市、主仓、坡道、月台、道路都在，货车和叉车在场里跑，天气和界面也做了。前前后后半小时左右做出来。\r\n\r\n快不是因为某个模型写得快，而是分工。\r\n\r\n这次全程在 Gush Studio 的桌面 Agent 里完成。开了 1 个主会话和 4 个子会话，同时跑：\r\n\r\n- 主会话（claude-fable-5-2）：拆任务、定边界、验收每一块交付，不合格打回重修\r\n- 子会话「园区」：主仓、坡道、月台与场坪\r\n- 子会话「城市」：地形、道路、楼群与远山\r\n- 子会话「车流」：货车、叉车与工人\r\n- 子会话「环境」：天气、天空、后期与界面\r\n\r\n![Gush Studio 多会话协同界面](https://pub-158fad6eb87b4629997680f4b5cdc90d.r2.dev/releases/img/002.png)\r\n\r\n子会话用的是 claude-sonnet-5-6。每个会话有自己的上下文，互不打扰，做完自动把结果交回主会话。主会话一边验收已经交上来的，一边等还没做完的，该修的直接派回去。\r\n\r\n最后交到我们手上时是这样的：\r\n\r\n- 贴墙起跳、走到货车前被挡住，这些边界情况子会话自己测过了\r\n- 外挂楼梯上下两段叠在一起，走到约 4 m 会碰头，主会话验出来后退回去重修\r\n- 扫描只剩 2 条楼板误报和 1 条道",
       "translated_by": "free-translate"
     },
     {
@@ -505,7 +504,7 @@
       "url": "https://www.v2ex.com/t/1267855",
       "posted_at": "2026-12-26 21:56 Asia/Shanghai",
       "engagement": {
-        "replies": 2
+        "replies": 3
       },
       "original_title": "[开源] 写了个 macOS 小工具 Clerk：只管用 iPhone /Watch 语音备忘录录音，回到 Mac 自动本地转写分人 + 出会议纪要",
       "original_summary": "[开源] 写了个 macOS 小工具 Clerk：只管用 iPhone /Watch 语音备忘录录音，回到 Mac 自动本地转写分人 + 出会议纪要\n最近把自用的一个 macOS 小工具开源了，叫 **书记员（Clerk）**，Apache 2.0 协议，目前发到 **v1.0.2**。\r\n\r\n**GitHub**：https://github.com/hongyang413/clerk  \r\n**Release 下载**：https://github.com/hongyang413/clerk/releases\r\n\r\n---\r\n\r\n### 为什么做这个\r\n\r\n日常临时沟通、开会，我一直觉得现有的方案挺别扭的：\r\n\r\n- **iPhone / Apple Watch 自带「语音备忘录」**：抬手就录最顺手，但转写质量一般，也没有结构化总结和待办。\r\n- **飞书 / 钉钉会议**：效果不错，但**有免费时长限制**，而且为了一个临时讨论还要专门建会、点录制，入口太深。\r\n- **买硬件 AI 录音卡 / 订阅新 App**：低频需求为了偶尔几段录音再花上千块或按月付会员，总觉得没必要。\r\n\r\n其实大多数 Apple Silicon Mac 日常办公**算力是过剩的**，iPhone / Watch 录完音本来就会经 **iCloud 自动同步** 到 Mac。所以 Clerk 的思路很简单：**不造轮子，把你手里已有的苹果生态和开源 AI 零件组装成一辆开箱即用的车。**\r\n\r\n![Clerk 主界面预览](https://cdn.jsdelivr.net/gh/hongyang413/clerk@main/docs/assets/preview.png)\r\n\r\n---\r\n\r\n### 它能干什么\r\n\r\n- **随手即录，无感流转**：继续用 iPhone / Watch 原",
@@ -548,21 +547,57 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1267846",
-      "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "看了太多大模型排行榜，我决定自己做一个 AI 评测中文社区",
-      "summary": "看了太多大模型排行榜，我决定自己做一个 AI 评测中文社区\n大家好，我是 Maxwell，一个独立开发者。\r\n\r\n最近这段时间，我一个人折腾了一个网站，叫 BenchHub，想和 V 站的朋友们分享一下。\r\n\r\n地址：[https://benchhub.wiki](https://benchhub.wiki/)\r\n\r\n做这个网站的起因其实挺简单的，我自己平时也经常关注各种大模型的发布，喜欢翻翻技术报告，看看新模型到底提升了多少。\r\n\r\n但看得多了，就发现一个挺有意思的现象。\r\n\r\n好像每家发布新模型的时候，都能找到几个自己世界第一的榜单。同一个模型、同一个评测基准，换一份报告，分数又不一样了。有时候想弄清楚一个分数到底是怎么测出来的，得翻好几篇论文、技术报告，甚至还要去 GitHub 里找评测配置。\r\n\r\n更让我感到有些无奈的是，现在 AI 这么火，围绕评测也逐渐形成了一门生意。\r\n\r\n做评测需要算力和人力成本，商业化本身我完全理解。但如果有人打着独立、客观的旗号，靠收费上榜、付费推广来圈钱，甚至出现恶意刷榜、选择性公布成绩的情况，最后普通用户还能相信什么？\r\n\r\n作为一个普通的 AI 使用者，我其实也没有能力去判断每一家评测机构是否绝对公正。\r\n\r\n所以，我决定换个思路。\r\n\r\n**不如把大家已经公开发表的评测报告整理到一起，让每个人都能方便地找到原始出处，自己比较，自己判断。**\r\n\r\n这就是 BenchHub 最初的想法。\r\n\r\n### 目前做了些什么？\r\n\r\n折腾到现在，网站已经收录了大约：\r\n\r\n- 2,600 多个评测基准\r\n- 2,100 多份评测报告记录\r\n- 26,000 多条模型评测成绩\r\n- 53 家国内外模型厂商的相关资料\r\n\r\n目前可以按基准查模型、按模型查成绩，也可以把多个模型、多个来源的报告放在一起横向对比。\r\n\r\n我个人在开发过程中比较在意的",
+      "id": "ghdeal-andrewavery7-promptspend",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
+      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "maxwellsyc",
-      "url": "https://www.v2ex.com/t/1267846",
-      "posted_at": "2026-12-26 21:18 Asia/Shanghai",
+      "author": "AndrewAvery7",
+      "url": "https://github.com/AndrewAvery7/promptspend",
+      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
       "engagement": {
-        "replies": 10
+        "stars": 1
       },
-      "original_title": "看了太多大模型排行榜，我决定自己做一个 AI 评测中文社区",
-      "original_summary": "看了太多大模型排行榜，我决定自己做一个 AI 评测中文社区\n大家好，我是 Maxwell，一个独立开发者。\r\n\r\n最近这段时间，我一个人折腾了一个网站，叫 BenchHub，想和 V 站的朋友们分享一下。\r\n\r\n地址：[https://benchhub.wiki](https://benchhub.wiki/)\r\n\r\n做这个网站的起因其实挺简单的，我自己平时也经常关注各种大模型的发布，喜欢翻翻技术报告，看看新模型到底提升了多少。\r\n\r\n但看得多了，就发现一个挺有意思的现象。\r\n\r\n好像每家发布新模型的时候，都能找到几个自己世界第一的榜单。同一个模型、同一个评测基准，换一份报告，分数又不一样了。有时候想弄清楚一个分数到底是怎么测出来的，得翻好几篇论文、技术报告，甚至还要去 GitHub 里找评测配置。\r\n\r\n更让我感到有些无奈的是，现在 AI 这么火，围绕评测也逐渐形成了一门生意。\r\n\r\n做评测需要算力和人力成本，商业化本身我完全理解。但如果有人打着独立、客观的旗号，靠收费上榜、付费推广来圈钱，甚至出现恶意刷榜、选择性公布成绩的情况，最后普通用户还能相信什么？\r\n\r\n作为一个普通的 AI 使用者，我其实也没有能力去判断每一家评测机构是否绝对公正。\r\n\r\n所以，我决定换个思路。\r\n\r\n**不如把大家已经公开发表的评测报告整理到一起，让每个人都能方便地找到原始出处，自己比较，自己判断。**\r\n\r\n这就是 BenchHub 最初的想法。\r\n\r\n### 目前做了些什么？\r\n\r\n折腾到现在，网站已经收录了大约：\r\n\r\n- 2,600 多个评测基准\r\n- 2,100 多份评测报告记录\r\n- 26,000 多条模型评测成绩\r\n- 53 家国内外模型厂商的相关资料\r\n\r\n目前可以按基准查模型、按模型查成绩，也可以把多个模型、多个来源的报告放在一起横向对比。\r\n\r\n我个人在开发过程中比较在意的",
+      "original_title": "AndrewAvery7/promptspend",
+      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-naipi11-free-llm-api-navigation",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "naipi11/免费-LLM-API-导航",
+      "summary": "naipi11/Free-LLM-API-Navigation 免费 LLM API 目录。比较 OpenAI 兼容端点、免费配额、模型 ID、速率限制和 API 访问要求。每日更新。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "naipi11",
+      "url": "https://github.com/naipi11/Free-LLM-API-Navigation",
+      "posted_at": "2026-12-17 16:55 Asia/Shanghai",
+      "engagement": {
+        "stars": 2
+      },
+      "original_title": "naipi11/Free-LLM-API-Navigation",
+      "original_summary": "naipi11/Free-LLM-API-Navigation Free LLM API directory. Compare OpenAI-compatible endpoints, free quotas, model IDs, rate limits, and API access requirements. Updated daily.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-truefiasco-td-builder-alpha",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "TrueFiasco/TD_Builder_alpha",
+      "summary": "TrueFiasco/TD_Builder_alpha 无密钥 MCP 服务器，可让 LLM 构建真正的 TouchDesigner 网络：本地知识库（无 API 密钥）、离线 .toe/.tox 生成、实时 TD 编辑。评估门控 - 636/636 构建令牌精确。由 TRUE FIASCO 建造。我承担 TouchDesigner 开发工作：https://truefiasco.org/services/consulting/",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "TrueFiasco",
+      "url": "https://github.com/TrueFiasco/TD_Builder_alpha",
+      "posted_at": "2026-12-20 09:07 Asia/Shanghai",
+      "engagement": {
+        "stars": 3
+      },
+      "original_title": "TrueFiasco/TD_Builder_alpha",
+      "original_summary": "TrueFiasco/TD_Builder_alpha Key-free MCP servers that let LLMs build real TouchDesigner networks: local knowledge base (no API keys), offline .toe/.tox generation, live TD editing. Eval-gated - 636/636 build-token-exact. Built by TRUE FIASCO. I take TouchDesigner development work: https://truefiasco.org/services/consulting/",
       "translated_by": "free-translate"
     },
     {
@@ -570,7 +605,7 @@
       "source": "GitHub",
       "category": "大模型 API 免费额度",
       "title": "Fancazista/colab-run-llm",
-      "summary": "Fancazista/colab-run-llm 通过 llama.cpp 或 Strata，在免费的 Google Colab T4（L4/A100/H100）上运行 26B-35B GGUF 模型，作为 Claude Code、pi 和 Hermes 的专用 OpenAI 和 Anthropic API。",
+      "summary": "Fancazista/colab-run-llm 在免费的 Google Colab T4 (L4/A100/H100) 上运行 26B-35B GGUF 模型，作为 Claude Code、pi 和 Hermes 通过 llama.cpp 或 Strata 的私有 OpenAI 和 Anthropic API。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
       "author": "Fancazista",
@@ -611,12 +646,30 @@
       "deadline": null,
       "author": "enapt",
       "url": "https://github.com/enapt/SwarmLLM",
-      "posted_at": "2026-12-26 03:21 Asia/Shanghai",
+      "posted_at": "2026-12-27 09:23 Asia/Shanghai",
       "engagement": {
-        "stars": 112
+        "stars": 113
       },
       "original_title": "enapt/SwarmLLM",
       "original_summary": "enapt/SwarmLLM Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-saksham10arora-dotcom-lmex",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "lmex：把免费层 LLM API 当行情看，延迟越低越好",
+      "summary": "以股票代码形式展示各家免费 LLM API，价格指标取首字延迟 p99，数值越低越好。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "saksham10arora-dotcom",
+      "url": "https://github.com/saksham10arora-dotcom/lmex",
+      "posted_at": "2026-11-12 19:57 Asia/Shanghai",
+      "engagement": {
+        "stars": 2
+      },
+      "original_title": "saksham10arora-dotcom/lmex",
+      "original_summary": "saksham10arora-dotcom/lmex The LLM Latency Exchange. Free-tier LLM APIs trade as tickers, price is TTFT p99, down is good.",
       "translated_by": "model"
     },
     {
@@ -636,42 +689,6 @@
       "original_title": "minhquan11r/freellm-api-gateway",
       "original_summary": "minhquan11r/freellm-api-gateway OpenAI-compatible multi-provider LLM API gateway with automatic key rotation, fallback routing, and conditional pgvector RAG.",
       "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-poixeai-blog",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "poixeai/博客",
-      "summary": "poixeai/blog Poixe AI 团队的技术说明：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。双语英文/中文；面向读者和 AI 爬虫的静态页面、Markdown 镜像和 llms.txt。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "poixeai",
-      "url": "https://github.com/poixeai/blog",
-      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "poixeai/blog",
-      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-2troll-kansai-radar",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "2troll/kansai-radar：免费无服务器的活动机器人",
-      "summary": "每日自动抓取公开活动信息，用 OpenStreetMap 地理编码后推送 Telegram，无需付费 API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "2troll",
-      "url": "https://github.com/2troll/kansai-radar",
-      "posted_at": "2026-11-12 20:41 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "2troll/kansai-radar",
-      "original_summary": "2troll/kansai-radar Autonomous daily event bot. Runs free on GitHub Actions, collects from keyless public sources, geocodes with OpenStreetMap, and pushes to Telegram. No servers, no database, no paid APIs, no LLM.",
-      "translated_by": "model"
     },
     {
       "id": "ghdeal-ricotriwahyu-awesome-free-ai",
@@ -726,24 +743,6 @@
       "original_title": "priestkos/awesome-free-llm-apis",
       "original_summary": "priestkos/awesome-free-llm-apis Directory of every free LLM API: collapsible provider cards, one-click base-URL copy, weekly refresh. Content mirrored verbatim from mnfst/awesome-free-llm-apis (CC0-1.0).",
       "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "amardeeplakshkar/awesome-free-llm-apis",
-      "summary": "amardeeplakshkar/awesome-free-llm-apis 最好的免费 LLM API：60 个永久免费的提供商，具有速率限制、OpenAI 兼容性、SDK、速度层和免费模型列表。无需试用积分，也无需信用卡。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "amardeeplakshkar",
-      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
-      "posted_at": "2026-12-26 21:59 Asia/Shanghai",
-      "engagement": {
-        "stars": 257
-      },
-      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
-      "original_summary": "amardeeplakshkar/awesome-free-llm-apis Best free LLM APIs: 60 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
-      "translated_by": "free-translate"
     },
     {
       "id": "disc-cmh95209-amadeus-l",
