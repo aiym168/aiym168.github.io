@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:01:51+08:00",
+  "generated_at": "2026-12-29T02:56:00+08:00",
   "count": 17,
   "items": [
     {
@@ -8,6 +8,13 @@
       "summary": "",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "Hacker News"
+    },
+    {
+      "id": "xhot-x-2137306673471742213",
+      "title": "通过 Janua 在 Mac 应用程序、Windows 应用程序和 Perplexity CLI 中免费使用 DeepSeek V4.1 Flash 和 Amazon Ergo 1.0 进行编码",
+      "summary": "1 月 31 日之前，可在 Mac 应用程序、Windows 应用程序和 Perplexity CLI 中免费使用 DeepSeek V4.1 Flash 和 Amazon Ergo 1.0 进行编码。付费 Pro、Max 和 Enterprise 订阅者可以在应用程序模型选择器中选择模型，也可以在 CLI 中使用 /model 选择模型。",
+      "url": "https://x.com/perplexity_ai/status/2137306673471742213",
+      "source": "X"
     },
     {
       "id": "hnhot-51086663",
@@ -29,6 +36,13 @@
       "summary": "经过多轮测试与调优，平台目前已趋于稳定，现开启一波亏本推广以进行大流量压测。所有渠道均接入正规平台（主要为 Fireworks、DeepInfra、Modal 等正价上游，全面保障高并发下的稳定性、原始输出质量与数据隐私安全。**绝对零数据保留** 本次推广福利如下：新用户注册后留下 ID，直接赠送 5¥ 测试额度。首充 10¥ 及以上立送 10¥（设置小额首充仅用于过滤僵尸",
       "url": "https://www.v2ex.com/t/1268067",
       "source": "V2EX"
+    },
+    {
+      "id": "xhot-x-2137306685383598115",
+      "title": "两者都是开放式重量模型，与 Claude、GPT、Gemini 和 Grok 一起在一个代理安全带中运行。",
+      "summary": "两者都是开放式重量模型，与 Claude、GPT、Gemini 和 Grok 一起在一个代理安全带中运行。当您选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为 Orchestrator 模型时，适用免费使用。",
+      "url": "https://x.com/perplexity_ai/status/2137306685383598115",
+      "source": "X"
     },
     {
       "id": "v2hot-1268285",
@@ -66,6 +80,13 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1268331",
+      "title": "duet 送的 Claude pro 试用一周 3 个名额",
+      "summary": "来源如图，今天刚看到的，有条件的网友可以领一下",
+      "url": "https://www.v2ex.com/t/1268331",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1268321",
       "title": "把 Squoosh 做成了本地 MCP，可以直接跟 Agent 说「保留尺寸，把截图压到 100 KB 以内」",
       "summary": "上传表单写着「图片不能超过 100 KB」，压缩工具却让我选「质量 75」。到底该填多少，得试过才知道。我把 Google 开源的 Squoosh 编码器接到了 MCP，做了个小工具叫 SquooshFit。给 Agent 一张本机图片的绝对路径，说一句「另存为 100 KB 以内的 WebP，保留尺寸」，它就能用 `compress_image` 在本机尝试不同画质，按实际编码后的字节数判断。用 Squoosh 自带的一张手机截图测了一次，原始 PNG 是 1,622,142 字节。设置 `targetBytes=100000`，最后得到 99,570 字节的 WebP，两张",
@@ -98,27 +119,6 @@
       "title": "做了个足球游戏，结果被 AI 虐了",
       "summary": "快求帮我报个仇 这个游戏里面每个球员都是一个神经网络小脑，“训练”是真训练，你是球队教练和经理。本来以为简简单单夺冠，结果没想到天梯赛里面只能排在两个 AI 之后",
       "url": "https://www.v2ex.com/t/1268301",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268293",
-      "title": "AnySearch vs Context7 vs Algolia DocSearch：编程 Agent 查官方文档实测对比",
-      "summary": "在 **Claude Code**、**Cursor**、**Windsurf**、**Cline** 等编程 Agent 中接入外部检索时，开发者经常遇到一个选型问题：**查框架官方文档，到底该配哪一个 MCP？** ![]( 在实际研发中，编程 Agent 查找官方文档时，通常会面临三类问题：一是**文档完整性**，返回的文档片段可能遗漏关键参数、调用约束和运行时注意事项；二是**文档收录与检索精度**，新开源库可能尚未被文档检索服务收录，同名项目可能导致检索结果偏离目标；三是**文档信息的局限性**，当官方文档仅标",
-      "url": "https://www.v2ex.com/t/1268293",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268290",
-      "title": "开源了一个 V8 JIT 性能诊断与优化 Agent Skill：在重写 Rust/WASM 前先修掉隐藏的 V8 deopt",
-      "summary": "在做 @deepkolos/three.wasm（Three.js WebGL2 / WASM 渲染器宿主桥接）时，踩过不少隐蔽的 V8 JIT 性能坑——比如一个共享的读取循环导致场景里 964 个 Matrix4.elements 从 PACKED_DOUBLE_ELEMENTS 传染退化成 PACKED_ELEMENTS，纯数学逻辑直接慢了一倍。为了把这套排查流程固化给 Coding Agent 用，我整理开源了一个独立 Agent Skill：js-v8-turbo-skill（v8-natives-perf），支持 Codex、Claude Code、Cursor、OpenC",
-      "url": "https://www.v2ex.com/t/1268290",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268280",
-      "title": "做了个开源手机 CAE 工具，能离线跑有限元，也能把三维模型交给云端工作站算",
-      "summary": "我做了个开源的手机有限元工具 **CAE Pocket**，可以在 Android 上建模、划分网格、做静力分析和查看应力云图。[网页试算]( · [Android Beta 下载]( · [GitHub 源码]( ### 建模与网格 **几何建模** 绘制二维轮廓、开圆孔、",
-      "url": "https://www.v2ex.com/t/1268280",
       "source": "V2EX"
     }
   ]
