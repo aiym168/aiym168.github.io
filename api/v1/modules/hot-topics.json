@@ -3,14 +3,14 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 13,
-  "generated_at": "2026-12-28T09:00:20+08:00",
+  "count": 15,
+  "generated_at": "2026-12-28T15:07:00+08:00",
   "items": [
     {
-      "id": "hnhot-51072023",
-      "title": "日本年度词汇是“gyurareru”，意思是“因为 AI 而失去工作”",
+      "id": "hnhot-51080837",
+      "title": "人类工程师确认在 Claude Desktop 中放置了木马",
       "summary": "",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "Hacker News"
     },
     {
@@ -21,10 +21,24 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-51077249",
-      "title": "AI 债务保险成本飙升至创纪录水平",
+      "id": "hnhot-51079241",
+      "title": "人类工程师：“在某些情况下应该允许 Claude 杀人”",
       "summary": "",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51079804",
+      "title": "2050 年的 AI：三个痴迷和一个乌托邦",
+      "summary": "",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51080492",
+      "title": "研究人员使用 RH 精益形式化来超越 Qwens 的数学能力",
+      "summary": "",
+      "url": "https://arxiv.org/abs/2612.32252",
       "source": "Hacker News"
     },
     {
@@ -35,67 +49,67 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1267985",
-      "title": "重复暴论：AI 真正让 Linux 桌面好用了",
-      "summary": "如果纯干活，以前 jb 全家桶，VSCode 加命令行工具，配个浏览器完全满足需求。但是一旦涉及其他日常使用一堆问题：什么叫配好的输入法只能在 Wayland 用，X11 和 Xwayland 弹不出来，大部分日常应用都没有，以前 wine 和 proton 不成熟，改一堆配置还不一定能用，用的 4K 屏，开发软件都清晰锐利，但其他的一堆缩放问题，广色域和 HDR 支持也很差，想看个视频吧 Linux 根本没好用的 Emby 客户端，浏览器也因为 DRM 只能看低清，叠加上面问题体验就很差，还有桌面组件也不稳定，什么叫更新了系统桌面一半全是黑块还巨卡，排查了老半天才",
-      "url": "https://www.v2ex.com/t/1267985",
+      "id": "v2hot-1268169",
+      "title": "有点志气，不用 Claude？",
+      "summary": "Anthropic 现在搞的全世界同仇敌忾，惹火上身，这家公司早早的就关闭了中国用户正常使用，尽管 clude 可能比较好用，但是不至于离开它就活不了，有那钱不如试试别的 Ai，作为一个中国人，有点志气，不用它行不行？",
+      "url": "https://www.v2ex.com/t/1268169",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268012",
-      "title": "各位大佬现在都用啥 agent？另外还在用 ccswitch 吗？",
-      "summary": "",
-      "url": "https://www.v2ex.com/t/1268012",
+      "id": "v2hot-1268185",
+      "title": "仰阿莎温泉小镇 AI 创业招募",
+      "summary": "国家 AAAA 级旅游景区｜苗侗文化主题温泉小镇 如果你正在做 AI 创业，想找一个环境优美、适合安心创作的地方，那就来这里！仰阿莎温泉小镇面向社会招募有 AI 创业想法的大学生，以及毕业 3 年内的大学毕业生。入选后，可在一段时间内享受：免费提供办公场地 免费提供食宿 免费使用社交活动场所 免费体验温泉 在青山绿水之间办公，和志同道合的伙伴一起交流、碰撞灵感，把 AI 创意变成现实。报名方式：提交简历申请报名，经审核通过后即可入驻。帮朋友代发，有需要了解请添加微信：YTIzNjQ2MjU0NTQ=",
+      "url": "https://www.v2ex.com/t/1268185",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268001",
-      "title": "写了一套零依赖的本地 AI 编程工具箱：用第二个 AI 当「监军」盯梢验收，顺手解决多 Agent 配置同步",
-      "summary": "平时同时用 Claude Code、Codex、Cursor、Antigravity 干活，最头疼的两件事：1. 把复杂需求交给干活 AI，它经常漏掉一两条细节或没真测就说「已完成」；自己写 `sleep` 循环盯屏既费 token 又容易冲掉输入框草稿。2. 换一个编程工具就要重新配一遍 Skills / MCP / 全局规则，还经常和原生插件撞车。于是把日常在用的脚本整理成了纯标准库、零第三方依赖的开源小工具（Apache-2.0）：**agent-watchdog（双 AI 监军，v0.3.0）**：CLI 负责按租约监听轮次结束钩子 + 每 2 分钟纯本",
-      "url": "https://www.v2ex.com/t/1268001",
+      "id": "v2hot-1268163",
+      "title": "咨询下关于最近一直在销的 AI 眼镜",
+      "summary": "b 站一直推送几个科技博主，动不动就是带着 ai 眼镜进行魔改，自己写程序进去，直接万物互联了，但是想想就眼睛腿那点地方电池压根不够消耗啊，感觉没啥场景，不过看视频效果跟 AR 差不了多少了，现在是入手的好时候吗，如果入手有什么推荐呢，最好是能自己注入程序改造啥的，价格不要太离谱",
+      "url": "https://www.v2ex.com/t/1268163",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268030",
-      "title": "tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台",
-      "summary": "**先上链接** GitHub：做了个网页体验 demo 可以简单尝试一下：（只是形似 方便体验 不是真实代码） # 为什么自己造轮子？因为喜欢自己造轮子 因为自己知道自己最想要什么样的 UX 也喜欢 CLI 喜欢 tmux 的轻便感 之前 tmux 里面 每个窗口里面好几个 agent 太多 太乱 也看不过来 （果然人脑才是 AI 驱动的工作限制因",
-      "url": "https://www.v2ex.com/t/1268030",
+      "id": "v2hot-1268196",
+      "title": "[GPTZZZ API] 正价池 0.04 倍率，大量接下游｜主力、备用线路都可谈，先比价再接量",
+      "summary": "各位做 API 中转的 V 友，**把常用的模型名发我，我直接给你报合作价。** 不用透露现有的上游和拿货价，自己对比一下成本就行 不管是找主力上游，还是给现有项目多备一条线路，都欢迎来聊 ** 合作 QQ：731520637**，添加时备注 API 合作 ### 先看报价，合适再接量 [模型广场]( 0.04 倍率是给下游的合作价。** **想比价，发个模型 ID 就行。** 我先确认你用的版本能不能走 0.04 **输入、输出、缓存读取、缓存写入**这",
+      "url": "https://www.v2ex.com/t/1268196",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268027",
-      "title": "XXL-AI 演示站点，请勿攻击",
-      "summary": "### 1.简介 XXL-AI 是一个「**云本结合**」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用：* **云版**：B/S Web 应用。以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产落地。* **本地版**：跨平台桌面客户端：面向个人的本地工作台，围绕本机项目目录提供对话、文件读写、终端命令、Git 审核与文件 / 浏览器工具面板",
-      "url": "https://www.v2ex.com/t/1268027",
+      "id": "v2hot-1268189",
+      "title": "Agent 沙箱横向实测：进程沙箱、gVisor 与 microVM 的性能对比",
+      "summary": "TLDR：我们在 microsandbox 里把 2 万个小文件解包到与宿主机共享的目录，用了 41.5 秒。换成客户机独占的块设备，解包同一批文件只用了 2.58 秒。两种存储方式的耗时相差 16 倍。我们最初想弄清楚的是，给 Coding Agent 加上沙箱，平时跑命令、读写文件会慢多少。为此，我们在同一台 Linux 机器上测了 11 种配置，从不加隔离的普通子进程和 bubblewrap 进程沙箱，一直测到搭配三种不同 hypervisor 的 Kata Containers。在这些测试里，启动沙箱很少成为瓶颈。即使用 microVM，从创建沙箱、执行一条简单",
+      "url": "https://www.v2ex.com/t/1268189",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268026",
-      "title": "给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？",
-      "summary": "给讲义排题号，已经写到 ⑳ 了，想让 Codex 直接补到 ㊿，要求是粘到文档里还能编辑，每个编号只占一个 Unicode 码位。这里有个挺适合测 Skill 的小坑。⑳ 是 U+2473，紧接着的 U+2474 是 ⑴。要拿到 ㉑ 得跳到 U+3251，到 ㉟ 后又要跳一次，㊱ 在 U+32B1。我把常用的符号表和取区间的方法写进了 [SymboPop 的 SKILL.md]( API Key。装好后可以在 Codex 里试这句：> $symbopop",
-      "url": "https://www.v2ex.com/t/1268026",
+      "id": "v2hot-1268173",
+      "title": "[推广] Claude Code 独享账号 + 独立 VPS，298 元/月起，Pro 首月多送 7 天，叠加官方最高 2 倍用量活动",
+      "summary": "大家好，我们是 Claude 独享账号服务提供商 XClaude。最近推出了两项活动，感兴趣的 V 友可以了解一下。**XClaude 限时活动：Pro 首月多送 7 天** 活动期间，购买任意 Pro 套餐，首月免费多送 7 天。买一个月即可使用一个月零 7 天，赠期自动生效，续费按正常周期计算。**Claude 官方节日活动：最高 2 倍用量** Pro、Max、Ultra 均在活动范围内。活动期间，Claude Code 等计入套餐限额的用量按一半计算，API 和额外购买的用量不参与。适用于北京时间 2026 年 12 月 22 日凌晨",
+      "url": "https://www.v2ex.com/t/1268173",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268018",
-      "title": "国内 ChatGPT 充值和代充怎么选更省心？整理了 12 月最新实测和几个高频翻车点",
-      "summary": "前两天给自己续 ChatGPT，顺带把 Plus 换成了 Pro 跑 Codex，中间踩了两个之前没注意过的坑，发出来给最近也要续费的 V 友提个醒。## 续费前容易踩的两个坑 1. **银行卡订阅没到期，别直接走 iOS 渠道** 续费前先去 `Settings -> Billing` 看一眼上次的扣款方式。如果原来是网页端绑银行卡扣的、而且还没到期，走 iOS 渠道是覆盖不了的，得先关掉自动续费，等到期掉回 Free 再充。只有原本就是 App Store 订阅的，才能直接升级覆盖（不过苹果内购也不补差价，新周期从升级当天重算，快到期再换划算点）。2. **续了 P",
-      "url": "https://www.v2ex.com/t/1268018",
+      "id": "v2hot-1268158",
+      "title": "[推广] Claude Code Pro 262 元/月，首月送 7 天，所有账号目前还可享官 2 倍用量",
+      "summary": "大家好，我们是 Claude 独享账号服务提供商。最近在 XClaude 开通 Pro，**首月免费多送 7 天**。以月付为例，买一个月就能用一个月零 7 天。赠期自动计入第一个账期，续费按正常周期计算。**Pro 独享账号 + 独立 VPS，298 元/月起。** 起步配置为 1 核 1 GB，提供 root 权限。可以 SSH 连上服务器跑 Claude Code，也可以通过 Magpie Proxy 在本地开发。**Claude 官方节日活动也在进行，个人账号可享原来用量的 2 倍。** Pro、Max、Ultra 都在活动范围内。活动期间，Claud",
+      "url": "https://www.v2ex.com/t/1268158",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268013",
-      "title": "出 Claude 成品号，开通时使用海外实体卡（一机一卡一 IP），支持 Pro / Max / Team",
-      "summary": "出 **Claude 成品号**，可选 **Pro、Max、Team** 三种套餐，开通后交付账号。**开通方式** 用海外实体银行卡开通，每个账号独立绑卡，目前免 KYC。**开通环境** 每个账号均在独立环境下开通。「一机一卡一 IP」仅指开通环节，不涉及交付后的使用环境。感兴趣的 V 友可以联系，具体价格及售后私聊，添加时备注 V2EX。微信：cello-summer0610 QQ：154337045",
-      "url": "https://www.v2ex.com/t/1268013",
-      "source": "V2EX"
+      "id": "xhot-xrss-1633931614",
+      "title": "Claude Opus 5.6 Ultra -> 6 个月免费 ChatGPT-6.3 Astra Pro -> 6 个月免费 Google AI Pro -> 12 个月免费",
+      "summary": "Claude Opus 5.6 Ultra -> 6 个月免费 ChatGPT-6.3 Astra Pro -> 6 个月免费 Google AI Pro -> 12 个月免费 内含 10 项 AI 和云优惠。保存并在下次续订前检查您是否符合资格...",
+      "url": "https://x.com/slash1sol/status/2137323389874225505",
+      "source": "X"
     },
     {
-      "id": "v2hot-1268008",
-      "title": "[开源] 电脑上的 AI 说文件发了，微信里却没收到，怎么取回原件？",
-      "summary": "[微信桥 GitHub 源码]( 我在微信里让电脑上的 AI 发一部短片。它回了片名、时长、大小，聊天里却没有附件。我又说了一句「放到我的文件里面去」，再打开文件列表，找到了那份 10064 KiB 的 MP4。做微信桥时，我把这几件事分开了。AI 找到了文件，微信接口受理了请求，手机上能打开原件，这三步要分别确认。0.3.3 里，在个人聊天发「投递记录」，能看最近 8 条。附件发送失败或结果不确定时，微信桥会尝试把原件放进已启用的个人工作台。发「我的文件」就能查找、下载。确认没",
-      "url": "https://www.v2ex.com/t/1268008",
-      "source": "V2EX"
+      "id": "xhot-xrss-3166460500",
+      "title": "是的，这很容易做到，而且非常具有成本效益，但一旦人们意识到它是 AI，它就变成了一个笑话 -> 小型企业",
+      "summary": "是的，这很容易做到，而且非常划算，但一旦人们意识到它是 AI，它就变成了一个笑话 -> 小企业越来越多地使用 AI 来制作宣传材料；Canva 发现 74% 的消费者对感觉过度 AI 生成的品牌失去了兴趣“但是 su",
+      "url": "https://x.com/glenngabe/status/2137178217970606177",
+      "source": "X"
     }
   ]
 }
