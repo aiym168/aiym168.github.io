@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T15:04+08:00",
-  "updated_at_label": "2026-12-28 15:04 Asia/Shanghai",
+  "updated_at": "2026-12-28T15:20+08:00",
+  "updated_at_label": "2026-12-28 15:20 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -518,6 +518,60 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "v2ex-1268206",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "MyVNC：Windows 直连 macOS 高性能 VNC",
+      "summary": "MyVNC：Windows 直连 macOS 高性能 VNC\n平时主力机是 Windows，桌边放着 Mac mini 和 MacBook，局域网和 WireGuard 里还有几台 Linux 和 Windows 机器。\r\n\r\n之前从 Windows 连 Mac 一直挺别扭：普通 VNC 客户端连过去高分屏又卡又糊，而苹果自带屏幕共享的「高性能模式」官方只给 Mac 之间用，Windows 侧连不上。\r\n\r\n于是用 Go + MyGo 写了 **MyVNC**，开源免费，Windows 和 macOS 双端原生：\r\n\r\n![MyVNC 主页](https://blog.yibo.si/images/myvnc-home-zh.png)\r\n\r\n最主要的是把 Windows 直连 macOS 高性能 VNC 打通了：Mac 端不用装任何第三方软件，只要打开系统自带的「共享 → 屏幕共享」，Windows 这边用 `ard://<地址>` 就能直接连上苹果的高性能模式，高分屏看代码也清晰，支持平滑滚轮、剪贴板同步，以及直接从 Windows 资源管理器拖文件/文件夹传给 Mac。\r\n\r\n![多标签会话与状态栏](https://blog.yibo.si/images/myvnc-tabs-hud-zh.png)\r\n\r\n同一个多标签窗口里也支持标准 VNC 和微软 RDP，省得来回切客户端；后台标签会自动静音降帧，切回来立刻恢复。\r\n\r\n如果需要 120 Hz、独立虚拟主屏、连上时把 Mac 物理屏幕黑掉，或者跨 VPN 弱网更稳，也可以在 Mac 上装 `MyVNC.app`，设置里一键开内置宿主。\r\n\r\n只做局域网和 WireGuard / Tailscale / SSH 隧道直连，没有账号也不走公网中继。\r\n\r\n- GitHub：https://github.com/si-m",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "kyya",
+      "url": "https://www.v2ex.com/t/1268206",
+      "posted_at": "2026-12-28 15:17 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "MyVNC：Windows 直连 macOS 高性能 VNC",
+      "original_summary": "MyVNC：Windows 直连 macOS 高性能 VNC\n平时主力机是 Windows，桌边放着 Mac mini 和 MacBook，局域网和 WireGuard 里还有几台 Linux 和 Windows 机器。\r\n\r\n之前从 Windows 连 Mac 一直挺别扭：普通 VNC 客户端连过去高分屏又卡又糊，而苹果自带屏幕共享的「高性能模式」官方只给 Mac 之间用，Windows 侧连不上。\r\n\r\n于是用 Go + MyGo 写了 **MyVNC**，开源免费，Windows 和 macOS 双端原生：\r\n\r\n![MyVNC 主页](https://blog.yibo.si/images/myvnc-home-zh.png)\r\n\r\n最主要的是把 Windows 直连 macOS 高性能 VNC 打通了：Mac 端不用装任何第三方软件，只要打开系统自带的「共享 → 屏幕共享」，Windows 这边用 `ard://<地址>` 就能直接连上苹果的高性能模式，高分屏看代码也清晰，支持平滑滚轮、剪贴板同步，以及直接从 Windows 资源管理器拖文件/文件夹传给 Mac。\r\n\r\n![多标签会话与状态栏](https://blog.yibo.si/images/myvnc-tabs-hud-zh.png)\r\n\r\n同一个多标签窗口里也支持标准 VNC 和微软 RDP，省得来回切客户端；后台标签会自动静音降帧，切回来立刻恢复。\r\n\r\n如果需要 120 Hz、独立虚拟主屏、连上时把 Mac 物理屏幕黑掉，或者跨 VPN 弱网更稳，也可以在 Mac 上装 `MyVNC.app`，设置里一键开内置宿主。\r\n\r\n只做局域网和 WireGuard / Tailscale / SSH 隧道直连，没有账号也不走公网中继。\r\n\r\n- GitHub：https://github.com/si-m",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1268202",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖",
+      "summary": "上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖\n十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： https://www.v2ex.com/t/1265706 ）。\r\n\r\n发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进来逛了一圈，而且真的有 7 位 V 友认认真真把自家户型画完、用上次送的兑换码生成了完整报告。对于一个刚冷启动的个人项目来说，这种“真有人拿它查自己家房子”的正反馈特别顶，于是这十天我顺着大家实际建图和体验里的卡点，一路从 v0.4 迭代到了现在的 v0.8。\r\n\r\n这次集中汇报一下最近到底更新了什么，顺便再放 20 个新兑换码，继续求各位 V 友帮测、拍砖。\r\n\r\n### 这 10 天具体更了什么？\r\n\r\n**1. 从 2D 像素格子升级成「2.5D 像素微缩模型屋」，支持一键切换视角**\r\n以前打开画布就是平铺的 2D 格子，空间感偏弱。现在默认升级成了 2.5D 立体微缩屋视角，49 张原生像素素材和 26 件常用家具都重新对齐校准过，加上了接地阴影、昼夜氛围和落子音效；精细画墙/量尺寸时，一键就能丝滑切回 2D 平面蓝图。房间里还放进了会四向走动的像素小人帮你“试住”，哪儿动线别扭、哪儿压抑，视觉上直观很多。\r\n\r\nhttps://i.imgur.com/9Wi5i51.png\r\n\r\n**2. 内置 18 套常见户型模板 + 一键左右镜像，建图省事一大截**\r\n上次自己复盘漏斗时发现，不少人点进 `/build` 面对空白画布容易劝退。现在直接内置了 18 套常见刚需/改善户型模板，支持关键词检索和一键左右镜像翻转——挑一套最像自家格局的改几笔就能直接看诊断，不用从零画墙",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "zlzhaolei123",
+      "url": "https://www.v2ex.com/t/1268202",
+      "posted_at": "2026-12-28 15:07 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖",
+      "original_summary": "上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖\n十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： https://www.v2ex.com/t/1265706 ）。\r\n\r\n发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进来逛了一圈，而且真的有 7 位 V 友认认真真把自家户型画完、用上次送的兑换码生成了完整报告。对于一个刚冷启动的个人项目来说，这种“真有人拿它查自己家房子”的正反馈特别顶，于是这十天我顺着大家实际建图和体验里的卡点，一路从 v0.4 迭代到了现在的 v0.8。\r\n\r\n这次集中汇报一下最近到底更新了什么，顺便再放 20 个新兑换码，继续求各位 V 友帮测、拍砖。\r\n\r\n### 这 10 天具体更了什么？\r\n\r\n**1. 从 2D 像素格子升级成「2.5D 像素微缩模型屋」，支持一键切换视角**\r\n以前打开画布就是平铺的 2D 格子，空间感偏弱。现在默认升级成了 2.5D 立体微缩屋视角，49 张原生像素素材和 26 件常用家具都重新对齐校准过，加上了接地阴影、昼夜氛围和落子音效；精细画墙/量尺寸时，一键就能丝滑切回 2D 平面蓝图。房间里还放进了会四向走动的像素小人帮你“试住”，哪儿动线别扭、哪儿压抑，视觉上直观很多。\r\n\r\nhttps://i.imgur.com/9Wi5i51.png\r\n\r\n**2. 内置 18 套常见户型模板 + 一键左右镜像，建图省事一大截**\r\n上次自己复盘漏斗时发现，不少人点进 `/build` 面对空白画布容易劝退。现在直接内置了 18 套常见刚需/改善户型模板，支持关键词检索和一键左右镜像翻转——挑一套最像自家格局的改几笔就能直接看诊断，不用从零画墙",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1268201",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "独立开发周记 202：折腾一周但是世界没什么反应",
+      "summary": "独立开发周记 202：折腾一周但是世界没什么反应\n# 2026，1221～1227\r\n\r\n搞了一个星期不赚钱的产品，赚钱的产品也没那么赚钱了……\r\n\r\n##  周一\r\n\r\n提交了极简时钟 tvOS 版 v2.2。\r\n\r\n- 新增机场翻牌主题（Airport Split-Flap），提供深色与浅色两套独立配色。\r\n- 新增游丝主题（DriftSilk），包含 3 种实时 Metal 流体背景（液态铬、虚化光丝、深海焦散）。\r\n- 重构主题切换交互为底部毛玻璃悬浮栏，支持 17 款平铺样式实时预览与快捷进入设置。\r\n- 优化主题预览与切换流畅度。\r\n\r\n顺便也设置了优惠促销，每年年底这个 App 限免了才有点下载量，这次试试降价是否还会有人下载。\r\n\r\n## 周二\r\n\r\n上午和下午陪老婆去医院复诊，晚上带娃去医院做雾化。\r\n\r\n一天的收入又差一点突破 200 美元，太难了。\r\n\r\n\r\n![](https://files.mdnice.com/user/73796/f48d970f-fac7-482d-b25f-2f5c330871b6.png)\r\n\r\n\r\n\r\n## 周三\r\n\r\n新买了一个 RK 的分体键盘，优点不少，缺点也很严重，最关键的就是手感不好，用了一中午就退了，然后下单了 Keychron 新出的无线分体键盘。\r\n\r\n\r\n![](https://files.mdnice.com/user/73796/7a035ae1-65c3-4c23-8812-05e70e698f1f.jpeg)\r\n\r\n\r\n让 Neon 分析了一下极简时钟下载量下降的原因，它结合了下载数据、关键词变化、提交记录和评分评论，分析的结果是优先让我做一个产品页面优化（PPO），于是花了一下午和一晚上生成各种截图，最后一共生成并提交了 240 张图片，多亏有了 AI，不然这个工作我肯定无法完成。另外，频繁提",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "vulgur",
+      "url": "https://www.v2ex.com/t/1268201",
+      "posted_at": "2026-12-28 15:07 Asia/Shanghai",
+      "engagement": {
+        "replies": 2
+      },
+      "original_title": "独立开发周记 202：折腾一周但是世界没什么反应",
+      "original_summary": "独立开发周记 202：折腾一周但是世界没什么反应\n# 2026，1221～1227\r\n\r\n搞了一个星期不赚钱的产品，赚钱的产品也没那么赚钱了……\r\n\r\n##  周一\r\n\r\n提交了极简时钟 tvOS 版 v2.2。\r\n\r\n- 新增机场翻牌主题（Airport Split-Flap），提供深色与浅色两套独立配色。\r\n- 新增游丝主题（DriftSilk），包含 3 种实时 Metal 流体背景（液态铬、虚化光丝、深海焦散）。\r\n- 重构主题切换交互为底部毛玻璃悬浮栏，支持 17 款平铺样式实时预览与快捷进入设置。\r\n- 优化主题预览与切换流畅度。\r\n\r\n顺便也设置了优惠促销，每年年底这个 App 限免了才有点下载量，这次试试降价是否还会有人下载。\r\n\r\n## 周二\r\n\r\n上午和下午陪老婆去医院复诊，晚上带娃去医院做雾化。\r\n\r\n一天的收入又差一点突破 200 美元，太难了。\r\n\r\n\r\n![](https://files.mdnice.com/user/73796/f48d970f-fac7-482d-b25f-2f5c330871b6.png)\r\n\r\n\r\n\r\n## 周三\r\n\r\n新买了一个 RK 的分体键盘，优点不少，缺点也很严重，最关键的就是手感不好，用了一中午就退了，然后下单了 Keychron 新出的无线分体键盘。\r\n\r\n\r\n![](https://files.mdnice.com/user/73796/7a035ae1-65c3-4c23-8812-05e70e698f1f.jpeg)\r\n\r\n\r\n让 Neon 分析了一下极简时钟下载量下降的原因，它结合了下载数据、关键词变化、提交记录和评分评论，分析的结果是优先让我做一个产品页面优化（PPO），于是花了一下午和一晚上生成各种截图，最后一共生成并提交了 240 张图片，多亏有了 AI，不然这个工作我肯定无法完成。另外，频繁提",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "v2ex-1268190",
       "source": "V2EX",
       "category": "科技软件/App 限免",
@@ -590,6 +644,24 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "amardeeplakshkar/awesome-free-llm-apis",
+      "summary": "amardeeplakshkar/awesome-free-llm-apis 最好的免费 LLM API：60 个永久免费的提供商，具有速率限制、OpenAI 兼容性、SDK、速度层和免费模型列表。无需试用积分，也无需信用卡。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "amardeeplakshkar",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "posted_at": "2026-12-27 16:28 Asia/Shanghai",
+      "engagement": {
+        "stars": 258
+      },
+      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
+      "original_summary": "amardeeplakshkar/awesome-free-llm-apis Best free LLM APIs: 60 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "ghdeal-hamizmohd-hindsight",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
@@ -605,6 +677,24 @@
       },
       "original_title": "hamizmohd/Hindsight",
       "original_summary": "hamizmohd/Hindsight Release gate for decision models: pricing, offers, ranking, recommendations, LLM routing. Judges a new model from decisions you already logged, before customers see it, then watches its rollout. Free, local, no API keys.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-alcatelyaev-a11y-free-apis",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "alcatelyaev-a11y/免费 API",
+      "summary": "alcatelyaev-a11y/free-apis 免费 AI API、LLM 和模型目录：限制、条件、评级和可用性检查",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "alcatelyaev-a11y",
+      "url": "https://github.com/alcatelyaev-a11y/free-apis",
+      "posted_at": "2026-12-25 20:40 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "alcatelyaev-a11y/free-apis",
+      "original_summary": "alcatelyaev-a11y/free-apis Каталог бесплатных AI API, LLM и моделей: лимиты, условия, рейтинг и проверки доступности",
       "translated_by": "free-translate"
     },
     {
@@ -626,130 +716,40 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
+      "id": "ghdeal-poixeai-blog",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "amardeeplakshkar/awesome-free-llm-apis",
-      "summary": "amardeeplakshkar/awesome-free-llm-apis 最好的免费 LLM API：60 个永久免费的提供商，具有速率限制、OpenAI 兼容性、SDK、速度层和免费模型列表。无需试用积分，也无需信用卡。",
+      "title": "poixeai/博客",
+      "summary": "poixeai/blog Poixe AI 团队的技术说明：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。双语英文/中文；面向读者和 AI 爬虫的静态页面、Markdown 镜像和 llms.txt。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "amardeeplakshkar",
-      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
-      "posted_at": "2026-12-27 16:28 Asia/Shanghai",
-      "engagement": {
-        "stars": 258
-      },
-      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
-      "original_summary": "amardeeplakshkar/awesome-free-llm-apis Best free LLM APIs: 60 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-kartikunde-netflix-insights-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "卡蒂昆德/netflix-insights-ai",
-      "summary": "Kartikunde/netflix-insights-ai Netflix 仪表板 + 将日常英语问题转换为 SQL 的 AI。使用 Streamlit、PostgreSQL 和免费的 LLM API 构建。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Kartikunde",
-      "url": "https://github.com/Kartikunde/netflix-insights-ai",
-      "posted_at": "2026-12-28 14:43 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "Kartikunde/netflix-insights-ai",
-      "original_summary": "Kartikunde/netflix-insights-ai Netflix dashboard + AI that turns plain-English questions into SQL. Built with Streamlit, PostgreSQL and free LLM APIs.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-ner-kun-table-llm-providers",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Ner-Kun/Table_LLM_providers：免费与付费 LLM API 提供商对比表",
-      "summary": "汇总各家免费、限免与付费 LLM API 的额度限制、注册要求、Base URL 及获取密钥的链接。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Ner-Kun",
-      "url": "https://github.com/Ner-Kun/Table_LLM_providers",
-      "posted_at": "2026-12-13 11:09 Asia/Shanghai",
-      "engagement": {
-        "stars": 12
-      },
-      "original_title": "Ner-Kun/Table_LLM_providers",
-      "original_summary": "Ner-Kun/Table_LLM_providers A comprehensive table of free, freemium, and paid LLM API providers with detailed information about limits, registration requirements, Base URLs, and direct links to obtain API keys.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-vaishnavibhise05-netflix-insights-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "VaishnaviBhise05/netflix-insights-ai",
-      "summary": "VaishnaviBhise05/netflix-insights-ai Netflix 控制面板 + 将日常英语问题转换为 SQL 的 AI。使用 Streamlit、PostgreSQL 和免费的 LLM API 构建。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "VaishnaviBhise05",
-      "url": "https://github.com/VaishnaviBhise05/netflix-insights-ai",
-      "posted_at": "2026-12-28 14:42 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "VaishnaviBhise05/netflix-insights-ai",
-      "original_summary": "VaishnaviBhise05/netflix-insights-ai Netflix dashboard + AI that turns plain-English questions into SQL. Built with Streamlit, PostgreSQL and free LLM APIs.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-leestars21-free-llm-api-watch",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "Leestars21/free-llm-api-watch",
-      "summary": "Leestars21/free-llm-api-watch",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Leestars21",
-      "url": "https://github.com/Leestars21/free-llm-api-watch",
-      "posted_at": "2026-11-12 15:51 Asia/Shanghai",
+      "author": "poixeai",
+      "url": "https://github.com/poixeai/blog",
+      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "Leestars21/free-llm-api-watch",
-      "original_summary": "Leestars21/free-llm-api-watch",
+      "original_title": "poixeai/blog",
+      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-rcgiri-physics-llm-free-cascade",
+      "id": "ghdeal-saksham10arora-dotcom-lmex",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "rcgiri-物理/llm-free-cascade",
-      "summary": "rcgiri-physicals/llm-free-cascade 在您拥有密钥的每个免费层 LLM API 中级联聊天完成",
+      "title": "lmex：把免费层 LLM API 当行情看，延迟越低越好",
+      "summary": "以股票代码形式展示各家免费 LLM API，价格指标取首字延迟 p99，数值越低越好。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "rcgiri-physics",
-      "url": "https://github.com/rcgiri-physics/llm-free-cascade",
-      "posted_at": "2026-12-11 12:13 Asia/Shanghai",
+      "author": "saksham10arora-dotcom",
+      "url": "https://github.com/saksham10arora-dotcom/lmex",
+      "posted_at": "2026-11-12 19:57 Asia/Shanghai",
       "engagement": {
-        "stars": 4
+        "stars": 2
       },
-      "original_title": "rcgiri-physics/llm-free-cascade",
-      "original_summary": "rcgiri-physics/llm-free-cascade Cascade a chat completion across every free-tier LLM API you have a key for",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-ricotriwahyu-awesome-free-ai",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "ricotriwahyu/Awesome-Free-AI",
-      "summary": "ricotriwahyu/Awesome-Free-AI 适用于 9Router 的免费 AI 工具和 LLM API。比较 12 家提供商，复制模型路线，并按免费套餐、积分、工具调用或愿景进行过滤。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "ricotriwahyu",
-      "url": "https://github.com/ricotriwahyu/Awesome-Free-AI",
-      "posted_at": "2026-12-21 21:54 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "ricotriwahyu/Awesome-Free-AI",
-      "original_summary": "ricotriwahyu/Awesome-Free-AI Free AI tools and LLM APIs for 9Router. Compare 12 providers, copy model routes, and filter by free tier, credits, tool calling or vision.",
-      "translated_by": "free-translate"
+      "original_title": "saksham10arora-dotcom/lmex",
+      "original_summary": "saksham10arora-dotcom/lmex The LLM Latency Exchange. Free-tier LLM APIs trade as tickers, price is TTFT p99, down is good.",
+      "translated_by": "model"
     },
     {
       "id": "disc-atharvotech-freedeepseekapi-en",
