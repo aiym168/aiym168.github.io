@@ -1,9 +1,9 @@
 {
  "news": {
   "nature-com-nature-rss": {
-   "state": "paused",
-   "since": "2026-12-26",
-   "why": "复测还是打不开"
+   "state": "retest",
+   "since": "2026-12-29",
+   "why": ""
   },
   "civitai-models": {
    "state": "active",
@@ -18,10 +18,10 @@
    "why": "被过滤掉的内容太多"
   },
   "bair-berkeley-edu-blog-feed-xml": {
-   "weight": 0.75,
-   "every": 1,
-   "since": "2026-12-03",
-   "why": "",
+   "weight": 0.5,
+   "every": 2,
+   "since": "2026-12-29",
+   "why": "总是重复，没有新东西",
    "state": "active"
   },
   "syncedreview-com-feed": {
@@ -109,8 +109,9 @@
   "engineering-fb-com-feed": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-05",
-   "why": "总是重复，没有新东西"
+   "since": "2026-12-29",
+   "why": "一周都没有新东西",
+   "state": "paused"
   },
   "netflixtechblog-com-feed": {
    "weight": 0.75,
@@ -128,9 +129,9 @@
   "go-dev-blog-feed-atom": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-26",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-29",
+   "why": "",
+   "state": "retest"
   },
   "blog-python-org-feeds-posts-default": {
    "weight": 0.75,
@@ -141,9 +142,9 @@
   "comfyui-releases": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-26",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2026-12-29",
+   "why": "",
+   "state": "retest"
   },
   "spectrum-ieee-org-feeds-feed-rss": {
    "weight": 0.75,
@@ -188,6 +189,6 @@
    "why": "复测还是没有内容"
   }
  },
- "updated_at": "2026-12-28T00:06+08:00",
+ "updated_at": "2026-12-29T02:01+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }

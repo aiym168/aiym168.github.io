@@ -1,19 +1,24 @@
 {
  "counts": {
-  "archived": 232,
+  "archived": 236,
   "deadline_extracted": 9,
-  "drop:duplicate": 1647,
-  "drop:empty_summary": 168,
-  "drop:google_news_unresolved": 1,
-  "drop:negative_signal": 547,
-  "drop:no_clear_offer": 1995,
-  "drop:not_ai": 2063,
+  "drop:duplicate": 1684,
+  "drop:empty_summary": 169,
+  "drop:google_news_unresolved": 8,
+  "drop:negative_signal": 555,
+  "drop:no_clear_offer": 2012,
+  "drop:not_ai": 2104,
   "drop:too_old_pre2025": 70,
-  "google_news_resolved": 1885,
-  "google_news_total": 1886,
-  "kept_total": 529,
-  "net:gnews_cache_hit": 1886,
-  "raw_total": 7020
+  "google_news_resolved": 1892,
+  "google_news_total": 1900,
+  "kept_total": 532,
+  "net:gnews_cache_hit": 1885,
+  "net:gnews_failed_net": 8,
+  "net:gnews_resolved_net": 7,
+  "net:tco_expanded": 3,
+  "net:tco_failed": 30,
+  "new_this_run": 3,
+  "raw_total": 7134
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -29,9 +34,10 @@
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "@scholar_corner 分享：迪拜政府免费 AI 课程，颁发免费证书 全球开放通过迪拜未来基金会的“百万提示工程",
    "由 AI 生成的七款 Adobe 应用程序的副本可在网上免费获取",
-   "SwarmLLM：多台电脑可经互联网联手运行单机跑不动的大模型"
+   "FreeDeepseekAPI-EN：用于 DeepSeek 网络聊天的本地 OpenAI 兼容 API 代理（全球英文"
   ],
   "empty_summary": [
+   "我使用 Claude 和 Gemini 的免费计划来分析我的 Galaxy Watch 数据，见解差距巨大",
    "为大学生免费提供 1 年 GOOGLE AI PRO（价值 240 美元） 包括 5 TB 云存储空间",
    "@KirkDBorne 分享：来自@mentalium_ >> Hugging Face AI 大学 [免费] — 12",
    "@KirkDBorne 分享：来自@mentalium_ >> Hugging Face AI 大学 [免费] — 12",
@@ -42,13 +48,20 @@
    "@heis_jamie 分享：别再为 AI 积分付费了，我已经节省了超过3000美元的订阅费用，送给你：- 5个月免费使",
    "@alex_verem 分享：40个可以为您的项目获得免费 AI 积分和算力的平台：1. 2. 3. 4. 5. 6. ",
    "@scholar_corner 分享：2026年免费在线 AI 课程，提供免费证书（无需申请费）由赫尔辛基大学和 Min",
-   "Ampere just made deploying AI agents stupidly simple: $500 i",
-   "@NewsroomGC 分享：加拿大政府重点推出面向加拿大人的免费 AI 素养课程"
+   "Ampere just made deploying AI agents stupidly simple: $500 i"
   ],
   "google_news_unresolved": [
-   "免费AI WhatsApp社群已有20多万人，可免费加入"
+   "AI 在交通领域正在取得进展，但它真的能带来成果吗？🚛📊 FreightWaves 和 Blue Yonder 进行了调",
+   "别再照顾 Claude·科德了。建立一支能够自我修复的 Claude 特工团队。大多数人每天都会纠正 Claude",
+   "使用 GPT-6.3 Astra 进行更多 Blender 测试。能够以这种方式指挥场景可以让您更好地控制内容",
+   "#机器人通过 @ax_pey 的 GPT-6 Astra 获得快速自由的操作 #ArtificialIntelligen",
+   "模型和设置指南在这里免费 https://t.co/g6xdkaX7eH - X",
+   "印度的纱丽店正在走向 AI 模式。在 Kalyan Silks Madurai，站在售货亭前，拿着纱丽，AI 就会显示您",
+   "Google 将在假期期间免费赠送 25 代 AI 视频！通常每月免费观看 4 个视频",
+   "介绍心情机器人🤖你的 AI Agent 的个性为零，所以我给了它一张脸。好吧，其中 123 种🤓 64 种心情。7 完成"
   ],
   "negative_signal": [
+   "OPENAI：据《金融时报》报道，广告收入预计将在 2027 年覆盖为所有免费 ChatGPT 用户提供服务的全部成本",
    "在 Claude Code 9 官方技能和 SEO 代理中运行整个 SEO 和 GEO，读取实时 Ubersuggest",
    "@mustafasuleyman 分享：每周有超过 3 亿人向 AI 询问自己的健康状况，而超过 90% 的用户无需支付",
    "立即观看我与审判律师 Dan Kramer 在《捍卫正义》播客第 34 集中的整个讨论",
@@ -59,11 +72,13 @@
    "我将该方法变成了免费的 Claude 工件，这样您就可以在几分钟内构建自己的工件：我将该方法变成了免费的 Claude ",
    "隆重推出适用于 ChatGPT 和 Claude 的免费公司数据",
    "我给你的圣诞礼物：我的 Claude 积分即将过期，所以我创建了 Proof Explainer",
-   "完整视频，我在其中向 ChatGPT Skydive 提供了我的5项真实工作",
-   "SEO 大新闻：Google 现在为 Search Console 提供了自己的 MCP 服务器"
+   "完整视频，我在其中向 ChatGPT Skydive 提供了我的5项真实工作"
   ],
   "no_clear_offer": [
+   "Hugging Face 部解释：如何查找 AI 模型并尝试免费的 AI 应用程序 来自 @YouTube",
+   "@viktoroddy 分享：免费获取此 3D 船舶 + 1000 多个屡获殊荣的网站模板、3D 网站和视频背景",
    "积分可用于消息 API、Claude Managed Agents 和 Agent SDK",
+   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
    "@glenngabe 分享：是的，这很容易做到，而且非常划算，但一旦人们意识到它是 AI，它就变成了一个笑话 -> 小企",
    "Claude Opus 5.6 Ultra -> 6 个月免费 ChatGPT-6.3 Astra Pro -> 6 个",
    "@darrenpjones 分享：我（有点羞愧）仍然需要购买你需要的东西，以应对 72 小时的居家干扰",
@@ -71,12 +86,10 @@
    "@dallasnews 分享：患有视力丧失的北德克萨斯州退伍军人正在使用免费的 AI 眼镜通过一项全国性计划进行日常活动",
    "我和 Claude 一起构建了一个交互式乳制品工厂仪表板",
    "从 Live Nation 的反垄断审判到流媒体服务上的 AI 音乐，请观看今天发布的最新一集 Billboard On",
-   "@Loopify 分享：许多人都在努力将 AI 生成的渠道货币化，这只是 1 个帐户赚取 2 万美元以上（以及几代人无限",
-   "Gemini 用户 Google 即将允许您免费将使用 Claude Code、Codex",
-   "@Bencera 分享：我认为关于 AI，我们对自己最大的谎言是它会给我们更多的空闲时间",
-   "Twitter (X) 用户正在从他们的应用布局中删除 Grok Android 用户已经找到了一种免费方法来从导航栏中"
+   "@Loopify 分享：许多人都在努力将 AI 生成的渠道货币化，这只是 1 个帐户赚取 2 万美元以上（以及几代人无限"
   ],
   "not_ai": [
+   "自动驾驶怀疑论者喜欢 Cybercab：“最近在奥斯汀乘坐了几次 Cybercab 机器人出租车后，我可能会成为一名皈依",
    "马尤尔·巴夫纳 (Mayur Bafna) 和什鲁蒂·巴夫纳 (Shruti Bafna) 因抢劫银行而被捕",
    "亲爱的 Cassandra Unchained Substack 会员，从现在到年底，对于您购买的每一份礼物订阅",
    "For an act of resistance to the tyranny of algorithms, try t",
@@ -87,8 +100,7 @@
    "预留涵盖您需要的 GPU 容量 当扫描或训练运行需要更多时，以一半的按需速率将抢占式 GPU 添加到同一集群",
    "我们开源了我们在 Together ai 中使用的内部客户洞察工具 它将客户呼叫 + slack 转化为结构化见解",
    "因为很多人问我关于我的设置：1",
-   "运行 GPU 加速渲染、WebGL 场景和大量模拟",
-   "@perplexity_ai 分享：您还可以提示计算机在任何云线程中添加 GPU，包括在移动设备上"
+   "运行 GPU 加速渲染、WebGL 场景和大量模拟"
   ],
   "too_old_pre2025": [
    "5 个免费的 AI 文本到视频生成器：创建令人惊叹的视频 🎬 https://t.co/zzFYg3rFMh #Mach",
@@ -105,28 +117,26 @@
    "由 @StabilityAI 的新动画技术提供支持 → 我们 @revelxyz 的朋友推出了一项免费消费者服务"
   ]
  },
- "generated_at": "2026-12-28T15:56:28+08:00",
+ "generated_at": "2026-12-29T02:01:51+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-28T15:56:28+08:00",
+  "checked_at": "2026-12-29T02:01:46+08:00",
   "counts": {
-   "gone": 6,
-   "ok": 283,
-   "recheck": 5,
-   "unsure": 2
+   "gone": 5,
+   "ok": 285,
+   "recheck": 2
   },
-  "hidden": 6
+  "hidden": 5
  },
- "seconds": 6.0,
+ "seconds": 12.1,
  "side": {
   "github_hot": {
-   "drop:not_ai": 1,
-   "kept": 29,
+   "kept": 30,
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 3,
-   "drop:not_ai": 12,
-   "drop:not_ai_strict": 8,
+   "drop:negative_signal": 4,
+   "drop:not_ai": 15,
+   "drop:not_ai_strict": 4,
    "kept": 17,
    "raw": 40
   }

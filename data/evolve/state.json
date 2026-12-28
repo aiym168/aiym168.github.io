@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "changes": [
    {
-    "op": "restore",
-    "name": "Lilian Weng",
-    "key": "lilianweng-github-io-index-xml",
+    "op": "retest",
+    "name": "Nature",
+    "key": "nature-com-nature-rss",
     "why": ""
    },
    {
-    "op": "restore",
-    "name": "The Gradient",
-    "key": "thegradient-pub-rss",
+    "op": "retest",
+    "name": "Go 博客",
+    "key": "go-dev-blog-feed-atom",
     "why": ""
    },
    {
-    "op": "restore",
-    "name": "Chromium Blog",
-    "key": "blog-chromium-org-feeds-posts-default",
+    "op": "retest",
+    "name": "ComfyUI 发布",
+    "key": "comfyui-releases",
     "why": ""
    },
    {
     "op": "pause",
-    "name": "DEV 社区",
-    "key": "DEV.to",
-    "why": "复测还是没有内容"
+    "name": "Meta 工程博客",
+    "key": "engineering-fb-com-feed",
+    "why": "一周都没有新东西"
    },
    {
-    "op": "pause",
-    "name": "Lobsters",
-    "key": "Lobsters",
-    "why": "复测还是没有内容"
+    "op": "slower",
+    "name": "伯克利 BAIR",
+    "key": "bair-berkeley-edu-blog-feed-xml",
+    "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-28.json",
+  "snapshot": "data/evolve/snapshots/2026-12-29.json",
   "baseline": {
-   "kept": 5156,
+   "kept": 5224,
    "runs": 27,
-   "dead": 32,
-   "checked": 1146,
+   "dead": 38,
+   "checked": 1166,
    "build_ok": 23,
    "build_bad": 0,
-   "kept_per_run": 190.96,
-   "dead_rate": 0.0279,
+   "kept_per_run": 193.48,
+   "dead_rate": 0.0326,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-29",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-28",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "model"
-  },
-  {
-   "date": "2026-11-29",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "model"
   }
  ],
- "last_evolve_date": "2026-12-28"
+ "last_evolve_date": "2026-12-29"
 }
