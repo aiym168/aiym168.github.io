@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "changes": [
    {
-    "op": "retest",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
-    "why": ""
-   },
-   {
-    "op": "retest",
+    "op": "restore",
     "name": "Go 博客",
     "key": "go-dev-blog-feed-atom",
     "why": ""
    },
    {
-    "op": "retest",
+    "op": "restore",
     "name": "ComfyUI 发布",
     "key": "comfyui-releases",
     "why": ""
    },
    {
+    "op": "retest",
+    "name": "极客公园",
+    "key": "geekpark",
+    "why": ""
+   },
+   {
     "op": "pause",
-    "name": "Meta 工程博客",
-    "key": "engineering-fb-com-feed",
+    "name": "伯克利 BAIR",
+    "key": "bair-berkeley-edu-blog-feed-xml",
     "why": "一周都没有新东西"
    },
    {
     "op": "slower",
-    "name": "伯克利 BAIR",
-    "key": "bair-berkeley-edu-blog-feed-xml",
+    "name": "Synced",
+    "key": "syncedreview-com-feed",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2026-12-29.json",
+  "snapshot": "data/evolve/snapshots/2026-12-30.json",
   "baseline": {
-   "kept": 5224,
+   "kept": 5346,
    "runs": 27,
-   "dead": 38,
-   "checked": 1166,
+   "dead": 44,
+   "checked": 1178,
    "build_ok": 23,
    "build_bad": 0,
-   "kept_per_run": 193.48,
-   "dead_rate": 0.0326,
+   "kept_per_run": 198.0,
+   "dead_rate": 0.0374,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2026-12-30",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2026-12-29",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-11-30",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "model"
   }
  ],
- "last_evolve_date": "2026-12-29"
+ "last_evolve_date": "2026-12-30"
 }
