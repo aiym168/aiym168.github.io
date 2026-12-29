@@ -3,15 +3,8 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 14,
+  "count": 17,
   "items": [
-    {
-      "id": "hnhot-51080837",
-      "title": "人类工程师确认在 Claude Desktop 中放置了木马",
-      "summary": "",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News"
-    },
     {
       "id": "hnhot-51093837",
       "title": "德克洛德时间",
@@ -34,6 +27,13 @@
       "source": "Hacker News"
     },
     {
+      "id": "hnhot-51097445",
+      "title": "删除 Claude 的欺诈预防测试",
+      "summary": "",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News"
+    },
+    {
       "id": "hnhot-51094636",
       "title": "Show HN：Stem Fission，一种新的音乐源分离模型",
       "summary": "",
@@ -41,18 +41,11 @@
       "source": "Hacker News"
     },
     {
-      "id": "v2hot-1268356",
-      "title": "老板让咨询最新稳定商业模型推荐",
-      "summary": "之前一直用的 deepseek,虽然我目前个人用的比较满意(公司的和自己都是买的 deepseek,毕竟稳定够用就行)，但是财务结算本月支出已经超过 4000 元了，1214 的成本的确有点高，现在需要调研一下其他中国可以稳定使用并且能力不比 deepseek 差的模型套餐，各位佬有什么好推荐的吗？",
-      "url": "https://www.v2ex.com/t/1268356",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268364",
-      "title": "AI 时代工程质量问题？",
-      "summary": "今年春节后基本完全使用 AI 之后，基本没有手写过代码，但是会对工程质量有疑问。我是春节换了份工作，前司有个实习生搞了产品（**AI 做，他手改**)，demo 跑通，但测试环境上都没办法良好的运行，然后他就立马请假跑路，最后是我来填坑，last day 还在给他改这个东西。现司又是啥**2 小时出 demo**，老板更是天天技术无用论。这边的特点可能主要都是做对内的小东西，不要求质量可以理解。刚才还在看 这个帖子[都说现在不会编程的人也能做软件, 有点儿好奇,这里手的\"不会编程的人\" 已经扩散到多大范围了?](",
-      "url": "https://www.v2ex.com/t/1268364",
-      "source": "V2EX"
+      "id": "hnhot-51069475",
+      "title": "无锁编程：心理模型",
+      "summary": "",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "source": "Hacker News"
     },
     {
       "id": "v2hot-1268368",
@@ -62,17 +55,24 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268366",
-      "title": "以后是否会出现 AI 编译器/解释器，可以直接把人类语言翻译为机器码？",
-      "summary": "",
-      "url": "https://www.v2ex.com/t/1268366",
+      "id": "v2hot-1268397",
+      "title": "我们用自己做的远控工具 RockDesk，让一个 AI Agent 并行编译、测试、上线 6 个平台安装包",
+      "summary": "以前每次发版要在 Linux、Mac、Windows 三台机器间来回切窗口跑构建，现在直接用我们自己做的 RockDesk（`rds shell / cp / screenshot / click / key`），让一个 AI Agent 同时指挥三台机器跑完整套流程：![]( **1. 并行编译（6 个包）** Linux 本机：Android 签名 APK + Linux amd64 focal `.deb` Mac：Linux arm64 `.deb`（colima）+ ma",
+      "url": "https://www.v2ex.com/t/1268397",
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268359",
-      "title": "做了个开源工具，让 AI 写 Java 时跑单测更快，实测了 133 个开源项目",
-      "summary": "做了个开源小工具叫 joLink，通过 MCP 接到 Codex、Claude Code 这类编程助手上用。现在的 Agent 基本都会自己跑测试了，但是 OP 公司的项目比较大，开发机又比较差，每次编译加跑测试都要三分钟。Agent 来回改几轮，光等测试就得十来分钟，所以做了这个项目。目前在公司项目上，改完代码重新跑测试，从原来的三分钟缩短到了 15 秒左右。joLink 用了 Eclipse JDT 的增量编译，跟平时在 IDEA 里写代码的体验差不多，维护一个常驻的编译工作区，代码改动后只重新编译受影响的部分。前段时间找了 133 个开源项目跑了下对比：改",
-      "url": "https://www.v2ex.com/t/1268359",
+      "id": "v2hot-1268396",
+      "title": "OpenAI 明天 12 月 30 号再来一次重置",
+      "summary": "我没理解错吧，明天 12 月 30 号再来一次重置 ![puVAsXD.png](",
+      "url": "https://www.v2ex.com/t/1268396",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268405",
+      "title": "兄弟们有无去 AI 味的方法",
+      "summary": "目前的方案就是搞个词库 ban 掉常见 ai 词，然后和 AI 说逻辑链条不用那么完整全部写出来，效果只能说勉勉强强",
+      "url": "https://www.v2ex.com/t/1268405",
       "source": "V2EX"
     },
     {
@@ -80,6 +80,34 @@
       "title": "被 Cloudflare 忽悠了，这套 Agent Ready 的规范到底有几个 Agent 在用？",
       "summary": "前阵子看了 [Cloudflare 的这篇博客]( Catalog 全安排上了 今天特意试了一下，只给 AI 一个首页地址，让它帮我查点数据 有 Computer Use 能力的，直接打开浏览器在那儿点点点 没有 Computer Use 能力的更绝，顺着首页的 GitHub 链接摸到开源仓库，翻了半天源码，发现我提供了 OpenAPI，然后调接口拿到了数据 我都给看乐了，源码都知道去翻，怎么就想",
       "url": "https://www.v2ex.com/t/1268383",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268416",
+      "title": "Codex CLI + Ego Browser 有这么搭配干活的吗？",
+      "summary": "最近在尝试使用 Codex CLI + Ego Browser（ego-lite） 搭建一套 AI 辅助开发工作流，主要用于前端项目的开发、浏览器操作、页面调试和自动化测试。目前整体体验还不错，不过要频繁的做确认流程才会继续下去，之前也没用过其他的流程，有没有更成熟的 AI Agent 前端开发工作流，可以实现编码、浏览器调试、问题修复和自动验证的完整闭环？",
+      "url": "https://www.v2ex.com/t/1268416",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268404",
+      "title": "ChatGPT GO/ Plus / Pro 订阅服务 支持网站自助下单",
+      "summary": "ChatGPT GO/ Plus / Pro 订阅服务 支持网站自助下单 直充个人账号 无需 ID 充值不成功 即刻退款 订单出现异常 客服及时跟进处理 网站提供 18 小时在线客服 (正版 plus 订阅代充，不需要的话请嘴下留情)",
+      "url": "https://www.v2ex.com/t/1268404",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268395",
+      "title": "感谢 Tibo, 周末小薅 Codex，纯 VibeCoding 做了一个 3D 的个人网站，欢迎访问",
+      "summary": "自从知道 Tibo 从圣诞开始要不断重置后，我辗转反侧不想白白浪费这个机会[狗头]，想来想去还是做一个个人网站，毕竟 vibe 了这么久，一直为工作，没有为自己做过什么东西 . （后面还是要尝试多做，不然个人网站都没啥放的） 整体是用 GPT-6.3 Astra + Codex，通过 Blender + Three.js + 一些图生 3D，只能说现在 AI 基本无敌，整个网站的所有思路设计构思开发部署全流程全部交给 AI，画个草图直接大聊特聊即可. 网站地址：[songlh.top](www.songlh.top) 建议 PC 端访问，最新谷歌浏览器更好. 因为这个网站",
+      "url": "https://www.v2ex.com/t/1268395",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268393",
+      "title": "这里有人能用上 GPT-Ada 吗",
+      "summary": "站里大佬多，有没有通过了 Voyager 计划能用上 Ada 的 想了解下真实体验",
+      "url": "https://www.v2ex.com/t/1268393",
       "source": "V2EX"
     },
     {
@@ -94,13 +122,6 @@
       "title": "[送码] 大 A 开盘了：带上你的 AI Agent，来 TickSim 下第一笔模拟单，几分钟看到真实撮合成交",
       "summary": "昨天在这里分享了我做的 A 股模拟券商 TickSim（[原帖]( AI Agent 都能直接下单，也能自己部署。![TickSim 官网首页]( 没想到大家这么捧场，不少人注册了，10 个兑换码用掉了 8 个。可惜我发帖的时候已经收盘，注册进来下单只能拿到一笔「已收盘」的废单，一笔成交都看不到，是我发帖时间没挑好。现在开盘了（交易日 09:30",
       "url": "https://www.v2ex.com/t/1268373",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268343",
-      "title": "ChatGPT Plus/Pro 稳定个人账户充值",
-      "summary": "# ChatGPT Plus/Pro 长期稳定个人账户充值 ChatGPT Plus 125 ChatGPT 5x 670 ChatGPT 10x 1150 欢迎 v 友咨询，已服务 100+ v 友 可以 +v(备注: v2 ) : Y2F0Y2hhZG1pbg==",
-      "url": "https://www.v2ex.com/t/1268343",
       "source": "V2EX"
     }
   ]
