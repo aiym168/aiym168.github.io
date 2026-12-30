@@ -2,17 +2,20 @@
  "counts": {
   "archived": 249,
   "deadline_extracted": 9,
-  "drop:duplicate": 1750,
+  "drop:duplicate": 1748,
   "drop:empty_summary": 173,
-  "drop:negative_signal": 570,
-  "drop:no_clear_offer": 2098,
-  "drop:not_ai": 2197,
+  "drop:negative_signal": 572,
+  "drop:no_clear_offer": 2102,
+  "drop:not_ai": 2200,
   "drop:too_old_pre2025": 70,
-  "google_news_resolved": 1965,
-  "google_news_total": 1965,
-  "kept_total": 547,
+  "google_news_resolved": 1974,
+  "google_news_total": 1974,
+  "kept_total": 549,
   "net:gnews_cache_hit": 1965,
-  "raw_total": 7405
+  "net:gnews_resolved_net": 9,
+  "net:tco_failed": 1,
+  "new_this_run": 2,
+  "raw_total": 7414
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -45,6 +48,8 @@
    "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧"
   ],
   "negative_signal": [
+   "@TechWithTimm 分享：以下是如何在本地、免费且完全私密地运行未经审查的 AI 模型",
+   "@IDC 分享：高达 50% 的 AI 预算取决于大约六个月后到期的积分和折扣",
    "免费加入 AI Football Skool",
    "@KevinVaghasiya5 分享：在京都你不能参观这条街，它不存在",
    "@Scobleizer 分享：本周我们将撰写有关 AI 如何创造专业知识债务的文章",
@@ -54,11 +59,13 @@
    "@mustafasuleyman 分享：每周有超过 3 亿人向 AI 询问自己的健康状况，而超过 90% 的用户无需支付",
    "立即观看我与审判律师 Dan Kramer 在《捍卫正义》播客第 34 集中的整个讨论",
    "我尝试了 7 个免费的 Claude 技能，包括我患有多动症",
-   "Google 将于 1 月 25 日至 29 日举办为期 5 天的免费 AI 评估强化课程",
-   "立即观看我与审判律师 Dan Kramer 在《捍卫正义》播客第 34 集中的整个讨论",
-   "今天早上，我的代理通过 OUSD 和 Tempo 使用我的 Stripe 账户中的余额购买了 10 美元的"
+   "Google 将于 1 月 25 日至 29 日举办为期 5 天的免费 AI 评估强化课程"
   ],
   "no_clear_offer": [
+   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
+   "@theo 值得一提的是，Google AI Pro、Ultra $100 和 Ultra $200 订阅均包含 API",
+   "天哪，Telegram 开源了一个只有 34 MB 的语音转文本模型 叫做 TinyASR",
+   "@gregisenberg 分享：如何成为顶级 1% 营销工程师（使用 AI Agent + 开源来发展您的业务） 2 ",
    "@MSUCollegeofEd 分享：查看 AI 的实际应用，参加免费虚拟会议，了解 AI 如何支持程序评估和数据分析工",
    "@NikkeiAsia 分享：比亚迪提供免费 AI 驾驶辅助升级，取代激光雷达 比亚迪提供免费的 AI 驾驶员辅助升级，",
    "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
@@ -66,13 +73,10 @@
    "Vinod Khosla 表示，到 2040 年，AI 将使大多数东西几乎免费",
    "您可以使用这 8 个免费的 GitHub 项目在家中构建一个小游戏、一个网站和一部短片",
    "嘿@grok，我有一台笔记本电脑、互联网和零预算",
-   "@YashTDP_ 分享：每小时 100 卢比，这就是在安得拉邦访问 Nvidia H100 GPU 所需的一切",
-   "@viktoroddy 分享：去他妈的，我为 2027 年建立了一个免费的 AI 网页设计学校 3D 网站、滚动动画、步",
-   "@petergyang 分享：如果你像我一样整天与 AI 交谈，那么你的聊天内容比任何其他应用程序都更能了解你",
-   "AWS 有一个免费的 AI Agent 证书，你可以在大约 2 小时内获得，到 2027 年",
-   "只需几天时间即可参加 CopilotFusionSweepstakes，并有机会赢得 200 美元的 GitHub 商店"
+   "@YashTDP_ 分享：每小时 100 卢比，这就是在安得拉邦访问 Nvidia H100 GPU 所需的一切"
   ],
   "not_ai": [
+   "Perplexity Academy 提供免费的 Perplexity 计算机操作视频、书面指南和示例",
    "自由 Alex Wang 免费亚历克斯·王",
    "@amasad 分享：至少上一代大型科技公司在监视你，但免费为你提供产品",
    "按需：Azure 存储@TechFieldDay 展示",
@@ -83,8 +87,7 @@
    "For an act of resistance to the tyranny of algorithms, try t",
    "@mafuzgm 分享：他妈的电影爱好者，免费电影网站，全部集中在一处 保存它，稍后谢谢我",
    "*GAVIN BAKER：$NVDA 遏制芯片走私的努力可能会创造出世界上最大的经常性收入业务之一",
-   "2026 年的最后一份礼物：Hy4.1 flash，现已在 OpenCode 和 WorkBuddy 上免费",
-   "Together GPU 集群现在拥有原生 Skypilot 支持 使用一个命令将集群连接到 skypilot"
+   "2026 年的最后一份礼物：Hy4.1 flash，现已在 OpenCode 和 WorkBuddy 上免费"
   ],
   "too_old_pre2025": [
    "5 个免费的 AI 文本到视频生成器：创建令人惊叹的视频 🎬 https://t.co/zzFYg3rFMh #Mach",
@@ -101,17 +104,17 @@
    "由 @StabilityAI 的新动画技术提供支持 → 我们 @revelxyz 的朋友推出了一项免费消费者服务"
   ]
  },
- "generated_at": "2026-12-31T03:55:49+08:00",
+ "generated_at": "2026-12-31T06:00:05+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-31T03:55:49+08:00",
+  "checked_at": "2026-12-31T06:00:05+08:00",
   "counts": {
-   "gone": 1,
+   "gone": 4,
    "ok": 288,
-   "recheck": 4
+   "recheck": 6
   },
-  "hidden": 1
+  "hidden": 4
  },
- "seconds": 4.6,
+ "seconds": 16.4,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -120,9 +123,9 @@
   },
   "hot_topics": {
    "drop:negative_signal": 3,
-   "drop:not_ai": 13,
-   "drop:not_ai_strict": 4,
-   "kept": 20,
+   "drop:not_ai": 14,
+   "drop:not_ai_strict": 5,
+   "kept": 18,
    "raw": 40
   }
  }
