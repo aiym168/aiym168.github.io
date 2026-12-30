@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-30T01:43+08:00",
+ "updated_at": "2026-12-31T00:02+08:00",
  "days": [
+  {
+   "date": "2026-12-31",
+   "lines": [
+    "今天我学会了：新闻聚合 · 昇腾 最近 7 天给了我 564 条新内容，最靠谱。",
+    "我调整了：微软研究院总是重复，我放慢了去看它的频率。",
+    "我淘汰了：雷峰网、Synced 最近不太行，先歇几天，之后我再去试。",
+    "我在试用新来源 ntcompatible.com，合格了才会上架。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "retest",
+     "name": "DEV 社区",
+     "key": "DEV.to",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Lobsters",
+     "key": "Lobsters",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "雷峰网",
+     "key": "leiphone-com-feed",
+     "why": "最近总是打不开"
+    },
+    {
+     "op": "pause",
+     "name": "Synced",
+     "key": "syncedreview-com-feed",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "微软研究院",
+     "key": "microsoft-com-en-us-research-feed",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "probation",
+     "name": "ntcompatible.com"
+    }
+   ],
+   "at": "2026-12-31T00:02+08:00"
+  },
   {
    "date": "2026-12-30",
    "lines": [
@@ -595,54 +642,6 @@
     }
    ],
    "at": "2026-12-18T00:52+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-17",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 299 条新内容，最靠谱。",
-    "我调整了：IEEE Spectrum 总是重复，我放慢了去看它的频率。",
-    "我淘汰了：Chromium Blog 最近不太行，先歇几天，之后我再去试。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "retest",
-     "name": "Nature",
-     "key": "nature-com-nature-rss",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Lobsters",
-     "key": "Lobsters",
-     "why": ""
-    },
-    {
-     "op": "pause",
-     "name": "Chromium Blog",
-     "key": "blog-chromium-org-feeds-posts-default",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "IEEE Spectrum",
-     "key": "spectrum-ieee-org-feeds-feed-rss",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "reject",
-     "name": "science.nasa.gov",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-12-17T02:58+08:00",
    "model_tried": true
   }
  ]
