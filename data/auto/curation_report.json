@@ -1,19 +1,20 @@
 {
  "counts": {
-  "archived": 244,
+  "archived": 245,
   "deadline_extracted": 9,
-  "drop:duplicate": 1718,
+  "drop:duplicate": 1720,
   "drop:empty_summary": 173,
-  "drop:google_news_unresolved": 1,
-  "drop:negative_signal": 559,
-  "drop:no_clear_offer": 2069,
+  "drop:negative_signal": 560,
+  "drop:no_clear_offer": 2070,
   "drop:not_ai": 2144,
   "drop:too_old_pre2025": 70,
-  "google_news_resolved": 1940,
+  "google_news_resolved": 1941,
   "google_news_total": 1941,
-  "kept_total": 546,
-  "net:gnews_cache_hit": 1941,
-  "new_this_run": 1,
+  "kept_total": 543,
+  "net:gnews_cache_hit": 1940,
+  "net:gnews_resolved_net": 1,
+  "net:tco_failed": 30,
+  "new_this_run": 3,
   "raw_total": 7280
  },
  "curation_version": "2026-11-09.c3",
@@ -46,9 +47,6 @@
    "立即获得免费 PC 和免费 GPU",
    "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧"
   ],
-  "google_news_unresolved": [
-   "免费 18+ AI 图像生成器的大规模更新，无需注册。动漫还是现实，你选择。现实的发电机是"
-  ],
   "negative_signal": [
    "@Scobleizer 分享：本周我们将撰写有关 AI 如何创造专业知识债务的文章",
    "Anthropic 使用生物学家的免费开源工具申请了专利，同时将这位生物学家排除在 Claude 询问基本生物学问题之外",
@@ -67,6 +65,7 @@
    "委内瑞拉仍然被排除在外，Anthropic 宣布“世界各地”的科学家可以免费接触 Claude",
    "窃取这 5 个免费的 Claude 3D 技能：1",
    "窃取这 5 个免费的 Claude 3D 技能：1",
+   "@Nyxelarm 分享：免费 18+ AI 图像生成器的大规模更新，无需注册",
    "@deedydas 分享：这些关于朗兰兹互易性等的新数学证明极有可能来自他的匿名合作者 Levent Alpöge 和 ",
    "停止用丑陋的 GIF 构建健身应用程序，直到你在 Claude、Codex 或 Gemini 中尝试这个",
    "@speridlabs 分享：我们构建了世界上第一个在单个消费级 GPU 上运行的开源 3D 大世界模型",
@@ -74,8 +73,7 @@
    "@trbrashears 分享：自由空间激光器和卫星上的 AI 计算 未来即将到来",
    "@guyvidra 分享：AI 是我们构建的最接近免费、无限导师的东西，也是最有可能缩小能够负担得起帮助的孩子和负担不起",
    "@EducatorMagUK 分享：面向学校的免费 AI 工具包",
-   "@Shiva4TDP 分享：当全世界都在谈论 AI 时，@ncbn 正在努力让每一代人都能接触到 AI",
-   "@flaviocopes 分享：在全球范围内安装 AI 代理技能感觉很自由，直到另一个项目的旧技能悄悄地匹配您的提示并在"
+   "@Shiva4TDP 分享：当全世界都在谈论 AI 时，@ncbn 正在努力让每一代人都能接触到 AI"
   ],
   "not_ai": [
    "@amasad 分享：至少上一代大型科技公司在监视你，但免费为你提供产品",
@@ -106,17 +104,17 @@
    "由 @StabilityAI 的新动画技术提供支持 → 我们 @revelxyz 的朋友推出了一项免费消费者服务"
   ]
  },
- "generated_at": "2026-12-30T11:03:14+08:00",
+ "generated_at": "2026-12-30T15:49:58+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-30T11:03:14+08:00",
+  "checked_at": "2026-12-30T15:49:57+08:00",
   "counts": {
-   "gone": 1,
-   "ok": 287,
-   "recheck": 4
+   "gone": 4,
+   "ok": 292,
+   "recheck": 6
   },
-  "hidden": 1
+  "hidden": 4
  },
- "seconds": 4.2,
+ "seconds": 6.7,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -125,12 +123,11 @@
   },
   "hot_topics": {
    "drop:duplicate": 1,
-   "drop:negative_signal": 4,
-   "drop:not_ai": 11,
-   "drop:not_ai_strict": 5,
-   "drop:unresolved_redirect": 1,
-   "kept": 12,
-   "raw": 34
+   "drop:negative_signal": 2,
+   "drop:not_ai": 10,
+   "drop:not_ai_strict": 10,
+   "kept": 16,
+   "raw": 39
   }
  }
 }
