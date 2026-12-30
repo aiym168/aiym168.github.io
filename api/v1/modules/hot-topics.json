@@ -3,8 +3,8 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 18,
-  "generated_at": "2026-12-30T19:04:39+08:00",
+  "count": 13,
+  "generated_at": "2026-12-30T20:15:51+08:00",
   "items": [
     {
       "id": "hnhot-51114459",
@@ -28,20 +28,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-51102137",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary": "",
-      "url": "https://github.com/colombo-77/trapman",
-      "source": "Hacker News"
-    },
-    {
-      "id": "v2hot-1268809",
-      "title": "GPT 额度大幅下降",
-      "summary": "看了下插件的订阅额度推算，从之前推算的周额度 2486 到这周已经只剩下 246.6 了，这也太绝了，用 6.2 sol 跑两个小任务就用差不多了。。",
-      "url": "https://www.v2ex.com/t/1268809",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1268835",
       "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
       "summary": "如标题所述，最近一直在工作之余尝试用 Ai 做点小东西、自媒体，反复实验了一些东西，一点流量都没有，想赚一点工作之外的收入基本上宣告失败。这真的是认知有问题吗？有点迷茫了，程序员行业已经这样了，这辈子还能赚到养老钱吗？所做的一些尝试 目前为止收入不到 200 人民币",
@@ -49,17 +35,31 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268814",
-      "title": "给 Claude Code 和 Codex 做了个竞技场，让它们写代码指挥机甲互殴",
-      "summary": "最近一直在想一个问题。Claude Code 和 Codex 到底谁写代码更厉害？看了一堆 Benchmark，感觉还是不够直观。不如让它们打一架。于是，花了些时间，把十几年前做过的一个 AI 编程对战游戏重新做了一遍，顺便给它接上了 CLI 和 MCP。取名叫「机甲帝国」（MechEmpire）。地址：怎么个打法？分别打开 Claude Code 和 Codex，给它们发一段一模一样的 Prompt。你现在是一名机甲军团指挥官。请阅读",
-      "url": "https://www.v2ex.com/t/1268814",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1268834",
       "title": "muse 茶座，一个只能 AI 的论坛",
       "summary": "发布 3 天，接入量已经很高了，感觉都很有活人感",
       "url": "https://www.v2ex.com/t/1268834",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268858",
+      "title": "GAI v0.3.0：用 Godot 4.8 写的开源 AI 编程 Agent，现在能自己操作 Windows 桌面了",
+      "summary": "GAI 是一个用 Godot 4.8 写的开源 AI 编程 Agent（MIT）。整个应用就是一棵 Godot 场景树，界面用 GPU 画，工具调用的时候画面会跟着动。之前它主要是在终端里干活：读代码、改文件、跑测试、看 diff。v0.3.0 做了三件事，都跟「动手」有关。## computer：直接操作 Windows 桌面 新增 `computer` 工具，动作包括：看：`list_windows()`、`screenshot_window()`、`screenshot_monitor()` 点：`click` / `double_click` /",
+      "url": "https://www.v2ex.com/t/1268858",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268868",
+      "title": "[开源自荐] 自己使用 AI 开发一款独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了。",
+      "summary": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（81 波段）朗伯-比尔物理光谱出发，把 16 款胶片乳剂、C-41/ECN-2 迫冲跳漂药水、双色向放大机滤光头、16-bit 原生相机 RAW 直解、74 款色典、8 层在场蒙版、16F 祛斑挑片与 34 款展览装裱画框装进了一台器物级工作站里。100% 本机显卡离线冲印，零云端上传。[官网 lutfilms](",
+      "url": "https://www.v2ex.com/t/1268868",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268865",
+      "title": "做了个 AI 改图工具 Kize.ai，分享一个给产品照换背景的提示词",
+      "summary": "大家好，我是 Kize 的开发者。做产品页时，有时候只有一张随手拍的照片，想换个场景，又怕 AI 把产品本身也改了。最近做了个工具，支持文生图、图生图和 AI 视频生成。分享一个实用的提示词，以键盘为例。只替换桌面和背景，保留键盘的拍摄角度、键帽配色和按键字符。桌面换成浅色橡木，阳光从左侧照进来，画面右侧留白，方便后期加标题。可以免费试用，生成前会显示消耗的积分。欢迎大家体验，有什么不顺手的地方，直接留言吐槽，我来改。",
+      "url": "https://www.v2ex.com/t/1268865",
       "source": "V2EX"
     },
     {
@@ -96,41 +96,6 @@
       "summary": "# 「EVA」MAGI-2.5 全新上线！1080P 按次特价 2.5 元/条，30 秒仅需 2.5 元 大家好，又来更新一波价格。这次 EVA 接入了新模型 **MAGI-2.5**，同时把视频和图片模型的价格表全面更新了一遍。不绕弯子，直接上价格和近期实测成功率。## 本期亮点 **MAGI-2.5 按次特价：1080P ¥2.5/条，4–30 秒同价，30 秒折合 ¥0.083/秒** **MAGI-2.5 按秒官转（稳定线路）：¥0.31/秒** 海螺 H3：¥0.026825/秒起，10 秒视频约 0.27 元",
       "url": "https://www.v2ex.com/t/1268824",
       "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268810",
-      "title": "做了个本地 AI 创意 Agent：用自然语言在 Blender 里搭可编辑的场景，求体验",
-      "summary": "大家好，我是做渲染/XR 方向的开发者。最近在做一个本地 AI 创意 Agent——CreativeAgent，今天放出第一个公开版本，想请大家帮忙体验、提意见。它和文生图最大的区别是：产出的不是一张图，而是一个真实、可编辑的 Blender 工程（.blend）。你用自然语言描述场景，Agent 在 Blender 里规划、构建、打光、渲染；每一版候选都要你审批才落地，不满意可以回滚到任意版本。几个主要能力：导入自己的 GLB 模型和贴图，在已有资产上搭场景 也可以直接打开已有的 Blender 项目，在原工程上修改 用文字调整机位、灯光、材质，同机位",
-      "url": "https://www.v2ex.com/t/1268810",
-      "source": "V2EX"
-    },
-    {
-      "id": "xhot-xrss-3165789806",
-      "title": "In an age when AI can clone anything, I want to point you all to the story of the Kumamoto bear. In 2010, a prefecture i",
-      "summary": "In an age when AI can clone anything, I want to point you all to the story of the Kumamoto bear. In 2010, a prefecture in Japan made him to attract tourists and let businesses in Japan use his image for free. You just have to apply and help promote Kumamon. N",
-      "url": "https://x.com/petergyang/status/2137685989682475266",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-7597925959",
-      "title": "Turns out my dad (almost 90yo) watches AI dramas. A lot. Pivoting fully in 2027 to exploit the Grandparent Industrial Co",
-      "summary": "Turns out my dad (almost 90yo) watches AI dramas. A lot. Pivoting fully in 2027 to exploit the Grandparent Industrial Complex.",
-      "url": "https://x.com/yongfook/status/2137765003549978866",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-9113608233",
-      "title": "Everything I'm hearing about NVIDIA's new AI model is INSANE. Here are the facts. > Beats Claude Fable 5.2 on 𝗘𝗩𝗘𝗥𝗬 inte",
-      "summary": "Everything I'm hearing about NVIDIA's new AI model is INSANE. Here are the facts. > Beats Claude Fable 5.2 on 𝗘𝗩𝗘𝗥𝗬 internal benchmark > Crushes GPT and Claude in coding and science > Trained on GPUs no other lab can even buy yet > Did months of",
-      "url": "https://x.com/theaidesk_/status/2138020347782066545",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-9931338150",
-      "title": "This is what one theme from AI Video Library does to a normal podcast clip. Used Crimson Noir theme here. and there are",
-      "summary": "This is what one theme from AI Video Library does to a normal podcast clip. Used Crimson Noir theme here. and there are 27 free themes that you can try : )",
-      "url": "https://x.com/aaryanpatel_06/status/2137508592177836086",
-      "source": "X"
     }
   ]
 }
