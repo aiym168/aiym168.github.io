@@ -1,20 +1,24 @@
 {
  "counts": {
-  "archived": 243,
+  "archived": 244,
   "deadline_extracted": 9,
-  "drop:duplicate": 1718,
+  "drop:duplicate": 1717,
   "drop:empty_summary": 173,
-  "drop:negative_signal": 559,
-  "drop:no_clear_offer": 2066,
-  "drop:not_ai": 2149,
+  "drop:google_news_unresolved": 1,
+  "drop:negative_signal": 557,
+  "drop:no_clear_offer": 2071,
+  "drop:not_ai": 2150,
   "drop:too_old_pre2025": 70,
-  "google_news_resolved": 1936,
-  "google_news_total": 1936,
-  "kept_total": 540,
-  "net:gnews_cache_hit": 1931,
-  "net:gnews_resolved_net": 5,
-  "net:tco_expanded": 1,
-  "raw_total": 7275
+  "google_news_resolved": 1940,
+  "google_news_total": 1941,
+  "kept_total": 541,
+  "net:gnews_cache_hit": 1936,
+  "net:gnews_failed_net": 1,
+  "net:gnews_resolved_net": 4,
+  "net:tco_expanded": 5,
+  "net:tco_failed": 30,
+  "new_this_run": 1,
+  "raw_total": 7280
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -46,6 +50,9 @@
    "立即获得免费 PC 和免费 GPU",
    "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧"
   ],
+  "google_news_unresolved": [
+   "免费 18+ AI 图像生成器的大规模更新，无需注册。动漫还是现实，你选择。现实的发电机是"
+  ],
   "negative_signal": [
    "@Scobleizer 分享：本周我们将撰写有关 AI 如何创造专业知识债务的文章",
    "Anthropic 使用生物学家的免费开源工具申请了专利，同时将这位生物学家排除在 Claude 询问基本生物学问题之外",
@@ -61,6 +68,10 @@
    "隆重推出适用于 ChatGPT 和 Claude 的免费公司数据"
   ],
   "no_clear_offer": [
+   "委内瑞拉仍然被排除在外，Anthropic 宣布“世界各地”的科学家可以免费接触 Claude",
+   "窃取这 5 个免费的 Claude 3D 技能：1",
+   "窃取这 5 个免费的 Claude 3D 技能：1",
+   "@deedydas 分享：这些关于朗兰兹互易性等的新数学证明极有可能来自他的匿名合作者 Levent Alpöge 和 ",
    "停止用丑陋的 GIF 构建健身应用程序，直到你在 Claude、Codex 或 Gemini 中尝试这个",
    "@speridlabs 分享：我们构建了世界上第一个在单个消费级 GPU 上运行的开源 3D 大世界模型",
    "@ProfMatsuoka 分享：这是我一直在做的一个项目，现在正在公开发布",
@@ -68,11 +79,7 @@
    "@guyvidra 分享：AI 是我们构建的最接近免费、无限导师的东西，也是最有可能缩小能够负担得起帮助的孩子和负担不起",
    "@EducatorMagUK 分享：面向学校的免费 AI 工具包",
    "@Shiva4TDP 分享：当全世界都在谈论 AI 时，@ncbn 正在努力让每一代人都能接触到 AI",
-   "@flaviocopes 分享：在全球范围内安装 AI 代理技能感觉很自由，直到另一个项目的旧技能悄悄地匹配您的提示并在",
-   "积分可用于消息 API、Claude Managed Agents 和 Agent SDK",
-   "Anthropic 最终在 Claude 设备上清白了，检查它隐藏在桌面应用程序中",
-   "@AlexMasmej 分享：这是米斯特拉尔历史上最乐观的消息",
-   "@thdxr 分享：在谷歌工作不再是硅谷的酷事"
+   "@flaviocopes 分享：在全球范围内安装 AI 代理技能感觉很自由，直到另一个项目的旧技能悄悄地匹配您的提示并在"
   ],
   "not_ai": [
    "@amasad 分享：至少上一代大型科技公司在监视你，但免费为你提供产品",
@@ -103,17 +110,17 @@
    "由 @StabilityAI 的新动画技术提供支持 → 我们 @revelxyz 的朋友推出了一项免费消费者服务"
   ]
  },
- "generated_at": "2026-12-30T05:34:56+08:00",
+ "generated_at": "2026-12-30T08:22:57+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-30T05:34:56+08:00",
+  "checked_at": "2026-12-30T08:22:56+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 289,
-   "recheck": 6
+   "gone": 6,
+   "ok": 287,
+   "recheck": 1
   },
-  "hidden": 4
+  "hidden": 6
  },
- "seconds": 5.7,
+ "seconds": 8.6,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -121,11 +128,13 @@
    "raw": 30
   },
   "hot_topics": {
+   "drop:duplicate": 1,
    "drop:negative_signal": 2,
    "drop:not_ai": 16,
    "drop:not_ai_strict": 3,
-   "kept": 19,
-   "raw": 40
+   "drop:unresolved_redirect": 1,
+   "kept": 13,
+   "raw": 36
   }
  }
 }
