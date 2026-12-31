@@ -1,9 +1,9 @@
 {
  "news": {
   "nature-com-nature-rss": {
-   "state": "retest",
-   "since": "2026-12-29",
-   "why": ""
+   "state": "paused",
+   "since": "2027-01-01",
+   "why": "复测还是打不开"
   },
   "civitai-models": {
    "state": "active",
@@ -69,9 +69,9 @@
   "gn-aigc-tut": {
    "weight": 0.75,
    "every": 1,
-   "since": "2026-12-07",
-   "why": "",
-   "state": "active"
+   "since": "2027-01-01",
+   "why": "最近总是打不开",
+   "state": "paused"
   },
   "qbitai": {
    "weight": 1.25,
@@ -109,9 +109,9 @@
   "engineering-fb-com-feed": {
    "weight": 0.5,
    "every": 2,
-   "since": "2026-12-29",
-   "why": "一周都没有新东西",
-   "state": "paused"
+   "since": "2027-01-01",
+   "why": "",
+   "state": "retest"
   },
   "netflixtechblog-com-feed": {
    "weight": 0.75,
@@ -166,9 +166,11 @@
    "why": "总是重复，没有新东西"
   },
   "geekpark": {
-   "state": "retest",
-   "since": "2026-12-30",
-   "why": ""
+   "state": "active",
+   "since": "2027-01-01",
+   "why": "",
+   "weight": 0.75,
+   "every": 1
   },
   "jack-clark-net-feed": {
    "weight": 0.75,
@@ -182,9 +184,9 @@
    "why": "最近总是打不开"
   },
   "microsoft-com-en-us-research-feed": {
-   "weight": 0.75,
+   "weight": 0.5,
    "every": 2,
-   "since": "2026-12-31",
+   "since": "2027-01-01",
    "why": "总是重复，没有新东西"
   }
  },
@@ -200,6 +202,6 @@
    "why": ""
   }
  },
- "updated_at": "2026-12-31T00:02+08:00",
+ "updated_at": "2027-01-01T02:09+08:00",
  "note": "由 evolve.py 每天自动维护；采集脚本只读。删除此文件即恢复默认（全部来源、权重 1.0）。"
 }

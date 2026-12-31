@@ -1,6 +1,59 @@
 {
- "updated_at": "2026-12-31T00:02+08:00",
+ "updated_at": "2027-01-01T02:09+08:00",
  "days": [
+  {
+   "date": "2027-01-01",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 531 条新内容，最靠谱。",
+    "我调整了：微软研究院总是重复，我放慢了去看它的频率。",
+    "我淘汰了：Nature、新闻聚合 · AIGC 教程最近不太行，先歇几天，之后我再去试。",
+    "极客公园重新能用了，我把它请了回来。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "极客公园",
+     "key": "geekpark",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "Meta 工程博客",
+     "key": "engineering-fb-com-feed",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "Nature",
+     "key": "nature-com-nature-rss",
+     "why": "复测还是打不开"
+    },
+    {
+     "op": "pause",
+     "name": "新闻聚合 · AIGC 教程",
+     "key": "gn-aigc-tut",
+     "why": "最近总是打不开"
+    },
+    {
+     "op": "slower",
+     "name": "微软研究院",
+     "key": "microsoft-com-en-us-research-feed",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "reject",
+     "name": "Google Research",
+     "why": "试用不合格"
+    },
+    {
+     "op": "reject",
+     "name": "The Pragmatic Engineer",
+     "why": "试用不合格"
+    }
+   ],
+   "at": "2027-01-01T02:09+08:00"
+  },
   {
    "date": "2026-12-31",
    "lines": [
@@ -590,59 +643,6 @@
     }
    ],
    "at": "2026-12-19T01:04+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-18",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 332 条新内容，最靠谱。",
-    "我调整了：InfoQ 总是重复，我放慢了去看它的频率。",
-    "我淘汰了：IEEE Spectrum、Kubernetes 博客最近不太行，先歇几天，之后我再去试。",
-    "React 博客重新能用了，我把它请了回来。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "restore",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "DEV 社区",
-     "key": "DEV.to",
-     "why": ""
-    },
-    {
-     "op": "pause",
-     "name": "IEEE Spectrum",
-     "key": "spectrum-ieee-org-feeds-feed-rss",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "pause",
-     "name": "Kubernetes 博客",
-     "key": "kubernetes-io-feed-xml",
-     "why": "一周都没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "InfoQ",
-     "key": "infoq-com-feed",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "probation",
-     "name": "science.nasa.gov"
-    },
-    {
-     "op": "reject",
-     "name": "landian.news",
-     "why": "试用不合格"
-    }
-   ],
-   "at": "2026-12-18T00:52+08:00",
    "model_tried": true
   }
  ]
