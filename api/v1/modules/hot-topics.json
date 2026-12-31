@@ -3,21 +3,14 @@
   "title": "最近热议",
   "description": "社区里的 AI 与科技热议",
   "href": "m/hot-topics.html",
-  "count": 18,
-  "generated_at": "2026-12-31T06:00:05+08:00",
+  "count": 13,
+  "generated_at": "2026-12-31T08:17:43+08:00",
   "items": [
     {
       "id": "hnhot-51120884",
       "title": "LLM 如何运作，直观且直观的指南",
       "summary": "",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "source": "Hacker News"
-    },
-    {
-      "id": "hnhot-51121955",
-      "title": "SpaceX 使用 Anthropic AI 训练 Grok",
-      "summary": "",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News"
     },
     {
@@ -28,10 +21,10 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-51123733",
-      "title": "没有人要求 AI 的未来",
+      "id": "hnhot-51125566",
+      "title": "SlopBench：模型评判员更偏爱经过修订的文章，比例为 69-100%，而人类评分员的比例仅为 8%",
       "summary": "",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "url": "https://arxiv.org/abs/2612.40127",
       "source": "Hacker News"
     },
     {
@@ -49,6 +42,13 @@
       "source": "V2EX"
     },
     {
+      "id": "v2hot-1268897",
+      "title": "[开源分享]AI 聚合邮箱，这次不一样~",
+      "summary": "各位佬友好 最近通过 Vibe Coding 折腾了一款自己日常在用的聚合邮箱客户端 —— **onemail**。在传统 AI 聚合邮箱的基础上，融合了 **Agent 交互、IM 消息集成、自动化规则、主题换肤以及插件市场**。**官网与下载：** **GitHub：** ## 为什么还要再造一个邮箱？目前市面上已经有很多优秀的 AI 聚合邮箱产品，比如 Flectar、GotEmail、MailX 等，我自己",
+      "url": "https://www.v2ex.com/t/1268897",
+      "source": "V2EX"
+    },
+    {
       "id": "v2hot-1268888",
       "title": "在 V2EX 发了自己做的软件，怀疑被 AI 精准社工诈骗",
       "summary": "前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵幕」[原帖在这里](。这几天收到一封邮件，越看越觉得不对劲，发出来让大伙帮着看看。![Imgur]( 以防看不见图片，以下是邮件原文 请教灵幕的字幕返修流程，改文案时怎么保留原时间轴？KevZhi 你好！我做了 7 年技术，现在也负责产品，平时自己会剪视频。看到你在 V2EX 上拿几段素材比较校对时要主动改多少次，我很喜欢这个衡量方法。最近看到一份海外委托，客户在 W",
@@ -60,13 +60,6 @@
       "title": "分享一下做项目省 token 的一种工程思维：分层索引、拆分文件、缩短上下文、减少模型调用次数",
       "summary": "一年前自己写 AI 时整的，虽然已经有很多同类的了，还是想发一遍自己的理解。后来 AI 越来越牛，上下文也越花越多，我就突然想着省，然后搞了这么一套东西。一个是想让它少花点 token，少调几次模型就能定位到具体业务、具体函数。另一个就是想让它少磨蹭。明明自己都说了接下来要看哪几个文件，读完一个回来想一下，再去读下一个。你刚才不都想好了要读哪几个了吗？特别点名知名 ds4.1f。我这边费半天劲把文件拆小了，想让它少读点。它倒好，刚读过的文件又给我往上下文里喂一遍，再加上一通雷霆大思考。这模型是有毒的。**关于快速定位和缩短上下文**\\ 我就做了分层索引、拆分文件。类似",
       "url": "https://www.v2ex.com/t/1268901",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268897",
-      "title": "[开源分享]AI 聚合邮箱，这次不一样~",
-      "summary": "各位佬友好 最近通过 Vibe Coding 折腾了一款自己日常在用的聚合邮箱客户端 —— **onemail**。在传统 AI 聚合邮箱的基础上，融合了 **Agent 交互、IM 消息集成、自动化规则、主题换肤以及插件市场**。**官网与下载：** **GitHub：** ## 为什么还要再造一个邮箱？目前市面上已经有很多优秀的 AI 聚合邮箱产品，比如 Flectar、GotEmail、MailX 等，我自己",
-      "url": "https://www.v2ex.com/t/1268897",
       "source": "V2EX"
     },
     {
@@ -103,34 +96,6 @@
       "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlier 黑马倍数 + 双语字幕）和 TikTok。B 站和 YouTube 的公开字幕可以直接 0 积分提取，没字幕的视频配了本机离线 Whisper 转文字助手（不按分钟烧云",
       "url": "https://www.v2ex.com/t/1268898",
       "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268865",
-      "title": "做了个 AI 改图工具 Kize.ai，分享一个给产品照换背景的提示词",
-      "summary": "大家好，我是 Kize 的开发者。做产品页时，有时候只有一张随手拍的照片，想换个场景，又怕 AI 把产品本身也改了。最近做了个工具，支持文生图、图生图和 AI 视频生成。分享一个实用的提示词，以键盘为例。只替换桌面和背景，保留键盘的拍摄角度、键帽配色和按键字符。桌面换成浅色橡木，阳光从左侧照进来，画面右侧留白，方便后期加标题。可以免费试用，生成前会显示消耗的积分。欢迎大家体验，有什么不顺手的地方，直接留言吐槽，我来改。",
-      "url": "https://www.v2ex.com/t/1268865",
-      "source": "V2EX"
-    },
-    {
-      "id": "xhot-xrss-2037026499",
-      "title": "如何成为顶级 1% 营销工程师（使用 AI Agent + 开源来发展您的业务）这里有 2 小时速成课程",
-      "summary": "如何成为顶级 1% 营销工程师（使用 AI Agent + 开源来发展您的业务） 2 小时速成课程，免费",
-      "url": "https://x.com/gregisenberg/status/2137705438259085554",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-5884470733",
-      "title": "天哪，Telegram 开源了一个只有 34 MB 的语音转文本模型 叫做 TinyASR。涵盖75种语言",
-      "summary": "天哪，Telegram 开源了一个只有 34 MB 的语音转文本模型 叫做 TinyASR。它涵盖 75 种语言和脚本变体，目前在 Hugging Face 上排名第一。最疯狂的部分：它完全离线运行，就在您的手机上 语音笔记",
-      "url": "https://x.com/vishalsingh2972/status/2137958531982885012",
-      "source": "X"
-    },
-    {
-      "id": "xhot-xrss-6600385671",
-      "title": "为印度安得拉邦的小学生和大学生提供 6 年级的免费 AI 课程。既定目标：一",
-      "summary": "为印度安得拉邦的小学生和大学生提供 6 年级的免费 AI 课程。其既定目标是：每个家庭都有一个接受过 AI 培训的人。座位号、开始日期和课程大纲尚未公布。你家里谁排第一？",
-      "url": "https://x.com/aifodforum/status/2138231875210785001",
-      "source": "X"
     }
   ]
 }
