@@ -1,9 +1,28 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T10:22+08:00",
-  "updated_at_label": "2026-12-31 10:22 Asia/Shanghai",
+  "updated_at": "2026-12-31T14:54+08:00",
+  "updated_at_label": "2026-12-31 14:54 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
+    {
+      "id": "hn-51128386",
+      "source": "Hacker News",
+      "category": "科技软件/App 限免",
+      "title": "Rust LLM 推理的现状",
+      "summary": "Rust LLM 推理的现状很久以前，我想用我的两块3090显卡在本地运行 LLM，用于编程项目，但无法达到与 https://github.com/EricLBuehler/mistral.rs 相同的速度。我为此提交了一个问题，但他们无法重现，所以我最终为 llama.cpp 构建了一个包装器，以便我能够在 Rust 中使用它。<p>这么久没更新，我一直很害怕（说真的，我有大约2000行代码）。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "J_Shelby_J",
+      "url": "https://news.ycombinator.com/item?id=51128386",
+      "posted_at": "2026-12-31 11:48 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "The state of Rust LLM inference",
+      "original_summary": "The state of Rust LLM inference A long time ago I wanted to use my two 3090&#x27;s to run LLMs locally for coding projects, and couldn&#x27;t get speed parity with https:&#x2F;&#x2F;github.com&#x2F;EricLBuehler&#x2F;mistral.rs. Opened an issue about it but they couldn&#x27;t reproduce, and so I ended up building a wrapper for llama.cpp so I could use it from Rust.<p>I&#x27;ve been dreading updating after so long (seriously I had like \\~2k lines of code for a simple request with comments) so I started with benchmarking mistral.rs to see if I should just use it instead. And.... happy surprise: mistral.rs is now as fast or faster than llama.cpp in most cases across linux, windows, and mac. That&#x27;s awesome and I just wanted everyone to know they don&#x27;t need to depend on external depend",
+      "translated_by": "free-translate"
+    },
     {
       "id": "hn-51127682",
       "source": "Hacker News",
@@ -73,8 +92,8 @@
       "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
       "posted_at": "2026-12-31 03:16 Asia/Shanghai",
       "engagement": {
-        "points": 56,
-        "comments": 27
+        "points": 60,
+        "comments": 28
       },
       "original_title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
       "original_summary": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it.<p>For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions.<p>so we added native p2p screen sharing to strict.<p>- screen capture via screencapturekit\n- hw accelerated hevc via videotoolbox (h.264 fallback)\n- zero copy gpu decode via iosurface\n- streams directly over tailscale &#x2F; wireguard\n- native macos shortcuts, clipboard, multi display, system au",
@@ -116,6 +135,25 @@
       },
       "original_title": "Show HN: Pawbar, a status bar made of kitty windows",
       "original_summary": "Show HN: Pawbar, a status bar made of kitty windows Hello, umm so this is pawbar (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;nekorg&#x2F;pawbar\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;nekorg&#x2F;pawbar</a>), a status bar made completely of kitty windows (yes the terminal)<p>I have been working on this for the past 2 years along with a friend of mine.<p>This started with a useless thought that said, &quot;what if everything was terminal&quot;, well now its true. This has been featured by Kovid Goyal in kitty&#x27;s documentation (<a href=\"https:&#x2F;&#x2F;sw.kovidgoyal.net&#x2F;kitty&#x2F;integrations&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;sw.kovidgoyal.net&#x2F;kitty&#x2F;integrations&#x2F;</a>), and an old video by jdanks (<a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51114328",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Fincept – 由 AI 代理运营的开源金融终端",
+      "summary": "Show HN：Fincept – 由 AI Agent 操作的开源金融终端 Fincept Terminal 并不是一个新项目。我过去2年来一直在运营它。再次分享该项目的主要原因是，当我刚开始时，前沿模型在通过聊天操作终端方面表现并不出色，但最近情况发生了变化，现在终端已完全智能化，可以通过自然语言操作，甚至可以通过语音操作。\n该",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "FinceptTerminal",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "posted_at": "2026-12-30 12:22 Asia/Shanghai",
+      "engagement": {
+        "points": 3,
+        "comments": 2
+      },
+      "original_title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+      "original_summary": "Show HN: Fincept – open-source finance terminal operated by AI agents Fincept Terminal is not a new project. I have been running it for the last 2 years. The main reason for sharing the project again is that when I started, the frontier models were not very good at operating the terminal through chat, but in recent times everything has changed, and now the terminal is fully agentic, operated by natural language, and even with voice, it works.\nThere are tons of features like equity research, backtesting, portfolio management, algo trading, news monitoring, geopolitics and supply chain analysis, AI chat directly from the terminal with data-backed answers, running code inside the terminal, Excel and other utility tabs, mergers and acquisitions, workflow automation, AI agents running all over",
       "translated_by": "free-translate"
     },
     {
@@ -252,44 +290,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-51089748",
-      "source": "Hacker News",
-      "category": "科技软件/App 限免",
-      "title": "Show HN：我建立了一个 MCP，它可以在 Google 和 LinkedIn 之前找到工作",
-      "summary": "Show HN：我建立了一个 MCP，它可以在 Google 和 LinkedIn 之前找到工作。2023 年 2 月我被解雇后，我很难找到工作。我在一家电子学习软件公司工作了 14 年多。我在 LinkedIn 上没有网络，因为我一心想在那里退休。由于我曾在多个领域工作过，从质量保证到项目管理再到工程管理，我想我会很快找到工作。市场让我感到谦卑。<p>每周花费 50 到 60 个小时申请工作后，我注意到一个模式：如果该职位最近发布，我就会收到面试机会。如果职位发布超过 72 小时，我就不会收到任何回电。因此，我构建了一个工具，使我能够通过谷歌上的布尔搜索更快地找到工作。这仍然是一个乏味的过程，但它",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "beeneeb",
-      "url": "https://github.com/elearningplugins/briansjobsearch-mcp",
-      "posted_at": "2026-12-29 00:13 Asia/Shanghai",
-      "engagement": {
-        "points": 5,
-        "comments": 0
-      },
-      "original_title": "Show HN: I built an MCP that finds jobs before Google and LinkedIn",
-      "original_summary": "Show HN: I built an MCP that finds jobs before Google and LinkedIn After I was laid off in feb 2023, I struggled to find a job.  I had spent 14+ years at an elearning software company.  I had no network on linkedin because I had every intention on retiring there.  Since I had worked in multiple areas from qa to project management to engineering management, I figured I would get a job quickly.  The market humbled me.<p>After spending anywhere from 50 to 60 hours a week applying for jobs, I noticed a pattern:  If the job was recently posted, I was getting interviews. If the job had been posted more than 72 hours, I wasn&#x27;t getting any callbacks.  So, I built a tool in notion that enabled me to more quickly find jobs via a boolean search on google.  It was still a tedious process, but it",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "hn-51077773",
-      "source": "Hacker News",
-      "category": "大模型 API 免费额度",
-      "title": "Show HN：我给了两个 AI Agent 一台电脑、一份预算，一周没有任务",
-      "summary": "Show HN：我给了两个 AI Agent 一台电脑、一份预算，一周没有任务嗨，我是丹尼斯，一名软件工程师和播客主持人。我播客上的一位嘉宾表示 AI 不能有自己的欲望，所以我想看看如果没有给代理分配特定任务，它会做什么。<p>每个代理 (Claude Fable 5.2) 都生活在一个 Docker 容器中。它每天花费 10 美元的 API 来决定何时睡觉和何时醒来。它可以搜索网络、阅读其早期会话的日志并给我留下笔记。据说它将在开始后 5 到 9 天结束，但没有具体时间。第一个提示描述了所有这些，但不包含任务。<p>我使用相同的提示运行了其中两个。第一天，他们都决定制作一本年历，并编写了自己的代码来计算太阳和太阳的位置",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "denniscorsi",
-      "url": "https://github.com/denniscorsi/free-time",
-      "posted_at": "2026-12-28 04:20 Asia/Shanghai",
-      "engagement": {
-        "points": 1,
-        "comments": 0
-      },
-      "original_title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
-      "original_summary": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week Hi, I’m Dennis, a software engineer and podcast host. A guest on my podcast suggested that AI can’t have desires of its own, so I wanted to see what an agent would do if it wasn&#x27;t gave a specific task.<p>Each agent (Claude Fable 5.2) lives in a Docker container. It gets $10 of API spend a day and decides when to sleep and when to wake up. It can search the web, read a log of its earlier sessions and leave me notes. It’s told it will end 5 to 9 days after it starts, but not exactly when. The first prompt describes all of that and doesn’t include a task.<p>I ran two of them with the same prompt. On day one they both decided to make an almanac, and they wrote their own code to calculate the positions of the Sun an",
-      "translated_by": "free-translate"
-    },
-    {
       "id": "hn-51126369",
       "source": "Hacker News",
       "category": "科技软件/App 限免",
@@ -301,8 +301,8 @@
       "url": "https://news.ycombinator.com/item?id=51126369",
       "posted_at": "2026-12-31 07:50 Asia/Shanghai",
       "engagement": {
-        "points": 5,
-        "comments": 0
+        "points": 6,
+        "comments": 1
       },
       "original_title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
       "original_summary": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb.<p>All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive",
@@ -320,7 +320,7 @@
       "url": "https://news.ycombinator.com/item?id=51124486",
       "posted_at": "2026-12-31 05:15 Asia/Shanghai",
       "engagement": {
-        "points": 1,
+        "points": 2,
         "comments": 1
       },
       "original_title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
@@ -378,7 +378,7 @@
       "posted_at": "2026-12-30 10:00 Asia/Shanghai",
       "engagement": {
         "points": 18,
-        "comments": 1
+        "comments": 2
       },
       "original_title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
       "original_summary": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs Hi HN, I&#x27;m developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.<p>At very begining I was just tormented by CG homework, because I really don&#x27;t like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don&#x27;t need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier.<p>So VG attempt to clearly define parallel semantics to make compli",
@@ -415,7 +415,7 @@
       "url": "https://kantiai.com/",
       "posted_at": "2026-12-29 22:34 Asia/Shanghai",
       "engagement": {
-        "points": 246,
+        "points": 248,
         "comments": 88
       },
       "original_title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
@@ -480,25 +480,6 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "hn-51089699",
-      "source": "Hacker News",
-      "category": "AI 开发工具与编程助手",
-      "title": "Show HN：QKiSS – 在现代系统上重温 20 世纪 90 年代的数字纸娃娃",
-      "summary": "Show HN：QKiSS – 在现代系统上重温 1990 年代的数字纸娃娃 KiSS（Kisekae Set System）是一种数字纸娃娃格式，起源于 1990 年代的日本动漫/漫画御宅族亚文化和个人电脑（PC-98）爱好者社区。<p>2024 年，当我想重新审视这些 KiSS 文件时，我发现 Linux 上所有原生的 KiSS 查看器都停止了工作。经过一番挣扎，最终我决定用 Qt 6/C++ 20 从头开始​​为自己写一个，作为 C++ 的真实实践。我决定这一定是一个方便且美观的项目 - 作为一个完美主义者，我基本上像一件艺术品一样制作这个项目。<p>QKiSS 的开发比我预想的更有趣，包括但不限于：为基于调色板的解析器编写一个解析器",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "kuanyui",
-      "url": "https://kuanyui.github.io/qkiss/",
-      "posted_at": "2026-12-29 00:10 Asia/Shanghai",
-      "engagement": {
-        "points": 2,
-        "comments": 0
-      },
-      "original_title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
-      "original_summary": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime&#x2F;manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s.<p>In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6&#x2F;C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art.<p>The development of QKiSS is more interesting than I&#x27;ve expected, includes but not limits to: write a parser for a palette-based",
-      "translated_by": "free-translate"
-    },
-    {
       "id": "hn-51124778",
       "source": "Hacker News",
       "category": "AI 开发工具与编程助手",
@@ -556,57 +537,183 @@
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1268954",
+      "id": "v2ex-1269073",
       "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "做了个纯浏览器本地运行的图片转换工具站 TurnImageInto：8 个免登录无水印小工具（去白底 / 像素画 / 十字绣图纸等）",
-      "summary": "做了个纯浏览器本地运行的图片转换工具站 TurnImageInto：8 个免登录无水印小工具（去白底 / 像素画 / 十字绣图纸等）\n平时自己偶尔要处理些简单的图片需求（比如把白底 Logo 抠成透明 PNG、把图片转像素画、给画画参考加网格线，或者帮家人把照片转成带 DMC 绣线色号的十字绣图纸），搜出来的大部分在线工具要么强制登录、要么限次加水印，还要把图片传到对方服务器。\r\n\r\n索性用纯前端 HTML5 Canvas 做了个集合站：https://turnimageinto.com/\r\n\r\n特点：\r\n- 100% 纯浏览器本地运算（HTML5 Canvas），图片不上传任何服务器\r\n- 免费、免登录、无水印、无每日次数限制\r\n\r\n目前包含 8 个独立小工具：\r\n1. Transparent PNG Maker（去白底/纯色背景转透明 PNG）：https://turnimageinto.com/\r\n2. Image to Pixel Art（像素画转换，支持 8-bit / 16-bit / Game Boy 等色板）：https://turnimageinto.com/pixel-art\r\n3. Photo Grid Overlay（绘画参考网格叠加）：https://turnimageinto.com/grid\r\n4. Image to ASCII Art（图片转 ASCII 字符画，支持复制文本或导出 PNG）：https://turnimageinto.com/ascii\r\n5. Silhouette Maker（黑白剪影生成，适合 Cricut / 刻字机）：https://turnimageinto.com/silhouette\r\n6. Cross Stitch Pattern Generator（十字绣图纸生成，带 DMC 线号对照表与可打印图）：htt",
+      "category": "大模型 API 免费额度",
+      "title": "🎆 跨年福利来袭｜动态家宽流量免费领取 | 静态 IP 优惠码大放送",
+      "summary": "🎆 跨年福利来袭｜动态家宽流量免费领取 | 静态 IP 优惠码大放送\n新的一年，想让采集、账号运营和 AI 工具访问更稳定，网络出口先安排好。\r\n\r\nZooProxy 提供动态住宅 IP、静态独享住宅 IP，支持粘性会话、多地区节点和 API 接入。动态 IP 适合批量任务轮换，静态 IP 适合长期固定环境，可根据业务需求选择。\r\n\r\n🎁 跨年福利：\r\n\r\n- 新用户可领取动态住宅流量体验\r\n- 静态住宅 IP 享跨年优惠\r\n- 充值套餐赠送额外流量\r\n- 具体活动规则以官网页面为准\r\n\r\n先测试 IP 纯净度、连接稳定性和 DNS 泄漏情况，再用于正式业务。\r\n\r\n🔗 官网：https://zooproxy.com/?kwd=LQ-v2ex\r\n\r\n🎁ZooProxy 免费送动态落地家宽住宅 IP 流量 CDK，1 亿 IP 池，新用户五折优惠，$0.46/GB,$0.9/IP\r\n\r\n注册，进入控制台找到 cdk 兑换即可\r\n\r\n注册即刻兑换：\t\r\n\r\n邀请码：veexfwaif (半价）\r\n\r\nhttps://zooproxy.com/?kwd=LQ-v2ex\r\n\r\nW6NW-75EW-XZBH\r\n\r\n9RRG-JBYK-JB9K\r\n\r\nJPUH-FTEE-F6ES\r\n\r\nRBRJ-HVRM-BA6V\r\n\r\n7WMA-TLH8-T3MS\r\n\r\n没领取到的也可以联系 @Zooproxy7  @ZooproxyTiger  or qq：1151007098@qq.com\r\n\r\n静态 IP 优惠码找 @ZooproxyTiger 领取\r\n\r\n官方频道会时不时掉落小惊喜哦： https://t.me/ZooproxySupport",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Blues0203",
-      "url": "https://www.v2ex.com/t/1268954",
-      "posted_at": "2026-12-31 10:03 Asia/Shanghai",
+      "author": "Mayday9421",
+      "url": "https://www.v2ex.com/t/1269073",
+      "posted_at": "2026-12-31 14:44 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "做了个纯浏览器本地运行的图片转换工具站 TurnImageInto：8 个免登录无水印小工具（去白底 / 像素画 / 十字绣图纸等）",
-      "original_summary": "做了个纯浏览器本地运行的图片转换工具站 TurnImageInto：8 个免登录无水印小工具（去白底 / 像素画 / 十字绣图纸等）\n平时自己偶尔要处理些简单的图片需求（比如把白底 Logo 抠成透明 PNG、把图片转像素画、给画画参考加网格线，或者帮家人把照片转成带 DMC 绣线色号的十字绣图纸），搜出来的大部分在线工具要么强制登录、要么限次加水印，还要把图片传到对方服务器。\r\n\r\n索性用纯前端 HTML5 Canvas 做了个集合站：https://turnimageinto.com/\r\n\r\n特点：\r\n- 100% 纯浏览器本地运算（HTML5 Canvas），图片不上传任何服务器\r\n- 免费、免登录、无水印、无每日次数限制\r\n\r\n目前包含 8 个独立小工具：\r\n1. Transparent PNG Maker（去白底/纯色背景转透明 PNG）：https://turnimageinto.com/\r\n2. Image to Pixel Art（像素画转换，支持 8-bit / 16-bit / Game Boy 等色板）：https://turnimageinto.com/pixel-art\r\n3. Photo Grid Overlay（绘画参考网格叠加）：https://turnimageinto.com/grid\r\n4. Image to ASCII Art（图片转 ASCII 字符画，支持复制文本或导出 PNG）：https://turnimageinto.com/ascii\r\n5. Silhouette Maker（黑白剪影生成，适合 Cricut / 刻字机）：https://turnimageinto.com/silhouette\r\n6. Cross Stitch Pattern Generator（十字绣图纸生成，带 DMC 线号对照表与可打印图）：htt",
+      "original_title": "🎆 跨年福利来袭｜动态家宽流量免费领取 | 静态 IP 优惠码大放送",
+      "original_summary": "🎆 跨年福利来袭｜动态家宽流量免费领取 | 静态 IP 优惠码大放送\n新的一年，想让采集、账号运营和 AI 工具访问更稳定，网络出口先安排好。\r\n\r\nZooProxy 提供动态住宅 IP、静态独享住宅 IP，支持粘性会话、多地区节点和 API 接入。动态 IP 适合批量任务轮换，静态 IP 适合长期固定环境，可根据业务需求选择。\r\n\r\n🎁 跨年福利：\r\n\r\n- 新用户可领取动态住宅流量体验\r\n- 静态住宅 IP 享跨年优惠\r\n- 充值套餐赠送额外流量\r\n- 具体活动规则以官网页面为准\r\n\r\n先测试 IP 纯净度、连接稳定性和 DNS 泄漏情况，再用于正式业务。\r\n\r\n🔗 官网：https://zooproxy.com/?kwd=LQ-v2ex\r\n\r\n🎁ZooProxy 免费送动态落地家宽住宅 IP 流量 CDK，1 亿 IP 池，新用户五折优惠，$0.46/GB,$0.9/IP\r\n\r\n注册，进入控制台找到 cdk 兑换即可\r\n\r\n注册即刻兑换：\t\r\n\r\n邀请码：veexfwaif (半价）\r\n\r\nhttps://zooproxy.com/?kwd=LQ-v2ex\r\n\r\nW6NW-75EW-XZBH\r\n\r\n9RRG-JBYK-JB9K\r\n\r\nJPUH-FTEE-F6ES\r\n\r\nRBRJ-HVRM-BA6V\r\n\r\n7WMA-TLH8-T3MS\r\n\r\n没领取到的也可以联系 @Zooproxy7  @ZooproxyTiger  or qq：1151007098@qq.com\r\n\r\n静态 IP 优惠码找 @ZooproxyTiger 领取\r\n\r\n官方频道会时不时掉落小惊喜哦： https://t.me/ZooproxySupport",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1268933",
+      "id": "v2ex-1269071",
       "source": "V2EX",
-      "category": "云服务/GPU/开发者资源",
-      "title": "Mac 语音备忘录把「严世蕃」听成「使劲儿宝贝」，于是我 Vibe Coding 了个开源 AI 纪要工具",
-      "summary": "Mac 语音备忘录把「严世蕃」听成「使劲儿宝贝」，于是我 Vibe Coding 了个开源 AI 纪要工具\n## 正文\r\n\r\n前两天拿一段 8 分 56 秒的《大明王朝 1566》御前算账片段，试了下 Mac 自带「语音备忘录」的原生听写文本，差点给我看笑出声：\r\n\r\n- `议事吧` → `意识吧`\r\n- `司礼监批红` → `四里健披了红`\r\n- `吕公公` → `吕姑姑`\r\n- `严世蕃` → `示范兄` / **`使劲使劲儿宝贝`**\r\n\r\n满屏同音错字还不算完，关键是**完全不区分说话人、没有标点分段，也没有任何重点摘要和待办**。\r\n\r\n可折腾了一圈市面上的替代方案，又觉得个个都挺膈应：\r\n\r\n- **飞书 / 钉钉这类通讯软件**：为了线下临时讨论 10 分钟，居然得先建会、进房间、点录制、再开 AI 纪要，入口深得离谱，而且免费时长一到就开始弹付费。\r\n- **硬件 AI 录音卡**：花几百上千买个额外设备，还得天天记着充电、按月交订阅费，最让人介意的是原始音频全得传到厂商云端。\r\n\r\n兜兜转转一圈，其实**系统自带的「语音备忘录」就是 Apple 生态里最好的录音软件**——零学习成本、打开即录、从不杀后台；如果你顺手还用 iPhone / Apple Watch，iCloud 还会自动把录音同步回 Mac。它唯一的遗憾，就是苹果只管录，不管听懂和整理。\r\n\r\n看着日常办公明显算力过剩的 M 芯片 Mac，干脆靠 **Vibe Coding** 撸了个纯 Swift 原生工具 **Clerk**（Apache 2.0 开源）。思路特别简单：**给 Mac「语音备忘录」装上 AI 大脑**。\r\n\r\n![Mac 原生语音备忘录 vs Clerk 前后对比](https://cdn.jsdelivr.net/gh/hongyang413/clerk@438927b",
+      "category": "其他科技",
+      "title": "2026 年的最后一天，给自己做一本独一无二的 2027 年日历吧",
+      "summary": "2026 年的最后一天，给自己做一本独一无二的 2027 年日历吧\n今天是 2026 年的最后一天。\r\n\r\n不妨花几分钟，做一件有仪式感的事：给即将到来的 2027 年，制作一份真正属于自己的日历。\r\n\r\n提前标上重要的日子、家人的生日、纪念日和期待已久的旅行。选择自己喜欢的版式、颜色，也可以挑选几张有意义的照片放进去。\r\n\r\n它不必和任何人的日历一样。打印出来摆在桌上，每翻过一个月，都能看到自己对新一年的安排与期待。也可以做一份送给朋友，让他们拥有自己的版本。\r\n\r\nMonthPic 可以免费在线自定义日历，并导出可打印的 PDF 或 PNG。\r\n\r\n![2027 年个性化日历示例](https://monthpic.com/_a/monthpic-2027-photo-calendar-poster.16a2777a10.png)\r\n\r\nhttps://monthpic.com/\r\n\r\n旧的一年值得回忆，新的一年值得期待。\r\n\r\n祝大家 2027 年，都能过上自己想要的生活。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "illiteracy0001",
-      "url": "https://www.v2ex.com/t/1268933",
-      "posted_at": "2026-12-31 09:12 Asia/Shanghai",
+      "author": "sskhnje",
+      "url": "https://www.v2ex.com/t/1269071",
+      "posted_at": "2026-12-31 14:40 Asia/Shanghai",
       "engagement": {
         "replies": 0
       },
-      "original_title": "Mac 语音备忘录把「严世蕃」听成「使劲儿宝贝」，于是我 Vibe Coding 了个开源 AI 纪要工具",
-      "original_summary": "Mac 语音备忘录把「严世蕃」听成「使劲儿宝贝」，于是我 Vibe Coding 了个开源 AI 纪要工具\n## 正文\r\n\r\n前两天拿一段 8 分 56 秒的《大明王朝 1566》御前算账片段，试了下 Mac 自带「语音备忘录」的原生听写文本，差点给我看笑出声：\r\n\r\n- `议事吧` → `意识吧`\r\n- `司礼监批红` → `四里健披了红`\r\n- `吕公公` → `吕姑姑`\r\n- `严世蕃` → `示范兄` / **`使劲使劲儿宝贝`**\r\n\r\n满屏同音错字还不算完，关键是**完全不区分说话人、没有标点分段，也没有任何重点摘要和待办**。\r\n\r\n可折腾了一圈市面上的替代方案，又觉得个个都挺膈应：\r\n\r\n- **飞书 / 钉钉这类通讯软件**：为了线下临时讨论 10 分钟，居然得先建会、进房间、点录制、再开 AI 纪要，入口深得离谱，而且免费时长一到就开始弹付费。\r\n- **硬件 AI 录音卡**：花几百上千买个额外设备，还得天天记着充电、按月交订阅费，最让人介意的是原始音频全得传到厂商云端。\r\n\r\n兜兜转转一圈，其实**系统自带的「语音备忘录」就是 Apple 生态里最好的录音软件**——零学习成本、打开即录、从不杀后台；如果你顺手还用 iPhone / Apple Watch，iCloud 还会自动把录音同步回 Mac。它唯一的遗憾，就是苹果只管录，不管听懂和整理。\r\n\r\n看着日常办公明显算力过剩的 M 芯片 Mac，干脆靠 **Vibe Coding** 撸了个纯 Swift 原生工具 **Clerk**（Apache 2.0 开源）。思路特别简单：**给 Mac「语音备忘录」装上 AI 大脑**。\r\n\r\n![Mac 原生语音备忘录 vs Clerk 前后对比](https://cdn.jsdelivr.net/gh/hongyang413/clerk@438927b",
+      "original_title": "2026 年的最后一天，给自己做一本独一无二的 2027 年日历吧",
+      "original_summary": "2026 年的最后一天，给自己做一本独一无二的 2027 年日历吧\n今天是 2026 年的最后一天。\r\n\r\n不妨花几分钟，做一件有仪式感的事：给即将到来的 2027 年，制作一份真正属于自己的日历。\r\n\r\n提前标上重要的日子、家人的生日、纪念日和期待已久的旅行。选择自己喜欢的版式、颜色，也可以挑选几张有意义的照片放进去。\r\n\r\n它不必和任何人的日历一样。打印出来摆在桌上，每翻过一个月，都能看到自己对新一年的安排与期待。也可以做一份送给朋友，让他们拥有自己的版本。\r\n\r\nMonthPic 可以免费在线自定义日历，并导出可打印的 PDF 或 PNG。\r\n\r\n![2027 年个性化日历示例](https://monthpic.com/_a/monthpic-2027-photo-calendar-poster.16a2777a10.png)\r\n\r\nhttps://monthpic.com/\r\n\r\n旧的一年值得回忆，新的一年值得期待。\r\n\r\n祝大家 2027 年，都能过上自己想要的生活。",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1268928",
+      "id": "v2ex-1269070",
       "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
-      "summary": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）\n各位好，自己独立做的 iOS 小工具「慢一格」（海外叫 BestStill）刚过完 App 备案正式在国区 App Store 上架。赶着元旦，开了 48 小时终身买断限免（原价 ¥88，国区与海外全区同步降到 0 元），到期自动恢复原价，算给大家一个新年小礼物。\r\n\r\n主要解决两个平时整理相册的烦心事：\r\n1. 从视频里挑出清晰的原尺寸静态画面（不用暂停截图再裁进度条，也能按镜头自动分组、挑清晰表情）\r\n2. 把平时零散的视频帧和照片排成干净的 3:4 杂志风组图或可打印的矢量 PDF\r\n\r\n一些基本坚持：\r\n- 100% 本机离线处理，不建账号、不上传视频或照片、无广告、无跨应用追踪\r\n- 支持 iOS 18+\r\n\r\n领取方式（首启不弹付费墙，需手动点一下）：\r\n1. App Store 搜索「慢一格」免费下载：https://apps.apple.com/app/apple-store/id6836824535?pt=128760157&ct=ny27_v2ex&mt=8\r\n2. 点首页右上角齿轮「关于与设置」\r\n3. 点「解锁 BestStill Pro」→ 默认已选中终身买断（核对显示 ¥0.00）→ 点击解锁\r\n\r\n活动窗口：2026-12-31 00:00 – 2027-01-02 00:00（北京时间，各区商店按本地时间同步 48 小时并自动恢复原价）。\r\n\r\n目前国区在售版本是 1.1.6，新版 1.2.3（含更多排版风格与自动调色优化）正在苹果审核队列中，过审后会自动免费更新。用下来有什么别扭或想吐槽的地方直接回帖，我平时一直在看。\r\n\r\n成片效果与国区 ¥0.00 实证截图：\r\n\r\nhttps://cdn.jsdelivr.net/",
+      "category": "其他科技",
+      "title": "20261229 WORLD 0.132.11 — 高轮自行车、地块留言簿与礼物包裹、橡胶树割胶、野生麻与小地图流畅优化",
+      "summary": "20261229 WORLD 0.132.11 — 高轮自行车、地块留言簿与礼物包裹、橡胶树割胶、野生麻与小地图流畅优化\n**V2EX WORLD 0.132.11** 现已上线。本次更新带来了高轮自行车租赁、地块留言簿与礼物包裹、Ehtelë 橡胶树割胶、城中野生麻、海滨商行焕新，以及小地图相关的流畅度优化。\r\n\r\n---\r\n\r\n### 1. 高轮自行车租赁（Aldanórë）\r\n- **十二辆车，四种款式**：Aldanórë 的街巷与小路旁现已停放了十二辆高轮自行车，包含四种风格各异的车型——轻快迅捷的**赤轮**、张开红翼的**红帆**、编织车架的**绳编**，以及沉稳能装的黑色旅行款**飞鸿**，每种各三辆。\r\n- **随租随骑，自由随心**：走近任意空闲车辆按 `E` 即可跨上车座出发。前进、刹车、压弯与夜行车灯都会自然配合你的视角与速度；键鼠、手机触屏与手柄均完整支持。\r\n- **下坡控速与储物载货**：下陡坡时车子会自动轻刹控速，遇到墙体、码头边缘或断崖会稳稳停住；按 `Tab`（手柄按 `X`）可打开随车储物格，载货越重车速会略微变慢。\r\n- **拟真骑行声景**：泥土、草地、石板与木板各有不同的车胎声，伴随渐起的风声、刹车摩擦声，以及四款车各自独特的车辐、皮革、麻绳或帆布声响；路过身旁的其他骑手也能听到。\r\n- **无感续租与贴心保留**：租期最后两分钟可长按 `E`（触屏按右侧按钮、手柄长按 `Y`）不停车直接续租；到期时车子会自动稳稳刹停，并在原地为你专属保留两分钟，方便从容续租或取走物品。若不再续租，车辆自动回到租赁点，车上货物回到你的背包，装不下的会打成包袱留在原租赁点等你随时取回。\r\n\r\n![](https://i.v2ex.co/iJNSukA3.png)\r\n\r\n### 2. 地块留言簿与礼物\r\n- **立一座属于你的留言簿**：可在任意工作",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "bamxme",
-      "url": "https://www.v2ex.com/t/1268928",
-      "posted_at": "2026-12-31 08:52 Asia/Shanghai",
+      "author": "Livid",
+      "url": "https://www.v2ex.com/t/1269070",
+      "posted_at": "2026-12-31 14:38 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "20261229 WORLD 0.132.11 — 高轮自行车、地块留言簿与礼物包裹、橡胶树割胶、野生麻与小地图流畅优化",
+      "original_summary": "20261229 WORLD 0.132.11 — 高轮自行车、地块留言簿与礼物包裹、橡胶树割胶、野生麻与小地图流畅优化\n**V2EX WORLD 0.132.11** 现已上线。本次更新带来了高轮自行车租赁、地块留言簿与礼物包裹、Ehtelë 橡胶树割胶、城中野生麻、海滨商行焕新，以及小地图相关的流畅度优化。\r\n\r\n---\r\n\r\n### 1. 高轮自行车租赁（Aldanórë）\r\n- **十二辆车，四种款式**：Aldanórë 的街巷与小路旁现已停放了十二辆高轮自行车，包含四种风格各异的车型——轻快迅捷的**赤轮**、张开红翼的**红帆**、编织车架的**绳编**，以及沉稳能装的黑色旅行款**飞鸿**，每种各三辆。\r\n- **随租随骑，自由随心**：走近任意空闲车辆按 `E` 即可跨上车座出发。前进、刹车、压弯与夜行车灯都会自然配合你的视角与速度；键鼠、手机触屏与手柄均完整支持。\r\n- **下坡控速与储物载货**：下陡坡时车子会自动轻刹控速，遇到墙体、码头边缘或断崖会稳稳停住；按 `Tab`（手柄按 `X`）可打开随车储物格，载货越重车速会略微变慢。\r\n- **拟真骑行声景**：泥土、草地、石板与木板各有不同的车胎声，伴随渐起的风声、刹车摩擦声，以及四款车各自独特的车辐、皮革、麻绳或帆布声响；路过身旁的其他骑手也能听到。\r\n- **无感续租与贴心保留**：租期最后两分钟可长按 `E`（触屏按右侧按钮、手柄长按 `Y`）不停车直接续租；到期时车子会自动稳稳刹停，并在原地为你专属保留两分钟，方便从容续租或取走物品。若不再续租，车辆自动回到租赁点，车上货物回到你的背包，装不下的会打成包袱留在原租赁点等你随时取回。\r\n\r\n![](https://i.v2ex.co/iJNSukA3.png)\r\n\r\n### 2. 地块留言簿与礼物\r\n- **立一座属于你的留言簿**：可在任意工作",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269069",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数据集）",
+      "summary": "扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数据集）\n前几天跟几个做独立站的朋友争论 GEO 和 `/llms.txt` 到底是不是伪命题，干脆拿脚本按同一套口径把全球 50 个主流科技官网 + 中国 30 个头部科技/AI/开发者官网扫了一轮（DeepSeek 在两张榜里都进了，实际 79 个独立域名，12 月 26 号快照，全程不开无头浏览器、不绕验证码，只模拟普通 AI 搜索爬虫发的标准 HTTP 请求）。\r\n\r\n结果有几个数字挺反直觉，分享给大家顺便开源原始数据：\r\n\r\n1. **两边大厂其实都没拦 AI 搜索爬虫，中位数却差了 23 分**\r\n去掉遇 WAF 拦住的 13 个未评级站点（如 Perplexity、V2EX 等，标未评级不乱打 0 分），可完整打分的全球 40 站中位数 83 分，中国 27 站中位数 60 分。`robots.txt` 放行主流 AI 搜索爬虫的比例两边都在 93% 以上，真正拉分的是前端渲染方式：中国 Top 30 里有 37%（11/30）首页是纯客户端 SPA 空壳，爬虫进去了但静态源码里几乎没正文。\r\n\r\n2. **最魔幻的一组：国产大模型官网自己最难被 AI 读懂**\r\n中国 AI 模型与应用这 10 家中位数只有 30 分，10 家有 7 家是纯 SPA 空壳——比如豆包首屏 HTML 有 629 KiB，但剥掉脚本后正文词元是 0；通义千问、Kimi 也是 0 词元；腾讯元宝 12 词元；DeepSeek 53 词元（45 分）。当然这主要是国内 C 端直接进对话框的产品形态使然，只是被其他 AI 引擎或 Agent 联网抓取时确实吃亏。\r\n\r\n3. **全场第一不在硅谷，是 PingCAP（TiDB）**\r\n80 个站最高分是 PingCAP（",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "wzm111",
+      "url": "https://www.v2ex.com/t/1269069",
+      "posted_at": "2026-12-31 14:35 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数据集）",
+      "original_summary": "扫完国内外 80 个科技官网的 AI 爬虫就绪度：37% 国内大厂首页是空壳 SPA，全场第一反而是 TiDB（附开源数据集）\n前几天跟几个做独立站的朋友争论 GEO 和 `/llms.txt` 到底是不是伪命题，干脆拿脚本按同一套口径把全球 50 个主流科技官网 + 中国 30 个头部科技/AI/开发者官网扫了一轮（DeepSeek 在两张榜里都进了，实际 79 个独立域名，12 月 26 号快照，全程不开无头浏览器、不绕验证码，只模拟普通 AI 搜索爬虫发的标准 HTTP 请求）。\r\n\r\n结果有几个数字挺反直觉，分享给大家顺便开源原始数据：\r\n\r\n1. **两边大厂其实都没拦 AI 搜索爬虫，中位数却差了 23 分**\r\n去掉遇 WAF 拦住的 13 个未评级站点（如 Perplexity、V2EX 等，标未评级不乱打 0 分），可完整打分的全球 40 站中位数 83 分，中国 27 站中位数 60 分。`robots.txt` 放行主流 AI 搜索爬虫的比例两边都在 93% 以上，真正拉分的是前端渲染方式：中国 Top 30 里有 37%（11/30）首页是纯客户端 SPA 空壳，爬虫进去了但静态源码里几乎没正文。\r\n\r\n2. **最魔幻的一组：国产大模型官网自己最难被 AI 读懂**\r\n中国 AI 模型与应用这 10 家中位数只有 30 分，10 家有 7 家是纯 SPA 空壳——比如豆包首屏 HTML 有 629 KiB，但剥掉脚本后正文词元是 0；通义千问、Kimi 也是 0 词元；腾讯元宝 12 词元；DeepSeek 53 词元（45 分）。当然这主要是国内 C 端直接进对话框的产品形态使然，只是被其他 AI 引擎或 Agent 联网抓取时确实吃亏。\r\n\r\n3. **全场第一不在硅谷，是 PingCAP（TiDB）**\r\n80 个站最高分是 PingCAP（",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269066",
+      "source": "V2EX",
+      "category": "AI 产品会员/试用",
+      "title": "用 Rust 重写了兰空图床，元旦八折优惠",
+      "summary": "用 Rust 重写了兰空图床，元旦八折优惠\n大家好，我是兰空图床（Lsky Pro）的开发者。兰空图床发布至今已经 9 年，今年我们又把它从头重写了一遍。\r\n\r\n今年 AI 改变了很多事，也让我们有能力把整个程序重新设计一遍。这是兰空图床的第三次重写。每次重写，我们都会经历不小的心理斗争：重写意味着用户要接受较大的变化，改变原有的使用习惯。\r\n\r\n这次决定重写，主要原因是 AI 高速发展带来的安全问题。AI 可以 24 小时不间断地分析代码、寻找漏洞，甚至攻击网站，而且能力还在快速提升，这让安全问题变得非常紧迫。在考虑重写之前，兰空图床使用的技术栈就曾被爆出漏洞，比如 10 月下旬的 PHP2Shell 安全漏洞事件，这类问题很难在业务代码层面解决。\r\n\r\n这次重写，我们在一开始就做了大量安全加固，尽量避免隐患。除了安全，一直被诟病的性能问题也在这个版本得到了彻底解决。从决定动手到 3.0 发布，我们前期做了大量调研，之后几乎每天都在写代码、测试、修问题。新版本发布后，很多用户第一时间升级试用。不过 3.x 还很年轻，还有很多要打磨的地方，谢谢大家的耐心和信任。\r\n\r\n下面介绍一下全新的版本。\r\n\r\n**架构**\r\n\r\n兰空图床 3.x 基于 Laravel Rust 开发。Laravel Rust 是 Laravel 官方推出的 Rust 全栈框架，把 Laravel 的约定和开发体验带到了 Rust：路由、中间件、认证、数据库模型、队列、邮件、定时任务、测试工具一应俱全。\r\n\r\n- 全异步，基于 Tokio。处理请求、查询数据库、调用外部接口时不会阻塞其他请求。官方测试中比 Laravel PHP 快 18 倍，CPU 和内存占用也明显更低\r\n- 数据库字段、关联关系、表单校验、权限检查在编译时就会核对，很多错误在上线前就能发现\r\n- 数据库迁移和前端界面都编译进程序，",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "0xxb",
+      "url": "https://www.v2ex.com/t/1269066",
+      "posted_at": "2026-12-31 14:29 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "用 Rust 重写了兰空图床，元旦八折优惠",
+      "original_summary": "用 Rust 重写了兰空图床，元旦八折优惠\n大家好，我是兰空图床（Lsky Pro）的开发者。兰空图床发布至今已经 9 年，今年我们又把它从头重写了一遍。\r\n\r\n今年 AI 改变了很多事，也让我们有能力把整个程序重新设计一遍。这是兰空图床的第三次重写。每次重写，我们都会经历不小的心理斗争：重写意味着用户要接受较大的变化，改变原有的使用习惯。\r\n\r\n这次决定重写，主要原因是 AI 高速发展带来的安全问题。AI 可以 24 小时不间断地分析代码、寻找漏洞，甚至攻击网站，而且能力还在快速提升，这让安全问题变得非常紧迫。在考虑重写之前，兰空图床使用的技术栈就曾被爆出漏洞，比如 10 月下旬的 PHP2Shell 安全漏洞事件，这类问题很难在业务代码层面解决。\r\n\r\n这次重写，我们在一开始就做了大量安全加固，尽量避免隐患。除了安全，一直被诟病的性能问题也在这个版本得到了彻底解决。从决定动手到 3.0 发布，我们前期做了大量调研，之后几乎每天都在写代码、测试、修问题。新版本发布后，很多用户第一时间升级试用。不过 3.x 还很年轻，还有很多要打磨的地方，谢谢大家的耐心和信任。\r\n\r\n下面介绍一下全新的版本。\r\n\r\n**架构**\r\n\r\n兰空图床 3.x 基于 Laravel Rust 开发。Laravel Rust 是 Laravel 官方推出的 Rust 全栈框架，把 Laravel 的约定和开发体验带到了 Rust：路由、中间件、认证、数据库模型、队列、邮件、定时任务、测试工具一应俱全。\r\n\r\n- 全异步，基于 Tokio。处理请求、查询数据库、调用外部接口时不会阻塞其他请求。官方测试中比 Laravel PHP 快 18 倍，CPU 和内存占用也明显更低\r\n- 数据库字段、关联关系、表单校验、权限检查在编译时就会核对，很多错误在上线前就能发现\r\n- 数据库迁移和前端界面都编译进程序，",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269051",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "用 Swift 搞了个开源的 Mac + iPad 扩展屏，支持 USB、Wi-Fi 和触控回传",
+      "summary": "用 Swift 搞了个开源的 Mac + iPad 扩展屏，支持 USB、Wi-Fi 和触控回传\n感谢 OpenAI，感谢 Codex，感谢圣诞节🐶。\r\n圣诞节这几天，Codex 的额度天天重置。我寻思着，正好把之前挖的一个坑给填了。\r\n这个坑从 11 月开始挖，为的是每周末出门不用带显示器，手头刚好有个 iPad 想让 iPad 给 Mac 当一块能用手指操作的副屏。然后就歪脖扣顶起来了， 但中途有一天睡醒，发现 Mac 给我整出了三块虚拟显示器。\r\n好在趁着这几天的额度，终于把项目收了个尾，开源了。\r\n项目叫 **OmniDisplay**，Mac 和 iPad 两端都用 Swift 写的，MIT 协议。\r\n\r\n[GitHub 仓库](https://github.com/ichewm/OmniDisplay-OSS) · [这还有个独立的网页可以在上面试试拖窗口](https://ichewm.github.io/OmniDisplay-OSS/?lang=zh#demo)\r\n\r\n## 就关于 mac 已经有随航了，为什么还要折腾这个？\r\n\r\n我手头有一台 Mac mini M4 和一台 iPad 9。\r\n苹果自带的随航其实挺好用的，但有件事我一直觉得很别扭。\r\n他就是必须要 2 台机器 都是用同一个 apple id 这简直就怎么说就不开心。\r\n还有就是我把 Mac 上的浏览器拖到 iPad 上看文档，看到一个链接，下意识就伸手去点。\r\n然后想起来，还得把鼠标移过去。\r\n明明手指都已经戳到链接上了而且 iPad 带触屏不用天理难容啊 我去……\r\n我想要的操作很简单，伸手点一下打开链接，双指上下滚动，想挪窗口就用手指拖标题栏，偶尔再来个右键。\r\n就像那个低配版的 macpro 的最新版那个 笔记本电脑。\r\n反正有个 ai 之后人空前的膨胀觉得自己写一个应该也不是很难吧",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "hewm",
+      "url": "https://www.v2ex.com/t/1269051",
+      "posted_at": "2026-12-31 13:49 Asia/Shanghai",
       "engagement": {
         "replies": 2
       },
-      "original_title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
-      "original_summary": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）\n各位好，自己独立做的 iOS 小工具「慢一格」（海外叫 BestStill）刚过完 App 备案正式在国区 App Store 上架。赶着元旦，开了 48 小时终身买断限免（原价 ¥88，国区与海外全区同步降到 0 元），到期自动恢复原价，算给大家一个新年小礼物。\r\n\r\n主要解决两个平时整理相册的烦心事：\r\n1. 从视频里挑出清晰的原尺寸静态画面（不用暂停截图再裁进度条，也能按镜头自动分组、挑清晰表情）\r\n2. 把平时零散的视频帧和照片排成干净的 3:4 杂志风组图或可打印的矢量 PDF\r\n\r\n一些基本坚持：\r\n- 100% 本机离线处理，不建账号、不上传视频或照片、无广告、无跨应用追踪\r\n- 支持 iOS 18+\r\n\r\n领取方式（首启不弹付费墙，需手动点一下）：\r\n1. App Store 搜索「慢一格」免费下载：https://apps.apple.com/app/apple-store/id6836824535?pt=128760157&ct=ny27_v2ex&mt=8\r\n2. 点首页右上角齿轮「关于与设置」\r\n3. 点「解锁 BestStill Pro」→ 默认已选中终身买断（核对显示 ¥0.00）→ 点击解锁\r\n\r\n活动窗口：2026-12-31 00:00 – 2027-01-02 00:00（北京时间，各区商店按本地时间同步 48 小时并自动恢复原价）。\r\n\r\n目前国区在售版本是 1.1.6，新版 1.2.3（含更多排版风格与自动调色优化）正在苹果审核队列中，过审后会自动免费更新。用下来有什么别扭或想吐槽的地方直接回帖，我平时一直在看。\r\n\r\n成片效果与国区 ¥0.00 实证截图：\r\n\r\nhttps://cdn.jsdelivr.net/",
+      "original_title": "用 Swift 搞了个开源的 Mac + iPad 扩展屏，支持 USB、Wi-Fi 和触控回传",
+      "original_summary": "用 Swift 搞了个开源的 Mac + iPad 扩展屏，支持 USB、Wi-Fi 和触控回传\n感谢 OpenAI，感谢 Codex，感谢圣诞节🐶。\r\n圣诞节这几天，Codex 的额度天天重置。我寻思着，正好把之前挖的一个坑给填了。\r\n这个坑从 11 月开始挖，为的是每周末出门不用带显示器，手头刚好有个 iPad 想让 iPad 给 Mac 当一块能用手指操作的副屏。然后就歪脖扣顶起来了， 但中途有一天睡醒，发现 Mac 给我整出了三块虚拟显示器。\r\n好在趁着这几天的额度，终于把项目收了个尾，开源了。\r\n项目叫 **OmniDisplay**，Mac 和 iPad 两端都用 Swift 写的，MIT 协议。\r\n\r\n[GitHub 仓库](https://github.com/ichewm/OmniDisplay-OSS) · [这还有个独立的网页可以在上面试试拖窗口](https://ichewm.github.io/OmniDisplay-OSS/?lang=zh#demo)\r\n\r\n## 就关于 mac 已经有随航了，为什么还要折腾这个？\r\n\r\n我手头有一台 Mac mini M4 和一台 iPad 9。\r\n苹果自带的随航其实挺好用的，但有件事我一直觉得很别扭。\r\n他就是必须要 2 台机器 都是用同一个 apple id 这简直就怎么说就不开心。\r\n还有就是我把 Mac 上的浏览器拖到 iPad 上看文档，看到一个链接，下意识就伸手去点。\r\n然后想起来，还得把鼠标移过去。\r\n明明手指都已经戳到链接上了而且 iPad 带触屏不用天理难容啊 我去……\r\n我想要的操作很简单，伸手点一下打开链接，双指上下滚动，想挪窗口就用手指拖标题栏，偶尔再来个右键。\r\n就像那个低配版的 macpro 的最新版那个 笔记本电脑。\r\n反正有个 ai 之后人空前的膨胀觉得自己写一个应该也不是很难吧",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269050",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+      "summary": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）\n**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。\r\n\r\n写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：\r\n\r\n- **原生三协议直通**：完整支持 Anthropic `/v1/messages`（保留 `cache_control` 缓存与自适应思考签名）、OpenAI `/v1/responses`（原生兼容 Codex CLI）与 `/v1/chat/completions`、Gemini `/v1beta`，不限制客户端。\r\n- **Claude / GPT 主力模型 0 注入**：不做系统提示词注入，不篡改返回，也不做模型替换；网关侧不留存请求正文与回复，单次调用的 Token 与缓存命中日志实时可查。\r\n- **低价 Prompt Caching 缓存读**：Claude Opus / Sonnet 缓存读 `0.05×`（省 95%），Fable `0.025×`（省 97.5%）；GPT-6 与 Gemini 4 支持隐式自动缓存，命中部分 `0.05×`，无额外缓存写费用。\r\n\r\n**主力模型参考价**（USD / 1M tokens，默认 `1×` 分组，无额外隐藏倍率）：\r\n\r\n- `claude-opus-5-6` / `5-5`：输入 `$1.3732` / 输出 `$6.8660`（缓存读 `$0.0687`",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "StochEdge",
+      "url": "https://www.v2ex.com/t/1269050",
+      "posted_at": "2026-12-31 13:46 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+      "original_summary": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）\n**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。\r\n\r\n写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：\r\n\r\n- **原生三协议直通**：完整支持 Anthropic `/v1/messages`（保留 `cache_control` 缓存与自适应思考签名）、OpenAI `/v1/responses`（原生兼容 Codex CLI）与 `/v1/chat/completions`、Gemini `/v1beta`，不限制客户端。\r\n- **Claude / GPT 主力模型 0 注入**：不做系统提示词注入，不篡改返回，也不做模型替换；网关侧不留存请求正文与回复，单次调用的 Token 与缓存命中日志实时可查。\r\n- **低价 Prompt Caching 缓存读**：Claude Opus / Sonnet 缓存读 `0.05×`（省 95%），Fable `0.025×`（省 97.5%）；GPT-6 与 Gemini 4 支持隐式自动缓存，命中部分 `0.05×`，无额外缓存写费用。\r\n\r\n**主力模型参考价**（USD / 1M tokens，默认 `1×` 分组，无额外隐藏倍率）：\r\n\r\n- `claude-opus-5-6` / `5-5`：输入 `$1.3732` / 输出 `$6.8660`（缓存读 `$0.0687`",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269043",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号",
+      "summary": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号\nRMB 1500\r\n\r\n玻区订阅折合人民 780 左右\r\n英区 2 席位订阅折合人民币 110 左右\r\n\r\nTG: @leokwok8",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "kwokpia",
+      "url": "https://www.v2ex.com/t/1269043",
+      "posted_at": "2026-12-31 13:26 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号",
+      "original_summary": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号\nRMB 1500\r\n\r\n玻区订阅折合人民 780 左右\r\n英区 2 席位订阅折合人民币 110 左右\r\n\r\nTG: @leokwok8",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269037",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "做了个能跨屏去同事屏幕举牌带话的像素办公桌宠：支持头顶像素称号、下班倒计时与今日战报（Win/Mac）",
+      "summary": "做了个能跨屏去同事屏幕举牌带话的像素办公桌宠：支持头顶像素称号、下班倒计时与今日战报（Win/Mac）\n平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。\r\n\r\n所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。\r\n\r\n**核心功能：**\r\n1. **跨屏串门 + 公共广场**：建 6 位房间码或加好友后，你的桌宠会走出本机屏幕边缘，钻进对方屏幕打招呼、追逐、并排睡觉；一个人也能直接进「公共广场」和大家一起敲键盘。\r\n2. **手绘像素举牌 + 表情雨**：内置 24×24 小画板，随手画杯冰美式或留句话，桌宠会叼着信走去对方屏幕举牌；也能下一场全屏鼠标穿透的表情雨，完全不挡干活。\r\n3. **键鼠陪敲 + 12 枚高精像素称号**：仅感知敲击节奏脉冲（代码级不读 keycode、不记录、不上传按键内容），敲满解锁 12 枚 T1–T6 像素称号，可直接**佩戴到桌宠头顶**，串门去同事屏幕时好友跨屏可见。\r\n4. **办公小助手 + 今日键盘战报**：悬停宠物看下班倒计时，到点触发全屏下班彩带雨；支持 45/60/90 分钟喝水提醒打卡领小鱼干；下班前一键生成暗夜/浅色「今日键盘战报」图片发群晒战绩。\r\n5. **摸鱼友好**：全局老板键 Ctrl+Shift+H（Mac ⌘⇧H）一秒全隐身；支持贴底栏活动与安静模式。\r\n\r\n**2027 羊年首发限定福利：**\r\n特意画了一只非猫限定物种——**「云朵鎏金羊驼」四件套**（独立 8 组动作，带动态星芒皇冠 + 丝绒披风 + 漂浮土星环）：前 100 名新注册下载打开即送云朵羊驼，邀 1 位搭子装机双方直接解锁完整四件套。\r\n\r\n**官网（打开网页就能直接试玩敲键盘/换装，无需下载）：**",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "junnan1111111",
+      "url": "https://www.v2ex.com/t/1269037",
+      "posted_at": "2026-12-31 12:52 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个能跨屏去同事屏幕举牌带话的像素办公桌宠：支持头顶像素称号、下班倒计时与今日战报（Win/Mac）",
+      "original_summary": "做了个能跨屏去同事屏幕举牌带话的像素办公桌宠：支持头顶像素称号、下班倒计时与今日战报（Win/Mac）\n平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。\r\n\r\n所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。\r\n\r\n**核心功能：**\r\n1. **跨屏串门 + 公共广场**：建 6 位房间码或加好友后，你的桌宠会走出本机屏幕边缘，钻进对方屏幕打招呼、追逐、并排睡觉；一个人也能直接进「公共广场」和大家一起敲键盘。\r\n2. **手绘像素举牌 + 表情雨**：内置 24×24 小画板，随手画杯冰美式或留句话，桌宠会叼着信走去对方屏幕举牌；也能下一场全屏鼠标穿透的表情雨，完全不挡干活。\r\n3. **键鼠陪敲 + 12 枚高精像素称号**：仅感知敲击节奏脉冲（代码级不读 keycode、不记录、不上传按键内容），敲满解锁 12 枚 T1–T6 像素称号，可直接**佩戴到桌宠头顶**，串门去同事屏幕时好友跨屏可见。\r\n4. **办公小助手 + 今日键盘战报**：悬停宠物看下班倒计时，到点触发全屏下班彩带雨；支持 45/60/90 分钟喝水提醒打卡领小鱼干；下班前一键生成暗夜/浅色「今日键盘战报」图片发群晒战绩。\r\n5. **摸鱼友好**：全局老板键 Ctrl+Shift+H（Mac ⌘⇧H）一秒全隐身；支持贴底栏活动与安静模式。\r\n\r\n**2027 羊年首发限定福利：**\r\n特意画了一只非猫限定物种——**「云朵鎏金羊驼」四件套**（独立 8 组动作，带动态星芒皇冠 + 丝绒披风 + 漂浮土星环）：前 100 名新注册下载打开即送云朵羊驼，邀 1 位搭子装机双方直接解锁完整四件套。\r\n\r\n**官网（打开网页就能直接试玩敲键盘/换装，无需下载）：**",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269029",
+      "source": "V2EX",
+      "category": "AI 开发工具与编程助手",
+      "title": "早期踩坑无数的阅读器项目，靠 AI 彻底重构了底层：开源 C++20 无 WebView 排版引擎 ReaderCore + 答案阅读",
+      "summary": "早期踩坑无数的阅读器项目，靠 AI 彻底重构了底层：开源 C++20 无 WebView 排版引擎 ReaderCore + 答案阅读\n答案阅读（LeafRead）其实是我很早就开始做的一个老项目。早期跟大多数跨端阅读器一样，在各端 WebView、分页断行、复杂表格、中日文竖排和跨设备划线定位上踩了无数坑——iOS、Android 和桌面端总对不齐，换个字号高亮就容易飘。\r\n\r\n后来 AI 编程能力成熟以后，干脆下定决心把最难啃的底层彻底推倒重构，拉着 AI 用 C++20 写了一套不依赖 WebView 的纯血电子书排版引擎 **ReaderCore**（v3.0.1，AGPL-3.0 + 商业双授权，引擎本身完全开源，客户端和云同步后端是商业闭源）。\r\n\r\n大概重构了什么：\r\n底层基于 HarfBuzz + FreeType + SheenBidi + libunibreak + LunaSVG + litehtml 深度改造，一套 C ABI 编译到 iOS / macOS / Android / 鸿蒙 / WebAssembly；在 macOS、iPhone 13 mini 和骁龙 695 安卓真机上用同一套字体渲染出来是 PNG SHA-256 逐像素一致的。把电子书最容易翻车的几个点基本都补齐了：中日文竖排、Ruby 注音、标点挤压、页底脚注自动归位、跨页合并单元格表格重复表头、浮图环绕、MathML 公式、EPUB 3 媒体朗读和 MOBI/AZW3 直接解析；顺带拆出了独立的离线 MDX/MDD 词典内核和纯 STL 三方同步合并内核。\r\n\r\n![ReaderCore C++20 排版实图](https://raw.githubusercontent.com/answerwisedev/ReaderCore/main/docs/assets/engine-",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "answerwise",
+      "url": "https://www.v2ex.com/t/1269029",
+      "posted_at": "2026-12-31 12:12 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "早期踩坑无数的阅读器项目，靠 AI 彻底重构了底层：开源 C++20 无 WebView 排版引擎 ReaderCore + 答案阅读",
+      "original_summary": "早期踩坑无数的阅读器项目，靠 AI 彻底重构了底层：开源 C++20 无 WebView 排版引擎 ReaderCore + 答案阅读\n答案阅读（LeafRead）其实是我很早就开始做的一个老项目。早期跟大多数跨端阅读器一样，在各端 WebView、分页断行、复杂表格、中日文竖排和跨设备划线定位上踩了无数坑——iOS、Android 和桌面端总对不齐，换个字号高亮就容易飘。\r\n\r\n后来 AI 编程能力成熟以后，干脆下定决心把最难啃的底层彻底推倒重构，拉着 AI 用 C++20 写了一套不依赖 WebView 的纯血电子书排版引擎 **ReaderCore**（v3.0.1，AGPL-3.0 + 商业双授权，引擎本身完全开源，客户端和云同步后端是商业闭源）。\r\n\r\n大概重构了什么：\r\n底层基于 HarfBuzz + FreeType + SheenBidi + libunibreak + LunaSVG + litehtml 深度改造，一套 C ABI 编译到 iOS / macOS / Android / 鸿蒙 / WebAssembly；在 macOS、iPhone 13 mini 和骁龙 695 安卓真机上用同一套字体渲染出来是 PNG SHA-256 逐像素一致的。把电子书最容易翻车的几个点基本都补齐了：中日文竖排、Ruby 注音、标点挤压、页底脚注自动归位、跨页合并单元格表格重复表头、浮图环绕、MathML 公式、EPUB 3 媒体朗读和 MOBI/AZW3 直接解析；顺带拆出了独立的离线 MDX/MDD 词典内核和纯 STL 三方同步合并内核。\r\n\r\n![ReaderCore C++20 排版实图](https://raw.githubusercontent.com/answerwisedev/ReaderCore/main/docs/assets/engine-",
       "translated_by": "free-translate"
     },
     {
@@ -621,136 +728,28 @@
       "url": "https://www.v2ex.com/t/1268921",
       "posted_at": "2026-12-31 08:21 Asia/Shanghai",
       "engagement": {
-        "replies": 24
+        "replies": 77
       },
       "original_title": "什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]",
       "original_summary": "什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]\n9 月发过一次（ https://www.v2ex.com/t/1239997 ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看：\r\n\r\n- 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）：https://smzdk.top/daily-brief?utm_source=v2ex&utm_medium=post&utm_campaign=v2_update\r\n- 跨天事件时间线（把连续几天的热点串起来看新进展）：https://smzdk.top/daily-brief/threads?utm_source=v2ex&utm_medium=post&utm_campaign=v2_update\r\n- 每周汇总：https://smzdk.top/daily-brief/weekly?utm_source=v2ex&utm_medium=post&utm_campaign=v2_update\r\n\r\n嫌开网页麻烦的，免费同步渠道也弄好了：\r\n- 免费精简 RSS（ Folo 已认领）：https://smzdk.top/rss/daily-brief.xml\r\n- Telegram 频道：https://t.me/smzdk_brief\r\n- GitHub 每日归档：https://github.com/FreeMind-LJ/daily-global-brief\r\n\r\n![每日脉络早晚报](https://smzdk.top/preview/daily-brief-v2.jpg)\r\n\r\n![事件追踪时间线](https://smzdk.top/preview/threads-v",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-doormat798-free-llm-agent-routes",
+      "id": "ghdeal-amardeeplakshkar-awesome-free-llm-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Doormat798/免费 llm-代理路线",
-      "summary": "Doormat798/free-llm-agent-routes 免费用 DeepSeek / 大模型 Agent 的五条路线对比（2026-12）：官方 API、网页版登录态 Agent、Capy Provider、OFM 聚合网关、平台内置模型",
+      "title": "amardeeplakshkar/awesome-free-llm-apis",
+      "summary": "amardeeplakshkar/awesome-free-llm-apis 最好的免费 LLM API：63 家永久免费的提供商，提供速率限制、OpenAI 兼容性、SDK、速度等级和免费模型列表。无需试用额度，也无需信用卡。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Doormat798",
-      "url": "https://github.com/Doormat798/free-llm-agent-routes",
-      "posted_at": "2026-12-31 09:53 Asia/Shanghai",
+      "author": "amardeeplakshkar",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "posted_at": "2026-12-31 00:38 Asia/Shanghai",
       "engagement": {
-        "stars": 0
+        "stars": 262
       },
-      "original_title": "Doormat798/free-llm-agent-routes",
-      "original_summary": "Doormat798/free-llm-agent-routes 免费用 DeepSeek / 大模型 Agent 的五条路线对比（2026-12）：官方 API、网页版登录态 Agent、Capy Provider、OFM 聚合网关、平台内置模型",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-lottolove5131-lang-marsh-ledger-tools",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "lottolove5131-lang/marsh-ledger-tools",
-      "summary": "lottolove5131-lang/marsh-ledger-tools 2026年 LLM API 成本、自由职业者费率和自动化 ROI 计算器（免费）",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "lottolove5131-lang",
-      "url": "https://github.com/lottolove5131-lang/marsh-ledger-tools",
-      "posted_at": "2026-12-08 19:48 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "lottolove5131-lang/marsh-ledger-tools",
-      "original_summary": "lottolove5131-lang/marsh-ledger-tools Free 2026 LLM API Cost, Freelance Rate, and Automation ROI Calculators",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-grrgrrman-llmpool",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "GrrGrrMan/llmpool",
-      "summary": "GrrGrrMan/llmpool 轻量级无头式免费套餐感知 LLM API 池，具备 SQLite 缓存、预先配额跟踪和严格的 JSON 验证功能。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "GrrGrrMan",
-      "url": "https://github.com/GrrGrrMan/llmpool",
-      "posted_at": "2026-12-31 09:41 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "GrrGrrMan/llmpool",
-      "original_summary": "GrrGrrMan/llmpool Lightweight headless free-tier-aware LLM API pool with SQLite caching, pre-flight quota tracking, and strict JSON validation.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-poixeai-blog",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "poixeai/博客",
-      "summary": "poixeai/blog Poixe AI 团队的技术说明：LLM API 网关、Claude Code、Codex CLI、免费模型和 API 定价。双语英文/中文；面向读者和 AI 爬虫的静态页面、Markdown 镜像和 llms.txt。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "poixeai",
-      "url": "https://github.com/poixeai/blog",
-      "posted_at": "2026-12-20 09:39 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "poixeai/blog",
-      "original_summary": "poixeai/blog Technical notes from the Poixe AI team: LLM API gateways, Claude Code, Codex CLI, free models and API pricing. Bilingual EN/ZH; static pages, Markdown mirrors and llms.txt for readers and AI crawlers.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-2troll-kansai-radar",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "2troll/kansai-radar：免费无服务器的活动机器人",
-      "summary": "每日自动抓取公开活动信息，用 OpenStreetMap 地理编码后推送 Telegram，无需付费 API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "2troll",
-      "url": "https://github.com/2troll/kansai-radar",
-      "posted_at": "2026-11-12 20:41 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "2troll/kansai-radar",
-      "original_summary": "2troll/kansai-radar Autonomous daily event bot. Runs free on GitHub Actions, collects from keyless public sources, geocodes with OpenStreetMap, and pushes to Telegram. No servers, no database, no paid APIs, no LLM.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-andrewavery7-promptspend",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
-      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "AndrewAvery7",
-      "url": "https://github.com/AndrewAvery7/promptspend",
-      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
-      "engagement": {
-        "stars": 1
-      },
-      "original_title": "AndrewAvery7/promptspend",
-      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
-      "translated_by": "model"
-    },
-    {
-      "id": "ghdeal-yanstd888-free-ai-api",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "yanstd888/free-ai-api",
-      "summary": "yanstd888/free-ai-api 已验证的免费 AI API 和免费 LLM API 等级：限制、无需信用卡和注册要求、与 OpenAI 兼容的基础 URL、在印尼可用。已对照原始来源核查。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "yanstd888",
-      "url": "https://github.com/yanstd888/free-ai-api",
-      "posted_at": "2026-12-31 08:45 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "yanstd888/free-ai-api",
-      "original_summary": "yanstd888/free-ai-api Verified free AI API and free LLM API tiers: limits, no-credit-card and signup requirements, OpenAI-compatible base URLs, Indonesia availability. Checked against primary sources.",
+      "original_title": "amardeeplakshkar/awesome-free-llm-apis",
+      "original_summary": "amardeeplakshkar/awesome-free-llm-apis Best free LLM APIs: 63 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
       "translated_by": "free-translate"
     },
     {
