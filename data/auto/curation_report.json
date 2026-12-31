@@ -1,21 +1,24 @@
 {
  "counts": {
-  "archived": 259,
+  "archived": 262,
   "deadline_extracted": 9,
-  "drop:duplicate": 1783,
+  "drop:duplicate": 1781,
   "drop:empty_summary": 173,
   "drop:google_news_unresolved": 1,
-  "drop:negative_signal": 585,
-  "drop:no_clear_offer": 2132,
-  "drop:not_ai": 2247,
+  "drop:negative_signal": 586,
+  "drop:no_clear_offer": 2136,
+  "drop:not_ai": 2246,
   "drop:too_old_pre2025": 71,
-  "google_news_resolved": 2004,
-  "google_news_total": 2005,
-  "kept_total": 556,
-  "net:gnews_cache_hit": 2002,
-  "net:gnews_resolved_net": 3,
+  "google_news_resolved": 2010,
+  "google_news_total": 2011,
+  "kept_total": 560,
+  "net:gnews_cache_hit": 2004,
+  "net:gnews_failed_net": 1,
+  "net:gnews_resolved_net": 6,
   "net:tco_expanded": 2,
-  "raw_total": 7548
+  "net:tco_failed": 32,
+  "new_this_run": 2,
+  "raw_total": 7554
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -48,7 +51,7 @@
    "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧"
   ],
   "google_news_unresolved": [
-   "I turned my unslopping process into a free Claude skill It w"
+   "从明天开始，在加利福尼亚州，网站将无法故意提供不包含隐藏内容的 AI 图像、视频或音频工具。"
   ],
   "negative_signal": [
    "谢谢@durov，现在医生可以使用免费的、仅限本地的 AI 医疗抄写员",
@@ -65,6 +68,10 @@
    "OPENAI：据《金融时报》报道，广告收入预计将在 2027 年覆盖为所有免费 ChatGPT 用户提供服务的全部成本"
   ],
   "no_clear_offer": [
+   "@vshih2 分享：超级有趣的 AI 法律草案，肯定会进入教学大纲",
+   "竞争很精彩，摆脱 Claude",
+   "ByTheWeb 的免费 AI 可见性扫描仪可检查 OpenAI、Gemini",
+   "@michaelsikand 分享：对 2027 年的预测，1) 随着 GPU 租赁价格继续垂直上升，并且市场开始提前根",
    "@alex_prompter 分享：谷歌为调查记者打造了一款名为“PINPOINT”的免费 AI 工具，几乎没有人知道你",
    "@StudentOffersHQ 分享：⏰ 立即设置提醒，以便在免费年度结束时无需向您收取费用",
    "这 20 个免费的 GitHub 存储库和 Claude 可以成为您的整个团队",
@@ -72,13 +79,10 @@
    "了解 ACTRA MAG 4G，这是一款重 22 克、具有独立 4G 连接的无屏幕 AI 可穿戴设备",
    "Someone put an entire AI agency on GitHub for free 284 AI",
    "Get the free tennis club template here 1000+ award-winning",
-   "I've tested 100+ Claude add-ons and i'm BEGGING you to insta",
-   "Free animated React components - AI coding agent motion desi",
-   "4 free fonts to help you avoid AI slop. 1. - Slop Sans",
-   "4 free fonts to help you avoid AI slop. 1. - Slop Sans",
-   "Our AI's GW18 Free Hit scored 86 points Did you beat it?"
+   "I've tested 100+ Claude add-ons and i'm BEGGING you to insta"
   ],
   "not_ai": [
+   "@LunarResearcher 分享：有声读物和书籍爱好者，这是我给您的新年礼物，我将 100,000 多本有声读物和",
    "@scalingfactor @Stanford 我认为修补程序免费版本+复制一些论文如果你有权访问一些 GPU",
    "@supabase 分享：2026 年，我们发布了 - Passkeys - 自定义 OAuth 和 OIDC 提供程序",
    "different parts of a training job need different kinds of",
@@ -89,8 +93,7 @@
    "按需：Azure 存储@TechFieldDay 展示",
    "Perplexity Academy 提供免费的 Perplexity 计算机操作视频、书面指南和示例",
    "自动驾驶怀疑论者喜欢 Cybercab：“最近在奥斯汀乘坐了几次 Cybercab 机器人出租车后，我可能会成为一名皈依",
-   "马尤尔·巴夫纳 (Mayur Bafna) 和什鲁蒂·巴夫纳 (Shruti Bafna) 因抢劫银行而被捕",
-   "亲爱的 Cassandra Unchained Substack 会员，从现在到年底，对于您购买的每一份礼物订阅"
+   "马尤尔·巴夫纳 (Mayur Bafna) 和什鲁蒂·巴夫纳 (Shruti Bafna) 因抢劫银行而被捕"
   ],
   "too_old_pre2025": [
    "The best FREE AI Image generator that is able to do one thin",
@@ -107,17 +110,18 @@
    "OpenAI 向科研人员免费开放前沿模型，首批1万人"
   ]
  },
- "generated_at": "2027-01-01T02:36:45+08:00",
+ "generated_at": "2027-01-01T05:31:21+08:00",
  "linkcheck": {
-  "checked_at": "2027-01-01T02:36:44+08:00",
+  "checked_at": "2027-01-01T05:31:21+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 286,
-   "recheck": 6
+   "gone": 6,
+   "ok": 284,
+   "recheck": 2,
+   "unsure": 2
   },
-  "hidden": 4
+  "hidden": 6
  },
- "seconds": 5.9,
+ "seconds": 9.0,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -125,10 +129,10 @@
    "raw": 30
   },
   "hot_topics": {
-   "drop:not_ai": 12,
-   "drop:not_ai_strict": 6,
-   "kept": 19,
-   "raw": 37
+   "drop:not_ai": 13,
+   "drop:not_ai_strict": 7,
+   "kept": 20,
+   "raw": 40
   }
  }
 }

@@ -1,14 +1,7 @@
 {
-  "generated_at": "2027-01-01T02:36:45+08:00",
-  "count": 19,
+  "generated_at": "2027-01-01T05:31:21+08:00",
+  "count": 20,
   "items": [
-    {
-      "id": "hnhot-51130170",
-      "title": "Claude Sift 信标证据",
-      "summary": "",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News"
-    },
     {
       "id": "hnhot-51133672",
       "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
@@ -17,10 +10,24 @@
       "source": "Hacker News"
     },
     {
-      "id": "hnhot-51133791",
-      "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+      "id": "hnhot-51134890",
+      "title": "Claude Sift 信标证据",
       "summary": "",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51136885",
+      "title": "River-1-Base：2.66T 参数开放重量模型",
+      "summary": "",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News"
+    },
+    {
+      "id": "hnhot-51138528",
+      "title": "Grok 5",
+      "summary": "",
+      "url": "https://spacexsi.com/news/grok-5",
       "source": "Hacker News"
     },
     {
@@ -31,10 +38,10 @@
       "source": "V2EX"
     },
     {
-      "id": "hnhot-51132673",
-      "title": "Claude 未经请求的“安全”改变",
+      "id": "hnhot-51103500",
+      "title": "研究人员使用 iPhone 摄像头和 AI 从黑胶唱片中重建声音",
       "summary": "",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
       "source": "Hacker News"
     },
     {
@@ -49,6 +56,13 @@
       "title": "长程 Agent 的性能设计：我们在 Agent Foundation (a13n) 上排查的 6 个运行时瓶颈",
       "summary": "我是开源项目 Agent Foundation (a13n) 的主维护者。最近把我们在长程 Agent 运行时（本地 Harness UI + 托管 a13n Service）上做的几轮性能改造和实测数据整理成了一篇长文，分享几个踩坑后觉得最有意思的工程结论：1. **长对话做了正文分页，依然在 2.5 万轮时把读取拖到 3.8 秒** 同样是 50,000 条消息、读取最近 64 项都只读 2 页正文（约 64 KB），但 250 轮只需 17 ms，25,000 轮要 3.81 s。根因是单对象目录解压后膨胀到 22.4 MB，每次读写都要重新规范化编码与算哈希。把目录本身",
       "url": "https://www.v2ex.com/t/1269171",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1269183",
+      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+      "summary": "在 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。[ChatGPT Desktop uploads local code with training and analytics off]( [Claude Sift Beacon Evidence](",
+      "url": "https://www.v2ex.com/t/1269183",
       "source": "V2EX"
     },
     {
@@ -70,13 +84,6 @@
       "title": "用 Tauri 2 + Rust 写了款本地离线 PDF 工具箱 KiwiDoc：24 项功能 + 本地 ONNX AI + 内置 MCP",
       "summary": "最近一直在折腾一件事：用 Tauri 2 + Rust 写了一个 100% 本地离线运行的跨平台 PDF 工具箱 [KiwiDoc]( ## 一、为什么自己重造一个 PDF 工具 平时处理 PDF 其实逃不开三个槽点：1. **隐私不敢传云端**：像合同、发票、标书、证件扫描件这类文件，每次只是想压缩一下体积、合并几页或者遮掉手机号，都得上传到第三方在线网站。尤其是脱敏场景，为了隐藏身份证号先把完整原件传给别人服务器，逻辑上就挺别扭。2. **传统客户端太重或订阅太贵**：Acrobat 动辄几个 GB，按年订阅价",
       "url": "https://www.v2ex.com/t/1269186",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1269183",
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "summary": "在 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。[ChatGPT Desktop uploads local code with training and analytics off]( [Claude Sift Beacon Evidence](",
-      "url": "https://www.v2ex.com/t/1269183",
       "source": "V2EX"
     },
     {
@@ -115,24 +122,24 @@
       "source": "V2EX"
     },
     {
-      "id": "xhot-xrss-6899204090",
-      "title": "2027 年开设 YouTube 频道？这 20 个免费的 GitHub 存储库和 Claude 可以成为您的整个团队。找到想法 1.⁠Rea",
-      "summary": "2027 年开设 YouTube 频道？这 20 个免费的 GitHub 存储库和 Claude 可以成为您的整个团队。找到想法 1.⁠ ⁠Rea Video：逐个分解任何病毒式视频 2.⁠ ⁠Popost：将链接粘贴到病毒式帖子并重新制作",
-      "url": "https://x.com/RoundtableSpace/status/2138519269994606893",
+      "id": "xhot-xrss-5538115354",
+      "title": "ByTheWeb 的免费 AI 可见性扫描仪检查 OpenAI、Gemini、Perplexity 和 Claude 如何实时了解业务",
+      "summary": "ByTheWeb 的免费 AI 可见性扫描仪可检查 OpenAI、Gemini、Perplexity 和 Claude 如何从实时网络结果中了解业务。该报告列出了哪些内容是明确的、哪些内容缺失以及哪些问题尚未得到解答。",
+      "url": "https://x.com/wpmayor/status/2138716573883859045",
       "source": "X"
     },
     {
-      "id": "xhot-xrss-903411338",
-      "title": "⏰ 立即设置提醒，以便在免费年度结束时无需向您收取费用。AI Pro：然后 19.99 美元/月 AI Plus：然后 39 卢比",
-      "summary": "⏰ 立即设置提醒，以便在免费年度结束时无需向您收取费用。AI Pro：然后 19.99 美元/月 AI Plus：然后 399 卢比/月 探索更多学生优惠 新版本即将推出",
-      "url": "https://x.com/StudentOffersHQ/status/2138411057890693347",
+      "id": "xhot-xrss-8653115714",
+      "title": "竞争很精彩。摆脱 Claude。Wtf 与所有这些新年版本一起出现。",
+      "summary": "",
+      "url": "https://x.com/natolambert/status/2138746273704345864",
       "source": "X"
     },
     {
-      "id": "xhot-xrss-1548192805",
-      "title": "谷歌为调查记者打造了一款免费的 AI 工具，名为“PINPOINT”，但几乎没有人知道你可以使用它...... Uplo",
-      "summary": "谷歌为调查记者打造了一款名为“PINPOINT”的免费 AI 工具，几乎没有人知道你可以使用它......上传你的合同、电子邮件、通话录音甚至手写笔记。一个提示即可读取所有内容并显示您错过的内容，",
-      "url": "https://x.com/alex_prompter/status/2136813036673630347",
+      "id": "xhot-xrss-252840785",
+      "title": "超级有趣的 AI 法律草案，肯定会进入教学大纲。所以如果我们的主要竞争对手是中国，我们只需要",
+      "summary": "超级有趣的 AI 法律草案，肯定会进入教学大纲。因此，如果我们的主要竞争对手是中国，我们只需要一套不会像这样扼杀言论自由和创新的 AI 法规。快速传球后的一些值得注意的点 1. 前半部分",
+      "url": "https://x.com/vshih2/status/2138700997832900681",
       "source": "X"
     }
   ]
