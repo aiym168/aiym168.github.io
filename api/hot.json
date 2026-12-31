@@ -1,6 +1,6 @@
 {
-  "updated_at_label": "2026-12-31 08:17 Asia/Shanghai",
-  "count": 13,
+  "updated_at_label": "2026-12-31 09:22 Asia/Shanghai",
+  "count": 16,
   "items": [
     {
       "id": "hnhot-51120884",
@@ -18,16 +18,16 @@
     },
     {
       "id": "hnhot-51125566",
-      "title": "SlopBench：模型评判员更偏爱经过修订的文章，比例为 69-100%，而人类评分员的比例仅为 8%",
+      "title": "当模型偏好人类强烈拒绝的事物时：开放域中的修订",
       "summary": "",
       "url": "https://arxiv.org/abs/2612.40127",
       "source": "Hacker News"
     },
     {
-      "id": "v2hot-1268877",
-      "title": "要不要将开源协议改成 MIT + No Claude 呢？",
-      "summary": "其实 MITNC-1.0 和 MITNC-1.1 都不是我想要的，我想要的如下：No license is granted to any entity (or its affiliates) to use, copy, crawl, index, train, fine-tune, or evaluate any commercial AI or machine-learning model using this Work while restricting access to the corresponding public model or service based on a use",
-      "url": "https://www.v2ex.com/t/1268877",
+      "id": "v2hot-1268925",
+      "title": "做个验证码识别的小接口，AI 不给我干。",
+      "summary": "刚开始我把一个网站的验证码图片下载来，然后直接发给 Gemini 识别，成功了以后。我就让它写一个识别验证码的小接口，结果它主动的在 Prompt 里加了提示词限制. 说如果识别到是验证码，就返回 restricted_image 的错误。。。。连哄带骗，就是不肯改代码。气死我了，最后只能手工删除所有相关代码了。看看下面的交流过程，气死我了。后面气的我把对话删除了，所以现在是在 Orca 的 Log 里找的。开始用的 Gemini，后来 Orca 转交到 Astra，同样不肯干。",
+      "url": "https://www.v2ex.com/t/1268925",
       "source": "V2EX"
     },
     {
@@ -38,17 +38,24 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268897",
-      "title": "[开源分享]AI 聚合邮箱，这次不一样~",
-      "summary": "各位佬友好 最近通过 Vibe Coding 折腾了一款自己日常在用的聚合邮箱客户端 —— **onemail**。在传统 AI 聚合邮箱的基础上，融合了 **Agent 交互、IM 消息集成、自动化规则、主题换肤以及插件市场**。**官网与下载：** **GitHub：** ## 为什么还要再造一个邮箱？目前市面上已经有很多优秀的 AI 聚合邮箱产品，比如 Flectar、GotEmail、MailX 等，我自己",
-      "url": "https://www.v2ex.com/t/1268897",
-      "source": "V2EX"
-    },
-    {
       "id": "v2hot-1268888",
       "title": "在 V2EX 发了自己做的软件，怀疑被 AI 精准社工诈骗",
       "summary": "前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵幕」[原帖在这里](。这几天收到一封邮件，越看越觉得不对劲，发出来让大伙帮着看看。![Imgur]( 以防看不见图片，以下是邮件原文 请教灵幕的字幕返修流程，改文案时怎么保留原时间轴？KevZhi 你好！我做了 7 年技术，现在也负责产品，平时自己会剪视频。看到你在 V2EX 上拿几段素材比较校对时要主动改多少次，我很喜欢这个衡量方法。最近看到一份海外委托，客户在 W",
       "url": "https://www.v2ex.com/t/1268888",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268927",
+      "title": "在使用 AI 编程时，你们会把数据结构牢牢攥死吗？",
+      "summary": "把数据结构牢牢攥死，是我防止 AI 编程失控的一个手段，你们有没有更好的方法？",
+      "url": "https://www.v2ex.com/t/1268927",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268897",
+      "title": "[开源分享]AI 聚合邮箱，这次不一样~",
+      "summary": "各位佬友好 最近通过 Vibe Coding 折腾了一款自己日常在用的聚合邮箱客户端 —— **onemail**。在传统 AI 聚合邮箱的基础上，融合了 **Agent 交互、IM 消息集成、自动化规则、主题换肤以及插件市场**。**官网与下载：** **GitHub：** ## 为什么还要再造一个邮箱？目前市面上已经有很多优秀的 AI 聚合邮箱产品，比如 Flectar、GotEmail、MailX 等，我自己",
+      "url": "https://www.v2ex.com/t/1268897",
       "source": "V2EX"
     },
     {
@@ -66,17 +73,10 @@
       "source": "V2EX"
     },
     {
-      "id": "v2hot-1268868",
-      "title": "[开源自荐] 自己使用 AI 开发一款独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了。",
-      "summary": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（81 波段）朗伯-比尔物理光谱出发，把 16 款胶片乳剂、C-41/ECN-2 迫冲跳漂药水、双色向放大机滤光头、16-bit 原生相机 RAW 直解、74 款色典、8 层在场蒙版、16F 祛斑挑片与 34 款展览装裱画框装进了一台器物级工作站里。100% 本机显卡离线冲印，零云端上传。[官网 lutfilms](",
-      "url": "https://www.v2ex.com/t/1268868",
-      "source": "V2EX"
-    },
-    {
-      "id": "v2hot-1268906",
-      "title": "有人记得 12 年前 V2EX 的坦克大战吗，我用今天的 AI 又打了一遍",
-      "summary": "今天看到 V 友发的[机甲竞技场]( 2014 年 V2EX 上的一场坦克大战编程比赛[传送门]( 翻出了当年的[比赛源码]( 和自己手写的坦克 AI 脚本，又让 Astra、Neon 和 Opus 分别写了一份 坦克 AI，跟 12 年前的自己打了一场循环赛。6 张地图，两两对战，交换出生点各打一局，共 72 局。我居然还能侥幸赢几局。| 选手 | 胜 | 负 | 胜率 | |",
-      "url": "https://www.v2ex.com/t/1268906",
+      "id": "v2hot-1268923",
+      "title": "想要探讨下直接用 AI 梭哈还是最好懂一点语言基础比较好，毕竟就我个人使用体验而言 AI 有时候还是有一点冗余，以及项目方向也需要自己把握。",
+      "summary": "",
+      "url": "https://www.v2ex.com/t/1268923",
       "source": "V2EX"
     },
     {
@@ -84,6 +84,27 @@
       "title": "检查 OPENAI 降智的方法，问 gpt：“不联网，你能知道的最新新闻是什么？”",
       "summary": "如果显示的不是 26 年 6 月，而是更早的，就说明降智了，并且会因为用的是 sol/luna 这些 token 快的模型，导致额度消耗快很多。高档位目前没看到降智。越低档位的越早降智降模型。档位越高，莫名不仅智商高，还额度花的慢，没懂 openai 这什么逻辑。谷歌/claude 有这情况吗？",
       "url": "https://www.v2ex.com/t/1268903",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268933",
+      "title": "Mac 语音备忘录把「严世蕃」听成「使劲儿宝贝」，于是我 Vibe Coding 了个开源 AI 纪要工具",
+      "summary": "## 正文 前两天拿一段 8 分 56 秒的《大明王朝 1566》御前算账片段，试了下 Mac 自带「语音备忘录」的原生听写文本，差点给我看笑出声：`议事吧` `意识吧` `司礼监批红` `四里健披了红` `吕公公` `吕姑姑` `严世蕃` `示范兄` / **`使劲使劲儿宝贝`** 满屏同音错字还不算完，关键是**完全不区分说话人、没有标点分段，也没有任何重点摘要和待办**。可折腾了一圈市面上的替代方案，又觉得个个都挺膈应：**飞书 / 钉钉这类通讯软件**：为了线下临时讨论 10 分钟，居然得先建会、进房间、点录",
+      "url": "https://www.v2ex.com/t/1268933",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268932",
+      "title": "如果我和 AI 的聊天记录被熟人看见那可真社死了",
+      "summary": "除了专业的东西，还有很多奇奇怪怪的难以启齿的问题哈哈哈",
+      "url": "https://www.v2ex.com/t/1268932",
+      "source": "V2EX"
+    },
+    {
+      "id": "v2hot-1268906",
+      "title": "有人记得 12 年前 V2EX 的坦克大战吗，我用今天的 AI 又打了一遍",
+      "summary": "今天看到 V 友发的[机甲竞技场]( 2014 年 V2EX 上的一场坦克大战编程比赛[传送门]( 翻出了当年的[比赛源码]( 和自己手写的坦克 AI 脚本，又让 Astra、Neon 和 Opus 分别写了一份 坦克 AI，跟 12 年前的自己打了一场循环赛。6 张地图，两两对战，交换出生点各打一局，共 72 局。我居然还能侥幸赢几局。| 选手 | 胜 | 负 | 胜率 | |",
+      "url": "https://www.v2ex.com/t/1268906",
       "source": "V2EX"
     },
     {
