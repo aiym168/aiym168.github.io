@@ -1,18 +1,24 @@
 {
  "counts": {
-  "archived": 252,
+  "archived": 255,
   "deadline_extracted": 9,
   "drop:duplicate": 1747,
   "drop:empty_summary": 173,
-  "drop:negative_signal": 576,
-  "drop:no_clear_offer": 2105,
-  "drop:not_ai": 2200,
-  "drop:too_old_pre2025": 70,
-  "google_news_resolved": 1985,
-  "google_news_total": 1985,
-  "kept_total": 554,
+  "drop:google_news_unresolved": 1,
+  "drop:negative_signal": 574,
+  "drop:no_clear_offer": 2115,
+  "drop:not_ai": 2201,
+  "drop:too_old_pre2025": 71,
+  "google_news_resolved": 1993,
+  "google_news_total": 1994,
+  "kept_total": 555,
   "net:gnews_cache_hit": 1985,
-  "raw_total": 7425
+  "net:gnews_failed_net": 1,
+  "net:gnews_resolved_net": 8,
+  "net:tco_expanded": 11,
+  "net:tco_failed": 31,
+  "new_this_run": 4,
+  "raw_total": 7437
  },
  "curation_version": "2026-11-09.c3",
  "drop_examples": {
@@ -44,6 +50,9 @@
    "立即获得免费 PC 和免费 GPU",
    "大学生可免费使用 CLAUDE PRO 12 个月 以后再谢我吧"
   ],
+  "google_news_unresolved": [
+   "I turned my unslopping process into a free Claude skill It w"
+  ],
   "negative_signal": [
    "@mikefutia 分享：我将我们的静态广告概念引擎重建成一项免费的 Claude Code 技能 不",
    "@Mnilax 分享：AI 爱好者们，这是我送给你们的新年礼物",
@@ -59,20 +68,21 @@
    "立即观看我与审判律师 Dan Kramer 在《捍卫正义》播客第 34 集中的整个讨论"
   ],
   "no_clear_offer": [
+   "Someone put an entire AI agency on GitHub for free 284 AI",
+   "Get the free tennis club template here 1000+ award-winning",
+   "I've tested 100+ Claude add-ons and i'm BEGGING you to insta",
+   "Free animated React components - AI coding agent motion desi",
+   "4 free fonts to help you avoid AI slop. 1. - Slop Sans",
+   "4 free fonts to help you avoid AI slop. 1. - Slop Sans",
+   "Our AI's GW18 Free Hit scored 86 points Did you beat it?",
+   "1M tokens of context",
+   "Our guide to the open source AI stack walks through every",
    "@shiten_room 分享：2月份，我的第一本漫画单行本出版了",
    "获得了250美元的 Claude 积分，可在接下来的2天内使用",
-   "@TheHackersNews 分享：由 AI 驱动的黑客只需4分钟就能侵入网络",
-   "Claude Code 现在可以使用包含711项练习的库来构建健身应用程序，并提供交互式3D 预览",
-   "@Beth_Kindig 分享：智能体 AI 正在改写服务器 CPU 的增长历史",
-   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入",
-   "@theo 值得一提的是，Google AI Pro、Ultra $100 和 Ultra $200 订阅均包含 API",
-   "天哪，Telegram 开源了一个只有 34 MB 的语音转文本模型 叫做 TinyASR",
-   "@gregisenberg 分享：如何成为顶级 1% 营销工程师（使用 AI Agent + 开源来发展您的业务） 2 ",
-   "@MSUCollegeofEd 分享：查看 AI 的实际应用，参加免费虚拟会议，了解 AI 如何支持程序评估和数据分析工",
-   "@NikkeiAsia 分享：比亚迪提供免费 AI 驾驶辅助升级，取代激光雷达 比亚迪提供免费的 AI 驾驶员辅助升级，",
-   "@VaibhavSisinty 分享：每日分享 AI 工具与信息，可通过链接免费加入"
+   "@TheHackersNews 分享：由 AI 驱动的黑客只需4分钟就能侵入网络"
   ],
   "not_ai": [
+   "different parts of a training job need different kinds of",
    "GPU 分配策略我最近读了@TheGingerBill 关于虚拟内存的新文章，我非常喜欢",
    "Perplexity Academy 提供免费的 Perplexity 计算机操作视频、书面指南和示例",
    "自由 Alex Wang 免费亚历克斯·王",
@@ -83,10 +93,10 @@
    "马尤尔·巴夫纳 (Mayur Bafna) 和什鲁蒂·巴夫纳 (Shruti Bafna) 因抢劫银行而被捕",
    "亲爱的 Cassandra Unchained Substack 会员，从现在到年底，对于您购买的每一份礼物订阅",
    "For an act of resistance to the tyranny of algorithms, try t",
-   "@mafuzgm 分享：他妈的电影爱好者，免费电影网站，全部集中在一处 保存它，稍后谢谢我",
-   "*GAVIN BAKER：$NVDA 遏制芯片走私的努力可能会创造出世界上最大的经常性收入业务之一"
+   "@mafuzgm 分享：他妈的电影爱好者，免费电影网站，全部集中在一处 保存它，稍后谢谢我"
   ],
   "too_old_pre2025": [
+   "The best FREE AI Image generator that is able to do one thin",
    "5 个免费的 AI 文本到视频生成器：创建令人惊叹的视频 🎬 https://t.co/zzFYg3rFMh #Mach",
    "今年秋天，我们将与马克·库班基金会 (Mark Cuban Foundation) 一起举办免费的 AI 训练营。如果您",
    "您看到我们的最新更新了吗？为每位创作者提供免费的 AI 资产管理。充分尊重您的隐私，不存储任何",
@@ -97,21 +107,20 @@
    "🎨 5款免费 AI 工具，助您激发创意 🎵 本周的#周二教程#略有不同——我们来看看#AI#。",
    "谷歌NotebookLM上线免费「音频概览」：文本变双人播客",
    "DistroKid推出免费AI图像生成器，可用于专辑封面等",
-   "OpenAI 向科研人员免费开放前沿模型，首批1万人",
-   "由 @StabilityAI 的新动画技术提供支持 → 我们 @revelxyz 的朋友推出了一项免费消费者服务"
+   "OpenAI 向科研人员免费开放前沿模型，首批1万人"
   ]
  },
- "generated_at": "2026-12-31T18:33:28+08:00",
+ "generated_at": "2026-12-31T23:10:56+08:00",
  "linkcheck": {
-  "checked_at": "2026-12-31T18:33:28+08:00",
+  "checked_at": "2026-12-31T23:10:56+08:00",
   "counts": {
-   "gone": 4,
-   "ok": 293,
-   "recheck": 6
+   "gone": 6,
+   "ok": 291,
+   "recheck": 2
   },
-  "hidden": 4
+  "hidden": 6
  },
- "seconds": 3.6,
+ "seconds": 9.4,
  "side": {
   "github_hot": {
    "drop:not_ai": 1,
@@ -119,10 +128,10 @@
    "raw": 30
   },
   "hot_topics": {
-   "drop:negative_signal": 3,
-   "drop:not_ai": 13,
-   "drop:not_ai_strict": 7,
-   "kept": 17,
+   "drop:negative_signal": 2,
+   "drop:not_ai": 17,
+   "drop:not_ai_strict": 6,
+   "kept": 15,
    "raw": 40
   }
  }
