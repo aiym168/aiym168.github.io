@@ -1,6 +1,49 @@
 {
- "updated_at": "2027-01-01T02:09+08:00",
+ "updated_at": "2027-01-02T00:37+08:00",
  "days": [
+  {
+   "date": "2027-01-02",
+   "lines": [
+    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 514 条新内容，最靠谱。",
+    "我调整了：Lilian Weng、The Gradient 总是重复，我放慢了去看它的频率。",
+    "我淘汰了：微软研究院最近不太行，先歇几天，之后我再去试。",
+    "Meta 工程博客重新能用了，我把它请了回来。"
+   ],
+   "by": "rules",
+   "events": [
+    {
+     "op": "restore",
+     "name": "Meta 工程博客",
+     "key": "engineering-fb-com-feed",
+     "why": ""
+    },
+    {
+     "op": "retest",
+     "name": "伯克利 BAIR",
+     "key": "bair-berkeley-edu-blog-feed-xml",
+     "why": ""
+    },
+    {
+     "op": "pause",
+     "name": "微软研究院",
+     "key": "microsoft-com-en-us-research-feed",
+     "why": "一周都没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "Lilian Weng",
+     "key": "lilianweng-github-io-index-xml",
+     "why": "总是重复，没有新东西"
+    },
+    {
+     "op": "slower",
+     "name": "The Gradient",
+     "key": "thegradient-pub-rss",
+     "why": "总是重复，没有新东西"
+    }
+   ],
+   "at": "2027-01-02T00:37+08:00"
+  },
   {
    "date": "2027-01-01",
    "lines": [
@@ -593,57 +636,6 @@
     }
    ],
    "at": "2026-12-20T02:54+08:00",
-   "model_tried": true
-  },
-  {
-   "date": "2026-12-19",
-   "lines": [
-    "今天我学会了：Hugging Face 热门模型 最近 7 天给了我 392 条新内容，最靠谱。",
-    "我调整了：微软开发者博客、React 博客总是重复，我放慢了去看它的频率。",
-    "我在试用新来源 landian.news、blog.github.com，合格了才会上架。"
-   ],
-   "by": "rules",
-   "events": [
-    {
-     "op": "retest",
-     "name": "Synced",
-     "key": "syncedreview-com-feed",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "Lilian Weng",
-     "key": "lilianweng-github-io-index-xml",
-     "why": ""
-    },
-    {
-     "op": "retest",
-     "name": "The Gradient",
-     "key": "thegradient-pub-rss",
-     "why": ""
-    },
-    {
-     "op": "slower",
-     "name": "微软开发者博客",
-     "key": "devblogs-microsoft-com-feed",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "slower",
-     "name": "React 博客",
-     "key": "react-dev-rss-xml",
-     "why": "总是重复，没有新东西"
-    },
-    {
-     "op": "probation",
-     "name": "landian.news"
-    },
-    {
-     "op": "probation",
-     "name": "blog.github.com"
-    }
-   ],
-   "at": "2026-12-19T01:04+08:00",
    "model_tried": true
   }
  ]

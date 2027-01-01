@@ -1,52 +1,58 @@
 {
  "last_step": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "changes": [
    {
     "op": "restore",
-    "name": "极客公园",
-    "key": "geekpark",
-    "why": ""
-   },
-   {
-    "op": "retest",
     "name": "Meta 工程博客",
     "key": "engineering-fb-com-feed",
     "why": ""
    },
    {
-    "op": "pause",
-    "name": "Nature",
-    "key": "nature-com-nature-rss",
-    "why": "复测还是打不开"
+    "op": "retest",
+    "name": "伯克利 BAIR",
+    "key": "bair-berkeley-edu-blog-feed-xml",
+    "why": ""
    },
    {
     "op": "pause",
-    "name": "新闻聚合 · AIGC 教程",
-    "key": "gn-aigc-tut",
-    "why": "最近总是打不开"
+    "name": "微软研究院",
+    "key": "microsoft-com-en-us-research-feed",
+    "why": "一周都没有新东西"
    },
    {
     "op": "slower",
-    "name": "微软研究院",
-    "key": "microsoft-com-en-us-research-feed",
+    "name": "Lilian Weng",
+    "key": "lilianweng-github-io-index-xml",
+    "why": "总是重复，没有新东西"
+   },
+   {
+    "op": "slower",
+    "name": "The Gradient",
+    "key": "thegradient-pub-rss",
     "why": "总是重复，没有新东西"
    }
   ],
-  "snapshot": "data/evolve/snapshots/2027-01-01.json",
+  "snapshot": "data/evolve/snapshots/2027-01-02.json",
   "baseline": {
-   "kept": 5848,
+   "kept": 5708,
    "runs": 29,
-   "dead": 34,
-   "checked": 1180,
+   "dead": 29,
+   "checked": 1167,
    "build_ok": 25,
    "build_bad": 0,
-   "kept_per_run": 201.66,
-   "dead_rate": 0.0288,
+   "kept_per_run": 196.83,
+   "dead_rate": 0.0249,
    "bad_build_rate": 0.0
   }
  },
  "history": [
+  {
+   "date": "2027-01-02",
+   "verdict_prev": null,
+   "changes": 5,
+   "diary_by": "rules"
+  },
   {
    "date": "2027-01-01",
    "verdict_prev": null,
@@ -220,13 +226,7 @@
    "verdict_prev": null,
    "changes": 5,
    "diary_by": "rules"
-  },
-  {
-   "date": "2026-12-03",
-   "verdict_prev": null,
-   "changes": 5,
-   "diary_by": "rules"
   }
  ],
- "last_evolve_date": "2027-01-01"
+ "last_evolve_date": "2027-01-02"
 }

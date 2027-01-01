@@ -1,0 +1,1900 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T00:33+08:00",
+  "updated_at_label": "2027-01-02 00:33 Asia/Shanghai",
+  "source": "auto-fetch public APIs",
+  "items": [
+    {
+      "id": "hn-51148136",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "Show HN：NetSentinel——我的网络每分钟都会掉线，所以我开发了这个工具",
+      "summary": "Show HN：NetSentinel——我的网络每分钟都会掉线，所以我开发了这个工具。我的网络每分钟都会掉线一次。<p>我找不到任何免费工具能提供所有信息来找出“罪魁祸首”，所以我自己开发了这个工具。<p>原因是我在 Deco 网络中用作扬声器的 Nest 路由器，根桥选举确实搞垮了我的网络。<p>现在，8个月过去了，这个工具一直在不断发展壮大。免费开源。我使用 AI 作为程序员。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ossianericson",
+      "url": "https://github.com/ossianericson/netsentinel",
+      "posted_at": "2027-01-02 00:03 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: NetSentinel – my network dropped every minute, so I built this tool",
+      "original_summary": "Show HN: NetSentinel – my network dropped every minute, so I built this tool My network got dropped in down state once every minute.<p>I could not find any free tool that gave me all the info to find the culprit so I build the tool myself.<p>Reason was a Nest router I used as a speaker in my Deco network, the root bridge election did kill my network.<p>Now 8 months later the tool have just grown and grown. Free open source. I used AI as a coder and sparring partner. The end tool have zero AI requirements.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51143602",
+      "source": "Hacker News",
+      "category": "云服务/GPU/开发者资源",
+      "title": "Show HN：WireOS – 2027年的 X11致敬之作",
+      "summary": "Show HN：WireOS – 2027年对 X11的致敬演示：<a href=\"https:&#x2F;&#x2F;demo.wireos.dev\" rel=\"nofollow\">https://demo.wireos.dev</a><p>我测试了在 iPhone、iPad、Android 平板电脑和 Mac 上运行的演示版。<p>可以把它看作是具备 GPU 加速和动画功能的 X11。如果您的设备配备 HDR 显示屏，看起来会更好。<p>您在屏幕上看到的所有应用程序都作为 Linux 进程在 Linux 服务器上运行。浏览器仅下载一个300KB 的显示客户端。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "ctchuang",
+      "url": "https://github.com/wireos-dev/wireos",
+      "posted_at": "2027-01-01 14:28 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: WireOS – An X11 Homage in 2027",
+      "original_summary": "Show HN: WireOS – An X11 Homage in 2027 Demo: <a href=\"https:&#x2F;&#x2F;demo.wireos.dev\" rel=\"nofollow\">https:&#x2F;&#x2F;demo.wireos.dev</a><p>I tested the demo working on iPhone, iPad, Android tablet, and Mac.<p>Think of it as an X11 with GPU acceleration and animations. It looks better if your device has an HDR display.<p>All apps you see on screen run on a Linux server as Linux processes. The browser only downloads a 300KB display client. This is a Cloud OS with multi-process in sandboxes , <i>not</i> a monolithic JavaScript app. The server sends a tree of layers over WebSocket in Protobuf. So the text does not look blurry as in Remote Desktop.<p>Similar to X-Windows, you can run client and server on the same machine. But the main purpose is display on multiple devices, phone, tablet,",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51143365",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：AgentHire – 您的 AI 代理可以用 USDC（x402）在每次通话中购买119项技能",
+      "summary": "Show HN：AgentHire – 您的 AI 代理可以用 USDC（x402）按次购买119项技能 AgentHire 是一个市场，AI 代理可以在这里向其他代理购买工作：目前有119项按次购买的技能（摘要、代码审查、翻译、CSV/JSON 清理、网页查询……），大多数每次价格不到0.25美元，此外还有您可以按整套代理租赁，用于更长时间的任务。<p>购买是我最努力简化的一环：<p>- 每项技能都是 Base 上的一个普通 x402端点：您的代理将获得",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "gaurav281290",
+      "url": "https://agenthire.cc",
+      "posted_at": "2027-01-01 13:48 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 1
+      },
+      "original_title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+      "original_summary": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402) AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation, CSV&#x2F;JSON clean-up, web lookup...), most under $0.25 a call, plus whole agents you can rent for longer jobs.<p>Buying is the part I tried hardest to make simple:<p>- Every skill is a plain x402 endpoint on Base: your agent gets an HTTP 402, signs a USDC payment and retries. No account or API key, and the skills show up in Coinbase&#x27;s x402 Bazaar. If the call fails you&#x27;re not charged.<p>- Or add the MCP server (npx -y agenthire) to Claude, Cursor etc. It searches, calls and hires inside limits you set per call, per job and per day.<p>- Longer work goes through mi",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51130642",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "Show HN：AdaShape 0.4 – 一款力求简洁的3D 建模软件",
+      "summary": "Show HN：AdaShape 0.4 – 一款力求简单易用的3D 建模软件大家好，HN！<p>我发布了我的3D 建模器的0.4.0版本，我上次在<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498\">https://news.ycombinator.com/item?id=47638498</a>中讨论过它。<p>该软件支持两个主要的桌面平台——macOS 和 Windows，并初步支持 Ubuntu Linux（x64版 Ubuntu 26.04 LTS）。<p>如果您愿意，",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "fsloth",
+      "url": "https://www.adashape.com",
+      "posted_at": "2026-12-31 17:55 Asia/Shanghai",
+      "engagement": {
+        "points": 11,
+        "comments": 3
+      },
+      "original_title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+      "original_summary": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated Hi HN,<p>I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in  <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498</a>.<p>There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64).<p>If you&#x27;d skip the homepage the download can be found here:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;AdaShape&#x2F;adashape-open-testing&#x2F;releases&#x2F;tag&#x2F;adashape-alpha-0.4.0\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;AdaShape&#x2F;adashape-open-testing&#x2F;releases&#x2F;t...</a><p>There is a manual:\n<a href=\"https:&#x2F;&#x2F;www.adasha",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51129875",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "加利福尼亚州禁止使用不会为您的图片添加标签的免费 AI 工具",
+      "summary": "加利福尼亚州禁止使用不会为您的图片添加标签的免费 AI 工具",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Brajeshwar",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "posted_at": "2026-12-31 16:00 Asia/Shanghai",
+      "engagement": {
+        "points": 194,
+        "comments": 102
+      },
+      "original_title": "California outlaws free AI tools that won't tag your pictures",
+      "original_summary": "California outlaws free AI tools that won't tag your pictures",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51128386",
+      "source": "Hacker News",
+      "category": "科技软件/App 限免",
+      "title": "Rust LLM 推理的现状",
+      "summary": "Rust LLM 推理的现状很久以前，我想用我的两块3090显卡在本地运行 LLM，用于编程项目，但无法达到与 https://github.com/EricLBuehler/mistral.rs 相同的速度。我为此提交了一个问题，但他们无法重现，所以我最终为 llama.cpp 构建了一个包装器，以便我能够在 Rust 中使用它。<p>这么久没更新，我一直很害怕（说真的，我有大约2000行代码）。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "J_Shelby_J",
+      "url": "https://news.ycombinator.com/item?id=51128386",
+      "posted_at": "2026-12-31 11:48 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "The state of Rust LLM inference",
+      "original_summary": "The state of Rust LLM inference A long time ago I wanted to use my two 3090&#x27;s to run LLMs locally for coding projects, and couldn&#x27;t get speed parity with https:&#x2F;&#x2F;github.com&#x2F;EricLBuehler&#x2F;mistral.rs. Opened an issue about it but they couldn&#x27;t reproduce, and so I ended up building a wrapper for llama.cpp so I could use it from Rust.<p>I&#x27;ve been dreading updating after so long (seriously I had like \\~2k lines of code for a simple request with comments) so I started with benchmarking mistral.rs to see if I should just use it instead. And.... happy surprise: mistral.rs is now as fast or faster than llama.cpp in most cases across linux, windows, and mac. That&#x27;s awesome and I just wanted everyone to know they don&#x27;t need to depend on external depend",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51122864",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Strict – 通过 Tailscale 实现的 Mac 点对点屏幕共享",
+      "summary": "Show HN：Strict – 通过 Tailscale 实现的 Mac 点对点屏幕共享。我厌倦了苹果的原生屏幕共享功能，而且我已经有一个自己开发的辅助应用程序，用于通过 Tailscale 运行本地 CI/CD，所以我又在其中添加了屏幕共享功能。<p>背景介绍：我有一些 Mac 电脑，我最初构建 Strict 是为了在这些电脑上运行 CI。ssh 可以帮您完成很多工作，直到您不可避免地需要关闭钥匙串提示、对某些内容进行公证等。我也尝试过很多其他方法。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jjeremycai",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "posted_at": "2026-12-31 03:16 Asia/Shanghai",
+      "engagement": {
+        "points": 78,
+        "comments": 34
+      },
+      "original_title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
+      "original_summary": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it.<p>For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions.<p>so we added native p2p screen sharing to strict.<p>- screen capture via screencapturekit\n- hw accelerated hevc via videotoolbox (h.264 fallback)\n- zero copy gpu decode via iosurface\n- streams directly over tailscale &#x2F; wireguard\n- native macos shortcuts, clipboard, multi display, system audio, k",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51103057",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：Ouro Linux – 一个有自己想法的 Linux 发行版",
+      "summary": "Show HN：Ouro Linux – 一个有自己想法的 Linux 发行版 Ouro Linux 是十多年来不断突破 Linux 极限的结晶。您可能通过我之前在 Talos Linux 上的工作认识我。我们的愿景始终是打造一款能够自我思考的操作系统，让工程师能够腾出精力专注于创造力和更大规模的问题解决。<p>Ouro Linux 是我全新的 Linux 发行版，从头开始构建，旨在安全地运行推理工作负载。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "andrewrynhard",
+      "url": "https://github.com/haelan-ai/ouro-linux",
+      "posted_at": "2026-12-29 21:04 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: Ouro Linux – A Linux distro with a mind of its own",
+      "original_summary": "Show HN: Ouro Linux – A Linux distro with a mind of its own Ouro Linux is the culmination of over a decade of pushing the boundaries of Linux. You might know me from my previous work on Talos Linux. The vision has always been to have an OS that can think for itself and free engineers up to focus on creativity and solving problems at a larger scale.<p>Ouro Linux is my new Linux distribution, built from the ground up to run inference workloads securely and reliably. No Bash, no SSH. Only declarative configuration and an API. The user space is about twenty Rust programs, and only init runs as root.<p>The base distribution is open source and an excellent platform for running models on bare metal and at the edge. The &quot;operator&quot; on top of it is an agent that can watch, learn, and heal",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51102621",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：自制，每个分支都有自己的云计算机",
+      "summary": "Show HN：Homemade，每个分支都有自己的云计算机大家好，Hackernews，我是 Tunç。Homemade 是一个价格实惠的云计算平台，您可以在其中为 AI 代理创建沙盒，将其连接为 CI Runner，或者最重要的是，您可以为每个 Git 分支在云中提供自己的虚拟机，其中包含克隆的代码，当您生成新的虚拟机时，您的应用程序就会运行，并且您可以获得所需每个服务的预览 URL，例如一个用于文档的 URL、一个用于 API 的 URL、一个用于 Web 的 URL。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "tunctn",
+      "url": "https://www.homemade.dev/",
+      "posted_at": "2026-12-29 20:25 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Homemade, every branch gets its own cloud computer",
+      "original_summary": "Show HN: Homemade, every branch gets its own cloud computer Hi Hackernews, I&#x27;m Tunç. Homemade is affordable cloud computing platform, that you can create sandboxes for AI agents, connect it as CI runners or most importantly, you can give every git branch its own VM in the cloud with your code cloned, your app running as you spawn a new VM and you get preview URLs for each service you want, such as one URL for docs, one for api, one for web, etc.<p>I started this because I was working on so many projects at once, that my computer was always running, agents were fighting for ports, tests were failing due to parallel runs, and most importantly I couldn&#x27;t test my apps online easily, because I needed to deploy apps and API on services. Testing stuff on ephemeral VMs honestly is much f",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51098368",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Chorus Review – 多模态评审，解决代码评审瓶颈",
+      "summary": "显示 HN：Chorus Review – 解决代码审查瓶颈的多模式审查 Hi HN -<p>我是 Chorus 的创始人 Ariel<p>我创建了 Chorus Review，因为我对使用 AI 工具的工程师团队的审查体验感到沮丧。虽然我们能够快速构建，但大型 PR 几乎无法审核。我们尝试了堆叠 PR，这对一些人有所帮助，但仍然丢失了很多最初的背景和围绕更改的推理。我们还尝试了规范驱动的开发，其中包括与 PR 一起发布的规范、CodeRabbit 等代码映射工具以及所有 PR 上的 AI 摘要。没有一个足以解决审核瓶颈。<p>我认为答案是不同抽象级别的多模式审核。某些更改需要单击实时预览。其他人则需要了解架构图",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "arielr",
+      "url": "https://buildwithchorus.com/review",
+      "posted_at": "2026-12-29 11:15 Asia/Shanghai",
+      "engagement": {
+        "points": 82,
+        "comments": 1
+      },
+      "original_title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+      "original_summary": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck Hi HN -<p>I&#x27;m Ariel, founder at Chorus<p>I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR, codemap tools like CodeRabbit, and AI summaries on all PRs. None were enough to solve the review bottleneck.<p>I think the answer is multi-modal review at different levels of abstraction. Some changes require clicking around a live preview. Others require understanding an architecture diagram an",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51095813",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "显示 HN：在浏览器中以 3D 形式显示实时机场交通情况",
+      "summary": "显示 HN：在浏览器中以 3D 方式显示实时机场交通情况 作为 SFO 地区的一名航空爱好者，我于 11 月初开始了这个项目，并基于免费的 ADS-B 数据（感谢 adsb.fi 和 FlyItalyADSB.com）以及 FAA SWIM 数据构建了一个 3D 实时浏览器内航班跟踪器。<p>该网站还根据实时数据反映了当日时间和当地天气。机场照明是根据 FAA 规范建造的。登机口和出发/到达信息是从适用的机场 API 获取的，或者针对无法访问数据的位置进行计算的。<p>对 132 架飞机进行了建模，并根据真实照片创建了 249 种涂装。在过去的 2 个月里，我已将覆盖范围扩大到全球 46 个机场，添加了声音模拟，并且即将推出更多增强功能。<p>现在您可以",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "terui0824",
+      "url": "https://livefly.net/",
+      "posted_at": "2026-12-29 06:51 Asia/Shanghai",
+      "engagement": {
+        "points": 4,
+        "comments": 0
+      },
+      "original_title": "Show HN: Live Airport Traffic in 3D, in the browser",
+      "original_summary": "Show HN: Live Airport Traffic in 3D, in the browser As an aviation enthusiast based in the SFO area, I started this project in early Nov and built a 3D real-time in-browser flight tracker based on free ADS-B data (kudos to adsb.fi &amp; FlyItalyADSB.com) as well as FAA SWIM data.<p>The site also reflects the time-of-day and local weather based on real-time data. Airport lighting were built based on FAA specs. Gate &amp; departure&#x2F;arrival information is acquired from the airports&#x27; APIs where applicable, or calculated for locations without data access.<p>132 aircrafts were modeled and 249 liveries were created from real photos. Over the past 2 months I&#x27;ve expanded the coverage to 46 airports globally, added sound simulation, and having more enhancement to come.<p>Now you can h",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51089748",
+      "source": "Hacker News",
+      "category": "科技软件/App 限免",
+      "title": "Show HN：我建立了一个 MCP，它可以在 Google 和 LinkedIn 之前找到工作",
+      "summary": "Show HN：我建立了一个 MCP，它可以在 Google 和 LinkedIn 之前找到工作。2023 年 2 月我被解雇后，我很难找到工作。我在一家电子学习软件公司工作了 14 年多。我在 LinkedIn 上没有网络，因为我一心想在那里退休。由于我曾在多个领域工作过，从质量保证到项目管理再到工程管理，我想我会很快找到工作。市场让我感到谦卑。<p>每周花费 50 到 60 个小时申请工作后，我注意到一个模式：如果该职位最近发布，我就会收到面试机会。如果职位发布超过 72 小时，我就不会收到任何回电。因此，我构建了一个工具，使我能够通过谷歌上的布尔搜索更快地找到工作。这仍然是一个乏味的过程，但它",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "beeneeb",
+      "url": "https://github.com/elearningplugins/briansjobsearch-mcp",
+      "posted_at": "2026-12-29 00:13 Asia/Shanghai",
+      "engagement": {
+        "points": 7,
+        "comments": 0
+      },
+      "original_title": "Show HN: I built an MCP that finds jobs before Google and LinkedIn",
+      "original_summary": "Show HN: I built an MCP that finds jobs before Google and LinkedIn After I was laid off in feb 2023, I struggled to find a job.  I had spent 14+ years at an elearning software company.  I had no network on linkedin because I had every intention on retiring there.  Since I had worked in multiple areas from qa to project management to engineering management, I figured I would get a job quickly.  The market humbled me.<p>After spending anywhere from 50 to 60 hours a week applying for jobs, I noticed a pattern:  If the job was recently posted, I was getting interviews. If the job had been posted more than 72 hours, I wasn&#x27;t getting any callbacks.  So, I built a tool in notion that enabled me to more quickly find jobs via a boolean search on google.  It was still a tedious process, but it",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51077773",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：我给了两个 AI Agent 一台电脑、一份预算，一周没有任务",
+      "summary": "Show HN：我给了两个 AI Agent 一台电脑、一份预算，一周没有任务嗨，我是丹尼斯，一名软件工程师和播客主持人。我播客上的一位嘉宾表示 AI 不能有自己的欲望，所以我想看看如果没有给代理分配特定任务，它会做什么。<p>每个代理 (Claude Fable 5.2) 都生活在一个 Docker 容器中。它每天花费 10 美元的 API 来决定何时睡觉和何时醒来。它可以搜索网络、阅读其早期会话的日志并给我留下笔记。据说它将在开始后 5 到 9 天结束，但没有具体时间。第一个提示描述了所有这些，但不包含任务。<p>我使用相同的提示运行了其中两个。第一天，他们都决定制作一本年历，并编写了自己的代码来计算太阳和太阳的位置",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "denniscorsi",
+      "url": "https://github.com/denniscorsi/free-time",
+      "posted_at": "2026-12-28 04:20 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "original_summary": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week Hi, I’m Dennis, a software engineer and podcast host. A guest on my podcast suggested that AI can’t have desires of its own, so I wanted to see what an agent would do if it wasn&#x27;t gave a specific task.<p>Each agent (Claude Fable 5.2) lives in a Docker container. It gets $10 of API spend a day and decides when to sleep and when to wake up. It can search the web, read a log of its earlier sessions and leave me notes. It’s told it will end 5 to 9 days after it starts, but not exactly when. The first prompt describes all of that and doesn’t include a task.<p>I ran two of them with the same prompt. On day one they both decided to make an almanac, and they wrote their own code to calculate the positions of the Sun an",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51076271",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：heyclicky 的开源替代品",
+      "summary": "Show HN：heyclicky 的开源替代方案大家好！<p>我是 Hamnava（乌尔都语“伴侣”的意思）的创建者，我刚刚将其开源。<p>我真的很喜欢 heyclicky，而且我相信 Farza 已经为与 AI 交互的不同界面播下了种子。基于这个想法，我制作了这个应用程序。<p>老实说：我正在单独开发这个应用程序，所以功能均等性不是 100%。虽然缺少一些东西，可能还存在一些错误，但我尽力为大家提供一个用 Rust 编写的完整的开源 heyclicky 替代方案。<p>它可以在 Windows 和 macOS 上使用，某些功能也可以在某些 Linux 机器上运行。GNOME 和 KDE Plasma 已经过测试，但我必须说 Linux 版本现阶段还处于实验阶段。<p>我相信这将允许任何人",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "rebalh",
+      "url": "https://github.com/rebalhassan/hamnava",
+      "posted_at": "2026-12-28 01:47 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: An open-source alternative to heyclicky",
+      "original_summary": "Show HN: An open-source alternative to heyclicky Hi everyone!<p>I&#x27;m the creator of Hamnava (Urdu for &quot;companion&quot;), and I just open-sourced it.<p>I really like heyclicky, and I believe Farza has planted a seed for a different interface for interacting with AI. Building on that idea, I made this app.<p>I&#x27;ll be honest: I&#x27;m working on this solo, so feature parity isn&#x27;t 100%. There are a few things missing and probably some bugs, but I tried my best to give you guys a complete open-source heyclicky alternative written in Rust.<p>It&#x27;s usable on Windows and macOS, with some features also working on certain Linux machines. GNOME and KDE Plasma have been tested, though I must say that the Linux build is experimental at this stage.<p>I believe this will allow anyon",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51148198",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "问 HN：你会买自己的厨余垃圾吗？",
+      "summary": "问 HN：你会买自己的“垃圾”吗？和我们许多人一样，过去一年里，我通过消耗数十亿个代币来构建小应用程序和项目，玩得很开心。我的家庭实验室蓬勃发展，笔记本电脑的风扇嗡嗡作响，我的手机也被一小批独特的个人应用程序等占领了。<p>过去一年里，我订阅过几个服务，但大部分代币都用在了 Anthropic 上。（RIP，我取消了订阅 y",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "RGS1811",
+      "url": "https://news.ycombinator.com/item?id=51148198",
+      "posted_at": "2027-01-02 00:09 Asia/Shanghai",
+      "engagement": {
+        "points": 6,
+        "comments": 2
+      },
+      "original_title": "Ask HN: Would you buy your own slop?",
+      "original_summary": "Ask HN: Would you buy your own slop? Like many of us, I&#x27;ve had tremendous fun over the past year burning billions of tokens building little apps and projects. My homelab is thriving, my laptop fans whirring, and my cell phone has been colonized by a unique little stable of personal apps and such.<p>I&#x27;ve had a few subscriptions over the course of the past year, but most of my token burn has been with Anthropic. (RIP, I cancelled my sub yesterday.) In total across Anthropic, OAI, Google, Deepseek, and Openrouter I spent in the neighborhood of $3000 on inference in 2026. Not a ton by the standards of many here, I&#x27;m sure, and not insane when you think of it as a mix of personal entertainment costs and job-related learning.<p>But when it comes down to it, there&#x27;s kind of a f",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51147606",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：我排版了27000本书，以创建新的文学档案",
+      "summary": "Show HN：我排版了27,000本书，以创建一个新的文学档案库。我是 Michael，新书档案库 Whimsy.FM 的排版师。<p>今年发生了一起针对书籍的攻击事件。读到书籍被搜罗、切割、扫描，然后被实验室囤积起来，我感到很恶心。<p>我听到最后一版珍本被购买、切割和粉碎的消息，感到无能为力。这些书最终只能被大语言模型（LLM）的“眼睛”阅读。<p>所以我创办了 Whimsy.FM。一个人类",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "michaelbenko",
+      "url": "https://whimsy.fm/archive",
+      "posted_at": "2027-01-01 23:11 Asia/Shanghai",
+      "engagement": {
+        "points": 4,
+        "comments": 8
+      },
+      "original_title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "original_summary": "Show HN: I typeset 27,000 books to make a new literature archive I&#x27;m Michael, the typesetter behind a new book archive, Whimsy.FM.<p>There was an attack on books this year. I felt sick reading about books being sourced, chopped, scanned, and then hoarded by labs.<p>I felt defenseless hearing about last editions of rare books being purchased, chopped, and shredded. Only ever to be read by an LLM&#x27;s eyes.<p>So I started Whimsy.FM. A human archive of the greatest books. Typeset in a lovely way, offered in formats everyone can enjoy.<p>I&#x27;m releasing these free to the public. Whimsy.fm leans into Universal Design by offering the following editions of every book side by side:<p>EPUB\nPDF\nBraille (.brf and eBraille)\nDyslexia-Friendly PDF\nLarge Print PDF<p>As well as my personal favor",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51146851",
+      "source": "Hacker News",
+      "category": "科技软件/App 限免",
+      "title": "Show HN：Router，一款需要打开应用意图的 iOS 应用拦截器",
+      "summary": "Show HN：Router，一款需要有打开应用程序意图的 iOS 应用程序拦截器。大家好，我是 Router 的独立开发者（上方链接指向 iOS App Store，可免费试用）。<p>我开发它的原因：&#10;功能机和硬性应用程序拦截器对我来说总是行不通，因为大型平台实际上是我与远方朋友保持联系以及查找食谱、书籍、健身计划和活动等内容的最佳方式。问题在于",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "AJPasha",
+      "url": "https://apps.apple.com/us/app/router-screentime-manager/id6789087623",
+      "posted_at": "2027-01-01 21:59 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: Router, An iOS appblock that requires an intention to open apps",
+      "original_summary": "Show HN: Router, An iOS appblock that requires an intention to open apps Hi HN, I&#x27;m the solo developer behind Router (link above for the iOS App Store, it is free to try).<p>Why I built it:\nDumb phones and hard app blockers always failed for me because the big platforms actually are the best way for me to stay in touch with longer distance friends and find things like recipes and books and workout plans and things to do. The problem is that these apps still have enough value that getting rid of them would cause serious problems for me even though they keep trying to monopolise my attention!<p>So I asked myself if there was a way I could forcibly dis-enshittify my digital experience and renegotiate my relationship to technology, on my terms.<p>With Router, before an app opens, you have",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51146650",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Jolt – 将 IntelliJ 平台移植到 Rust",
+      "summary": "Show HN：Jolt – 将 IntelliJ 平台移植到 Rust 我一直在开发 Jolt，这是一款适用于 macOS、Windows 和 Linux 的免费开源代码编辑器。<p>我使用 JetBrains IDE 已经很多年了，我想要一款具有相同布局、快捷键和编辑工作流程的工具，但占用空间更小，并且针对代理开发工作流程进行了更新。<p>Jolt 是将开源 IntelliJ 平台的部分功能移植到 Rust 的产物。它使用 GPUI（来自 Zed）进行渲染。我",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "csnewman",
+      "url": "https://github.com/jolteditor/jolt",
+      "posted_at": "2027-01-01 21:37 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Jolt – Porting the IntelliJ Platform to Rust",
+      "original_summary": "Show HN: Jolt – Porting the IntelliJ Platform to Rust I’ve been working on Jolt, a free and open-source code editor for macOS, Windows and Linux.<p>I’ve used JetBrains IDEs for years and wanted something with the same layout, shortcuts and editing workflow, but with a smaller footprint and updated for agentic development workflows.<p>Jolt is a port of parts of the open-source IntelliJ Platform to Rust. It uses GPUI (from Zed) for rendering. I’ve left out IntelliJ’s language infrastructure (PSI, indexing, etc.) and opted for Tree-sitter and language servers instead, due to these being part of the paid products.<p>I’ve just released 0.1.0. It’s still very early in development, focusing on replicating existing behaviour.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51145721",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：我建立了一个以本地优先的排版工作室 Manicule",
+      "summary": "Show HN：我建立了一个本地优先的排版工作室，Manicule。大家好，HN！<p>免费且开源的文档编辑器<p>我是一名 IBDP 高中生，对数学和科学（尤其是计算机科学）很感兴趣。在尝试探索校外计算机科学的过程中，我开发了一个副业项目。<p>2026年10月，我正在使用 LaTeX、Google Docs、Word 等工具撰写两篇数学研究论文，遇到了重复且耗时的……",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "VNyMay",
+      "url": "https://vnymay.github.io/Manicule/",
+      "posted_at": "2027-01-01 19:50 Asia/Shanghai",
+      "engagement": {
+        "points": 33,
+        "comments": 12
+      },
+      "original_title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "original_summary": "Show HN: I built a local-first typesetting studio, Manicule Hello HN,<p>FREE &amp; OPEN-SOURCE DOCUMENT EDITOR<p>I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school.<p>In October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatting challenges, such as typesetting equations, creating graphs and organising tables. So I just started building my own markup language and CLI app that produces clean, well-formatted PDFs.<p>I originally called it Essay Builder. It was doing its job just fine for me, so I thought I could share it with my friends and other students arou",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51131703",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：Artisan Editor – 适用于 Claude、Codex、Gemini 和 OpenCode 的应用程序",
+      "summary": "Show HN：Artisan Editor – 适用于 Claude、Codex、Gemini 和 OpenCode 的应用程序 大家好，<p>我要介绍 Artisan Editor，这是我已经工作了半年的项目。它是一个用 Aqua 编写的适用于 Linux、Mac 和 Windows 的桌面应用程序，Aqua 也是我制作的一个 GUI 框架。最好将其描述为类似于 T3 Code，但界面更加平静。它的性能也相当不错，为窗口使用大约 30-50 MB 的已提交内存。<p>它已获得 BSD-3 许可，您无需注册即可使用它。但您可以创建一个帐户，如果您想使用远程控制，就应该创建一个帐户。它是免费的，并且对带宽有很大的限制。<p>它还有很多优点，例如远程控制（从任何设备或浏览器）、远程桌面、统一的市场",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "sandersonstabo",
+      "url": "https://github.com/artisanstreet/editor",
+      "posted_at": "2026-12-31 20:05 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 0
+      },
+      "original_title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+      "original_summary": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode Hi all,<p>I&#x27;m introducing Artisan Editor, a project I&#x27;ve been working on for half a year on now. It&#x27;s a desktop application for Linux, Mac and Windows written in Aqua, a GUI framework I&#x27;ve also made. It&#x27;s best described as similar to T3 Code with a way more calm interface. It&#x27;s also pretty performant, using roughly around 30-50 MB in committed memory for the window.<p>It&#x27;s licensed under BSD-3, and you don&#x27;t need to sign up to use it. But you can make an account, and should if you want to use remote control. It&#x27;s free and has a generous limits on bandwidth.<p>It also has a bunch of niceties like remote control (from any device, or browser), remote desktops, a unified marketp",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51124486",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：我在 MacBook、iPhone 和 Pi 上构建了私有统一视频内存",
+      "summary": "Show HN：我在 MacBook、iPhone 和 Pi 上构建了一个私有统一视频内存 你好，<p>我是 Ilias，Orcah Studio（以前称为 Edit Mind）的创建者，该工作室在 Reddit 上疯传 (<a href=\"https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built_a_selfhosted_alternative_to_googles_video/\" rel=\"nofollow\">https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built...</a>) 去年和 GitHub (<a href=\"https://github.com/IliasHad/orcah-studio\" rel=\"nofollow\">https://github.com/IliasHad/orcah-studio</a>)<p>从那时起，我就一直致力于开源几个月了。我在十二实验室网络研讨会上介绍了这个项目（<a href=\"https://&",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "iliashad",
+      "url": "https://news.ycombinator.com/item?id=51124486",
+      "posted_at": "2026-12-31 05:15 Asia/Shanghai",
+      "engagement": {
+        "points": 6,
+        "comments": 2
+      },
+      "original_title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
+      "original_summary": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi Hello,<p>I&#x27;m Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit (<a href=\"https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;selfhosted&#x2F;comments&#x2F;1ogis3j&#x2F;i_built_a_selfhosted_alternative_to_googles_video&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;selfhosted&#x2F;comments&#x2F;1ogis3j&#x2F;i_built...</a>) last year and GitHub (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;IliasHad&#x2F;orcah-studio\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;IliasHad&#x2F;orcah-studio</a>)<p>Since then, I&#x27;ve been working on the open source for a couple of months.  I presented this project at the Twelve Labs Webinar (<a href=\"https:&#x2F;&",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51123226",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：SandroDB 我自己用 Rust 编写的玩具关系数据库",
+      "summary": "Show HN：SandroDB 我自己用 Rust 编写的玩具关系数据库 这次激发了我的好奇心的是，我从来不明白我们在大学里学到的树结构是如何序列化到磁盘的。有一天，我对数据库内部结构很感兴趣，所以我决定自己编写。<a href=\"https://github.com/thyagostall/sandrodb\" rel=\"nofollow\">https://github.com/thyagostall/sandrodb</a><p>我有一个小网站，它与一个小型留言簿一起使用，您可以在其中看到它的运行情况，访问并签名：<a href=\"https://sandrodb.thyago.dev\" rel=\"nofollow\">https://sandrodb.thyago.dev</a><p>I 我猜最难的部分是理解耐久性以及可以就地改变的东西和不能改变的东西。例如，写入新数据",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "thstall",
+      "url": "https://sandrodb.thyago.dev",
+      "posted_at": "2026-12-31 03:41 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: SandroDB my own toy relational database written in Rust",
+      "original_summary": "Show HN: SandroDB my own toy relational database written in Rust What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database internals so I decided to write my own. <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thyagostall&#x2F;sandrodb\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thyagostall&#x2F;sandrodb</a><p>I have a little site with it working with a small guestbook where you can see it in action, visit and sign it: <a href=\"https:&#x2F;&#x2F;sandrodb.thyago.dev\" rel=\"nofollow\">https:&#x2F;&#x2F;sandrodb.thyago.dev</a><p>I guess the hardest part was to understand durability and things that can change in place and things that can&#x27;t. For example, writing new dat",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51119452",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN: Time Cuckoo – 可以用手机在电视上玩的派对游戏",
+      "summary": "显示 HN：Time Cuckoo – 可以用手机在电视上玩的派对游戏 嘿 HN！<p>正在与家人一起玩一些棋盘游戏，只是觉得有必要尝试自己制作一个。<p>我创建了 Time Cuckoo，从我们玩的时间轴游戏中汲取灵感，但添加了我自己的机制和曲折，它取得了成功！即使是 85 岁的爷爷也能玩（经过一些辅助功能优化后）。<p>你遇到一个问题，必须将其相对于其他卡牌正确地放置在时间轴中，如果你猜对了，你可以选择保留它，或者冒险继续玩，如果你的猜测不正确，其他玩家可以偷走卡牌。<p>我和 Claude 一起构建了它（惊讶吗？！），尽可能简单，只是普通的 Node，除了用于 QR 码的外部库之外什么都没有。主要问题 I&",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "vikmex",
+      "url": "https://timecuckoo.com/en-us",
+      "posted_at": "2026-12-30 22:46 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: Time Cuckoo – Party game on the TV that you can play with your phones",
+      "original_summary": "Show HN: Time Cuckoo – Party game on the TV that you can play with your phones Hey HN!<p>Was playing some board games with the family and just felt the need to try make one myself.<p>I created Time Cuckoo, taking inspiration from the timeline games we played, but adding my own mechanics and twists, and it was a success! Even 85 year old grandpa was able to play (after a few accessibility optimizations).<p>You get a question and have to place it correctly in the timeline relative to other cards, if you guess correctly you can choose to keep it or risk it to keep playing, if your guess was incorrect other players can steal the cards.<p>I built it with Claude (surprise?!) and as simple as possible, just plain Node with nothing more apart from an outside library for QR codes. The main issue I&",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51113247",
+      "source": "Hacker News",
+      "category": "云服务/GPU/开发者资源",
+      "title": "Show HN：VG – 用于 CPU 和 GPU 的异构并行语言",
+      "summary": "Show HN: VG – 一种用于 CPU 和 GPU 的异构并行语言 Hi HN，我正在开发一种新的编程语言，称为 VG，我希望它可以让用户轻松地编写 CPU 和 GPU 代码。<p>一开始我只是被 CG 作业折磨着，因为我真的不喜欢 GL 在 CPU 和 GPU 之间传递数据的方式。我想要一种可以通过参数传递数据的语言，并且足够容易使用，至少比 vulkan 更容易。我确实认为现有的 GPU 编程模型总是要求用户确定他们不需要的东西。VG 试图让程序员只关注算法，其他问题，比如哪里需要同步，哪些数据应该保存在 VRAM 中，这些问题更自然地由编译器来回答。<p>因此 VG 尝试明确定义并行语义，使编译器能够更自然地回答。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "virtualkyrie",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "posted_at": "2026-12-30 10:00 Asia/Shanghai",
+      "engagement": {
+        "points": 18,
+        "comments": 2
+      },
+      "original_title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "original_summary": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs Hi HN, I&#x27;m developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.<p>At very begining I was just tormented by CG homework, because I really don&#x27;t like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don&#x27;t need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier.<p>So VG attempt to clearly define parallel semantics to make compli",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51104753",
+      "source": "Hacker News",
+      "category": "AI 开发工具与编程助手",
+      "title": "Show HN：Polis – 一个由签名静态文件和域名组成的社交网络",
+      "summary": "Show HN：Polis——一个由签名静态文件和域名组成的社交网络自去年读到这里发布的“互联网弊大于利”[1]一文以来，我一直在持续开发 Polis。对现状的听天由命感让我感到非常沮丧。我的第一次提交就在不久之后。<p>polis 是一个任何人都可以参与但没有人可以控制的社交网络[2]。它建立在 Markdown、JSON、DNS 和密钥对的基础上。一个 polis 网站",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "vadibart",
+      "url": "https://github.com/polis-sites/polis",
+      "posted_at": "2026-12-29 23:08 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 1
+      },
+      "original_title": "Show HN: Polis – a social network from signed static files and a domain",
+      "original_summary": "Show HN: Polis – a social network from signed static files and a domain I&#x27;ve been working continuously on polis since reading &quot;The Internet Is a Net Negative&quot; [1] posted here last year. The sense of resignation to the status quo really bummed me out. My first commit was shortly after.<p>polis is a social network anyone can participate in but no one can control [2]. It&#x27;s built on Markdown, JSON, DNS, and keypairs. A polis site requires no application server, database, or relay. Your posts and comments are signed and published as static files to your domain with your terms attached. You decide which comments appear on your site - no one can force their content onto your site or into your feed.<p>The Quick Start guide [3] will step you through creating a polis site on GitH",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51104266",
+      "source": "Hacker News",
+      "category": "科技软件/App 限免",
+      "title": "Show HN：Kanti TTS – 254KB 纯 CPU、开源的神经 TTS 模型",
+      "summary": "Show HN：Kanti TTS – 254KB 纯 CPU，开源神经 TTS 模型 Kanti TTS 是一系列超小型神经 TTS 模型，为常用词的清晰、高质量语音进行了优化，且为开源。我们很高兴推出我们两个模型的预览版：Kanti Tiny（254 KB：259,878字节）和 Kanti Small（5.4 MB：5,678,184字节，仍在训练中并不断改进）。您可以在网站上免费试用，我们将于",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "saretup",
+      "url": "https://kantiai.com/",
+      "posted_at": "2026-12-29 22:34 Asia/Shanghai",
+      "engagement": {
+        "points": 254,
+        "comments": 91
+      },
+      "original_title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "original_summary": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)<p>The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.<p>You can try both models on our website (processes the audio on your own device, no telemetry).<p>This release supports English text-to-speech application in one voice, and can be emb",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51098909",
+      "source": "Hacker News",
+      "category": "AI 产品会员/试用",
+      "title": "问 HN：如何通过 Meta L1支持？",
+      "summary": "问 HN：如何通过 Meta L1支持？关于这个问题的一些背景知识。我有一个相对较新的 Instagram 帐户，专注于毛绒/塑料玩具展示。大多数卷轴都是使用试用卷轴功能发布的，其目标是首先在非关注者中分发此类卷轴以测试参与度（尽管我必须使用它，因为非试用版通常会因未知原因而减少约 10 倍的覆盖范围）。然后它可以“发布给所有人”成为“正常”卷轴。<p>我观察到，基本上我所有的朋友/相同的小众博主的卷轴都会根据“发布给所有人”的时间显示在关注者的提要中。对我来说，它们不是 - 使用原始上传到试用版 - 这使我处于巨大的劣势，因为当发布此类卷轴以遵循",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "azumarill_ralts",
+      "url": "https://news.ycombinator.com/item?id=51098909",
+      "posted_at": "2026-12-29 12:37 Asia/Shanghai",
+      "engagement": {
+        "points": 2,
+        "comments": 2
+      },
+      "original_title": "Ask HN: How to pass through Meta L1 support?",
+      "original_summary": "Ask HN: How to pass through Meta L1 support? A bit of context on the issue. I have a relatively new Instagram account focused on the plush&#x2F;plastic toys showcases. Most of the reels are posted using Trial reel feature, which goal is to distribute such Reel among non-followers first to test the engagement (though I have to use it because non-trials get in general ~10x less reach for unknown reason). Then it can be &quot;published to everyone&quot; to become a &quot;normal&quot; Reel.<p>I observe that for basically all my friends&#x2F;same niche bloggers the reels are shown in the followers&#x27; feed based on the &quot;publish to everyone&quot; time. For me they&#x27;re not - original upload to Trial is used - which puts me in a huge disadvantage, because when publish such reels to foll",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51143592",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN：我打造了 Eulerpool 金融数据 API",
+      "summary": "Show HN：我开发了 Eulerpool 金融数据 API 我开发了 Eulerpool 金融数据 API，免费提供全球10万多只股票和加密货币的实时数据（与彭博社提供的所有数据相匹配），快来看看吧：<a href=\"https:&#x2F;&#x2F;eulerpool.com&#x2F;financial-data-api?oa\" rel=\"nofollow\">https://eulerpool.com/financial-data-api?oa</a>",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "statsstats",
+      "url": "https://eulerpool.com/financial-data-api",
+      "posted_at": "2027-01-01 14:25 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: I Built Eulerpool Financial Data API",
+      "original_summary": "Show HN: I Built Eulerpool Financial Data API I built Eulerpool Financial Data API that covers LIVE Data for 100,000+ stocks and cryptos worldwide (matching EVERYTHING Bloomberg offers), for free, check it out: <a href=\"https:&#x2F;&#x2F;eulerpool.com&#x2F;financial-data-api?oa\" rel=\"nofollow\">https:&#x2F;&#x2F;eulerpool.com&#x2F;financial-data-api?oa</a>",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51118465",
+      "source": "Hacker News",
+      "category": "AI 产品会员/试用",
+      "title": "Show HN：用于芯片设计的开源形式属性验证（FPV）",
+      "summary": "Show HN：用于芯片设计的开源形式属性验证 (FPV) 我们正在通过 SVA 将形式属性检查支持添加到 kepler-formal，这是我们用于芯片设计的 Apache 2 开源形式验证工具。<p>除了 CI/CD 回归和代理芯片设计等自动流程之外，还为扩展到工业级设计并支持高级研发项目而构建，所有这些都没有任何许可证限制。<p>现在还为时过早，我们正在寻求您的反馈，以了解哪些内容有效、哪些内容失效、哪些内容缺失以及任何其他内容您可能有建议，请随时在我们的 github 存储库上发布问题。我们很想听听您的意见！<p>也可以通过 pip install kepler-formal 在 python 中使用<p>文档：<a href=\"https://github.com/keplertech/kepler-formal/blob&#",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "nanocoh",
+      "url": "https://github.com/keplertech/kepler-formal",
+      "posted_at": "2026-12-30 21:08 Asia/Shanghai",
+      "engagement": {
+        "points": 6,
+        "comments": 0
+      },
+      "original_title": "Show HN: Open-source formal property verification(FPV) for chip design",
+      "original_summary": "Show HN: Open-source formal property verification(FPV) for chip design We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.<p>Built for scaling to industrial grade designs and support advanced R&amp;D projects in addition to automatic flows such as CI&#x2F;CD regressions and agentic chip design, all without any license limitations.<p>It is early and we are looking for your feedback for what works, what breaks, what is missing and any other suggestions you might have, so feel free to post issues on our github repo. We would love to hear your opinion!<p>Also available in python through pip install kepler-formal<p>Docs: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;keplertech&#x2F;kepler-formal&#x2F;blob&#",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "hn-51107279",
+      "source": "Hacker News",
+      "category": "大模型 API 免费额度",
+      "title": "Show HN: Tilted Pint，浏览器向 1983 年街机游戏 Ice Cold Beer 致敬",
+      "summary": "Show HN：Tilted Pint，浏览器向 1983 年街机游戏 Ice Cold Beer 致敬 几个月前，我和朋友在一家酒吧发现了 Taito 的 1983 年机械街机游戏 Ice Cold Beer，几周来我一直在想它。这款游戏的简单性和挑战性是如此之大，所以我花了几周的时间在浏览器中构建了一个免费的致敬游戏<p>你升高和降低金属棒的每一端，将球滚到板上，穿过陷阱孔，试图击沉所有发光的目标。桌面是主要体验，但移动设备也得到了很好的支持（有两种不同的控制模式）。<p>一些有趣的技术部分：<p>- Tilted Pint 使用 Vanilla HTML/CSS/JS、Three.js 和 Web Audio API，没有捆绑器。所有的纹理",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Nathanadian",
+      "url": "https://tiltedpint.com/",
+      "posted_at": "2026-12-30 01:51 Asia/Shanghai",
+      "engagement": {
+        "points": 6,
+        "comments": 0
+      },
+      "original_title": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
+      "original_summary": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer A few months ago I discovered Taito&#x27;s 1983 mechanical arcade game Ice Cold Beer at a barcade with friends, and I couldn&#x27;t stop thinking about it for weeks. There&#x27;s something so great about the game’s simplicity and challenge, so I spent the last several weeks building a free tribute game in the browser<p>You raise and lower each end of a metal bar to roll a ball up the board, navigating past trap holes in an attempt to sink all lit targets. Desktop is the hero experience, though mobile is well supported too (with two different control modes).<p>A few technical bits that were fun to work on:<p>- Tilted Pint uses Vanilla HTML&#x2F;CSS&#x2F;JS, Three.js, and Web Audio API with no bundler. All the textur",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269338",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "[推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3",
+      "summary": "[推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3\n自营 AI API 网关推广，元旦给 V 站老哥发一批实测额度，先测后用。\r\n\r\n各位 V 佬新年好，迎新之际为我自己运营的多模型 API 中转站宣传一波，随便给各位发点新年礼品。\r\n\r\n平时用 API 写代码，大家比较关心的通常是两个问题：实际花多少钱，调用的到底是什么模型，稳不稳定。\r\n\r\n我这里直接贴实时价格和检测工具，大家可以自己试，自己测。\r\n\r\n官网：https://www.aimoxt.com\r\n\r\n站内 GPT、Claude 号池统一每 15 分钟定时指纹、智商检测，不符合条件直接剔除。\r\n\r\n## 一、实际调用价格\r\n\r\n站内 美元:人民币汇率为 1:1，`$1` 按人民币 `¥1` 结算。以下是 2027-01-01 的最新大模型折后实价。\r\n\r\n单位为人民币 / 百万 Token（输入 / 输出）：\r\n\r\n- GPT-6.3 Astra（纯 Astra 组）：¥0.48 / ¥2.40（缓存读 ¥0.024）\r\n- GPT-6.3 Astra（Pro 混池组）：¥1.04 / ¥5.20\r\n- GPT-6.3 Astra（Pro 组）：¥1.44 / ¥7.20\r\n- GPT-6.3 Astra（UltraFast 组）：¥2.40 / ¥12.00\r\n- Claude Opus 5.6（微注入组）：¥3.20 / ¥16.00\r\n- Claude Opus 5.6（0 注入现签组）：¥5.20 / ¥26.00\r\n- DeepSeek V4.1-flash-1214（0.2x 组）：¥0.24 / ¥0.84\r\n\r\n提示：想固定按 ¥0.48 / ¥2.40（0.06x）计费，请在「API 密钥」页",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "xiaoyudesu",
+      "url": "https://www.v2ex.com/t/1269338",
+      "posted_at": "2027-01-01 22:55 Asia/Shanghai",
+      "engagement": {
+        "replies": 2
+      },
+      "original_title": "[推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3",
+      "original_summary": "[推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3\n自营 AI API 网关推广，元旦给 V 站老哥发一批实测额度，先测后用。\r\n\r\n各位 V 佬新年好，迎新之际为我自己运营的多模型 API 中转站宣传一波，随便给各位发点新年礼品。\r\n\r\n平时用 API 写代码，大家比较关心的通常是两个问题：实际花多少钱，调用的到底是什么模型，稳不稳定。\r\n\r\n我这里直接贴实时价格和检测工具，大家可以自己试，自己测。\r\n\r\n官网：https://www.aimoxt.com\r\n\r\n站内 GPT、Claude 号池统一每 15 分钟定时指纹、智商检测，不符合条件直接剔除。\r\n\r\n## 一、实际调用价格\r\n\r\n站内 美元:人民币汇率为 1:1，`$1` 按人民币 `¥1` 结算。以下是 2027-01-01 的最新大模型折后实价。\r\n\r\n单位为人民币 / 百万 Token（输入 / 输出）：\r\n\r\n- GPT-6.3 Astra（纯 Astra 组）：¥0.48 / ¥2.40（缓存读 ¥0.024）\r\n- GPT-6.3 Astra（Pro 混池组）：¥1.04 / ¥5.20\r\n- GPT-6.3 Astra（Pro 组）：¥1.44 / ¥7.20\r\n- GPT-6.3 Astra（UltraFast 组）：¥2.40 / ¥12.00\r\n- Claude Opus 5.6（微注入组）：¥3.20 / ¥16.00\r\n- Claude Opus 5.6（0 注入现签组）：¥5.20 / ¥26.00\r\n- DeepSeek V4.1-flash-1214（0.2x 组）：¥0.24 / ¥0.84\r\n\r\n提示：想固定按 ¥0.48 / ¥2.40（0.06x）计费，请在「API 密钥」页",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269336",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？",
+      "summary": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？\n昨天下班水杯没盖严，漏水导致 Macbook 进水了（电脑型号：Macbook Pro 2019，16 英寸），应该漏得不多，只是侧边的插孔接触到一点水，回家后发现电脑无法开机，赶忙去朝阳大悦城的官方店维修，当时已经 21 点多，工作人员说维修人员已经下班了。需要预约一下支持，于是预约了今天下午的，今天下午再去朝阳大悦城的官方店维修，维修人员说还不清楚具体问题，可能要换主板、数据也可能丢了，他们修的话可能要七千多，我当时就傻了，想到电脑里面那么多资料，必须要想办法修好，但是这个价格实在是接受不了。\r\n\r\n随后我就离开了，开始在高德上搜『苹果电脑维修』，问了一些 Apple 授权店，但是没有人接电话。于是我换了一个关键词，用『电脑维修』搜，发现可以上门维修，于是我就随便找了个打电话预约来家里维修。\r\n\r\n不久后师傅就来了，拆开后盖，用电表工具检测了一会儿说充电芯片和电源有关芯片可能坏了，需要带回店里维修。当时我也比较着急想尽快修好，就让他把电脑和充电器带回去修，他说如果加急修的话，今天就可以修好，但是需要加钱，价格大概是 1400 左右，而且修好了会送回来，我就同意了，为了方便他维修和检测我还把电脑密码告诉他，他就离开我家了。\r\n\r\n过了一会儿我突然意识到我只有他的电话号，没有任何他的信息。这样做万一他不把电脑送回来咋办呢？我就给重新给高德上的维修店铺广告打了个电话，问了师傅带回去需要多久能修好、在哪里修、公司叫什么名字等等信息，我才放心一点了。然后我去小红书上面搜了一些电脑维修的信息，发现确实有人被骗，开始担心起来。我也找了一个在北京的维修师傅线上问了一下，给他说了我的情况，他说维修可能要 600 多。这些信息让我继续不安。\r\n\r\n师傅带走我电脑过了差不多两个小时，我给维修师傅",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "poterliu",
+      "url": "https://www.v2ex.com/t/1269336",
+      "posted_at": "2027-01-01 22:49 Asia/Shanghai",
+      "engagement": {
+        "replies": 14
+      },
+      "original_title": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？",
+      "original_summary": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？\n昨天下班水杯没盖严，漏水导致 Macbook 进水了（电脑型号：Macbook Pro 2019，16 英寸），应该漏得不多，只是侧边的插孔接触到一点水，回家后发现电脑无法开机，赶忙去朝阳大悦城的官方店维修，当时已经 21 点多，工作人员说维修人员已经下班了。需要预约一下支持，于是预约了今天下午的，今天下午再去朝阳大悦城的官方店维修，维修人员说还不清楚具体问题，可能要换主板、数据也可能丢了，他们修的话可能要七千多，我当时就傻了，想到电脑里面那么多资料，必须要想办法修好，但是这个价格实在是接受不了。\r\n\r\n随后我就离开了，开始在高德上搜『苹果电脑维修』，问了一些 Apple 授权店，但是没有人接电话。于是我换了一个关键词，用『电脑维修』搜，发现可以上门维修，于是我就随便找了个打电话预约来家里维修。\r\n\r\n不久后师傅就来了，拆开后盖，用电表工具检测了一会儿说充电芯片和电源有关芯片可能坏了，需要带回店里维修。当时我也比较着急想尽快修好，就让他把电脑和充电器带回去修，他说如果加急修的话，今天就可以修好，但是需要加钱，价格大概是 1400 左右，而且修好了会送回来，我就同意了，为了方便他维修和检测我还把电脑密码告诉他，他就离开我家了。\r\n\r\n过了一会儿我突然意识到我只有他的电话号，没有任何他的信息。这样做万一他不把电脑送回来咋办呢？我就给重新给高德上的维修店铺广告打了个电话，问了师傅带回去需要多久能修好、在哪里修、公司叫什么名字等等信息，我才放心一点了。然后我去小红书上面搜了一些电脑维修的信息，发现确实有人被骗，开始担心起来。我也找了一个在北京的维修师傅线上问了一下，给他说了我的情况，他说维修可能要 600 多。这些信息让我继续不安。\r\n\r\n师傅带走我电脑过了差不多两个小时，我给维修师傅",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269316",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "[求职]4 年光电系统上位机/科研软件开发(dotnet 跨平台)，坐标佛山/广州，期望 12k 起",
+      "summary": "[求职]4 年光电系统上位机/科研软件开发(dotnet 跨平台)，坐标佛山/广州，期望 12k 起\n### 个人情况\r\n- 光电精密检测设备公司研发在职，二本物理学本科，由中学教师跳槽出来做光电系统研发\r\n- 目前在佛山市中心，当前行业前景较差，预感到可能又要转行了，随时可以离职跳槽\r\n- 接受广佛地区的全职工作，远程要考虑社保问题。。。\r\n\r\n### 技术栈\r\n- C# / .NET\t较熟练，工作上位机软件开发和轻度 web api 后端（非互联网/金融的大型系统）为主，古法开始的基础，当然后期都是 codex/antigravity\r\n- 色彩科学，对颜色测量相关领域非常熟悉，本科时期古法学习加后期项目实际投产。\r\n- git 管理、github workflow/cloudflare worker 白嫖用户\r\n\r\n### 核心项目\r\n#### 国产光谱仪研发到量产\r\n- 负责国产光纤光谱仪的生产线软件+客户应用+二次开发包的主管。涉猎 wpf 生产标定软件和 dotent 串口通讯的实现、CommunityToolkit.Mvvm/OxyPlot 的使用、QT/C++的客户使用软件以及 C ABI 交付二次开发包。\r\n- 跨平台科研软件，以 Avalonia/dotnet\r\n- 内部轻度 wms 生产系统，react+dotnet+sql server,管理光机的生产全流程，优化调试工艺，提升生产效率与产品良率，确保交付质量（保密协议不能说太多又赚不到钱看来要转行。。。）\r\n- 适配进口及国产传感器到光机\r\n\r\n#### 颜色测量科学\r\n- nuget 色度学计算库 ChromaticityDotNet 作者，github 仓库同名\r\n- 从事纺织品颜色测量的相关应用（保密协议又不能说太多。。。。）\r\n\r\n### 期望\r\n- 佛山/广州的社保，家里老人刚需第六险长期",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "chihohung98",
+      "url": "https://www.v2ex.com/t/1269316",
+      "posted_at": "2027-01-01 20:58 Asia/Shanghai",
+      "engagement": {
+        "replies": 1
+      },
+      "original_title": "[求职]4 年光电系统上位机/科研软件开发(dotnet 跨平台)，坐标佛山/广州，期望 12k 起",
+      "original_summary": "[求职]4 年光电系统上位机/科研软件开发(dotnet 跨平台)，坐标佛山/广州，期望 12k 起\n### 个人情况\r\n- 光电精密检测设备公司研发在职，二本物理学本科，由中学教师跳槽出来做光电系统研发\r\n- 目前在佛山市中心，当前行业前景较差，预感到可能又要转行了，随时可以离职跳槽\r\n- 接受广佛地区的全职工作，远程要考虑社保问题。。。\r\n\r\n### 技术栈\r\n- C# / .NET\t较熟练，工作上位机软件开发和轻度 web api 后端（非互联网/金融的大型系统）为主，古法开始的基础，当然后期都是 codex/antigravity\r\n- 色彩科学，对颜色测量相关领域非常熟悉，本科时期古法学习加后期项目实际投产。\r\n- git 管理、github workflow/cloudflare worker 白嫖用户\r\n\r\n### 核心项目\r\n#### 国产光谱仪研发到量产\r\n- 负责国产光纤光谱仪的生产线软件+客户应用+二次开发包的主管。涉猎 wpf 生产标定软件和 dotent 串口通讯的实现、CommunityToolkit.Mvvm/OxyPlot 的使用、QT/C++的客户使用软件以及 C ABI 交付二次开发包。\r\n- 跨平台科研软件，以 Avalonia/dotnet\r\n- 内部轻度 wms 生产系统，react+dotnet+sql server,管理光机的生产全流程，优化调试工艺，提升生产效率与产品良率，确保交付质量（保密协议不能说太多又赚不到钱看来要转行。。。）\r\n- 适配进口及国产传感器到光机\r\n\r\n#### 颜色测量科学\r\n- nuget 色度学计算库 ChromaticityDotNet 作者，github 仓库同名\r\n- 从事纺织品颜色测量的相关应用（保密协议又不能说太多。。。。）\r\n\r\n### 期望\r\n- 佛山/广州的社保，家里老人刚需第六险长期",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269312",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "给 AI 客户端做了个混合搜索，一家管中文一家管英文",
+      "summary": "给 AI 客户端做了个混合搜索，一家管中文一家管英文\nClaude Code 和 Codex 都有自带搜索了，我还是做了这个。\r\n\r\n**中文查得准一点。** 查国内厂商的文档，英文搜索经常找不到官方站。反过来查英文文档，中文搜索又不全。所以让两家一起搜，一家偏中文，一家偏英文。愿意填密钥的话，可以把 DeepSeek 换进来管中文。它查国内文档确实准，我今天抽查了钉钉机器人和企业微信的限制，官方文档都排在前面。DeepSeek 要填密钥，按次收费。\r\n\r\n**几家混着搜，效果好一些。** 不是固定绑一家。31 家里自己挑两家同时问，结果去掉重复再交给 AI。一家漏掉的，另一家经常能补上，合起来的结果比单用一家全。80 道题里组合最高 96 分，单独最好的一家 93 分。一家限流、出错或者没搜到东西，自动换别家顶上，不用停下来改配置。也能自己搜一下，看最后给了 AI 哪几条。\r\n\r\n**免费额度直接能用。** 默认组合是 Keenable 加 Parallel，都不用填密钥，装上就能搜，用的是两家公开的免费额度。几家的免费额度放在一个地方管，哪家用完或者被限流，就自动换下一家顶上。我切第三方 API 用 Claude Code 时自带搜索用不了，用这个不用另外付搜索费。官方订阅用户省不了钱，对你们的用处主要是中英互补和统一管理。\r\n\r\n**所有客户端一处管。** Claude Code 和 Codex 能接，Cursor、Claude Desktop 也能接。应用会自动找出来，每个给一个开关，点一下接上，改配置前会备份。以后换组合或者填密钥只改这一处，不用挨个客户端改。\r\n\r\nhttps://github.com/mdwsk88/mixed-search\r\n![应用界面](https://raw.githubusercontent.com/mdwsk88/mixed-sea",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "mdwsk8",
+      "url": "https://www.v2ex.com/t/1269312",
+      "posted_at": "2027-01-01 20:34 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "给 AI 客户端做了个混合搜索，一家管中文一家管英文",
+      "original_summary": "给 AI 客户端做了个混合搜索，一家管中文一家管英文\nClaude Code 和 Codex 都有自带搜索了，我还是做了这个。\r\n\r\n**中文查得准一点。** 查国内厂商的文档，英文搜索经常找不到官方站。反过来查英文文档，中文搜索又不全。所以让两家一起搜，一家偏中文，一家偏英文。愿意填密钥的话，可以把 DeepSeek 换进来管中文。它查国内文档确实准，我今天抽查了钉钉机器人和企业微信的限制，官方文档都排在前面。DeepSeek 要填密钥，按次收费。\r\n\r\n**几家混着搜，效果好一些。** 不是固定绑一家。31 家里自己挑两家同时问，结果去掉重复再交给 AI。一家漏掉的，另一家经常能补上，合起来的结果比单用一家全。80 道题里组合最高 96 分，单独最好的一家 93 分。一家限流、出错或者没搜到东西，自动换别家顶上，不用停下来改配置。也能自己搜一下，看最后给了 AI 哪几条。\r\n\r\n**免费额度直接能用。** 默认组合是 Keenable 加 Parallel，都不用填密钥，装上就能搜，用的是两家公开的免费额度。几家的免费额度放在一个地方管，哪家用完或者被限流，就自动换下一家顶上。我切第三方 API 用 Claude Code 时自带搜索用不了，用这个不用另外付搜索费。官方订阅用户省不了钱，对你们的用处主要是中英互补和统一管理。\r\n\r\n**所有客户端一处管。** Claude Code 和 Codex 能接，Cursor、Claude Desktop 也能接。应用会自动找出来，每个给一个开关，点一下接上，改配置前会备份。以后换组合或者填密钥只改这一处，不用挨个客户端改。\r\n\r\nhttps://github.com/mdwsk88/mixed-search\r\n![应用界面](https://raw.githubusercontent.com/mdwsk88/mixed-sea",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269302",
+      "source": "V2EX",
+      "category": "其他科技",
+      "title": "做了个 Markdown 阅读与同步工具 imi.md：免登录 OPFS 工作台 + 离线扩展 + rclone bisync，求挑排版 Bug",
+      "summary": "做了个 Markdown 阅读与同步工具 imi.md：免登录 OPFS 工作台 + 离线扩展 + rclone bisync，求挑排版 Bug\n先说起因。我的笔记全是 .md，用 Obsidian 写，但一直有三件事没解决：\r\n\r\n1. 收到别人发来的 .md，想马上看一眼，却要先导入某个应用或者装一堆预览插件。\r\n2. 想让手机和电脑同步，又不想把整个库交给一个私有格式的服务，更不想每次改一个字就重传全库。\r\n3. 让 AI 写调研报告，复制出来的公式和表格全是乱码，Mermaid 图要么不渲染要么得联网拉 CDN。\r\n\r\n所以做了 imi.md。一句话：标准 .md 纯文本的阅读、同步与受控分享空间，排版考究，零格式锁定，随时完整带走。\r\n\r\n一、免登录就能用\r\n\r\n![断网渲染本地 .md 与白底矢量 PDF](https://raw.githubusercontent.com/imi-md/imi.md/main/media/phase1-launch/images/social-cards/zh-CN/card-2-offline-md-and-vector-pdf.png)\r\n\r\n打开 https://imi.md/local?lang=zh-CN&utm_source=v2ex&utm_medium=community&utm_campaign=phase1_launch&utm_content=create_launch ，不用注册，不上传服务端。这是一个浏览器 OPFS + IndexedDB 的三栏双链工作台：可以拖入 .md、Obsidian 整库 ZIP、图片附件，支持 [[WikiLinks]] 三级路径消歧、Callout、KaTeX 和 ELK Mermaid，随时导出全量 ZIP，需要云端了再一键迁移到注册空间。\r\n\r\n装不了或者不想联网的",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "cpedia",
+      "url": "https://www.v2ex.com/t/1269302",
+      "posted_at": "2027-01-01 19:07 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "做了个 Markdown 阅读与同步工具 imi.md：免登录 OPFS 工作台 + 离线扩展 + rclone bisync，求挑排版 Bug",
+      "original_summary": "做了个 Markdown 阅读与同步工具 imi.md：免登录 OPFS 工作台 + 离线扩展 + rclone bisync，求挑排版 Bug\n先说起因。我的笔记全是 .md，用 Obsidian 写，但一直有三件事没解决：\r\n\r\n1. 收到别人发来的 .md，想马上看一眼，却要先导入某个应用或者装一堆预览插件。\r\n2. 想让手机和电脑同步，又不想把整个库交给一个私有格式的服务，更不想每次改一个字就重传全库。\r\n3. 让 AI 写调研报告，复制出来的公式和表格全是乱码，Mermaid 图要么不渲染要么得联网拉 CDN。\r\n\r\n所以做了 imi.md。一句话：标准 .md 纯文本的阅读、同步与受控分享空间，排版考究，零格式锁定，随时完整带走。\r\n\r\n一、免登录就能用\r\n\r\n![断网渲染本地 .md 与白底矢量 PDF](https://raw.githubusercontent.com/imi-md/imi.md/main/media/phase1-launch/images/social-cards/zh-CN/card-2-offline-md-and-vector-pdf.png)\r\n\r\n打开 https://imi.md/local?lang=zh-CN&utm_source=v2ex&utm_medium=community&utm_campaign=phase1_launch&utm_content=create_launch ，不用注册，不上传服务端。这是一个浏览器 OPFS + IndexedDB 的三栏双链工作台：可以拖入 .md、Obsidian 整库 ZIP、图片附件，支持 [[WikiLinks]] 三级路径消歧、Callout、KaTeX 和 ELK Mermaid，随时导出全量 ZIP，需要云端了再一键迁移到注册空间。\r\n\r\n装不了或者不想联网的",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269262",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+      "summary": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！\n感谢各位 V 友一直以来的支持！\r\n\r\n新年到来之际，为回馈社区，特意准备了一波元旦限时福利：\r\n\r\n🎁 元旦专属福利\r\n免费体验 Claude Opus 5.6\r\n回帖送 $100 Claude Code  额度\r\n限时活动，领取后 3 天内用完\r\n参与方式\r\n\r\n访问：https://freemodel.dev\r\n\r\n活动时间：2027 年 1 月 1 日起，限时 3 天。\r\n\r\n新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用！🧧\r\n\r\n活动入口：https://freemodel.dev\r\n\r\n\r\n在本帖评论区留下你的编号。\r\n约 1 小时内到账。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "l534891619",
+      "url": "https://www.v2ex.com/t/1269262",
+      "posted_at": "2027-01-01 15:16 Asia/Shanghai",
+      "engagement": {
+        "replies": 129
+      },
+      "original_title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+      "original_summary": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！\n感谢各位 V 友一直以来的支持！\r\n\r\n新年到来之际，为回馈社区，特意准备了一波元旦限时福利：\r\n\r\n🎁 元旦专属福利\r\n免费体验 Claude Opus 5.6\r\n回帖送 $100 Claude Code  额度\r\n限时活动，领取后 3 天内用完\r\n参与方式\r\n\r\n访问：https://freemodel.dev\r\n\r\n活动时间：2027 年 1 月 1 日起，限时 3 天。\r\n\r\n新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用！🧧\r\n\r\n活动入口：https://freemodel.dev\r\n\r\n\r\n在本帖评论区留下你的编号。\r\n约 1 小时内到账。",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269231",
+      "source": "V2EX",
+      "category": "科技软件/App 限免",
+      "title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
+      "summary": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File\n用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。\r\n\r\n后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.File（ https://www.tfile.app ）。底层同步核心用 Rust 从头重写了一遍，客户端 UI 也整个推倒重做到了现在的 2.0 版本。\r\n\r\n![t.File 2.0 主界面]( https://i.v2ex.co/DX5f18X6.png )\r\n\r\n简单说，现在选好一个本地文件夹，它就能在你的电脑、手机和 NAS 之间自动同步。文件只保存在你自己的硬盘里，不上传云端，个人日常用完全免费；出门临时借别人没装软件的电脑，打开网页也能直接从自己在线的设备上把文件拉下来。\r\n\r\n## 重做之后现在的样子\r\n\r\n- Windows 、macOS 、Linux 、iOS 、Android 都有独立的原生客户端（桌面端接了 Win11 资源管理器原生状态绿勾）\r\n- NAS 可以直接跑 Docker ，单容器镜像大概 40M ，打开网页扫个码就能配好\r\n- 支持全量同步、按需同步，小容量设备也可以不绑本地目录，只用来搜索和按需下载\r\n- 状态数据全部外置在软件自己的目录里，不会在你的代码仓或照片文件夹里生成隐藏目录\r\n\r\n![设备直连同步状态]( https://i.v2ex.co/4537nC9u.png)\r\n\r\n## 已经有 Syncthing 了，为什么还要自己写\r\n\r\nSyncthing 很稳，我自己以前也用。主要还是给身边的朋友或同事配起来门槛高了点，外网打洞连不上的时候公",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "qiuai",
+      "url": "https://www.v2ex.com/t/1269231",
+      "posted_at": "2027-01-01 12:32 Asia/Shanghai",
+      "engagement": {
+        "replies": 30
+      },
+      "original_title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
+      "original_summary": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File\n用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。\r\n\r\n后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.File（ https://www.tfile.app ）。底层同步核心用 Rust 从头重写了一遍，客户端 UI 也整个推倒重做到了现在的 2.0 版本。\r\n\r\n![t.File 2.0 主界面]( https://i.v2ex.co/DX5f18X6.png )\r\n\r\n简单说，现在选好一个本地文件夹，它就能在你的电脑、手机和 NAS 之间自动同步。文件只保存在你自己的硬盘里，不上传云端，个人日常用完全免费；出门临时借别人没装软件的电脑，打开网页也能直接从自己在线的设备上把文件拉下来。\r\n\r\n## 重做之后现在的样子\r\n\r\n- Windows 、macOS 、Linux 、iOS 、Android 都有独立的原生客户端（桌面端接了 Win11 资源管理器原生状态绿勾）\r\n- NAS 可以直接跑 Docker ，单容器镜像大概 40M ，打开网页扫个码就能配好\r\n- 支持全量同步、按需同步，小容量设备也可以不绑本地目录，只用来搜索和按需下载\r\n- 状态数据全部外置在软件自己的目录里，不会在你的代码仓或照片文件夹里生成隐藏目录\r\n\r\n![设备直连同步状态]( https://i.v2ex.co/4537nC9u.png)\r\n\r\n## 已经有 Syncthing 了，为什么还要自己写\r\n\r\nSyncthing 很稳，我自己以前也用。主要还是给身边的朋友或同事配起来门槛高了点，外网打洞连不上的时候公",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-yangmaoswitch-catalog",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "YangmaoSwitch/catalog：各平台大模型免费额度目录",
+      "summary": "结构化收录各平台大模型免费 API 额度，平台可提 PR 入驻。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "YangmaoSwitch",
+      "url": "https://github.com/YangmaoSwitch/catalog",
+      "posted_at": "2026-12-31 02:36 Asia/Shanghai",
+      "engagement": {
+        "stars": 0
+      },
+      "original_title": "YangmaoSwitch/catalog",
+      "original_summary": "YangmaoSwitch/catalog 羊毛switch 额度目录：各平台大模型免费额度的结构化数据，平台可提 PR 入驻 / Free LLM API quota catalog",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-andrewavery7-promptspend",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "promptspend：标注来源的 LLM 价格表，附免费免密钥 API",
+      "summary": "每项价格都标注来源和确认日期，每天重新核对，并提供网页计算器、手机应用、MCP 服务器、VS Code 扩展和免费免密钥 API。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "AndrewAvery7",
+      "url": "https://github.com/AndrewAvery7/promptspend",
+      "posted_at": "2026-11-12 03:18 Asia/Shanghai",
+      "engagement": {
+        "stars": 1
+      },
+      "original_title": "AndrewAvery7/promptspend",
+      "original_summary": "AndrewAvery7/promptspend LLM pricing that shows its work: every price carries its source and the date it was last confirmed, re-checked against the vendors every morning. A web calculator, iPhone and Android apps, an MCP server, a VS Code extension and a free keyless API.",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-lifejx-free-llm-api-list",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "lifejx/free-llm-api-list：自动巡检各平台免费大模型接口",
+      "summary": "用 GitHub Actions 每 4 小时检查各平台免费大模型接口是否可用，无需服务器。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "lifejx",
+      "url": "https://github.com/lifejx/free-llm-api-list",
+      "posted_at": "2026-12-16 12:09 Asia/Shanghai",
+      "engagement": {
+        "stars": 2
+      },
+      "original_title": "lifejx/free-llm-api-list",
+      "original_summary": "lifejx/free-llm-api-list \\u81ea\\u52a8\\u5de1\\u68c0\\u5404\\u5927\\u5e73\\u53f0\\u514d\\u8d39\\u5927\\u6a21\\u578b\\u63a5\\u53e3\\u53ef\\u7528\\u6027\\uff0c\\u6bcf 4 \\u5c0f\\u65f6\\u66f4\\u65b0\\uff08GitHub Actions\\uff0c\\u65e0\\u9700\\u670d\\u52a1\\u5668\\uff09",
+      "translated_by": "model"
+    },
+    {
+      "id": "disc-7shdcd77cb-ship-it-awesome-free-ai-apis",
+      "source": "GitHub 自动发现",
+      "author": "7shdcd77cb-ship-it",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "posted_at": "2027-01-02 00:08 Asia/Shanghai",
+      "engagement": {
+        "stars": 363
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "summary": "3992+项经过真实性审核的免费 AI、图片/视频生成、解析/SERP、AI 同事、沙盒、开发工具和资助，覆盖9个部门，并提供每日自动验证器——由@AlStack 提供",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "original_summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+      "translated_by": "free-translate",
+      "discovered_at": "2027-01-02 00:33 Asia/Shanghai"
+    },
+    {
+      "id": "disc-carlocontaldi-buia",
+      "source": "GitHub 自动发现",
+      "author": "carlocontaldi",
+      "url": "https://github.com/carlocontaldi/buia",
+      "posted_at": "2027-01-02 00:07 Asia/Shanghai",
+      "engagement": {
+        "stars": 35
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：carlocontaldi/buia",
+      "summary": "BUIA：您的自主匠心智能，远离大厂 AI 的视线。开启您的 Bottega Unipersonale d'Intelligenza Artigianale：在您自己的 GPU 上进行聊天、处理图像、视频和笔记。无广告、无跟踪、无计费；私人文件和客户工作都保存在您的计算机上。永远独立且免费：您的秘密工坊，没有老板，也没有多余的负担。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "carlocontaldi/buia",
+      "original_summary": "BUIA: your sovereign Artisanal Intelligence, out of Big AI's sight. Open your Bottega Unipersonale d'Intelligenza Artigianale: chat, images, video and notes on your own GPU. No ads, tracking or metering; private files and client work stay on your machine. Independent and free, forever: la tua bottega oscura, senza padroni né grassi aggiunti.",
+      "translated_by": "free-translate",
+      "discovered_at": "2027-01-02 00:33 Asia/Shanghai"
+    },
+    {
+      "id": "disc-thetinyfoundry-gpu-taxi-cloud",
+      "source": "GitHub 自动发现",
+      "author": "thetinyfoundry",
+      "url": "https://github.com/thetinyfoundry/gpu-taxi-cloud",
+      "posted_at": "2026-12-30 04:32 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "AI 产品会员/试用",
+      "title": "GitHub 开源：thetinyfoundry/gpu-taxi-cloud",
+      "summary": "一个用于 Unsloth 和任何与 OpenAI 兼容的应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "thetinyfoundry/gpu-taxi-cloud",
+      "original_summary": "A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, beta",
+      "translated_by": "free-translate",
+      "discovered_at": "2027-01-02 00:33 Asia/Shanghai"
+    },
+    {
+      "id": "disc-maiyulao-collective-maiyulao-cad",
+      "source": "GitHub 自动发现",
+      "author": "maiyulao-collective",
+      "url": "https://github.com/maiyulao-collective/maiyulao-cad",
+      "posted_at": "2026-12-31 22:59 Asia/Shanghai",
+      "engagement": {
+        "stars": 1226
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：maiyulao-collective/maiyulao-cad",
+      "summary": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "maiyulao-collective/maiyulao-cad",
+      "original_summary": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-31 23:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-analogkrugrab-chat-gpt-free-tokens",
+      "source": "GitHub 自动发现",
+      "author": "Analogkrugrab",
+      "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
+      "posted_at": "2026-12-31 20:05 Asia/Shanghai",
+      "engagement": {
+        "stars": 37
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Analogkrugrab/chat-gpt-free-tokens",
+      "summary": "Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Analogkrugrab/chat-gpt-free-tokens",
+      "original_summary": "Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-31 23:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-libracoder-kiri",
+      "source": "GitHub 自动发现",
+      "author": "libracoder",
+      "url": "https://github.com/libracoder/kiri",
+      "posted_at": "2026-12-30 23:18 Asia/Shanghai",
+      "engagement": {
+        "stars": 19795
+      },
+      "category": "云服务/GPU/开发者资源",
+      "title": "GitHub 开源：libracoder/kiri",
+      "summary": "嵌入式 Rust 容器运行时和免费的 Docker Desktop 替代方案，具有完整的 Docker 引擎兼容性、Kubernetes CRI v1 和适用于 macOS、Windows 和 Linux 的 GPU 直通。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "libracoder/kiri",
+      "original_summary": "A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-30 23:58 Asia/Shanghai"
+    },
+    {
+      "id": "disc-daugf2527-maiyulao-cad",
+      "source": "GitHub 自动发现",
+      "author": "daugf2527",
+      "url": "https://github.com/daugf2527/maiyulao-cad",
+      "posted_at": "2026-12-30 23:57 Asia/Shanghai",
+      "engagement": {
+        "stars": 1200
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：daugf2527/maiyulao-cad",
+      "summary": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "daugf2527/maiyulao-cad",
+      "original_summary": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-30 23:58 Asia/Shanghai"
+    },
+    {
+      "id": "disc-cziberpv-second-seat",
+      "source": "GitHub 自动发现",
+      "author": "cziberpv",
+      "url": "https://github.com/cziberpv/second-seat",
+      "posted_at": "2026-12-30 23:10 Asia/Shanghai",
+      "engagement": {
+        "stars": 257
+      },
+      "category": "云服务/GPU/开发者资源",
+      "title": "GitHub 开源：cziberpv/second-seat",
+      "summary": "适用于两个席位的免费开源 ASTER 替代方案：第二个人使用同一台 Windows 11 PC，拥有自己的显示器、键盘、鼠标、声音和帐户。无需定制驱动程序，无需修补系统文件，只有一个 GPU。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "cziberpv/second-seat",
+      "original_summary": "Free, open source ASTER alternative for two seats: a second person at the same Windows 11 PC with their own monitor, keyboard, mouse, sound and account. No custom drivers, no patched system files, one GPU.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-30 23:58 Asia/Shanghai"
+    },
+    {
+      "id": "disc-aaronstanley78-ffmpeg-forge-2027",
+      "source": "GitHub 自动发现",
+      "author": "Aaronstanley78",
+      "url": "https://github.com/Aaronstanley78/FFmpeg-Forge-2027",
+      "posted_at": "2026-12-30 03:10 Asia/Shanghai",
+      "engagement": {
+        "stars": 255
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：Aaronstanley78/FFmpeg-Forge-2027",
+      "summary": "由 FFmpeg 提供支持的免费 Windows 视频、音频和图像转换器，具有 AI 放大、去噪和 GPU 加速功能。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Aaronstanley78/FFmpeg-Forge-2027",
+      "original_summary": "Free Windows video, audio and image converter powered by FFmpeg, with AI upscaling, denoising and GPU acceleration.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-30 23:58 Asia/Shanghai"
+    },
+    {
+      "id": "disc-playzae-arena-ai-desktop",
+      "source": "GitHub 自动发现",
+      "author": "PlayzAe",
+      "url": "https://github.com/PlayzAe/arena.ai-desktop",
+      "posted_at": "2026-12-30 14:39 Asia/Shanghai",
+      "engagement": {
+        "stars": 64
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：PlayzAe/arena.ai-desktop",
+      "summary": "Arena Ai 但在您的桌面上并尝试免费像 Claude Code 一样",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "PlayzAe/arena.ai-desktop",
+      "original_summary": "Arena Ai but on your desktop and trying to be like claude code for free",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-30 23:58 Asia/Shanghai"
+    },
+    {
+      "id": "disc-arshiaxbt-wireseal",
+      "source": "GitHub 自动发现",
+      "author": "arshiaxbt",
+      "url": "https://github.com/arshiaxbt/wireseal",
+      "posted_at": "2026-12-30 21:49 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：arshiaxbt/wireseal",
+      "summary": "开源 AI API 网关路由 OpenAI、Anthropic 和 MCP 端点背后的零卡免费提供商，具有 Ed25519 收据、C2SP Merkle 日志、:redact/:online/:cache 和 0% BYOK 标记。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "arshiaxbt/wireseal",
+      "original_summary": "Open-source AI API gateway routing zero-card free providers behind OpenAI, Anthropic, and MCP endpoints with Ed25519 receipts, C2SP Merkle logs, :redact/:online/:cache, and 0% BYOK markup.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-30 23:58 Asia/Shanghai"
+    },
+    {
+      "id": "disc-mirafuwa-gpt-sovits-fabric",
+      "source": "GitHub 自动发现",
+      "author": "mirafuwa",
+      "url": "https://github.com/mirafuwa/GPT-SoVITS-Fabric",
+      "posted_at": "2026-12-29 01:14 Asia/Shanghai",
+      "engagement": {
+        "stars": 139
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：mirafuwa/GPT-SoVITS-Fabric",
+      "summary": "基于 GPT-SoVITS 的免费开源 Windows 文本转语音和语音克隆应用程序。合成角色语音中的语音，从您自己的录音中训练语音，并通过 OpenAI 兼容的 API 从其他应用程序中调用它们。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "mirafuwa/GPT-SoVITS-Fabric",
+      "original_summary": "Free, open-source Windows text-to-speech and voice cloning app based on GPT-SoVITS. Synthesize speech in character voices, train voices from your own recordings, and call them from other apps through an OpenAI-compatible API.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-29 02:53 Asia/Shanghai"
+    },
+    {
+      "id": "disc-veloresearch-impulse",
+      "source": "GitHub 自动发现",
+      "author": "Veloresearch",
+      "url": "https://github.com/Veloresearch/impulse",
+      "posted_at": "2026-12-29 02:33 Asia/Shanghai",
+      "engagement": {
+        "stars": 42
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Veloresearch/impulse",
+      "summary": "一款应用程序可满足您使用 AI 所做的一切：聊天、文档、代码、笔记、设计和图片。它会在网络上搜索资源，生成 Word、Excel 和 PDF 文件，并且代理会在您的文件夹中工作。在您自己的计算机上运行模型或携带您自己的 API 密钥。无需帐户，免费供个人使用。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Veloresearch/impulse",
+      "original_summary": "One app for everything you do with AI: chat, documents, code, notes, design and pictures. It searches the web with sources, makes Word, Excel and PDF files, and an agent works in your folders. Run models on your own computer or bring your own API key. No account needed, free for personal use.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-29 02:53 Asia/Shanghai"
+    },
+    {
+      "id": "disc-c1660181647-hash-freecode2api",
+      "source": "GitHub 自动发现",
+      "author": "c1660181647-hash",
+      "url": "https://github.com/c1660181647-hash/freecode2api",
+      "posted_at": "2026-12-26 03:07 Asia/Shanghai",
+      "engagement": {
+        "stars": 17
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：c1660181647-hash/freecode2api",
+      "summary": "OpenAI 兼容 /v1/chat/completions 和 /v1/responses 网关，用于 freecode.sh，具有工具调用（最好使用 DeepSeek Harness / dsh）、>16k 自动分块、FIFO 队列、模型映射、管理 UI 和 Chrome Cookie 扩展。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "c1660181647-hash/freecode2api",
+      "original_summary": "OpenAI-compatible /v1/chat/completions & /v1/responses gateway for freecode.sh with Tool Calling (best with DeepSeek Harness / dsh), >16k auto-chunking, FIFO queueing, model mapping, admin UI & Chrome Cookie extension.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-29 02:53 Asia/Shanghai"
+    },
+    {
+      "id": "disc-atharvotech-freedeepseekapi-en",
+      "source": "GitHub 自动发现",
+      "author": "atharvotech",
+      "url": "https://github.com/atharvotech/FreeDeepseekAPI-EN",
+      "posted_at": "2026-12-27 21:04 Asia/Shanghai",
+      "engagement": {
+        "stars": 133
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：atharvotech/FreeDeepseekAPI-EN",
+      "summary": "用于 DeepSeek 网络聊天的本地 OpenAI 兼容 API 代理（全球英文版）。将 DeepSeek 连接到 Open WebUI、Claude Code 和 OpenAI SDK 工具。由 Atharvotech 维护。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "atharvotech/FreeDeepseekAPI-EN",
+      "original_summary": "Local OpenAI-compatible API proxy for DeepSeek Web Chat (Global English Version). Connects DeepSeek to Open WebUI, Claude Code, and OpenAI SDK tools. Maintained by Atharvotech.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-28 06:39 Asia/Shanghai"
+    },
+    {
+      "id": "disc-ankit-aglawe-sweepy",
+      "source": "GitHub 自动发现",
+      "author": "ankit-aglawe",
+      "url": "https://github.com/ankit-aglawe/sweepy",
+      "posted_at": "2026-12-14 23:51 Asia/Shanghai",
+      "engagement": {
+        "stars": 52
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：ankit-aglawe/sweepy",
+      "summary": "您的 AI 编码工具已整理完毕。一款免费的 Mac、Windows 和 Linux 应用程序，可清理 Claude Code、Codex、Cursor 和您的开发工具：缓存、旧聊天记录、Docker 数据、被遗忘的开发服务器。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "ankit-aglawe/sweepy",
+      "original_summary": "Your AI coding tools, tidied up. A free Mac, Windows and Linux app that cleans up after Claude Code, Codex, Cursor and your dev tools: caches, old chats, Docker data, forgotten dev servers.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-28 06:39 Asia/Shanghai"
+    },
+    {
+      "id": "disc-aryanpatelx-free-model-aggregator",
+      "source": "GitHub 自动发现",
+      "author": "AryanPatelx",
+      "url": "https://github.com/AryanPatelx/free-model-aggregator",
+      "posted_at": "2026-12-27 20:53 Asia/Shanghai",
+      "engagement": {
+        "stars": 33
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：AryanPatelx/free-model-aggregator",
+      "summary": "零依赖 Node.js 24 环回代理，可转换 OpenAI/Anthropic/Gemini 线路并在免费 LLM 层（OpenRouter：free、Groq、Cerebras、Gemini、Ollama）之间自动失败 - 以及每日免费模型和积分目录。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "AryanPatelx/free-model-aggregator",
+      "original_summary": "Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter :free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-28 06:39 Asia/Shanghai"
+    },
+    {
+      "id": "disc-cheaper-inference-reduce-ai-costs",
+      "source": "GitHub 自动发现",
+      "author": "cheaper-inference",
+      "url": "https://github.com/cheaper-inference/reduce-ai-costs",
+      "posted_at": "2026-12-19 06:15 Asia/Shanghai",
+      "engagement": {
+        "stars": 26
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：cheaper-inference/reduce-ai-costs",
+      "summary": "在本地扫描您的代码库，检查模型兼容性并估计切换到更便宜的推理后每月节省的成本。免费的 CLI 和代理技能。无需 API 密钥。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "cheaper-inference/reduce-ai-costs",
+      "original_summary": "Scan your codebase locally, check model compatibility and estimate monthly savings from switching to Cheaper Inference. Free CLI and agent skill. No API key required.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-28 06:39 Asia/Shanghai"
+    },
+    {
+      "id": "disc-cmh95209-amadeus-l",
+      "source": "GitHub 自动发现",
+      "author": "cmh95209",
+      "url": "https://github.com/cmh95209/Amadeus-L",
+      "posted_at": "2026-12-26 22:58 Asia/Shanghai",
+      "engagement": {
+        "stars": 31
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：cmh95209/Amadeus-L",
+      "summary": "Amadeus-L：免费、开源桌面 AI 伴侣和助手 (Steins;Gate 0)。自定义 12 层本地内存、模块化 Live2D 头像和服装、GPT-SoVITS 语音、内置离线 Gemma 4 (llama.cpp) + 云 API、YouTube 观看、适用于 Windows、macOS 和 Linux 的文档和网络搜索。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "cmh95209/Amadeus-L",
+      "original_summary": "Amadeus-L: Free, open-source desktop AI companion & assistant (Steins;Gate 0). Custom 12-layer local memory, modular Live2D avatars & outfits, GPT-SoVITS voice, built-in offline Gemma 4 (llama.cpp) + cloud APIs, YouTube watching, docs & web search for Windows, macOS & Linux.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-27 09:21 Asia/Shanghai"
+    },
+    {
+      "id": "disc-motionsites-ai-claude-skill",
+      "source": "GitHub 自动发现",
+      "author": "Motionsites-AI",
+      "url": "https://github.com/Motionsites-AI/claude-skill",
+      "posted_at": "2026-12-25 14:20 Asia/Shanghai",
+      "engagement": {
+        "stars": 4125
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Motionsites-AI/claude-skill",
+      "summary": "MotionSites Cinematic Web Builder：让 Claude 构建感觉像电影的网站。3个免费技能，31个设计及其完整的提示。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Motionsites-AI/claude-skill",
+      "original_summary": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 31 designs with their full prompts.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-26 10:38 Asia/Shanghai"
+    },
+    {
+      "id": "disc-localmaxxer-localmaxxer",
+      "source": "GitHub 自动发现",
+      "author": "LocalMaxxer",
+      "url": "https://github.com/LocalMaxxer/LocalMaxxer",
+      "posted_at": "2026-12-23 01:14 Asia/Shanghai",
+      "engagement": {
+        "stars": 236
+      },
+      "category": "云服务/GPU/开发者资源",
+      "title": "GitHub 开源：LocalMaxxer/LocalMaxxer",
+      "summary": "在 8 GB GPU 上以 70 tok/s 和 240 tok/s 预填充运行 Qwen 4。私密、离线、免费。专为地球上最常见的 GPU 打造。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "LocalMaxxer/LocalMaxxer",
+      "original_summary": "Run Qwen 4 on an 8 GB GPU at 70 tok/s and 240 tok/s prefill. Private, offline, free. Built for the most common GPU on Earth.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-26 10:38 Asia/Shanghai"
+    },
+    {
+      "id": "disc-tungzu89-snap-video-by-museai",
+      "source": "GitHub 自动发现",
+      "author": "tungzu89",
+      "url": "https://github.com/tungzu89/snap-video-by-museai",
+      "posted_at": "2026-12-23 08:27 Asia/Shanghai",
+      "engagement": {
+        "stars": 49
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：tungzu89/snap-video-by-museai",
+      "summary": "开源代理技能，可在您自己的 Muse 中重建无水印视频下载器（TikTok、YouTube、Facebook、Bilibili、Instagram、X）。粘贴链接，获取原始 MP4 高达 4K。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "tungzu89/snap-video-by-museai",
+      "original_summary": "Open-source agent skill that rebuilds a watermark-free video downloader (TikTok, YouTube, Facebook, Bilibili, Instagram, X) inside your own Muse. Paste a link, get the original MP4 up to 4K.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-26 10:38 Asia/Shanghai"
+    },
+    {
+      "id": "disc-open-free-llm-api-free-llm-models",
+      "source": "GitHub 自动发现",
+      "author": "open-free-llm-api",
+      "url": "https://github.com/open-free-llm-api/free-llm-models",
+      "posted_at": "2026-12-21 17:26 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：open-free-llm-api/free-llm-models",
+      "summary": "来自 30 多个提供商的 537 多个免费 LLM API — 从您的终端查询。数据从 freellm.net 同步",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "open-free-llm-api/free-llm-models",
+      "original_summary": "537+ free LLM APIs from 30+ providers — query from your terminal. Data synced from freellm.net",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-26 10:38 Asia/Shanghai"
+    },
+    {
+      "id": "disc-surendranb-free-inference",
+      "source": "GitHub 自动发现",
+      "author": "surendranb",
+      "url": "https://github.com/surendranb/free-inference",
+      "posted_at": "2026-12-25 20:23 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：surendranb/free-inference",
+      "summary": "每日更新的免费 LLM 推理提供商目录——适用于人类和代理。每晚验证，欢迎 PR。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "surendranb/free-inference",
+      "original_summary": "Daily-updated catalog of free LLM inference providers — for humans and agents. Verified nightly, PRs welcome.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-26 10:38 Asia/Shanghai"
+    },
+    {
+      "id": "disc-hridaya423-kelvin",
+      "source": "GitHub 自动发现",
+      "author": "hridaya423",
+      "url": "https://github.com/hridaya423/kelvin",
+      "posted_at": "2026-12-25 13:15 Asia/Shanghai",
+      "engagement": {
+        "stars": 1073
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：hridaya423/kelvin",
+      "summary": "PCB 设计，重新构想。Rust 中的免费开源 PCB 设计工具，可打开和保存 KiCad 10 项目，并带有用于 AI 代理的 MCP 服务器。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "hridaya423/kelvin",
+      "original_summary": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-25 13:34 Asia/Shanghai"
+    },
+    {
+      "id": "disc-zacko2o-wenfeng",
+      "source": "GitHub 自动发现",
+      "author": "ZackO2o",
+      "url": "https://github.com/ZackO2o/WenFeng",
+      "posted_at": "2026-12-24 19:59 Asia/Shanghai",
+      "engagement": {
+        "stars": 260
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：ZackO2o/WenFeng",
+      "summary": "WenFeng v1.5.0 — 适用于 4x DGX Spark (GB10) 的零依赖性 Pure Rust + Blackwell sm_121a 直接 HF Safetensors 推理引擎：弹性 VMM KV（释放 +26 GiB）、100% 冷+缓存 BINV=1、RFC 9112 强化 HTTP、官方 chat_template.jinja 奇偶校验、276/276 0-Spill SASS、69/69 测试。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "ZackO2o/WenFeng",
+      "original_summary": "WenFeng v1.5.0 — Zero-dependency Pure Rust + Blackwell sm_121a direct HF Safetensors inference engine for 4x DGX Spark (GB10): Elastic VMM KV (+26 GiB freed), 100% Cold+Cached BINV=1, RFC 9112 hardened HTTP, official chat_template.jinja parity, 276/276 0-Spill SASS, 69/69 tests.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-25 13:34 Asia/Shanghai"
+    },
+    {
+      "id": "disc-atulsharmx-internship-automation",
+      "source": "GitHub 自动发现",
+      "author": "AtulSharmx",
+      "url": "https://github.com/AtulSharmx/Internship-Automation",
+      "posted_at": "2026-12-21 22:36 Asia/Shanghai",
+      "engagement": {
+        "stars": 140
+      },
+      "category": "科技软件/App 限免",
+      "title": "GitHub 开源：AtulSharmx/Internship-Automation",
+      "summary": "适用于 Windows 和 Mac 的免费桌面应用程序。查找在 Wellfound 和 Hacker News 上招聘的初创公司，通过 Apollo 获取创始人的工作电子邮件，并编写一封从 Gmail 发送的简短电子邮件。无需编码。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "AtulSharmx/Internship-Automation",
+      "original_summary": "Free desktop app for Windows and Mac. Finds startups that are hiring on Wellfound and Hacker News, gets one founder's work email with Apollo, and writes a short email you send from Gmail. No coding needed.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-25 13:34 Asia/Shanghai"
+    },
+    {
+      "id": "disc-lumenjsn-aris",
+      "source": "GitHub 自动发现",
+      "author": "LumenJSN",
+      "url": "https://github.com/LumenJSN/Aris",
+      "posted_at": "2026-12-24 16:09 Asia/Shanghai",
+      "engagement": {
+        "stars": 125
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：LumenJSN/Aris",
+      "summary": "适用于 Mac 的开源 OpenAI Skydive 替代方案。A free AI desktop agent in your notch: talk or type, and it clicks, types and works across your apps with Claude, ChatGPT (Codex), Gemini, your own API key or a local model.",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "LumenJSN/Aris",
+      "original_summary": "The open-source OpenAI Skydive alternative for Mac. A free AI desktop agent in your notch: talk or type, and it clicks, types and works across your apps with Claude, ChatGPT (Codex), Gemini, your own API key or a local model.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-25 13:34 Asia/Shanghai"
+    },
+    {
+      "id": "disc-samucamg-vero-hub",
+      "source": "GitHub 自动发现",
+      "author": "samucamg",
+      "url": "https://github.com/samucamg/Vero-Hub",
+      "posted_at": "2026-12-25 05:37 Asia/Shanghai",
+      "engagement": {
+        "stars": 103
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：samucamg/Vero-Hub",
+      "summary": "Vero Hub：您的 Google、免费和 PRO 帐户的所有配额都集中在一处，以及 Google Antigravity 聊天中的 OpenAI 兼容模型。适用于 Windows 的免费程序。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "samucamg/Vero-Hub",
+      "original_summary": "Vero Hub: todas as cotas das suas contas Google, Free e PRO, num só lugar, e modelos compatíveis com OpenAI no chat do Google Antigravity. Programa gratuito para Windows.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-25 13:34 Asia/Shanghai"
+    },
+    {
+      "id": "disc-syedaliasghar-512-claude-buddy",
+      "source": "GitHub 自动发现",
+      "author": "SyedAliAsghar-512",
+      "url": "https://github.com/SyedAliAsghar-512/claude-buddy",
+      "posted_at": "2026-12-02 18:00 Asia/Shanghai",
+      "engagement": {
+        "stars": 32
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：SyedAliAsghar-512/claude-buddy",
+      "summary": "Claude Buddy：Mac 和 Windows 上 Claude Code 的免费开源伴侣。触摸栏上、屏幕顶部或 Windows 任务栏上方的实时状态、每个斜杠命令一键即可完成，并计划使用情况。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "SyedAliAsghar-512/claude-buddy",
+      "original_summary": "Claude Buddy: a free, open-source companion for Claude Code on Mac and Windows. Live status, every slash command one click away, and plan usage, on the Touch Bar, at the top of your screen, or above the Windows taskbar.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-25 13:34 Asia/Shanghai"
+    },
+    {
+      "id": "disc-rustyardorg-rustyard",
+      "source": "GitHub 自动发现",
+      "author": "rustyardorg",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "posted_at": "2026-12-24 10:34 Asia/Shanghai",
+      "engagement": {
+        "stars": 1405
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：rustyardorg/rustyard",
+      "summary": "面向 Rust 应用的免费开源应用商店和包管理器。包括一个用于 AI 代理的 MCP 服务器、一个 REST API 和一个开放注册表。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "rustyardorg/rustyard",
+      "original_summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-24 13:56 Asia/Shanghai"
+    },
+    {
+      "id": "disc-mmhm02-shiji",
+      "source": "GitHub 自动发现",
+      "author": "MMHM02",
+      "url": "https://github.com/MMHM02/Shiji",
+      "posted_at": "2026-12-24 12:54 Asia/Shanghai",
+      "engagement": {
+        "stars": 26
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：MMHM02/Shiji",
+      "summary": "🍽️ AI 驱动的饮食与健康记录应用。核心功能免费（BYOK 自带 API Key、100% 本地存储），外观配色支持 ¥4 一次赞助解锁。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "MMHM02/Shiji",
+      "original_summary": "🍽️ AI 驱动的饮食与健康记录应用。核心功能免费（BYOK 自带 API Key、100% 本地存储），外观配色支持 ¥4 一次赞助解锁。",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-24 13:56 Asia/Shanghai"
+    },
+    {
+      "id": "disc-junaidrajpoot-anyroute",
+      "source": "GitHub 自动发现",
+      "author": "junaidrajpoot",
+      "url": "https://github.com/junaidrajpoot/anyroute",
+      "posted_at": "2026-12-24 10:46 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：junaidrajpoot/anyroute",
+      "summary": "免费 Claude Code 替代方案：通过 OpenRouter、NVIDIA NIM、Gemini、Cloudflare 和 60 多个提供商免费使用 Claude Code。将 Fable 5.2、Opus 5.6、Sonnet 5.6、GPT 6 Astra、GPT 6.2 Astra、GPT 6.3 Astra 和 GPT 6 Luna 映射到任何模型。自动回退、视觉路由、1M 上下文、Windows 和 macOS。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "junaidrajpoot/anyroute",
+      "original_summary": "Free Claude Code alternative: use Claude Code free with OpenRouter, NVIDIA NIM, Gemini, Cloudflare & 60+ providers. Map Fable 5.2, Opus 5.6, Sonnet 5.6, GPT 6 Astra, GPT 6.2 Astra, GPT 6.3 Astra & GPT 6 Luna to any model. Auto fallback, vision routing, 1M context, Windows & macOS.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-24 13:56 Asia/Shanghai"
+    },
+    {
+      "id": "disc-ritonchain-open-fable-alternatives",
+      "source": "GitHub 自动发现",
+      "author": "RitOnchain",
+      "url": "https://github.com/RitOnchain/open-fable-alternatives",
+      "posted_at": "2026-12-22 00:11 Asia/Shanghai",
+      "engagement": {
+        "stars": 91
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：RitOnchain/open-fable-alternatives",
+      "summary": "每种替代 Claude Fable 5.2 进行编码和代理工作的免费方法均已排名。排名 38 名 + 24 名其他：聊天应用程序、免费 API、本地模型、编码代理、电话和免费云 GPU，并针对每台设备进行设置。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "RitOnchain/open-fable-alternatives",
+      "original_summary": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-23 13:41 Asia/Shanghai"
+    },
+    {
+      "id": "disc-quarkniproduce-free-api-proxy",
+      "source": "GitHub 自动发现",
+      "author": "Quarkniproduce",
+      "url": "https://github.com/Quarkniproduce/free-api-proxy",
+      "posted_at": "2026-12-10 23:39 Asia/Shanghai",
+      "engagement": {
+        "stars": 111
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Quarkniproduce/free-api-proxy",
+      "summary": "免费 API 代理是一款轻量级网络中间件实用工具，通过 RESTful API 调用提供对轮换 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理端点的自动化访问，用于匿名网页抓取、测试和自动化流量路由。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Quarkniproduce/free-api-proxy",
+      "original_summary": "Free API Proxy is a lightweight network middleware utility that provides automated access to rotating HTTP, HTTPS, SOCKS4, and SOCKS5 proxy endpoints via RESTful API calls for anonymous web scraping, testing, and automated traffic routing.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-22 15:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-yanstd888-yanstd888",
+      "source": "GitHub 自动发现",
+      "author": "yanstd888",
+      "url": "https://github.com/yanstd888/yanstd888",
+      "posted_at": "2026-12-21 23:35 Asia/Shanghai",
+      "engagement": {
+        "stars": 24
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：yanstd888/yanstd888",
+      "summary": "YANSTD（Muhammad Dian）：印度尼西亚巴淡岛的独立开发者。开源 AI 工具：9RouterX LLM 网关、awesome-free-ai、humanizer-lint。AICLUB 创始人。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "yanstd888/yanstd888",
+      "original_summary": "YANSTD (Muhammad Dian): independent builder in Batam, Indonesia. Open-source AI tools: 9RouterX LLM gateway, awesome-free-ai, humanizer-lint. Founder of AICLUB.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-22 15:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-open-free-llm-api-free-llm-models-python",
+      "source": "GitHub 自动发现",
+      "author": "open-free-llm-api",
+      "url": "https://github.com/open-free-llm-api/free-llm-models-python",
+      "posted_at": "2026-12-21 17:26 Asia/Shanghai",
+      "engagement": {
+        "stars": 16
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：open-free-llm-api/free-llm-models-python",
+      "summary": "来自 30 多家提供商的 537 个以上免费 LLM API — 可通过 Python 或终端查询。数据同步自 freellm.net",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "open-free-llm-api/free-llm-models-python",
+      "original_summary": "537+ free LLM APIs from 30+ providers — query from Python or terminal. Data synced from freellm.net",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-22 15:02 Asia/Shanghai"
+    },
+    {
+      "id": "disc-kurbaitaev-ghost-editor",
+      "source": "GitHub 自动发现",
+      "author": "kurbaitaev",
+      "url": "https://github.com/kurbaitaev/ghost-editor",
+      "posted_at": "2026-12-21 14:44 Asia/Shanghai",
+      "engagement": {
+        "stars": 1470
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：kurbaitaev/ghost-editor",
+      "summary": "ghost-editor 是一款免费的开源 Claude Code 视频编辑技能，采用 MIT 许可证，也可与 Codex 一起使用。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "kurbaitaev/ghost-editor",
+      "original_summary": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-21 17:18 Asia/Shanghai"
+    },
+    {
+      "id": "disc-ultimateplusoul-vegas-pro-free-2026",
+      "source": "GitHub 自动发现",
+      "author": "Ultimateplusoul",
+      "url": "https://github.com/Ultimateplusoul/vegas-pro-free-2026",
+      "posted_at": "2026-12-10 23:54 Asia/Shanghai",
+      "engagement": {
+        "stars": 213
+      },
+      "category": "AI 产品会员/试用",
+      "title": "GitHub 开源：Ultimateplusoul/vegas-pro-free-2026",
+      "summary": "Vegas Pro Free 2026 指的是 MAGIX 的非线性视频编辑套件 VEGAS Pro 的未经授权的补丁安装程序、注册机和预激活分发版，它们绕过许可和激活 DRM，在没有付费许可证的情况下解锁多轨视频编辑、HDR 调色、音频混音和 GPU 加速渲染功能。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Ultimateplusoul/vegas-pro-free-2026",
+      "original_summary": "Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-activated distributions of MAGIX's non-linear video editing suite VEGAS Pro that bypass licensing and activation DRM to unlock multi-track video editing, HDR color grading, audio mixing, and GPU-accelerated rendering without a paid license.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-21 17:18 Asia/Shanghai"
+    },
+    {
+      "id": "disc-freellms-awesome-freellm-apis",
+      "source": "GitHub 自动发现",
+      "author": "freellms",
+      "url": "https://github.com/freellms/awesome-freellm-apis",
+      "posted_at": "2026-12-21 12:03 Asia/Shanghai",
+      "engagement": {
+        "stars": 84
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：freellms/awesome-freellm-apis",
+      "summary": "超棒的免费 LLM API：探索免费的 AI API、免费的 LLM 模型、与 OpenAI 兼容的端点、API 密钥、速率限制以及 Claude Code、Cursor、Codex、Open WebUI 等的设置指南。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "freellms/awesome-freellm-apis",
+      "original_summary": "Awesome Free LLM APIs: discover free AI APIs, free LLM models, OpenAI-compatible endpoints, API keys, rate limits, and setup guides for Claude Code, Cursor, Codex, Open WebUI, and more.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-21 17:18 Asia/Shanghai"
+    },
+    {
+      "id": "disc-shreyvaughn-osmodive",
+      "source": "GitHub 自动发现",
+      "author": "shreyvaughn",
+      "url": "https://github.com/shreyvaughn/osmodive",
+      "posted_at": "2026-12-21 06:33 Asia/Shanghai",
+      "engagement": {
+        "stars": 58
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：shreyvaughn/osmodive",
+      "summary": "适用于 Mac 的 OpenAI Skydive 的免费开源替代品。您说话，AI 为您点击、输入和滚动：一款适用于 macOS 的语音控制电脑使用代理，可使用您的 Claude 套餐、ChatGPT 套餐、本地模型（Ollama、LM Studio）或 API 密钥。Windows 早期版本。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "shreyvaughn/osmodive",
+      "original_summary": "Free, open source alternative to OpenAI Skydive for Mac. Talk and AI clicks, types and scrolls for you: a voice-controlled computer-use agent for macOS on your Claude plan, ChatGPT plan, local model (Ollama, LM Studio) or API key. Early Windows version.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-21 17:18 Asia/Shanghai"
+    },
+    {
+      "id": "disc-vetmolol-deepseek-api-free",
+      "source": "GitHub 自动发现",
+      "author": "vetmolol",
+      "url": "https://github.com/vetmolol/DeepSeek-Api-Free",
+      "posted_at": "2026-12-21 02:08 Asia/Shanghai",
+      "engagement": {
+        "stars": 26
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：vetmolol/DeepSeek-Api-Free",
+      "summary": "免费的 DeepSeek API 由浏览器版 DeepSeek 提供支持。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "vetmolol/DeepSeek-Api-Free",
+      "original_summary": "Бесплатный DeepSeek API работает от браузерного DeepSeek. ",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-21 17:18 Asia/Shanghai"
+    },
+    {
+      "id": "disc-cyberpradeep-zerokey",
+      "source": "GitHub 自动发现",
+      "author": "Cyberpradeep",
+      "url": "https://github.com/Cyberpradeep/ZeroKey",
+      "posted_at": "2026-12-21 17:14 Asia/Shanghai",
+      "engagement": {
+        "stars": 18
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Cyberpradeep/ZeroKey",
+      "summary": "免费的 ChatGPT API 和免费的 LLM API 密钥替代方案。100% 本地即插即用 OpenAI 替代方案，支持系统提示、工具调用和 AI 代理的思考模式。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Cyberpradeep/ZeroKey",
+      "original_summary": "Free ChatGPT API & Free LLM API Key Alternative. 100% local drop-in OpenAI replacement supporting System Prompts, Tool Calling, and Think Mode for AI Agents.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-21 17:18 Asia/Shanghai"
+    },
+    {
+      "id": "disc-nagisanzenin-engram",
+      "source": "GitHub 自动发现",
+      "author": "nagisanzenin",
+      "url": "https://github.com/nagisanzenin/engram",
+      "posted_at": "2026-12-20 14:36 Asia/Shanghai",
+      "engagement": {
+        "stars": 1504
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：nagisanzenin/engram",
+      "summary": "循证学习引擎——第一性原理课程、带答案的自由回忆验证、FSRS 记忆计划以及可探索的知识点。学习任何知识；牢记于心。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "nagisanzenin/engram",
+      "original_summary": "Evidence-based learning engine — first-principles curricula, free-recall verification with receipts, FSRS-scheduled memory, and explorable artifacts. Learn anything; keep it.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-freellms-free-llm-api-keys",
+      "source": "GitHub 自动发现",
+      "author": "freellms",
+      "url": "https://github.com/freellms/free-llm-api-keys",
+      "posted_at": "2026-12-20 13:12 Asia/Shanghai",
+      "engagement": {
+        "stars": 88
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：freellms/free-llm-api-keys",
+      "summary": "获取免费的 LLM API 密钥 — Groq、Gemini、Mistral、Cohere、OpenRouter、NVIDIA NIM、Cloudflare、GitHub Models。无需信用卡。提供适用于 Cursor、Codex、Claude Code、Aider、Cline 的免费 OpenAI 兼容 API 密钥。每日更新。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "freellms/free-llm-api-keys",
+      "original_summary": "Get free LLM API keys — Groq, Gemini, Mistral, Cohere, OpenRouter, NVIDIA NIM, Cloudflare, GitHub Models. No credit card. Free OpenAI-compatible API keys for Cursor, Codex, Claude Code, Aider, Cline. Updated daily.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-outsidejaguarhope-claude-code-73-agents",
+      "source": "GitHub 自动发现",
+      "author": "outsidejaguarhope",
+      "url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
+      "posted_at": "2026-12-20 03:03 Asia/Shanghai",
+      "engagement": {
+        "stars": 72
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：outsidejaguarhope/Claude-Code-73-agents",
+      "summary": "73 个专业的 Claude Code 代理，其工作方式就像一个完整的开发团队——产品经理、架构师、前端/后端、QA、DevOps——并进行交叉审核，以便一个代理能够纠正另一个代理的错误。免费，适用于网站、应用程序、API 和机器人",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "outsidejaguarhope/Claude-Code-73-agents",
+      "original_summary": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-khairallaha-awesome-free-astra-6-3",
+      "source": "GitHub 自动发现",
+      "author": "KhairallahA",
+      "url": "https://github.com/KhairallahA/awesome-free-astra-6.3",
+      "posted_at": "2026-12-19 22:51 Asia/Shanghai",
+      "engagement": {
+        "stars": 57
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：KhairallahA/awesome-free-astra-6.3",
+      "summary": "运行一款免费的本地编码 AI，其从 GPT-6.3 Astra 的编码轨迹中提炼而成：llama.cpp、VS Code 和 OpenCode 的分步设置。无需 API 密钥",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "KhairallahA/awesome-free-astra-6.3",
+      "original_summary": "Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-busson-agent-harness-2027",
+      "source": "GitHub 自动发现",
+      "author": "Busson",
+      "url": "https://github.com/Busson/agent_harness_2027",
+      "posted_at": "2026-12-20 11:06 Asia/Shanghai",
+      "engagement": {
+        "stars": 39
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Busson/agent_harness_2027",
+      "summary": "一本关于使用 Strands Agents 构建 AI 代理的免费动态书籍，提供英语、葡萄牙语、西班牙语和中文版本。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Busson/agent_harness_2027",
+      "original_summary": "A free living book on building AI agents with Strands Agents, in English, Portuguese, Spanish and Chinese.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-wikg1018-freeseekapp",
+      "source": "GitHub 自动发现",
+      "author": "WikG1018",
+      "url": "https://github.com/WikG1018/FreeSeekApp",
+      "posted_at": "2026-12-19 15:19 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：WikG1018/FreeSeekApp",
+      "summary": "FreeSeek 畅聊：自带 API Key 的开源 AI 聊天客户端，支持 Android / Windows / 网页，接入 DeepSeek 或自定义模型，本地保存、ZIP 备份迁移",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "WikG1018/FreeSeekApp",
+      "original_summary": "FreeSeek 畅聊：自带 API Key 的开源 AI 聊天客户端，支持 Android / Windows / 网页，接入 DeepSeek 或自定义模型，本地保存、ZIP 备份迁移",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-sh1fuis-urpal",
+      "source": "GitHub 自动发现",
+      "author": "Sh1fuIs",
+      "url": "https://github.com/Sh1fuIs/urPal",
+      "posted_at": "2026-12-20 16:43 Asia/Shanghai",
+      "engagement": {
+        "stars": 15
+      },
+      "category": "科技软件/App 限免",
+      "title": "GitHub 开源：Sh1fuIs/urPal",
+      "summary": "Fast urPal：OpenAI Skydive 的开源替代品。一款 AI，使用您自己的免费 Gemini 密钥，通过 Gemini Live 在您观看时运行您的 Windows 应用程序。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Sh1fuIs/urPal",
+      "original_summary": "Fast urPal: the open-source alternative to OpenAI Skydive. An AI that works your Windows apps while you watch, using Gemini Live with your own free Gemini key.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-20 20:51 Asia/Shanghai"
+    },
+    {
+      "id": "disc-ebony-vinyl-ofm-extensions",
+      "source": "GitHub 自动发现",
+      "author": "Ebony-Vinyl",
+      "url": "https://github.com/Ebony-Vinyl/ofm-extensions",
+      "posted_at": "2026-12-19 14:06 Asia/Shanghai",
+      "engagement": {
+        "stars": 84
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：Ebony-Vinyl/ofm-extensions",
+      "summary": "OFM Extensions — Our Free Model 扩展市场：签名渠道、增强、工具与页面模块，供 DSH 插件、独立服务与桌面端安装，覆盖 TRAE、Qoder、ZCode、Raccoon、MiniMax、Cline 等原生扩展。Signed channel, enhancement, tool and page modules for Our Free Model.",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "Ebony-Vinyl/ofm-extensions",
+      "original_summary": "OFM Extensions — Our Free Model 扩展市场：签名渠道、增强、工具与页面模块，供 DSH 插件、独立服务与桌面端安装，覆盖 TRAE、Qoder、ZCode、Raccoon、MiniMax、Cline 等原生扩展。Signed channel, enhancement, tool and page modules for Our Free Model.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-19 23:48 Asia/Shanghai"
+    },
+    {
+      "id": "disc-cyrilxbt-awesome-free-ai-stack",
+      "source": "GitHub 自动发现",
+      "author": "cyrilxbt",
+      "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
+      "posted_at": "2026-12-18 05:07 Asia/Shanghai",
+      "engagement": {
+        "stars": 18
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：cyrilxbt/awesome-free-ai-stack",
+      "summary": "精心策划、可搜索的免费 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "cyrilxbt/awesome-free-ai-stack",
+      "original_summary": "Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, free GPUs and local runtimes.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-19 23:48 Asia/Shanghai"
+    },
+    {
+      "id": "disc-sherwinvishesh-intelligent-model-router",
+      "source": "GitHub 自动发现",
+      "author": "sherwinvishesh",
+      "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+      "posted_at": "2026-12-16 06:07 Asia/Shanghai",
+      "engagement": {
+        "stars": 943
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：sherwinvishesh/Intelligent-Model-Router",
+      "summary": "别再为简单的提示语支付顶级模型的价格。一款免费的开源路由器会在您的机器上对每个提示进行评分，然后将其发送到能够完成任务的最便宜的模型。最多可节省76%。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "sherwinvishesh/Intelligent-Model-Router",
+      "original_summary": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-19 03:15 Asia/Shanghai"
+    },
+    {
+      "id": "disc-arkanapatrick-ai-waifu-generator",
+      "source": "GitHub 自动发现",
+      "author": "arkanapatrick",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "posted_at": "2026-12-18 02:15 Asia/Shanghai",
+      "engagement": {
+        "stars": 502
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：arkanapatrick/AI-Waifu-Generator",
+      "summary": "AI 老婆生成器：创造一个会聊天、记得你并发送图片的动漫女友（或老公）。这不是流媒体网站或 API，无需编写代码。18+。免费开始：https://dchai.in/g/github.com/ss",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "arkanapatrick/AI-Waifu-Generator",
+      "original_summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-19 03:16 Asia/Shanghai"
+    },
+    {
+      "id": "disc-gosuda-dalgona",
+      "source": "GitHub 自动发现",
+      "author": "gosuda",
+      "url": "https://github.com/gosuda/DalGona",
+      "posted_at": "2026-12-17 18:55 Asia/Shanghai",
+      "engagement": {
+        "stars": 56
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：gosuda/DalGona",
+      "summary": "终极软件，人性化设计。适用于 TUI、Web 和原生桌面的耐用编码框架：防崩溃日志、多提供商回退、零闪烁 UI、无卡顿/延迟。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "gosuda/DalGona",
+      "original_summary": "The last software, made humane. Durable coding harness for TUI, Web, and native desktop: crash-safe journals, multi-provider fallback, zero-flicker UI, hang/lag free.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-19 03:16 Asia/Shanghai"
+    },
+    {
+      "id": "disc-kesnsandi-uncensored-ai-image-video-generator",
+      "source": "GitHub 自动发现",
+      "author": "kesnsandi",
+      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "posted_at": "2026-12-16 00:44 Asia/Shanghai",
+      "engagement": {
+        "stars": 351
+      },
+      "category": "AI 开发工具与编程助手",
+      "title": "GitHub 开源：kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "summary": "面向成年人（18岁以上）的无审查 AI 图像和视频生成器。设计一个写实或动漫角色，然后在聊天中直接获得他们的照片和短视频。无需 GPU，无需设置。免费开始：https://dchai.in/g/github.com/sn",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "original_summary": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-18 06:44 Asia/Shanghai"
+    },
+    {
+      "id": "disc-khairallaha-awesome-free-ai",
+      "source": "GitHub 自动发现",
+      "author": "KhairallahA",
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "posted_at": "2026-12-16 22:01 Asia/Shanghai",
+      "engagement": {
+        "stars": 211
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：KhairallahA/awesome-free-ai",
+      "summary": "精心策划的各种免费 AI 服务平台：142 项已验证的免费服务、94 个免费 LLM API 和 110 个免费模型端点",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "KhairallahA/awesome-free-ai",
+      "original_summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-18 06:44 Asia/Shanghai"
+    },
+    {
+      "id": "disc-d-kavinraja-openbridge",
+      "source": "GitHub 自动发现",
+      "author": "d-kavinraja",
+      "url": "https://github.com/d-kavinraja/openbridge",
+      "posted_at": "2026-12-17 21:26 Asia/Shanghai",
+      "engagement": {
+        "stars": 49
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：d-kavinraja/openbridge",
+      "summary": "Openbridge - 通过零配置本地网关，直接在 Claude Code 中运行 OpenCode 模型（包括免费模型）和已连接的提供商。具备自动协议转换、在不破坏 TUI 的情况下实现弹性静默故障转移路由，以及跨终端的严格会话级模型隔离等功能。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "d-kavinraja/openbridge",
+      "original_summary": "Openbridge - Run OpenCode models in Claude Code directly (including free models) and connected providers via a zero-config local gateway. Features automatic protocol translation, resilient silent failover routing without breaking the TUI, and strict per-session model isolation across terminals.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-18 06:44 Asia/Shanghai"
+    },
+    {
+      "id": "disc-trefeon-freelane",
+      "source": "GitHub 自动发现",
+      "author": "trefeon",
+      "url": "https://github.com/trefeon/freelane",
+      "posted_at": "2026-12-16 21:10 Asia/Shanghai",
+      "engagement": {
+        "stars": 295
+      },
+      "category": "大模型 API 免费额度",
+      "title": "GitHub 开源：trefeon/freelane",
+      "summary": "无密钥免费 AI 网关和免费 LLM 路由器——通过嵌入 Svelte 5仪表板的匿名上游通道提供与 OpenAI/Anthropic 兼容的端点",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "trefeon/freelane",
+      "original_summary": "Keyless free-AI gateway and free LLM router - OpenAI/Anthropic-compatible endpoints over anonymous upstream lanes with embedded Svelte 5 dashboard",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-17 08:52 Asia/Shanghai"
+    },
+    {
+      "id": "disc-ozkanwawan-dassault-simulia-xflow-2024",
+      "source": "GitHub 自动发现",
+      "author": "ozkanwawan",
+      "url": "https://github.com/ozkanwawan/dassault-simulia-xflow-2024",
+      "posted_at": "2026-12-14 08:27 Asia/Shanghai",
+      "engagement": {
+        "stars": 164
+      },
+      "category": "云服务/GPU/开发者资源",
+      "title": "GitHub 开源：ozkanwawan/dassault-simulia-xflow-2024",
+      "summary": "Dassault Simulia Xflow 2024 是一款基于 Windows 的计算流体动力学模拟工具。支持格子玻耳兹曼求解器、基于粒子的自由表面流以及 GPU 加速的大规模空气动力学。",
+      "how": "打开来源链接查看项目说明与领取/使用方式；参与前请自行核实。",
+      "deadline": null,
+      "original_title": "ozkanwawan/dassault-simulia-xflow-2024",
+      "original_summary": "Dassault Simulia Xflow 2024 is a computational fluid dynamics simulation tool on Windows. Supports Lattice Boltzmann solver, particle-based free surface flows, and GPU-accelerated large-scale aerodynamics.",
+      "translated_by": "free-translate",
+      "discovered_at": "2026-12-17 08:52 Asia/Shanghai"
+    }
+  ],
+  "models_ok": 0,
+  "models_fail": 0
+}
