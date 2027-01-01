@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T16:00+08:00",
-  "updated_at_label": "2027-01-01 16:00 Asia/Shanghai",
+  "updated_at": "2027-01-01T17:57+08:00",
+  "updated_at_label": "2027-01-01 17:57 Asia/Shanghai",
   "source": "auto-fetch public APIs",
   "items": [
     {
@@ -16,7 +16,7 @@
       "url": "https://pipolia.com",
       "posted_at": "2027-01-01 15:19 Asia/Shanghai",
       "engagement": {
-        "points": 1,
+        "points": 2,
         "comments": 0
       },
       "original_title": "Show HN: Pipolia – Your own little city that grows every day",
@@ -92,7 +92,7 @@
       "url": "https://news.ycombinator.com/item?id=51141577",
       "posted_at": "2027-01-01 09:46 Asia/Shanghai",
       "engagement": {
-        "points": 8,
+        "points": 9,
         "comments": 2
       },
       "original_title": "Free AI Recommendations",
@@ -168,7 +168,7 @@
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "posted_at": "2026-12-31 16:00 Asia/Shanghai",
       "engagement": {
-        "points": 192,
+        "points": 193,
         "comments": 100
       },
       "original_title": "California outlaws free AI tools that won't tag your pictures",
@@ -244,7 +244,7 @@
       "url": "https://retrotechcollector.app",
       "posted_at": "2026-12-31 08:02 Asia/Shanghai",
       "engagement": {
-        "points": 2,
+        "points": 3,
         "comments": 8
       },
       "original_title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
@@ -282,7 +282,7 @@
       "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
       "posted_at": "2026-12-31 03:16 Asia/Shanghai",
       "engagement": {
-        "points": 76,
+        "points": 77,
         "comments": 34
       },
       "original_title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
@@ -404,6 +404,25 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "hn-51144117",
+      "source": "Hacker News",
+      "category": "其他科技",
+      "title": "Show HN：free-tier-cascade - 跨免费 LLM 的 OpenAI 兼容级联",
+      "summary": "Show HN：free-tier-cascade - 跨免费 LLM 的 OpenAI 兼容级联",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "jehanpatel",
+      "url": "https://github.com/JehanPatel/free-tier-cascade",
+      "posted_at": "2027-01-01 16:02 Asia/Shanghai",
+      "engagement": {
+        "points": 1,
+        "comments": 0
+      },
+      "original_title": "Show HN: free-tier-cascade - Cascades Open-AI compatible across free LLM",
+      "original_summary": "Show HN: free-tier-cascade - Cascades Open-AI compatible across free LLM",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "hn-51143740",
       "source": "Hacker News",
       "category": "大模型 API 免费额度",
@@ -480,6 +499,42 @@
       "translated_by": "free-translate"
     },
     {
+      "id": "v2ex-1269280",
+      "source": "V2EX",
+      "category": "云服务/GPU/开发者资源",
+      "title": "给 Echoic 写了个桌面版，Rust + GPUI，英语跟读 + 音素级发音评分，开源免费",
+      "summary": "给 Echoic 写了个桌面版，Rust + GPUI，英语跟读 + 音素级发音评分，开源免费\n4 月份发过一个网页版：[开源了一个 AI 口语练习工具](https://www.v2ex.com/t/1206381)。网页版要先装 Docker，只想练口语的话有点折腾，所以又写了个桌面版，下载下来就能用。\r\n\r\n核心功能没变：选一段音频 → 逐句跟读 → 拿到发音评分。\r\n\r\n![Echoic 桌面版](https://raw.githubusercontent.com/xialeistudio/echoic/main/desktop/docs/practice-zh.gif)\r\n\r\n语音识别和评分都在本机跑，不用注册账号，录音不会上传。\r\n\r\n**主要功能：**\r\n\r\n- 素材广场：VOA / BBC Learning English 节目，直接添加，也可以导入自己的音频\r\n- 发音评分：细化到单词和音素，并提示哪个音需要改\r\n- 专项练习：挑出含有某个音的句子集中练\r\n- 音标：中文界面默认用课本上的音标，可以切换成美式国际音标\r\n- 连续学习天数、热力图、每日目标\r\n\r\n上次 @getNickNameById 说句子拆分听着不连贯，桌面版重写了这块，按整句切分，切点落在静音处，切得不对还能手动拆分、合并。\r\n\r\n**技术栈：**\r\n\r\n纯 Rust，界面用 GPUI（ Zed 编辑器的 UI 框架），没有用 webview。语音识别是 whisper.cpp，评分是 wav2vec2，数据存 SQLite。在我的 Mac 上，5 分钟左右的素材从下载到识别完不到 10 秒，一句话评分 0.2 秒左右。\r\n\r\n**几点说明：**\r\n\r\n- 目前只支持学英语，其他语言还是用网页版\r\n- 支持 macOS 13 以上（ Intel 芯片要 13.4 ）和 Windows，",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "xialeistudio",
+      "url": "https://www.v2ex.com/t/1269280",
+      "posted_at": "2027-01-01 17:20 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "给 Echoic 写了个桌面版，Rust + GPUI，英语跟读 + 音素级发音评分，开源免费",
+      "original_summary": "给 Echoic 写了个桌面版，Rust + GPUI，英语跟读 + 音素级发音评分，开源免费\n4 月份发过一个网页版：[开源了一个 AI 口语练习工具](https://www.v2ex.com/t/1206381)。网页版要先装 Docker，只想练口语的话有点折腾，所以又写了个桌面版，下载下来就能用。\r\n\r\n核心功能没变：选一段音频 → 逐句跟读 → 拿到发音评分。\r\n\r\n![Echoic 桌面版](https://raw.githubusercontent.com/xialeistudio/echoic/main/desktop/docs/practice-zh.gif)\r\n\r\n语音识别和评分都在本机跑，不用注册账号，录音不会上传。\r\n\r\n**主要功能：**\r\n\r\n- 素材广场：VOA / BBC Learning English 节目，直接添加，也可以导入自己的音频\r\n- 发音评分：细化到单词和音素，并提示哪个音需要改\r\n- 专项练习：挑出含有某个音的句子集中练\r\n- 音标：中文界面默认用课本上的音标，可以切换成美式国际音标\r\n- 连续学习天数、热力图、每日目标\r\n\r\n上次 @getNickNameById 说句子拆分听着不连贯，桌面版重写了这块，按整句切分，切点落在静音处，切得不对还能手动拆分、合并。\r\n\r\n**技术栈：**\r\n\r\n纯 Rust，界面用 GPUI（ Zed 编辑器的 UI 框架），没有用 webview。语音识别是 whisper.cpp，评分是 wav2vec2，数据存 SQLite。在我的 Mac 上，5 分钟左右的素材从下载到识别完不到 10 秒，一句话评分 0.2 秒左右。\r\n\r\n**几点说明：**\r\n\r\n- 目前只支持学英语，其他语言还是用网页版\r\n- 支持 macOS 13 以上（ Intel 芯片要 13.4 ）和 Windows，",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "v2ex-1269269",
+      "source": "V2EX",
+      "category": "大模型 API 免费额度",
+      "title": "元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力",
+      "summary": "元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力\n之前分享过我们做的多模态 AI 聚合 API 网关 **HiAPI**（150+ 视频/图像/音频/文本模型，单 Key 按量付费，失败自动退额，现在有 15 个托管 MCP 可连 Claude Code / Cursor / Codex），方便 AI 直接操作。\r\n\r\n跨年想认真收集 **200 份开发者的真实体验**（延迟、价格、文档、缺什么模型都欢迎直接吐槽），准备了一些的算力福利：\r\n\r\n- **填问卷直接送 2,000 积分**（约合 $1，可生成约 90 张 Nano Banana 2.1 高清图，或约 180 张 Z-Image，或约 56 秒 Seedance 2.0-mini 视频，限前 200 名）；\r\n- **注册自带 200 免费积分**：不用绑卡，直接在网页 Playground 就能零成本试跑约 9 张 Nano Banana 2.1 高清图；\r\n- **1 月 4 日 17:00 公开抽 10 份新年大礼**（按币安 BTC 整点价公开开奖）：Pro $79 套餐（152,600 积分/30 天）×1、$30 永久算力 ×3、小米定制遥控器 ×1、$10 永久算力 ×5（中奖率很高）。\r\n\r\n**2 步领福利：**\r\n1. 注册并用自带的 200 积分在网页 Playground 真实生 1 张图：[https://hiapi.ai/invite/hiapi?utm_source=v2ex&utm_campaign=ny0104](https://hiapi.ai/invite/hiapi?utm_source=v2ex&utm_campaign=ny0104)\r\n2. 花 1–2",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "qxiaoyuan",
+      "url": "https://www.v2ex.com/t/1269269",
+      "posted_at": "2027-01-01 16:18 Asia/Shanghai",
+      "engagement": {
+        "replies": 0
+      },
+      "original_title": "元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力",
+      "original_summary": "元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力\n之前分享过我们做的多模态 AI 聚合 API 网关 **HiAPI**（150+ 视频/图像/音频/文本模型，单 Key 按量付费，失败自动退额，现在有 15 个托管 MCP 可连 Claude Code / Cursor / Codex），方便 AI 直接操作。\r\n\r\n跨年想认真收集 **200 份开发者的真实体验**（延迟、价格、文档、缺什么模型都欢迎直接吐槽），准备了一些的算力福利：\r\n\r\n- **填问卷直接送 2,000 积分**（约合 $1，可生成约 90 张 Nano Banana 2.1 高清图，或约 180 张 Z-Image，或约 56 秒 Seedance 2.0-mini 视频，限前 200 名）；\r\n- **注册自带 200 免费积分**：不用绑卡，直接在网页 Playground 就能零成本试跑约 9 张 Nano Banana 2.1 高清图；\r\n- **1 月 4 日 17:00 公开抽 10 份新年大礼**（按币安 BTC 整点价公开开奖）：Pro $79 套餐（152,600 积分/30 天）×1、$30 永久算力 ×3、小米定制遥控器 ×1、$10 永久算力 ×5（中奖率很高）。\r\n\r\n**2 步领福利：**\r\n1. 注册并用自带的 200 积分在网页 Playground 真实生 1 张图：[https://hiapi.ai/invite/hiapi?utm_source=v2ex&utm_campaign=ny0104](https://hiapi.ai/invite/hiapi?utm_source=v2ex&utm_campaign=ny0104)\r\n2. 花 1–2",
+      "translated_by": "free-translate"
+    },
+    {
       "id": "v2ex-1269265",
       "source": "V2EX",
       "category": "云服务/GPU/开发者资源",
@@ -509,7 +564,7 @@
       "url": "https://www.v2ex.com/t/1269262",
       "posted_at": "2027-01-01 15:16 Asia/Shanghai",
       "engagement": {
-        "replies": 6
+        "replies": 21
       },
       "original_title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
       "original_summary": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！\n感谢各位 V 友一直以来的支持！\r\n\r\n新年到来之际，为回馈社区，特意准备了一波元旦限时福利：\r\n\r\n🎁 元旦专属福利\r\n免费体验 Claude Opus 5.6\r\n回帖送 $100 Claude Code  额度\r\n限时活动，领取后 3 天内用完\r\n参与方式\r\n\r\n访问：https://freemodel.dev\r\n\r\n活动时间：2027 年 1 月 1 日起，限时 3 天。\r\n\r\n新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用！🧧\r\n\r\n活动入口：https://freemodel.dev\r\n\r\n\r\n在本帖评论区留下你的编号。\r\n约 1 小时内到账。",
@@ -527,7 +582,7 @@
       "url": "https://www.v2ex.com/t/1269261",
       "posted_at": "2027-01-01 15:13 Asia/Shanghai",
       "engagement": {
-        "replies": 0
+        "replies": 1
       },
       "original_title": "[元旦限免 48h] 自己用 iOS 26 原生 AlarmKit + Vision 骨骼检测写的俯卧撑/深蹲闹钟 FitAlarm 2.0，永久 Pro（原价 ¥168）免费领",
       "original_summary": "[元旦限免 48h] 自己用 iOS 26 原生 AlarmKit + Vision 骨骼检测写的俯卧撑/深蹲闹钟 FitAlarm 2.0，永久 Pro（原价 ¥168）免费领\n各位 V 友 2027 新年快乐！\r\n\r\n我是一名独立开发者，平时自己特别爱按贪睡键，又受不了市面上很多闹钟动辄两三百一年、广告满屏、或者靠后台保活导致手机整晚发烫。于是自己用 SwiftUI + 原生新特性写了这款运动起床闹钟 **FitAlarm 2.0**（刚刚过审上线）。\r\n\r\n趁元旦把原价 **¥168 / $39.99 的永久 Pro（买断）** 设置了 **48 小时全球限免（2027-01-03 00:00 自动恢复原价）**，分享给同样想在 2027 戒掉赖床的 V 友们。\r\n\r\n### 技术与功能亮点\r\n- **iOS 26 原生 AlarmKit 引擎**：无需后台保活不发烫，静音 / 专注模式、甚至划掉后台都能准时响铃。\r\n- **12 秒防逃跑惩罚复响**：响铃后如果切后台或锁屏想继续睡，12 秒后系统级原生重响把你抓回来。\r\n- **100% 端侧 Vision AI 骨骼计数**：支持俯卧撑 / 深蹲 / 开合跳，实时发光骨骼线 + 语音报数，视频流纯本地处理不上传云端；房间太暗可一键切换距离感应兜底。\r\n- **离床扫码 + 护室友渐强模式**：支持扫洗手台牙膏/咖啡条码才停响；前 15 秒纯震动、后 30 秒柔和渐强，宿舍或有家人同住早起不吵人。\r\n- **0 广告、无账号、4 款桌面与锁屏小组件**，支持 10 国语言。\r\n\r\n### 领取步骤（⚠️ 务必注意别点错！）\r\n1. App Store 搜索 **FitAlarm**（或直达：https://apps.apple.com/cn/app/id6799447951 ）免费下载。\r\n2. 完成 10 秒引导",
@@ -581,172 +636,118 @@
       "url": "https://www.v2ex.com/t/1269231",
       "posted_at": "2027-01-01 12:32 Asia/Shanghai",
       "engagement": {
-        "replies": 12
+        "replies": 18
       },
       "original_title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
       "original_summary": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File\n用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。\r\n\r\n后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.File（ https://www.tfile.app ）。底层同步核心用 Rust 从头重写了一遍，客户端 UI 也整个推倒重做到了现在的 2.0 版本。\r\n\r\n![t.File 2.0 主界面]( https://i.v2ex.co/DX5f18X6.png )\r\n\r\n简单说，现在选好一个本地文件夹，它就能在你的电脑、手机和 NAS 之间自动同步。文件只保存在你自己的硬盘里，不上传云端，个人日常用完全免费；出门临时借别人没装软件的电脑，打开网页也能直接从自己在线的设备上把文件拉下来。\r\n\r\n## 重做之后现在的样子\r\n\r\n- Windows 、macOS 、Linux 、iOS 、Android 都有独立的原生客户端（桌面端接了 Win11 资源管理器原生状态绿勾）\r\n- NAS 可以直接跑 Docker ，单容器镜像大概 40M ，打开网页扫个码就能配好\r\n- 支持全量同步、按需同步，小容量设备也可以不绑本地目录，只用来搜索和按需下载\r\n- 状态数据全部外置在软件自己的目录里，不会在你的代码仓或照片文件夹里生成隐藏目录\r\n\r\n![设备直连同步状态]( https://i.v2ex.co/4537nC9u.png)\r\n\r\n## 已经有 Syncthing 了，为什么还要自己写\r\n\r\nSyncthing 很稳，我自己以前也用。主要还是给身边的朋友或同事配起来门槛高了点，外网打洞连不上的时候公",
       "translated_by": "free-translate"
     },
     {
-      "id": "v2ex-1269225",
-      "source": "V2EX",
-      "category": "大模型 API 免费额度",
-      "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
-      "summary": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）\n大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨：\r\n\r\n现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。\r\n\r\n所以我独立折腾了一个 **Agent-first（原生 Rust CLI + 25 工具本地 MCP）的游戏级 3D 资产平台 —— VibeAsset（脉模）**：\r\n\r\n- 官网（免登录可直接 3D 旋转 / 点碎裂演示 / 看角色动作）： https://vibeasset.dev/?lang=zh-CN&utm_source=v2ex&utm_medium=create&utm_campaign=launch_202701\r\n- 做网页 Three.js / WebGL 游戏的可以直接看专题页： https://vibeasset.dev/threejs-3d-assets?lang=zh-CN&utm_source=v2ex&utm_medium=create&utm_campaign=launch_202701\r\n\r\n![VibeAsset 3D 资产工程管线](https://vibeasset.dev/console/static/media/og-vibeasset-card.png)\r\n\r\n### 和传统网页点点点 AI 3D 平台有什么区别？\r\n\r\n1. **专为 Claude Code / Cursor / C",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "Onlybaidian",
-      "url": "https://www.v2ex.com/t/1269225",
-      "posted_at": "2027-01-01 11:47 Asia/Shanghai",
-      "engagement": {
-        "replies": 0
-      },
-      "original_title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
-      "original_summary": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）\n大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨：\r\n\r\n现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。\r\n\r\n所以我独立折腾了一个 **Agent-first（原生 Rust CLI + 25 工具本地 MCP）的游戏级 3D 资产平台 —— VibeAsset（脉模）**：\r\n\r\n- 官网（免登录可直接 3D 旋转 / 点碎裂演示 / 看角色动作）： https://vibeasset.dev/?lang=zh-CN&utm_source=v2ex&utm_medium=create&utm_campaign=launch_202701\r\n- 做网页 Three.js / WebGL 游戏的可以直接看专题页： https://vibeasset.dev/threejs-3d-assets?lang=zh-CN&utm_source=v2ex&utm_medium=create&utm_campaign=launch_202701\r\n\r\n![VibeAsset 3D 资产工程管线](https://vibeasset.dev/console/static/media/og-vibeasset-card.png)\r\n\r\n### 和传统网页点点点 AI 3D 平台有什么区别？\r\n\r\n1. **专为 Claude Code / Cursor / C",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1269219",
-      "source": "V2EX",
-      "category": "科技软件/App 限免",
-      "title": "做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品",
-      "summary": "做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品\n不知道大家有没有这种感觉，现在互联网的内容越来越多，但自己每天打开的网站却越来越少。\r\n\r\n以前还会通过友情链接、个人博客、导航站，发现一些有趣的小众网站。现在大部分时间都在几个固定的 App 和网站之间切换。\r\n\r\n于是我自己做了一个网站导航站，叫 SiteRoam。\r\n\r\nhttps://siteroam.app/\r\n\r\n目前收录了 168 个网站，覆盖 41 个分类，包括：\r\n- AI 工具、开发者工具、开源项目\r\n- 独立开发者的 SaaS 产品\r\n- 个人博客、社区论坛\r\n- 网页游戏、休闲娱乐\r\n- 设计、教育、生活、旅行等实用网站\r\n做这个网站的过程中，也发现了一些挺有意思的作品，比如把各种形状的猫咪塞进箱子的益智游戏，还有模拟经营马来西亚夜市摊位的网页游戏。\r\n\r\n这种偶然发现一个有趣网站的感觉，也是我做 SiteRoam 的初衷。\r\n\r\n目前支持免费提交自己的网站。\r\n\r\n如果你正在做独立开发，无论是刚上线的小工具、开源项目、个人博客，还是周末花几个小时做出来的有趣作品，都欢迎提交。\r\n\r\n网站目前采用英文界面，主要考虑面向海外用户。提交后可以自己管理和更新网站资料，不要求互链，也没有收录费用。\r\n\r\n目前还在持续完善中，也想听听 V 友们的建议：\r\n- 现在大家还会主动逛导航站吗？\r\n- 相比传统分类导航，每天推荐几个有趣的网站会不会更有吸引力？\r\n- 如果增加一个「随机发现网站」的功能，大家会感兴趣吗？\r\n也欢迎大家在评论区分享自己做的网站，我也想看看大家最近都在折腾什么。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "0xFnzero",
-      "url": "https://www.v2ex.com/t/1269219",
-      "posted_at": "2027-01-01 11:14 Asia/Shanghai",
-      "engagement": {
-        "replies": 4
-      },
-      "original_title": "做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品",
-      "original_summary": "做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品\n不知道大家有没有这种感觉，现在互联网的内容越来越多，但自己每天打开的网站却越来越少。\r\n\r\n以前还会通过友情链接、个人博客、导航站，发现一些有趣的小众网站。现在大部分时间都在几个固定的 App 和网站之间切换。\r\n\r\n于是我自己做了一个网站导航站，叫 SiteRoam。\r\n\r\nhttps://siteroam.app/\r\n\r\n目前收录了 168 个网站，覆盖 41 个分类，包括：\r\n- AI 工具、开发者工具、开源项目\r\n- 独立开发者的 SaaS 产品\r\n- 个人博客、社区论坛\r\n- 网页游戏、休闲娱乐\r\n- 设计、教育、生活、旅行等实用网站\r\n做这个网站的过程中，也发现了一些挺有意思的作品，比如把各种形状的猫咪塞进箱子的益智游戏，还有模拟经营马来西亚夜市摊位的网页游戏。\r\n\r\n这种偶然发现一个有趣网站的感觉，也是我做 SiteRoam 的初衷。\r\n\r\n目前支持免费提交自己的网站。\r\n\r\n如果你正在做独立开发，无论是刚上线的小工具、开源项目、个人博客，还是周末花几个小时做出来的有趣作品，都欢迎提交。\r\n\r\n网站目前采用英文界面，主要考虑面向海外用户。提交后可以自己管理和更新网站资料，不要求互链，也没有收录费用。\r\n\r\n目前还在持续完善中，也想听听 V 友们的建议：\r\n- 现在大家还会主动逛导航站吗？\r\n- 相比传统分类导航，每天推荐几个有趣的网站会不会更有吸引力？\r\n- 如果增加一个「随机发现网站」的功能，大家会感兴趣吗？\r\n也欢迎大家在评论区分享自己做的网站，我也想看看大家最近都在折腾什么。",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "v2ex-1269104",
-      "source": "V2EX",
-      "category": "其他科技",
-      "title": "Hob —— 一个能自己部署的 Grokbot，抄就完了",
-      "summary": "Hob —— 一个能自己部署的 Grokbot，抄就完了\nGrokbot 出来后一直觉得好用，想着做个自己能部署的版本，就写了 Hob。\r\n\r\nGitHub：https://github.com/hob-bot/hob-bot\r\n官网：https://hob-bot.com\r\nCNB 在线试玩（密码 hob123456）：https://cnb.cool/hob-bot/hob\r\n\r\n参考 Grokbot 做了个小火苗形象，子助手都是从它变过来的，干活时会动。\r\n\r\n![首页界面](https://hob-bot.com/assets/shot-home-zh.webp)\r\n\r\n结构是主 Bot 带一群子 Bot，各干各的、工作区隔离，但能互相转交任务、共用长期记忆。对话和后台干活的模型可以分开配，贵的指挥，便宜快的干活。我自己就拆了管中转站集群、影视库、NAS 和大肥鱼几个助手。底层用的 pi SDK。\r\n\r\n每个助手自带云桌面，开浏览器、点网页、截图自己来，右边小窗能实时看着，遇到扫码或验证码点进去接管就行。跑通的事会自动存成技能，下次直接照着跑。\r\n\r\n![云桌面实时画面](https://hob-bot.com/assets/shot-desktop-zh.webp)\r\n\r\nNode 22+ 一行就能起，要完整 Linux 云桌面走 Docker Compose（配置看仓库 README）：\r\n\r\n```bash\r\nnpm install -g hob-bot\r\nHOB_PASSWORD='choose-a-password' hob\r\n```\r\n\r\n起完打开 http://127.0.0.1:30148 配个 Key 就行。协议是 Hob Community License（基于 Apache 2.0），个人和公司内部免费自用和二开，对外卖商业托管才要授权。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "az415761083",
-      "url": "https://www.v2ex.com/t/1269104",
-      "posted_at": "2026-12-31 16:14 Asia/Shanghai",
-      "engagement": {
-        "replies": 15
-      },
-      "original_title": "Hob —— 一个能自己部署的 Grokbot，抄就完了",
-      "original_summary": "Hob —— 一个能自己部署的 Grokbot，抄就完了\nGrokbot 出来后一直觉得好用，想着做个自己能部署的版本，就写了 Hob。\r\n\r\nGitHub：https://github.com/hob-bot/hob-bot\r\n官网：https://hob-bot.com\r\nCNB 在线试玩（密码 hob123456）：https://cnb.cool/hob-bot/hob\r\n\r\n参考 Grokbot 做了个小火苗形象，子助手都是从它变过来的，干活时会动。\r\n\r\n![首页界面](https://hob-bot.com/assets/shot-home-zh.webp)\r\n\r\n结构是主 Bot 带一群子 Bot，各干各的、工作区隔离，但能互相转交任务、共用长期记忆。对话和后台干活的模型可以分开配，贵的指挥，便宜快的干活。我自己就拆了管中转站集群、影视库、NAS 和大肥鱼几个助手。底层用的 pi SDK。\r\n\r\n每个助手自带云桌面，开浏览器、点网页、截图自己来，右边小窗能实时看着，遇到扫码或验证码点进去接管就行。跑通的事会自动存成技能，下次直接照着跑。\r\n\r\n![云桌面实时画面](https://hob-bot.com/assets/shot-desktop-zh.webp)\r\n\r\nNode 22+ 一行就能起，要完整 Linux 云桌面走 Docker Compose（配置看仓库 README）：\r\n\r\n```bash\r\nnpm install -g hob-bot\r\nHOB_PASSWORD='choose-a-password' hob\r\n```\r\n\r\n起完打开 http://127.0.0.1:30148 配个 Key 就行。协议是 Hob Community License（基于 Apache 2.0），个人和公司内部免费自用和二开，对外卖商业托管才要授权。",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-aniketvpatil1144-gen-ai-series",
+      "id": "ghdeal-jzw012027-dot-free-llm-tracker",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "aniketvpatil1144/Gen_AI_Series",
-      "summary": "aniketvpatil1144/Gen_AI_Series 15 份免费生成式 AI 笔记（142 页）：LLM 内部机制、提示、API、嵌入、RAG、代理、评估、LLMOps、安全性、多模态和面试准备，附有可运行的 Python 代码、图表和图示。",
+      "title": "jzw012027-dot/free-llm-tracker",
+      "summary": "jzw012027-dot/free-llm-tracker 每日更新的免费 LLM API 和免费套餐跟踪器——自动刷新的 OpenRouter 免费模型列表（JSON + 表格），以及其他提供商免费套餐的精选指南。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "aniketvpatil1144",
-      "url": "https://github.com/aniketvpatil1144/Gen_AI_Series",
-      "posted_at": "2027-01-01 15:59 Asia/Shanghai",
+      "author": "jzw012027-dot",
+      "url": "https://github.com/jzw012027-dot/free-llm-tracker",
+      "posted_at": "2026-12-04 21:46 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "aniketvpatil1144/Gen_AI_Series",
-      "original_summary": "aniketvpatil1144/Gen_AI_Series 15 free Generative AI notes (142 pages): LLM internals, prompting, APIs, embeddings, RAG, agents, evaluation, LLMOps, safety, multimodal and interview prep, with runnable Python, diagrams and charts.",
+      "original_title": "jzw012027-dot/free-llm-tracker",
+      "original_summary": "jzw012027-dot/free-llm-tracker Daily-updated tracker of free LLM APIs & free tiers — auto-refreshed list of OpenRouter free models (JSON + table) plus a curated guide to other providers' free tiers.",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-yhyh0000-llm-benchmarks-api",
+      "id": "ghdeal-owaid0723666-free-llm-radar",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "yhyh0000/llm-基准-API",
-      "summary": "yhyh0000/llm-benchmarks-api 免费的无令牌 LLM 基准测试、实时定价和11个平台的 AI SLA/服务中断历史记录 API（LiveBench、SWE-bench、Aider、OpenRouter、Statuspages），配备帕累托仪表板和 MCP 服务器。",
+      "title": "free-llm-radar：每日实测免费 LLM API 可用性与速度",
+      "summary": "每天向各免费 LLM API 提一道短问题，记录是否应答与响应速度，表格由 GitHub Actions 每日更新。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "yhyh0000",
-      "url": "https://github.com/yhyh0000/llm-benchmarks-api",
-      "posted_at": "2026-12-28 17:24 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "yhyh0000/llm-benchmarks-api",
-      "original_summary": "yhyh0000/llm-benchmarks-api Free token-less LLM Benchmarks, Live Pricing & 11-Platform AI SLA / Outage History API (LiveBench, SWE-bench, Aider, OpenRouter, Statuspages) with Pareto dashboard & MCP Server.",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-no-skcaj-freehive",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "NO-skcaj/freehive",
-      "summary": "NO-skcaj/freehive 聚合免费套餐 LLM API 并将其用作子代理",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "NO-skcaj",
-      "url": "https://github.com/NO-skcaj/freehive",
-      "posted_at": "2027-01-01 15:24 Asia/Shanghai",
-      "engagement": {
-        "stars": 0
-      },
-      "original_title": "NO-skcaj/freehive",
-      "original_summary": "NO-skcaj/freehive Aggregate free-tier LLM APIs and use them as subagents",
-      "translated_by": "free-translate"
-    },
-    {
-      "id": "ghdeal-irishmehta-daily-job-board",
-      "source": "GitHub",
-      "category": "大模型 API 免费额度",
-      "title": "IrishMehta/daily-job-board：每日抓取4万条美国技术岗，提供免费API",
-      "summary": "从数千家公司网页抓取职位并用轻量LLM补全信息，覆盖初级到管理岗，附免费API。",
-      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
-      "deadline": null,
-      "author": "IrishMehta",
-      "url": "https://github.com/IrishMehta/daily-job-board",
-      "posted_at": "2026-11-12 21:36 Asia/Shanghai",
+      "author": "Owaid0723666",
+      "url": "https://github.com/Owaid0723666/free-llm-radar",
+      "posted_at": "2026-11-12 18:49 Asia/Shanghai",
       "engagement": {
         "stars": 1
       },
-      "original_title": "IrishMehta/daily-job-board",
-      "original_summary": "IrishMehta/daily-job-board A ready-to-use job board that fetches listings from thousands of company web pages and enriches the metadata using lightweight LLMs. Scans over 40000 tech listings daily specific to USA. Also supports a free API. Jobs fetched across early career/new grad, mid-level, managerial roles",
+      "original_title": "Owaid0723666/free-llm-radar",
+      "original_summary": "Owaid0723666/free-llm-radar Every free LLM API model, asked one short question a day: which ones answer and how fast. Tables update daily by GitHub Actions.",
       "translated_by": "model"
     },
     {
-      "id": "ghdeal-j8c2026-awesome-free-ai-api",
+      "id": "ghdeal-dhaulagani-awesome-free-ai-apis",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "j8c2026/awesome-free-ai-api",
-      "summary": "j8c2026/awesome-free-ai-api 免费AI API与免费额度汇总：免绑卡LLM API、每日重置积分、限时优惠、学生认证 | Awesome free AI APIs & credits, verified daily",
+      "title": "awesome-free-ai-apis：每日更新的免费 AI API 清单",
+      "summary": "收录经核实可用的免费 LLM 推理端点、向量模型和音频模型，并实时监控状态。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "j8c2026",
-      "url": "https://github.com/j8c2026/awesome-free-ai-api",
-      "posted_at": "2027-01-01 03:22 Asia/Shanghai",
+      "author": "dhaulagani",
+      "url": "https://github.com/dhaulagani/awesome-free-ai-apis",
+      "posted_at": "2026-11-16 20:04 Asia/Shanghai",
       "engagement": {
-        "stars": 1
+        "stars": 3
       },
-      "original_title": "j8c2026/awesome-free-ai-api",
-      "original_summary": "j8c2026/awesome-free-ai-api 免费AI API与免费额度汇总：免绑卡LLM API、每日重置积分、限时优惠、学生认证 | Awesome free AI APIs & credits, verified daily",
+      "original_title": "dhaulagani/awesome-free-ai-apis",
+      "original_summary": "dhaulagani/awesome-free-ai-apis ⚡ Live-monitored directory of verified free AI APIs, LLM inference endpoints (DeepSeek R1, Llama 3.3, Gemini), embeddings, and audio models (Updated Daily).",
+      "translated_by": "model"
+    },
+    {
+      "id": "ghdeal-sherman-yang-nvidia-nim-model-finder",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "谢尔曼·杨/nvidia-nim-model-finder",
+      "summary": "sherman-yang/nvidia-nim-model-finder Find, test and benchmark NVIDIA NIM models (build.nvidia.com) for AI and coding agents: monitor the free LLM API endpoints for uptime, status, latency, timeouts, rate limits and 404 errors, and compare tool calling, context window and intelligence scores. Local web dashboard and CLI with JSON output. 英伟达 NIM 免费大模型 API 测试，中文界面",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "sherman-yang",
+      "url": "https://github.com/sherman-yang/nvidia-nim-model-finder",
+      "posted_at": "2027-01-01 16:18 Asia/Shanghai",
+      "engagement": {
+        "stars": 19
+      },
+      "original_title": "sherman-yang/nvidia-nim-model-finder",
+      "original_summary": "sherman-yang/nvidia-nim-model-finder Find, test and benchmark NVIDIA NIM models (build.nvidia.com) for AI and coding agents: monitor the free LLM API endpoints for uptime, status, latency, timeouts, rate limits and 404 errors, and compare tool calling, context window and intelligence scores. Local web dashboard and CLI with JSON output. 英伟达 NIM 免费大模型 API 测试，中文界面",
       "translated_by": "free-translate"
     },
     {
-      "id": "ghdeal-mattooo-9-ai-model-price-radar-mcp",
+      "id": "ghdeal-renyuanhang415-gif-apilatencytest",
       "source": "GitHub",
       "category": "大模型 API 免费额度",
-      "title": "Mattoo-9/ai-型号-价格-雷达-MCP",
-      "summary": "Mattooo-9/ai-model-price-radar-mcp 实时 OpenRouter LLM API 定价和免费模型雷达，带有自托管 GPU 收支平衡估算器 - 官方 MCP 服务器（自动更新 6 小时）",
+      "title": "renyuanhang415-gif/apilatencytest",
+      "summary": "renyuanhang415-gif/apilatencytest 基于浏览器的免费 OpenAI 和 LLM 网关 API 测试工具（TTFT、SSE 缓冲和隐藏提示词令牌审计）、远程 MCP 检查工具以及 2026 年 AI 编程计划成本计算器。",
       "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
       "deadline": null,
-      "author": "Mattooo-9",
-      "url": "https://github.com/Mattooo-9/ai-model-price-radar-mcp",
-      "posted_at": "2026-12-28 12:45 Asia/Shanghai",
+      "author": "renyuanhang415-gif",
+      "url": "https://github.com/renyuanhang415-gif/apilatencytest",
+      "posted_at": "2026-12-17 00:56 Asia/Shanghai",
+      "engagement": {
+        "stars": 2
+      },
+      "original_title": "renyuanhang415-gif/apilatencytest",
+      "original_summary": "renyuanhang415-gif/apilatencytest Free browser-based OpenAI & LLM Gateway API tester (TTFT, SSE buffering & hidden prompt-token audit), remote MCP Inspector, and 2026 AI Coding Plan cost calculator.",
+      "translated_by": "free-translate"
+    },
+    {
+      "id": "ghdeal-super-x9-llm-freewatch",
+      "source": "GitHub",
+      "category": "大模型 API 免费额度",
+      "title": "Super-X9/llm-免费观看",
+      "summary": "Super-X9/llm-freewatch 了解哪些免费的 LLM API 目前仍然可用——实时免费模型雷达、变更差异、回退链以及用于编码代理的 MCP 服务器。零依赖 Python。",
+      "how": "打开来源链接按页面说明领取/试用；参与前自行核实。",
+      "deadline": null,
+      "author": "Super-X9",
+      "url": "https://github.com/Super-X9/llm-freewatch",
+      "posted_at": "2026-11-21 22:14 Asia/Shanghai",
       "engagement": {
         "stars": 0
       },
-      "original_title": "Mattooo-9/ai-model-price-radar-mcp",
-      "original_summary": "Mattooo-9/ai-model-price-radar-mcp Live OpenRouter LLM API pricing & free models radar with self-host GPU break-even estimator — Official MCP server (auto-updated 6h)",
+      "original_title": "Super-X9/llm-freewatch",
+      "original_summary": "Super-X9/llm-freewatch Know which free LLM APIs still work today — live free-model radar, change diffs, fallback chains, and an MCP server for coding agents. Zero-dependency Python.",
       "translated_by": "free-translate"
     },
     {
